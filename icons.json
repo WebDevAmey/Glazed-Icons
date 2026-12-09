@@ -2360,6 +2360,267 @@
       "component": "PrinterIcon"
     },
     {
+      "name": "coffee",
+      "category": "Everyday",
+      "hue": "amber",
+      "tags": [
+        "cafe",
+        "drink",
+        "mug",
+        "morning",
+        "break"
+      ],
+      "style": "stroke",
+      "component": "CoffeeIcon"
+    },
+    {
+      "name": "umbrella",
+      "category": "Everyday",
+      "hue": "violet",
+      "tags": [
+        "rain",
+        "weather",
+        "cover",
+        "protect"
+      ],
+      "style": "fill",
+      "component": "UmbrellaIcon"
+    },
+    {
+      "name": "cookie",
+      "category": "Everyday",
+      "hue": "yellow",
+      "tags": [
+        "snack",
+        "biscuit",
+        "treat",
+        "consent"
+      ],
+      "style": "fill",
+      "component": "CookieIcon"
+    },
+    {
+      "name": "pizza",
+      "category": "Everyday",
+      "hue": "orange",
+      "tags": [
+        "food",
+        "slice",
+        "meal",
+        "delivery"
+      ],
+      "style": "fill",
+      "component": "PizzaIcon"
+    },
+    {
+      "name": "bike",
+      "category": "Everyday",
+      "hue": "green",
+      "tags": [
+        "bicycle",
+        "cycle",
+        "ride",
+        "commute"
+      ],
+      "style": "stroke",
+      "component": "BikeIcon"
+    },
+    {
+      "name": "car",
+      "category": "Everyday",
+      "hue": "blue",
+      "tags": [
+        "vehicle",
+        "drive",
+        "auto",
+        "travel"
+      ],
+      "style": "fill",
+      "component": "CarIcon"
+    },
+    {
+      "name": "plane",
+      "category": "Everyday",
+      "hue": "sky",
+      "tags": [
+        "flight",
+        "travel",
+        "airport",
+        "trip"
+      ],
+      "style": "stroke",
+      "component": "PlaneIcon"
+    },
+    {
+      "name": "bed",
+      "category": "Everyday",
+      "hue": "indigo",
+      "tags": [
+        "sleep",
+        "hotel",
+        "rest",
+        "night"
+      ],
+      "style": "fill",
+      "component": "BedIcon"
+    },
+    {
+      "name": "sofa",
+      "category": "Everyday",
+      "hue": "teal",
+      "tags": [
+        "couch",
+        "living",
+        "room",
+        "furniture",
+        "home"
+      ],
+      "style": "stroke",
+      "component": "SofaIcon"
+    },
+    {
+      "name": "scissors",
+      "category": "Everyday",
+      "hue": "pink",
+      "tags": [
+        "cut",
+        "snip",
+        "craft",
+        "trim"
+      ],
+      "style": "stroke",
+      "component": "ScissorsIcon"
+    },
+    {
+      "name": "paperclip",
+      "category": "Everyday",
+      "hue": "ink",
+      "tags": [
+        "attach",
+        "attachment",
+        "clip"
+      ],
+      "style": "stroke",
+      "component": "PaperclipIcon"
+    },
+    {
+      "name": "briefcase",
+      "category": "Everyday",
+      "hue": "purple",
+      "tags": [
+        "work",
+        "job",
+        "business",
+        "bag"
+      ],
+      "style": "fill",
+      "component": "BriefcaseIcon"
+    },
+    {
+      "name": "calculator",
+      "category": "Everyday",
+      "hue": "ink",
+      "tags": [
+        "math",
+        "sum",
+        "numbers",
+        "count"
+      ],
+      "style": "fill",
+      "component": "CalculatorIcon"
+    },
+    {
+      "name": "flask",
+      "category": "Everyday",
+      "hue": "emerald",
+      "tags": [
+        "lab",
+        "science",
+        "experiment",
+        "test"
+      ],
+      "style": "fill",
+      "component": "FlaskIcon"
+    },
+    {
+      "name": "ticket",
+      "category": "Everyday",
+      "hue": "rose",
+      "tags": [
+        "event",
+        "pass",
+        "admission",
+        "coupon"
+      ],
+      "style": "stroke",
+      "component": "TicketIcon"
+    },
+    {
+      "name": "flag",
+      "category": "Everyday",
+      "hue": "lime",
+      "tags": [
+        "report",
+        "milestone",
+        "goal",
+        "country"
+      ],
+      "style": "fill",
+      "component": "FlagIcon"
+    },
+    {
+      "name": "campfire",
+      "category": "Everyday",
+      "hue": "orange",
+      "tags": [
+        "camping",
+        "fire",
+        "outdoor",
+        "warm"
+      ],
+      "style": "fill",
+      "component": "CampfireIcon"
+    },
+    {
+      "name": "apple",
+      "category": "Everyday",
+      "hue": "red",
+      "tags": [
+        "fruit",
+        "food",
+        "health",
+        "snack"
+      ],
+      "style": "fill",
+      "component": "AppleIcon"
+    },
+    {
+      "name": "shirt",
+      "category": "Everyday",
+      "hue": "cyan",
+      "tags": [
+        "clothes",
+        "fashion",
+        "wear",
+        "apparel"
+      ],
+      "style": "fill",
+      "component": "ShirtIcon"
+    },
+    {
+      "name": "pill",
+      "category": "Everyday",
+      "hue": "fuchsia",
+      "tags": [
+        "medicine",
+        "health",
+        "pharmacy",
+        "dose"
+      ],
+      "style": "fill",
+      "component": "PillIcon"
+    },
+    {
       "name": "fan",
       "category": "Abstract",
       "hue": "orange",
@@ -2948,6 +3209,306 @@
       "ink": "#141414",
       "glyph": 20,
       "component": "SeedIcon"
+    },
+    {
+      "name": "eclipse",
+      "category": "Abstract",
+      "hue": "blue",
+      "tags": [
+        "moon",
+        "ring",
+        "shadow",
+        "orbit"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "EclipseIcon"
+    },
+    {
+      "name": "mosaic",
+      "category": "Abstract",
+      "hue": "pink",
+      "tags": [
+        "tiles",
+        "diamond",
+        "grid",
+        "squares"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "MosaicIcon"
+    },
+    {
+      "name": "cairn",
+      "category": "Abstract",
+      "hue": "cream",
+      "tags": [
+        "stones",
+        "balance",
+        "stack",
+        "calm"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "CairnIcon"
+    },
+    {
+      "name": "comet",
+      "category": "Abstract",
+      "hue": "orange",
+      "tags": [
+        "star",
+        "trail",
+        "speed",
+        "streak"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "CometIcon"
+    },
+    {
+      "name": "prism",
+      "category": "Abstract",
+      "hue": "green",
+      "tags": [
+        "triangle",
+        "frame",
+        "nested",
+        "core"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "PrismIcon"
+    },
+    {
+      "name": "hive",
+      "category": "Abstract",
+      "hue": "amber",
+      "tags": [
+        "honeycomb",
+        "hexagon",
+        "cells"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "HiveIcon"
+    },
+    {
+      "name": "dew",
+      "category": "Abstract",
+      "hue": "blue",
+      "tags": [
+        "drops",
+        "water",
+        "rain",
+        "fall"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "DewIcon"
+    },
+    {
+      "name": "nautilus",
+      "category": "Abstract",
+      "hue": "cream",
+      "tags": [
+        "spiral",
+        "shell",
+        "snail",
+        "curl"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "NautilusIcon"
+    },
+    {
+      "name": "ascend",
+      "category": "Abstract",
+      "hue": "orange",
+      "tags": [
+        "chevrons",
+        "up",
+        "climb",
+        "rise"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "AscendIcon"
+    },
+    {
+      "name": "octagram",
+      "category": "Abstract",
+      "hue": "pink",
+      "tags": [
+        "star",
+        "eight",
+        "point",
+        "squares"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "OctagramIcon"
+    },
+    {
+      "name": "aqueduct",
+      "category": "Abstract",
+      "hue": "green",
+      "tags": [
+        "arches",
+        "bridge",
+        "roman",
+        "deck"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "AqueductIcon"
+    },
+    {
+      "name": "meander",
+      "category": "Abstract",
+      "hue": "amber",
+      "tags": [
+        "key",
+        "spiral",
+        "maze",
+        "pattern"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "MeanderIcon"
+    },
+    {
+      "name": "weave",
+      "category": "Abstract",
+      "hue": "pink",
+      "tags": [
+        "woven",
+        "cloth",
+        "over",
+        "under",
+        "textile"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "WeaveIcon"
+    },
+    {
+      "name": "tunnel",
+      "category": "Abstract",
+      "hue": "blue",
+      "tags": [
+        "nested",
+        "squares",
+        "depth",
+        "portal"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "TunnelIcon"
+    },
+    {
+      "name": "lattice",
+      "category": "Abstract",
+      "hue": "green",
+      "tags": [
+        "diamonds",
+        "grid",
+        "trellis",
+        "pattern"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "LatticeIcon"
+    },
+    {
+      "name": "cadence",
+      "category": "Abstract",
+      "hue": "orange",
+      "tags": [
+        "bars",
+        "rhythm",
+        "level",
+        "equalizer"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "CadenceIcon"
+    },
+    {
+      "name": "facets",
+      "category": "Abstract",
+      "hue": "cream",
+      "tags": [
+        "square",
+        "split",
+        "diagonal",
+        "gem"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "FacetsIcon"
+    },
+    {
+      "name": "tiers",
+      "category": "Abstract",
+      "hue": "amber",
+      "tags": [
+        "pyramid",
+        "layers",
+        "levels",
+        "steps"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "TiersIcon"
+    },
+    {
+      "name": "bubbles",
+      "category": "Abstract",
+      "hue": "blue",
+      "tags": [
+        "circles",
+        "float",
+        "foam",
+        "dots"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "BubblesIcon"
+    },
+    {
+      "name": "keystone",
+      "category": "Abstract",
+      "hue": "cream",
+      "tags": [
+        "arch",
+        "stones",
+        "bridge",
+        "support"
+      ],
+      "style": "fill",
+      "ink": "#141414",
+      "glyph": 20,
+      "component": "KeystoneIcon"
     },
     {
       "name": "aster",
@@ -4055,6 +4616,488 @@
       "glyph": 24,
       "shadow": 0.3,
       "component": "ZinniaIcon"
+    },
+    {
+      "name": "daisy",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "meadow",
+        "white"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#fff3dc",
+        "#ffc21a",
+        "#ff8a1f"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "DaisyIcon"
+    },
+    {
+      "name": "rose",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "romance",
+        "love"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#ff6b4a",
+        "#ff6f9e",
+        "#ffaecb"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "RoseIcon"
+    },
+    {
+      "name": "tulip",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "spring",
+        "bulb",
+        "stem"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#1f9d58",
+        "#7fd3a8",
+        "#ff6b4a",
+        "#ff6f9e"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "TulipIcon"
+    },
+    {
+      "name": "daffodil",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "spring",
+        "trumpet",
+        "narcissus"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#fff3dc",
+        "#ff8a1f",
+        "#ffc21a"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "DaffodilIcon"
+    },
+    {
+      "name": "anemone",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "windflower"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#a67cf2",
+        "#1d2766",
+        "#7fd3a8"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "AnemoneIcon"
+    },
+    {
+      "name": "edelweiss",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "alpine",
+        "mountain",
+        "star"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#fff3dc",
+        "#7fd3a8",
+        "#ffc21a",
+        "#ff8a1f"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "EdelweissIcon"
+    },
+    {
+      "name": "passionflower",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "passiflora",
+        "exotic"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#a67cf2",
+        "#6f45cf",
+        "#fff3dc",
+        "#7fd3a8",
+        "#ffc21a"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "PassionflowerIcon"
+    },
+    {
+      "name": "protea",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "tropical",
+        "exotic"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#ff6f9e",
+        "#ffaecb",
+        "#fff3dc"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "ProteaIcon"
+    },
+    {
+      "name": "clematis",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "vine",
+        "climbing"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#6f45cf",
+        "#a67cf2",
+        "#fff3dc",
+        "#ffc21a"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "ClematisIcon"
+    },
+    {
+      "name": "hydrangea",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "cluster",
+        "hortensia"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#4aa6f2",
+        "#fff3dc",
+        "#2c63d9",
+        "#a67cf2"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "HydrangeaIcon"
+    },
+    {
+      "name": "allium",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "globe",
+        "onion",
+        "ball"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#6f45cf",
+        "#fff3dc",
+        "#a67cf2"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "AlliumIcon"
+    },
+    {
+      "name": "morning-glory",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "vine",
+        "trumpet",
+        "dawn"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#2c63d9",
+        "#4aa6f2",
+        "#fff3dc",
+        "#ffc21a"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "MorningGloryIcon"
+    },
+    {
+      "name": "snowdrop",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "winter",
+        "bell",
+        "galanthus",
+        "stem"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#1f9d58",
+        "#7fd3a8",
+        "#fff3dc"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "SnowdropIcon"
+    },
+    {
+      "name": "lavender",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "spike",
+        "herb",
+        "fragrance",
+        "stem"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#1f9d58",
+        "#6f45cf",
+        "#a67cf2"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "LavenderIcon"
+    },
+    {
+      "name": "azalea",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "rhododendron",
+        "spring"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#ff6b4a",
+        "#1d2766",
+        "#ffc21a",
+        "#ff9e7a"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "AzaleaIcon"
+    },
+    {
+      "name": "parijat",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "night",
+        "jasmine",
+        "india",
+        "sacred"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#fff3dc",
+        "#ff8a1f",
+        "#ffc21a"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "ParijatIcon"
+    },
+    {
+      "name": "kadamba",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "ball",
+        "india",
+        "monsoon"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#ffc21a",
+        "#ff8a1f",
+        "#fff3dc"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "KadambaIcon"
+    },
+    {
+      "name": "buttercup",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "meadow",
+        "glossy"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#ffc21a",
+        "#fff3dc",
+        "#1f9d58",
+        "#7fd3a8"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "ButtercupIcon"
+    },
+    {
+      "name": "borage",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "starflower",
+        "herb"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#2c63d9",
+        "#1d2766",
+        "#fff3dc"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "BorageIcon"
+    },
+    {
+      "name": "thistle",
+      "category": "Blossom",
+      "hue": "ink",
+      "tags": [
+        "flower",
+        "floral",
+        "petals",
+        "scotland",
+        "spiky",
+        "stem"
+      ],
+      "style": "fill",
+      "multi": true,
+      "palette": [
+        "#fff4de",
+        "#1f9d58",
+        "#6f45cf",
+        "#a67cf2",
+        "#7fd3a8"
+      ],
+      "glyph": 24,
+      "shadow": 0.3,
+      "component": "ThistleIcon"
     }
   ]
 }
