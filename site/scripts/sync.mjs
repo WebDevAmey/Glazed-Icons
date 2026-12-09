@@ -2,8 +2,9 @@
 // so the site always renders exactly what the package ships.
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const site = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
+const site = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const src = path.join(site, '..', 'src');
 const lib = path.join(site, 'lib', 'generated');
 fs.mkdirSync(lib, { recursive: true });

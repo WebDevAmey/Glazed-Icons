@@ -1,8 +1,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { toSvg } from '../src/core.mjs';
 
-const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const here = path.join(root, 'src');
 const { hues, icons } = JSON.parse(fs.readFileSync(path.join(here, 'data.json'), 'utf8'));
 const out = root;
