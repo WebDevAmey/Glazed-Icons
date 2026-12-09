@@ -23,14 +23,14 @@ OUTLINE = '#fff4de'  # same cream as the palette, its own value so it is its own
 f = lambda v: f'{v:.2f}'.rstrip('0').rstrip('.')
 
 
-def tf(points, deg):
+def tf(points, deg, cx=C, cy=C):
     a = math.radians(deg - 90)  # 0 deg points up
     c, s = math.cos(a), math.sin(a)
-    return [(C + x * c - y * s, C + x * s + y * c) for x, y in points]
+    return [(cx + x * c - y * s, cy + x * s + y * c) for x, y in points]
 
 
-def cubic(start, segs, deg):
-    pts = tf([start] + [p for seg in segs for p in seg], deg)
+def cubic(start, segs, deg, cx=C, cy=C):
+    pts = tf([start] + [p for seg in segs for p in seg], deg, cx, cy)
     out = f'M{f(pts[0][0])} {f(pts[0][1])}'
     for i in range(len(segs)):
         a, b, c = pts[1 + 3 * i: 4 + 3 * i]
@@ -38,15 +38,15 @@ def cubic(start, segs, deg):
     return out + 'Z'
 
 
-def petal(kind, b, L, w, deg):
+def petal(kind, b, L, w, deg, cx=C, cy=C):
     if kind == 'round':
-        return cubic((b, 0), [((b + L * .2, w), (b + L * 1.06, w * .95), (b + L, 0)), ((b + L * 1.06, -w * .95), (b + L * .2, -w), (b, 0))], deg)
+        return cubic((b, 0), [((b + L * .2, w), (b + L * 1.06, w * .95), (b + L, 0)), ((b + L * 1.06, -w * .95), (b + L * .2, -w), (b, 0))], deg, cx, cy)
     if kind == 'tear':  # wide, round tip
-        return cubic((b, 0), [((b + L * .25, w * .35), (b + L * 1.12, w * 1.35), (b + L, 0)), ((b + L * 1.12, -w * 1.35), (b + L * .25, -w * .35), (b, 0))], deg)
+        return cubic((b, 0), [((b + L * .25, w * .35), (b + L * 1.12, w * 1.35), (b + L, 0)), ((b + L * 1.12, -w * 1.35), (b + L * .25, -w * .35), (b, 0))], deg, cx, cy)
     if kind == 'point':
-        return cubic((b, 0), [((b + L * .3, w), (b + L * .7, w * .6), (b + L, 0)), ((b + L * .7, -w * .6), (b + L * .3, -w), (b, 0))], deg)
+        return cubic((b, 0), [((b + L * .3, w), (b + L * .7, w * .6), (b + L, 0)), ((b + L * .7, -w * .6), (b + L * .3, -w), (b, 0))], deg, cx, cy)
     if kind == 'swirl':
-        return cubic((0, 0), [((L * .35, -w * 1.2), (L * 1.05, -w * .9), (L, w * .45)), ((L * .62, w * 1.05), (L * .22, w * .55), (0, 0))], deg)
+        return cubic((0, 0), [((L * .35, -w * 1.2), (L * 1.05, -w * .9), (L, w * .45)), ((L * .62, w * 1.05), (L * .22, w * .55), (0, 0))], deg, cx, cy)
     raise ValueError(kind)
 
 
@@ -54,12 +54,12 @@ def circle(x, y, r):
     return f'M{f(x - r)} {f(y)}a{f(r)} {f(r)} 0 1 0 {f(2 * r)} 0a{f(r)} {f(r)} 0 1 0 {f(-2 * r)} 0Z'
 
 
-def star(n, R, r, rot=0):
+def star(n, R, r, rot=0, cx=C, cy=C):
     pts = []
     for i in range(2 * n):
         a = math.radians(rot - 90 + i * 180 / n)
         rr = R if i % 2 == 0 else r
-        pts.append((C + rr * math.cos(a), C + rr * math.sin(a)))
+        pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
     return 'M' + 'L'.join(f'{f(x)} {f(y)}' for x, y in pts) + 'Z'
 
 
@@ -103,6 +103,21 @@ def lotus(side, mid, centre, base='green', leaves=False):
     out += [up(12, 19, 12, 4, -26, mid), up(12, 19, 12, 4, 26, mid)]
     out += [up(12, 19.2, 14, 4.4, 0, centre)]
     return out
+
+
+def dots(n, d, r, col, off=0):
+    """n small discs on a circle of radius d, like stamens."""
+    return [(circle(C + d * math.cos(math.radians(off - 90 + i * 360 / n)), C + d * math.sin(math.radians(off - 90 + i * 360 / n)), r), P[col]) for i in range(n)]
+
+
+def floret(cx, cy, n, L, w, col, eye='cream', off=0):
+    """A small flower anywhere on the grid, for clusters."""
+    return [(petal('round', 0.2, L, w, off + i * 360 / n, cx, cy), P[col]) for i in range(n)] + [(circle(cx, cy, w * .45), P[eye])]
+
+
+def raw(d, col):
+    """A hand-drawn layer, for flowers seen from the side."""
+    return [(d, P[col])]
 
 
 F = {}
@@ -163,8 +178,40 @@ add('crocus', lotus('orange', 'blue', 'gold', 'sky', leaves=True))
 add('orchid', ring(4, 'tear', 0.6, 10, 3.4, 'violet', 45), ring(4, 'point', 2.4, 4.6, 0.8, 'cream', 45))
 add('mandala', scallop(8, 6.4, 3.6, 'mint'), starl(8, 7, 3.2, 'teal'), starl(8, 4.2, 2, 'cream'), dot(1.2, 'gold'))
 add('geranium', ring(5, 'round', 0.6, 9.8, 4.6, 'coral'), dot(2, 'gold'))
+# Row seven
+add('daisy', ring(14, 'round', 2, 9.2, 1.7, 'cream'), dot(3.6, 'gold'), dots(6, 1.9, 0.55, 'orange'), dot(0.7, 'orange'))
+add('rose', ring(5, 'round', 0.4, 9.8, 4.6, 'coral'), ring(5, 'round', 0.4, 7, 3.6, 'pink', 36), [(petal('swirl', 0, 4.8, 1.8, i * 120), P['blush']) for i in range(3)], dot(1, 'pink'))
+add('tulip', raw('M11.2 13H12.8V21.6H11.2Z', 'green'), raw('M11.4 21.6Q4.6 20.2 4.2 13Q9.8 14.6 11.4 21.6Z', 'green'), raw('M12.6 21.6Q19.4 20.2 19.8 13Q14.2 14.6 12.6 21.6Z', 'mint'),
+    raw('M6.4 3.6L9.2 7L12 2.6L14.8 7L17.6 3.6Q18.6 15 12 15Q5.4 15 6.4 3.6Z', 'coral'), raw('M12 2.6Q15.2 6.4 14.4 11.8Q12 14.2 9.6 11.8Q8.8 6.4 12 2.6Z', 'pink'))
+add('daffodil', ring(6, 'point', 0.8, 10.4, 3.4, 'cream'), scallop(10, 4, 1.1, 'orange'), dot(2.8, 'gold'), dot(1.2, 'orange'))
+add('anemone', ring(6, 'round', 0.6, 9.8, 4, 'violet'), dot(3.6, 'navy'), dots(12, 4.6, 0.6, 'navy'), dot(1.4, 'mint'))
+add('edelweiss', ring(10, 'point', 1, 10.4, 1.9, 'cream'), ring(10, 'point', 1, 6.6, 1, 'mint', 18), dot(3, 'gold'), dots(6, 2.1, 0.7, 'orange'), dot(0.8, 'orange'))
+add('passionflower', ring(10, 'round', 1, 10, 2.2, 'violet'), two(20, 'point', 1.2, 7.6, 0.7, ['purple', 'cream'], 9), dot(2.6, 'mint'), dots(5, 1.4, 0.6, 'gold'))
+add('protea', ring(12, 'point', 1, 10.4, 2.4, 'pink'), ring(12, 'point', 1, 8, 1.8, 'blush', 15), ring(12, 'point', 1, 5.4, 1.2, 'pink'), scallop(8, 2.2, 0.9, 'cream'))
+# Row eight
+add('clematis', ring(6, 'point', 0.8, 10.4, 3.8, 'purple'), ring(6, 'point', 1.4, 8.8, 1, 'violet'), dot(2.6, 'cream'), dots(8, 2.8, 0.6, 'gold'))
+add('hydrangea', *[floret(C + d * math.cos(math.radians(a)), C + d * math.sin(math.radians(a)), 4, 2.7, 1.5, col, off=45 if d else 0)
+                   for d, a, col in [(6.6, -90 + k * 60, ['sky', 'blue', 'violet'][k % 3]) for k in range(6)] + [(0, 0, 'sky')]])
+add('allium', dot(9.8, 'purple'), *[[(star(6, 1.7, 0.7, 0, C + d * math.cos(math.radians(a)), C + d * math.sin(math.radians(a))), P[col])]
+                                     for d, n, o, col in ((0, 1, 0, 'cream'), (4, 6, 0, 'cream'), (7.6, 12, 15, 'violet')) for a in [o - 90 + i * 360 / n for i in range(n)]])
+add('morning-glory', dot(10, 'blue'), starl(5, 9.8, 1.8, 'sky'), dot(3.6, 'cream'), dot(1.6, 'gold'))
+add('snowdrop', raw('M4.2 21.6Q4.2 4.2 12 3L12.2 4.6Q5.8 5.6 5.8 21.6Z', 'green'), raw('M5.6 21.6Q10.4 17.8 18.6 18.8Q11.8 19.6 7.8 21.6Z', 'mint'), raw(circle(12, 5.6, 1.5), 'green'),
+    raw('M11.6 6.8C7.4 7.6 6 12.6 7.2 16C9.8 15.8 11.6 11.6 11.6 6.8Z', 'cream'), raw('M12.4 6.8C16.6 7.6 18 12.6 16.8 16C14.2 15.8 12.4 11.6 12.4 6.8Z', 'cream'),
+    raw('M12 6.4C14.2 8.4 14 15.2 12 17.4C10 15.2 9.8 8.4 12 6.4Z', 'cream'), raw(circle(12, 15.6, 0.8), 'green'))
+add('lavender', raw('M11.3 11H12.7V21.6H11.3Z', 'green'), raw('M11.6 21Q5.6 19.4 5 13.6Q10 15.6 11.6 21Z', 'green'), raw('M12.4 21Q18.4 19.4 19 13.6Q14 15.6 12.4 21Z', 'green'),
+    *[[(petal('round', 0, 3, 1.3, a, 12 + sx, y), P['violet' if k % 2 else 'purple'])] for k, y in enumerate((12.6, 10.4, 8.2, 6, 3.8)) for sx, a in ((-0.6, -48), (0.6, 48))],
+    [(petal('round', 0, 3, 1.4, 0, 12, 4.4), P['violet'])])
+add('azalea', ring(5, 'round', 0.6, 9.6, 4.4, 'coral'), [(circle(C, C - r, 0.55), P['navy']) for r in (3.4, 4.8, 6.2)],
+    ring(5, 'point', 1, 8.6, 0.5, 'gold', 36), dots(5, 9, 0.8, 'gold', 36), dot(1.8, 'salmon'))
+add('parijat', ring(6, 'swirl', 0, 10.2, 2.4, 'cream'), starl(6, 3.6, 1.6, 'orange'), dot(1.2, 'gold'))
+# Row nine
+add('kadamba', starl(24, 10.2, 7.4, 'gold'), dot(7.2, 'orange'), dots(12, 5.2, 0.8, 'cream'), dots(6, 2.6, 0.8, 'cream', 30), dot(0.9, 'cream'))
+add('buttercup', ring(5, 'round', 0.4, 9.6, 4.6, 'gold'), ring(5, 'tear', 4.6, 3, 0.9, 'cream'), dot(2.6, 'green'), dot(1.2, 'mint'))
+add('borage', ring(5, 'point', 0.6, 10.4, 3.6, 'blue'), starl(5, 4.4, 1.6, 'navy', 36), dot(1.4, 'cream'))
+add('thistle', raw('M11.3 19H12.7V21.6H11.3Z', 'green'), *[[(petal('point', 0, 8.6, 0.9, a, 12, 11.4), P['violet' if i % 2 else 'purple'])] for i, a in enumerate(range(-60, 61, 20))],
+    raw(circle(12, 15.2, 4.2), 'green'), *[[(petal('tear', 0, 2.2, 0.8, a, 12 + dx, 15.6), P['mint'])] for dx, a in ((-2, -30), (0, 0), (2, 30))])
 
-assert len(F) == 48, len(F)
+assert len(F) == 68, len(F)
 
 
 def write():
