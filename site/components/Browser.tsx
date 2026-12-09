@@ -16,7 +16,7 @@ const COVER: Record<string, string> = {
   [ALL]: 'apps', Development: 'code', 'Cloud & Data': 'database', 'AI & Magic': 'sparkles', Security: 'shield-check',
   Communication: 'message-circle', 'Time & Alerts': 'bell', Analytics: 'chart-pie', Media: 'player-play', Files: 'folder',
   Design: 'palette', Navigation: 'compass', Interface: 'settings', Commerce: 'shopping-cart', Nature: 'leaf',
-  People: 'user', Devices: 'device-mobile', Abstract: 'orbit', Blossom: 'kamal',
+  People: 'user', Devices: 'device-mobile', Everyday: 'coffee', Abstract: 'orbit', Blossom: 'kamal',
 };
 
 /** Category list: a highlight slides to the chosen category, and each row carries its own tile. */
