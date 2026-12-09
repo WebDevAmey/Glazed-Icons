@@ -197,6 +197,26 @@ battery|f:battery-4|Devices|green|power charge
 wifi|o:wifi|Devices|blue|wireless network internet
 bluetooth|o:bluetooth|Devices|indigo|wireless pair
 printer|o:printer|Devices|teal|print paper
+coffee|o:coffee|Everyday|amber|cafe drink mug morning break
+umbrella|f:umbrella|Everyday|violet|rain weather cover protect
+cookie|f:cookie|Everyday|yellow|snack biscuit treat consent
+pizza|f:pizza|Everyday|orange|food slice meal delivery
+bike|o:bike|Everyday|green|bicycle cycle ride commute
+car|f:car|Everyday|blue|vehicle drive auto travel
+plane|o:plane|Everyday|sky|flight travel airport trip
+bed|f:bed|Everyday|indigo|sleep hotel rest night
+sofa|o:sofa|Everyday|teal|couch living room furniture home
+scissors|o:scissors|Everyday|pink|cut snip craft trim
+paperclip|o:paperclip|Everyday|ink|attach attachment clip
+briefcase|f:briefcase|Everyday|purple|work job business bag
+calculator|f:calculator|Everyday|ink|math sum numbers count
+flask|f:flask|Everyday|emerald|lab science experiment test
+ticket|o:ticket|Everyday|rose|event pass admission coupon
+flag|f:flag|Everyday|lime|report milestone goal country
+campfire|f:campfire|Everyday|orange|camping fire outdoor warm
+apple|f:apple|Everyday|red|fruit food health snack
+shirt|f:shirt|Everyday|cyan|clothes fashion wear apparel
+pill|f:pill|Everyday|fuchsia|medicine health pharmacy dose
 fan|a:fan|Abstract|orange|arcs radar signal spread quarter
 strata|a:strata|Abstract|blue|layers discs stack levels sparkle
 pinch|a:pinch|Abstract|pink|hourglass waist time curve
@@ -237,6 +257,26 @@ stairs|a:stairs|Abstract|orange|steps climb arch progress
 orbit|a:orbit|Abstract|pink|planet ring space moons
 petals|a:petals|Abstract|cream|quarters flower shape
 seed|a:seed|Abstract|green|almond leaf grain
+eclipse|a:eclipse|Abstract|blue|moon ring shadow orbit
+mosaic|a:mosaic|Abstract|pink|tiles diamond grid squares
+cairn|a:cairn|Abstract|cream|stones balance stack calm
+comet|a:comet|Abstract|orange|star trail speed streak
+prism|a:prism|Abstract|green|triangle frame nested core
+hive|a:hive|Abstract|amber|honeycomb hexagon cells
+dew|a:dew|Abstract|blue|drops water rain fall
+nautilus|a:nautilus|Abstract|cream|spiral shell snail curl
+ascend|a:ascend|Abstract|orange|chevrons up climb rise
+octagram|a:octagram|Abstract|pink|star eight point squares
+aqueduct|a:aqueduct|Abstract|green|arches bridge roman deck
+meander|a:meander|Abstract|amber|key spiral maze pattern
+weave|a:weave|Abstract|pink|woven cloth over under textile
+tunnel|a:tunnel|Abstract|blue|nested squares depth portal
+lattice|a:lattice|Abstract|green|diamonds grid trellis pattern
+cadence|a:cadence|Abstract|orange|bars rhythm level equalizer
+facets|a:facets|Abstract|cream|square split diagonal gem
+tiers|a:tiers|Abstract|amber|pyramid layers levels steps
+bubbles|a:bubbles|Abstract|blue|circles float foam dots
+keystone|a:keystone|Abstract|cream|arch stones bridge support
 aster|b:aster|Blossom|ink|flower floral petals bloom garden
 begonia|b:begonia|Blossom|ink|flower floral petals bloom garden
 bluebell|b:bluebell|Blossom|ink|flower floral petals bloom garden
@@ -285,6 +325,26 @@ star-jasmine|b:star-jasmine|Blossom|ink|flower floral petals bloom garden
 sunflower|b:sunflower|Blossom|ink|flower floral petals sun summer rays
 waterlily|b:waterlily|Blossom|ink|flower floral petals lotus pond calm
 zinnia|b:zinnia|Blossom|ink|flower floral petals bloom garden
+daisy|b:daisy|Blossom|ink|flower floral petals meadow white
+rose|b:rose|Blossom|ink|flower floral petals romance love
+tulip|b:tulip|Blossom|ink|flower floral petals spring bulb stem
+daffodil|b:daffodil|Blossom|ink|flower floral petals spring trumpet narcissus
+anemone|b:anemone|Blossom|ink|flower floral petals windflower
+edelweiss|b:edelweiss|Blossom|ink|flower floral petals alpine mountain star
+passionflower|b:passionflower|Blossom|ink|flower floral petals passiflora exotic
+protea|b:protea|Blossom|ink|flower floral petals tropical exotic
+clematis|b:clematis|Blossom|ink|flower floral petals vine climbing
+hydrangea|b:hydrangea|Blossom|ink|flower floral petals cluster hortensia
+allium|b:allium|Blossom|ink|flower floral petals globe onion ball
+morning-glory|b:morning-glory|Blossom|ink|flower floral petals vine trumpet dawn
+snowdrop|b:snowdrop|Blossom|ink|flower floral petals winter bell galanthus stem
+lavender|b:lavender|Blossom|ink|flower floral petals spike herb fragrance stem
+azalea|b:azalea|Blossom|ink|flower floral petals rhododendron spring
+parijat|b:parijat|Blossom|ink|flower floral petals night jasmine india sacred
+kadamba|b:kadamba|Blossom|ink|flower floral petals ball india monsoon
+buttercup|b:buttercup|Blossom|ink|flower floral petals meadow glossy
+borage|b:borage|Blossom|ink|flower floral petals starflower herb
+thistle|b:thistle|Blossom|ink|flower floral petals scotland spiky stem
 """
 
 # Tailwind CSS v4 shades: 400 (light), 500 (base), 600 (dark)
