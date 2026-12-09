@@ -1,12 +1,12 @@
 # Glaze Icons
 
-282 glossy app-tile icons. Every icon is a coloured tile with a soft gradient,
+342 glossy app-tile icons. Every icon is a coloured tile with a soft gradient,
 an inset highlight ring and a white glyph, the look of a polished app dock, ready to drop
 into buttons, feature lists, docs and landing pages.
 
-- 282 icons in 18 categories, 19 hues
-- The Abstract collection: 40 original geometric glyphs in dark ink
-- The Blossom collection: 48 original multi-colour flowers
+- 342 icons in 19 categories, 19 hues
+- The Abstract collection: 60 original geometric glyphs in dark ink
+- The Blossom collection: 68 original multi-colour flowers
 - Plain SVG, framework-free JS, and tree-shakable React components
 - Recolour any icon to any hue, four corner radii, any size
 - Typed names and options
@@ -74,7 +74,7 @@ a CSS background, or paste it into Figma.
 ## The Abstract collection
 
 A collection exploring abstract geometry, spatial forms, organic patterns, movement and
-unconventional silhouettes: fans, arches, crescents, petals, waves, orbits and stairs. The 40
+unconventional silhouettes: fans, arches, crescents, petals, waves, orbits, spirals and weaves. The 60
 glyphs are drawn for Glazed in `scripts/abstract.py` from exact circles, rings, sectors and
 curves, and sit in dark ink on bright and cream tiles.
 
@@ -87,8 +87,9 @@ import { OrbitIcon, BloomIcon } from 'glaze-icons/react';
 
 ## The Blossom collection
 
-48 flowers drawn in layers, each with a cream outline, coloured petals and a bright centre:
-lotuses, dahlias, marigolds, pinwheels, rangoli and kolam patterns. They paint their own
+68 flowers drawn in layers, each with a cream outline, coloured petals and a bright centre:
+lotuses, dahlias, marigolds, pinwheels, rangoli and kolam patterns, plus side views of tulips,
+lavender, snowdrops and thistles. They paint their own
 colours, so `ink` does not apply; `hue` changes the tile behind them, which is dark by default.
 The glyphs are built in `scripts/blossom.py`.
 
@@ -147,8 +148,9 @@ glaze('rocket', { rimStyle: 'bevel', rim: 1 })
 - Nature: 12
 - People: 7
 - Devices: 11
-- Abstract: 40
-- Blossom: 48
+- Everyday: 20
+- Abstract: 60
+- Blossom: 68
 
 ## Contributing
 
