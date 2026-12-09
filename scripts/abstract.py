@@ -164,6 +164,98 @@ G['petals'] = [sector(11, 11, 8, 180, 270), sector(13, 11, 8, 270, 360), sector(
 G['seed'] = ['M12 2.6Q22 12 12 21.4Q2 12 12 2.6Z' + 'M12 6.4V17.6' , circle(12, 12, 1.6)]
 
 
+# Helpers for the second set
+def inset(pts, t):
+    """Shrinks a convex polygon by moving every edge t units toward its centre."""
+    cx = sum(x for x, _ in pts) / len(pts); cy = sum(y for _, y in pts) / len(pts)
+    lines = []
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:] + pts[:1]):
+        dx, dy = x1 - x0, y1 - y0; n = math.hypot(dx, dy)
+        nx, ny = -dy / n, dx / n
+        if (cx - x0) * nx + (cy - y0) * ny < 0: nx, ny = -nx, -ny
+        lines.append((x0 + nx * t, y0 + ny * t, dx, dy))
+    out = []
+    for (ax, ay, adx, ady), (bx, by, bdx, bdy) in zip(lines[-1:] + lines[:-1], lines):
+        s = ((bx - ax) * bdy - (by - ay) * bdx) / (adx * bdy - ady * bdx)
+        out.append((ax + adx * s, ay + ady * s))
+    return out
+
+
+def hexagon(cx, cy, r):
+    return poly(*[pt(cx, cy, r, 30 + k * 60) for k in range(6)])
+
+
+def drop(cx, cy, r):
+    """A teardrop: round base centred on (cx, cy), tip straight up."""
+    return (f'M{f(cx)} {f(cy - 2.1 * r)}C{f(cx + .25 * r)} {f(cy - 1.5 * r)} {f(cx + r)} {f(cy - .9 * r)} {f(cx + r)} {f(cy)}'
+            f'A{f(r)} {f(r)} 0 0 1 {f(cx - r)} {f(cy)}C{f(cx - r)} {f(cy - .9 * r)} {f(cx - .25 * r)} {f(cy - 1.5 * r)} {f(cx)} {f(cy - 2.1 * r)}Z')
+
+
+def weave(n, w, gap):
+    """n bars each way, over and under like cloth. Each bar is cut where it passes under."""
+    step = (18 - w) / (n - 1); lo = [3 + k * step for k in range(n)]
+    out = []
+    for i in range(n):          # i: the bar, j: the bars crossing it
+        for horiz in (True, False):
+            cuts = [(lo[j] - gap, lo[j] + w + gap) for j in range(n) if ((i + j) % 2 == 0) != horiz]
+            a = 3
+            for c0, c1 in cuts + [(21, 21)]:
+                if c0 > a:
+                    out.append(poly((a, lo[i]), (c0, lo[i]), (c0, lo[i] + w), (a, lo[i] + w)) if horiz else poly((lo[i], a), (lo[i] + w, a), (lo[i] + w, c0), (lo[i], c0)))
+                a = c1
+    return out
+
+
+# 41 eclipse: a ring thin on one side, a moon held inside it
+G['eclipse'] = [circle(12, 12, 9.2) + circle(13.6, 10.4, 5.9), circle(13.6, 10.4, 2)]
+# 42 mosaic: four tiles around a diamond
+G['mosaic'] = [rrect(3, 3, 7.4, 7.4, 2.2), rrect(13.6, 3, 7.4, 7.4, 2.2), rrect(3, 13.6, 7.4, 7.4, 2.2), rrect(13.6, 13.6, 7.4, 7.4, 2.2), poly((12, 9.1), (14.9, 12), (12, 14.9), (9.1, 12))]
+# 43 cairn: three stones balanced on each other
+G['cairn'] = [ellipse(12, 17.8, 8.8, 3), ellipse(11, 11.2, 6.4, 2.6), ellipse(12.8, 5.4, 4, 2.2)]
+# 44 comet: a head trailing three streaks
+G['comet'] = [circle(16, 8, 4.6), petal(16, 8, 13, 1.5, 135, 5.6), petal(18.4, 10.4, 7.4, 1.1, 135, 5.4), petal(13.6, 5.6, 7.4, 1.1, 135, 5.4)]
+# 45 prism: a triangle frame around a solid core
+_tri = [(12, 3), (21.6, 20.4), (2.4, 20.4)]
+G['prism'] = [poly(*_tri) + poly(*inset(_tri, 2.2)), poly(*inset(_tri, 3.5))]
+# 46 hive: three cells of a honeycomb
+G['hive'] = [hexagon(12, 8.2, 4.6), hexagon(7.57, 15.84, 4.6), hexagon(16.43, 15.84, 4.6)]
+# 47 dew: three drops falling
+G['dew'] = [drop(8.6, 15.8, 4.2), drop(17, 10.6, 2.6), drop(17.4, 19, 1.8)]
+# 48 nautilus: a shell spiral of half rings, closing on a pearl
+G['nautilus'] = [ring(12, 12.9, 6.6, 9, 180, 360), ring(13.8, 12.9, 4.8, 7.2, 0, 180), ring(12, 12.9, 3, 5.4, 180, 360), ring(13.8, 12.9, 1.2, 3.6, 0, 180), circle(12.6, 11.6, 1.2)]
+# 49 ascend: three chevrons climbing
+G['ascend'] = [poly((12, y), (21, y + 5.6), (21, y + 7.8), (12, y + 2.2), (3, y + 7.8), (3, y + 5.6)) for y in (3.4, 8.4, 13.4)]
+# 50 octagram: a sharp eight-point star, an eye in the middle
+G['octagram'] = [poly(*[pt(12, 12, 9.6 if k % 2 == 0 else 5.6, -90 + k * 22.5) for k in range(16)]) + circle(12, 12, 2.6)]
+# 51 aqueduct: a deck over three arches
+G['aqueduct'] = [rrect(3, 3, 18, 2.4, 0.8), 'M3 21V7H21V21H19.35V13.1A1.9 1.9 0 0 0 15.55 13.1V21H13.9V13.1A1.9 1.9 0 0 0 10.1 13.1V21H8.45V13.1A1.9 1.9 0 0 0 4.65 13.1V21Z']
+# 52 meander: a square spiral, like a key pattern
+G['meander'] = [poly((3, 3), (5.4, 3), (5.4, 21), (3, 21)), poly((3, 3), (21, 3), (21, 5.4), (3, 5.4)), poly((18.6, 3), (21, 3), (21, 21), (18.6, 21)),
+                poly((7.8, 18.6), (21, 18.6), (21, 21), (7.8, 21)), poly((7.8, 7.8), (10.2, 7.8), (10.2, 21), (7.8, 21)),
+                poly((7.8, 7.8), (16.2, 7.8), (16.2, 10.2), (7.8, 10.2)), poly((13.8, 7.8), (16.2, 7.8), (16.2, 16.2), (13.8, 16.2))]
+# 53 weave: three bands each way, over and under
+G['weave'] = weave(3, 3.8, 0.9)
+# 54 tunnel: rounded squares nested inward
+G['tunnel'] = [rrect(3, 3, 18, 18, 5) + rrect(5.2, 5.2, 13.6, 13.6, 3), rrect(6.8, 6.8, 10.4, 10.4, 2.6) + rrect(9, 9, 6, 6, 1.4), rrect(10.6, 10.6, 2.8, 2.8, 0.8)]
+# 55 lattice: diamonds set in a diamond, a dot at the centre
+G['lattice'] = [poly((cx, cy - 2.6), (cx + 2.6, cy), (cx, cy + 2.6), (cx - 2.6, cy))
+                for i in range(3) for j in range(3) if (i, j) != (1, 1)
+                for cx, cy in [(12 + (i - j) * 3.2, 12 + (i + j - 2) * 3.2)]] + [circle(12, 12, 1.6)]
+# 56 cadence: five bars rising and falling
+G['cadence'] = [rrect(3 + k * 3.9, 12 - h / 2, 2.4, h, 1.2) for k, h in enumerate((7, 13, 18, 11, 5))]
+# 57 facets: a square split along its diagonals
+G['facets'] = [poly((4, 3), (20, 3), (12, 11)), poly((21, 4), (21, 20), (13, 12)), poly((20, 21), (4, 21), (12, 13)), poly((3, 20), (3, 4), (11, 12))]
+# 58 tiers: a pyramid cut into four layers
+def _tier(y0, y1):
+    w = lambda y: (y - 3) * 0.5
+    return poly((12 - w(y0), y0), (12 + w(y0), y0), (12 + w(y1), y1), (12 - w(y1), y1))
+G['tiers'] = [poly((12, 3), (13.8, 6.6), (10.2, 6.6)), _tier(7.8, 11.4), _tier(12.6, 16.2), _tier(17.4, 21)]
+# 59 bubbles: one hollow bubble and three solid ones
+G['bubbles'] = [circle(9, 14.4, 6.4) + circle(9, 14.4, 4.4), circle(17.2, 7, 3.6), circle(18.4, 17.4, 2.2), circle(6.2, 4.6, 1.6)]
+# 60 keystone: an arch of five stones on two feet, a ball beneath
+G['keystone'] = [ring(12, 14.8, 4.8, 9, 180 + k * 36 + 2.6, 180 + (k + 1) * 36 - 2.6) for k in range(5)] + [rrect(3, 16.2, 4.2, 2.2, 0.6), rrect(16.8, 16.2, 4.2, 2.2, 0.6), circle(12, 13, 1.8)]
+
+
 def write():
     os.makedirs(OUT, exist_ok=True)
     for name, paths in G.items():
