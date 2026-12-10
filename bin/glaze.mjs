@@ -17,6 +17,11 @@ const HELP = `glaze-icons
       --color <hex>    any brand colour instead of a hue
       --size <px>      default size (default 32)
       --radius <r>     sharp | soft | round | circle | 0-16
+      -y, --yes        do not ask questions on the first run
+                   the first add saves glaze.config.json (file type, folder, theme) and
+                   records every file, so later adds need only names
+  upgrade          re-render every recorded file with the current recipe; your edits
+                   outside the /* glaze:begin */ ... /* glaze:end */ block are kept
   list [words]     find icons by meaning, e.g. "list delete" or "list money"
   glaze <dir>      glaze every SVG in a folder (your own icons, Lucide, Figma exports)
       --out <dir>      where to write (default ./glazed)
@@ -24,6 +29,10 @@ const HELP = `glaze-icons
 `;
 
 const FORMATS = ['svg', 'react', 'vue', 'svelte', 'html'];
+// Component files keep the tile in a marked block; `upgrade` rewrites only that block.
+const BEGIN = '/* glaze:begin */', END = '/* glaze:end */';
+const BLOCK = /\/\* glaze:begin \*\/[\s\S]*?\/\* glaze:end \*\//;
+export const CONFIG = 'glaze.config.json';
 const pascal = (n) => n.split('-').map((p) => p[0].toUpperCase() + p.slice(1)).join('');
 const names = new Set(icons.map((i) => i.name));
 
@@ -37,7 +46,8 @@ function parse(argv) {
       const v = argv[++i];
       const k = a.slice(2);
       args.opts[k] = k === 'size' || (k === 'radius' && /^\d+$/.test(v)) ? Number(v) : v;
-    } else if (a === '-h' || a === '--help') args.help = true;
+    } else if (a === '-y' || a === '--yes') args.yes = true;
+    else if (a === '-h' || a === '--help') args.help = true;
     else args._.push(a);
   }
   return args;
@@ -55,7 +65,9 @@ export function fileFrom({ slug, label, render }, format, opts = {}) {
   const lit = JSON.stringify(svg);
   if (format === 'html') return [`${slug}.html`, `<span class="glaze-icon" role="img" aria-label="${label}" style="display:inline-flex;width:${size}px;height:${size}px;line-height:0">${svg}</span>\n`];
   if (format === 'react') return [`${C}.jsx`, `// ${label}: Glazed Icons (MIT). Edit freely; this file has no runtime dependency.
+${BEGIN}
 const SVG = ${lit};
+${END}
 
 export function ${C}({ size = ${size}, title, style, ...props }) {
   return (
@@ -75,7 +87,9 @@ export default ${C};
   if (format === 'vue') return [`${C}.vue`, `<!-- ${label}: Glazed Icons (MIT). Edit freely; this file has no runtime dependency. -->
 <script setup>
 defineProps({ size: { type: Number, default: ${size} }, title: String });
+${BEGIN}
 const svg = ${lit};
+${END}
 </script>
 
 <template>
@@ -86,7 +100,9 @@ const svg = ${lit};
   if (format === 'svelte') return [`${C}.svelte`, `<!-- ${label}: Glazed Icons (MIT). Edit freely; this file has no runtime dependency. -->
 <script>
   let { size = ${size}, title, ...rest } = $props();
+  ${BEGIN}
   const svg = ${lit};
+  ${END}
 </script>
 
 <span role={title ? 'img' : undefined} aria-label={title} aria-hidden={title ? undefined : true}
@@ -139,39 +155,106 @@ function glazeFolder(args) {
   return failed ? 1 : 0;
 }
 
-function main(argv) {
+// ---- glaze.config.json: remembers framework, folder and theme, and every file added ----
+
+function readConfig(cwd) {
+  const file = path.join(cwd, CONFIG);
+  if (!fs.existsSync(file)) return null;
+  try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { throw new Error(`${CONFIG} is not valid JSON (${e.message}). Fix or delete it.`); }
+}
+const writeConfig = (cwd, config) => fs.writeFileSync(path.join(cwd, CONFIG), JSON.stringify(config, null, 2) + '\n');
+
+/** First run in a terminal: ask the two questions the config remembers. */
+async function ask(args) {
+  const { createInterface } = await import('node:readline/promises');
+  const rl = createInterface({ input: process.stdin, output: process.stdout });
+  try {
+    if (!args.format) {
+      const a = (await rl.question(`File type? (${FORMATS.join(' / ')}) [svg] `)).trim().toLowerCase();
+      if (a && !FORMATS.includes(a)) throw new Error(`Unknown file type "${a}".`);
+      args.format = a || 'svg';
+    }
+    if (!args.out) args.out = (await rl.question('Folder for icons? [glaze-icons] ')).trim() || 'glaze-icons';
+  } finally {
+    rl.close();
+  }
+}
+
+/** Writes one built-in icon and records it in the config. */
+function writeIcon(cwd, config, name, format, out, options) {
+  const [file, text] = fileFor(name, format, options);
+  const dest = path.join(out, file);
+  fs.mkdirSync(path.resolve(cwd, out), { recursive: true });
+  fs.writeFileSync(path.resolve(cwd, dest), text);
+  const rel = path.relative(cwd, path.resolve(cwd, dest)).split(path.sep).join('/');
+  config.files = (config.files || []).filter((f) => f.file !== rel);
+  config.files.push({ file: rel, name, format, ...(Object.keys(options).length && { options }) });
+  console.log('added', dest);
+}
+
+async function add(args, cwd) {
+  if (!args._.length) { console.error('Name at least one icon, e.g. glaze-icons add rocket'); return 1; }
+  const unknown = args._.filter((n) => !names.has(n));
+  if (unknown.length) {
+    for (const n of unknown) {
+      const close = search(n, { limit: 3 }).map((h) => h.name);
+      console.error(`No icon called "${n}".${close.length ? ' Try: ' + close.join(', ') : ''}`);
+    }
+    return 1;
+  }
+  let config = readConfig(cwd);
+  if (!config) {
+    if (process.stdin.isTTY && process.stdout.isTTY && !args.yes && (!args.format || !args.out)) await ask(args);
+    config = { framework: args.format ?? 'svg', out: args.out ?? 'glaze-icons', files: [] };
+    console.log(`saved ${CONFIG}: later adds need only names`);
+  }
+  const format = args.format ?? config.framework ?? 'svg';
+  const out = args.out ?? config.out ?? 'glaze-icons';
+  for (const n of args._) writeIcon(cwd, config, n, format, out, { ...args.opts });
+  writeConfig(cwd, config);
+  return 0;
+}
+
+/** Re-renders every recorded file with the current recipe; edits outside the block are kept. */
+function upgrade(cwd) {
+  const config = readConfig(cwd);
+  if (!config?.files?.length) { console.error(`Nothing to upgrade: no icons recorded in ${CONFIG}. Add some with glaze-icons add.`); return 1; }
+  let problems = 0;
+  for (const entry of config.files) {
+    const dest = path.resolve(cwd, entry.file);
+    if (!names.has(entry.name)) { problems++; console.error(`${entry.file}: icon "${entry.name}" no longer exists, skipped`); continue; }
+    if (!fs.existsSync(dest)) { console.log(`${entry.file}: missing, skipped`); continue; }
+    const [, fresh] = fileFor(entry.name, entry.format, entry.options || {});
+    const now = fs.readFileSync(dest, 'utf8');
+    let next = fresh;
+    if (BLOCK.test(fresh)) {
+      if (!BLOCK.test(now)) { problems++; console.error(`${entry.file}: no glaze:begin/glaze:end block, skipped`); continue; }
+      next = now.replace(BLOCK, () => fresh.match(BLOCK)[0]);
+    }
+    if (next === now) console.log(`${entry.file}: up to date`);
+    else { fs.writeFileSync(dest, next); console.log(`${entry.file}: upgraded`); }
+  }
+  return problems ? 1 : 0;
+}
+
+async function main(argv, cwd = process.cwd()) {
   const [cmd, ...rest] = argv;
   const args = parse(rest);
-  if (!cmd || args.help || cmd === 'help') { process.stdout.write(HELP); return 0; }
+  if (!cmd || args.help || ['help', '-h', '--help'].includes(cmd)) { process.stdout.write(HELP); return 0; }
   if (cmd === 'list') {
     const hits = args._.length ? search(args._.join(' '), { limit: 30 }) : icons.map((i) => ({ name: i.name }));
     for (const h of hits) console.log(h.why ? `${h.name.padEnd(22)} ${h.why}${h.via ? ': ' + h.via : ''}` : h.name);
     return hits.length ? 0 : 1;
   }
   if (cmd === 'glaze') return glazeFolder(args);
-  if (cmd === 'add') {
-    if (!args._.length) { console.error('Name at least one icon, e.g. glaze-icons add rocket'); return 1; }
-    const unknown = args._.filter((n) => !names.has(n));
-    if (unknown.length) {
-      for (const n of unknown) {
-        const close = search(n, { limit: 3 }).map((h) => h.name);
-        console.error(`No icon called "${n}".${close.length ? ' Try: ' + close.join(', ') : ''}`);
-      }
-      return 1;
-    }
-    const out = args.out ?? 'glaze-icons';
-    fs.mkdirSync(out, { recursive: true });
-    for (const n of args._) {
-      const [file, text] = fileFor(n, args.format ?? 'svg', args.opts);
-      fs.writeFileSync(path.join(out, file), text);
-      console.log('added', path.join(out, file));
-    }
-    return 0;
-  }
+  if (cmd === 'add') return add(args, cwd);
+  if (cmd === 'upgrade') return upgrade(cwd);
   console.error(`Unknown command "${cmd}".\n`);
   process.stdout.write(HELP);
   return 1;
 }
 
 const isMain = (() => { try { return fs.realpathSync(process.argv[1]) === fileURLToPath(import.meta.url); } catch { return false; } })();
-if (isMain) process.exitCode = main(process.argv.slice(2));
+if (isMain) {
+  main(process.argv.slice(2)).then((code) => { process.exitCode = code; }, (e) => { console.error(e.message); process.exitCode = 1; });
+}

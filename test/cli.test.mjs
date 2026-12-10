@@ -64,3 +64,47 @@ test('glaze reports bad files and missing folders', () => {
   assert.ok(fs.existsSync(path.join(dir, 'out', 'ok.svg')));
   assert.equal(run(dir, 'glaze', 'nowhere').code, 1);
 });
+
+test('first add saves glaze.config.json; later adds need only names', () => {
+  const dir = project();
+  assert.equal(run(dir, 'add', 'rocket', '--svelte', '--out', 'src/icons').code, 0);
+  const config = JSON.parse(read(dir, 'glaze.config.json'));
+  assert.equal(config.framework, 'svelte');
+  assert.equal(config.out, 'src/icons');
+  assert.equal(run(dir, 'add', 'trash', '--hue', 'pink').code, 0);
+  assert.ok(fs.existsSync(path.join(dir, 'src/icons/TrashIcon.svelte')), 'reuses framework and folder');
+  const again = JSON.parse(read(dir, 'glaze.config.json'));
+  assert.deepEqual(again.files, [
+    { file: 'src/icons/RocketIcon.svelte', name: 'rocket', format: 'svelte' },
+    { file: 'src/icons/TrashIcon.svelte', name: 'trash', format: 'svelte', options: { hue: 'pink' } },
+  ]);
+  run(dir, 'add', 'rocket', '--radius', 'round');
+  const files = JSON.parse(read(dir, 'glaze.config.json')).files;
+  assert.equal(files.filter((f) => f.name === 'rocket').length, 1, 're-adding replaces the record');
+});
+
+test('upgrade rewrites only the glaze block and keeps edits around it', () => {
+  const dir = project();
+  run(dir, 'add', 'rocket', 'trash', '--react', '--out', 'icons');
+  run(dir, 'add', 'sparkles', '--svg', '--out', 'icons');
+  const file = path.join(dir, 'icons', 'RocketIcon.jsx');
+  const original = fs.readFileSync(file, 'utf8');
+  assert.match(original, /\/\* glaze:begin \*\/\nconst SVG = .*\n\/\* glaze:end \*\//);
+  const mine = original.replace('export default RocketIcon;', 'export default RocketIcon; // mine');
+  // the user edits the component, and the block holds an older recipe
+  fs.writeFileSync(file, mine.replace(/const SVG = .*/, 'const SVG = "<svg>old</svg>";'));
+  fs.writeFileSync(path.join(dir, 'icons', 'sparkles.svg'), 'old');
+  fs.rmSync(path.join(dir, 'icons', 'TrashIcon.jsx'));
+  const r = run(dir, 'upgrade');
+  assert.equal(r.code, 0, r.err);
+  assert.match(r.out, /RocketIcon\.jsx: upgraded/);
+  assert.match(r.out, /TrashIcon\.jsx: missing, skipped/);
+  assert.equal(fs.readFileSync(file, 'utf8'), mine);
+  assert.ok(read(dir, 'icons', 'sparkles.svg').startsWith('<svg'));
+  assert.match(run(dir, 'upgrade').out, /RocketIcon\.jsx: up to date/);
+  fs.writeFileSync(file, 'export const RocketIcon = () => null;\n');
+  const broken = run(dir, 'upgrade');
+  assert.equal(broken.code, 1);
+  assert.match(broken.err, /no glaze:begin\/glaze:end block/);
+  assert.equal(run(project(), 'upgrade').code, 1, 'nothing recorded');
+});
