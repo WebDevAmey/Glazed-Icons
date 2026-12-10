@@ -291,6 +291,83 @@ ban|o:ban|Auth|red|block forbidden prohibited denied
 door|o:door|Auth|amber|entrance doorway enter room
 door-exit|o:door-exit|Auth|rose|leave exit doorway out
 key-off|o:key-off|Auth|ink|revoked expired access disabled
+shopping-bag|o:shopping-bag|Commerce|pink|bag store purchase retail
+shopping-cart-plus|o:shopping-cart-plus|Commerce|blue|add to cart buy basket
+shopping-cart-check|o:shopping-cart-check|Commerce|green|added cart order confirmed
+shopping-cart-x|o:shopping-cart-x|Commerce|red|remove cart item delete
+shopping-cart-off|o:shopping-cart-off|Commerce|ink|empty cart unavailable nothing
+tags|f:tags|Commerce|amber|labels price tagging products
+receipt-refund|o:receipt-refund|Commerce|teal|refund return money back
+gift-card|f:gift-card|Commerce|fuchsia|voucher present credit card
+truck-delivery|o:truck-delivery|Commerce|orange|shipping courier dispatch fast
+truck-return|o:truck-return|Commerce|amber|returns shipping back exchange
+package-export|o:package-export|Commerce|blue|ship outbound parcel send
+package-import|o:package-import|Commerce|teal|received inbound parcel arrive
+barcode|o:barcode|Commerce|ink|scan product sku code
+sort-descending|o:sort-descending|Commerce|indigo|order sort ranking list
+rosette|f:rosette|Commerce|amber|badge quality seal award
+box|o:box|Commerce|orange|parcel package carton shipping
+building-warehouse|o:building-warehouse|Commerce|amber|warehouse inventory stock storage
+percentage|o:percentage|Commerce|rose|percent discount rate sale
+currency-dollar|o:currency-dollar|Commerce|green|usd dollar price money
+currency-euro|o:currency-euro|Commerce|blue|eur euro price money
+currency-pound|o:currency-pound|Commerce|violet|gbp pound sterling price
+currency-yen|o:currency-yen|Commerce|rose|jpy yen japan price
+currency-rupee|o:currency-rupee|Commerce|orange|inr rupee india price
+shopping-bag-check|o:shopping-bag-check|Commerce|green|ordered bag purchase done
+ticket-off|o:ticket-off|Commerce|ink|sold out cancelled ticket unavailable
+cart-arrow-down|o:shopping-cart-down|Commerce|sky|checkout cart down order
+clipboard-list|f:clipboard-list|Commerce|blue|order list items checklist
+scale-outline|o:scale-outline|Commerce|teal|weight weigh grocery kilogram
+coupon|f:rosette-discount|Commerce|green|discount applied coupon valid
+paper-bag|o:paper-bag|Commerce|amber|grocery takeaway bag shopping
+bike-delivery|o:moped|Commerce|red|scooter courier delivery rider
+star-half|f:star-half|Commerce|yellow|rating review half score
+stars|f:stars|Commerce|amber|rating reviews quality score
+thumb-down|f:thumb-down|Commerce|rose|dislike negative review bad
+heart-plus|o:heart-plus|Commerce|pink|wishlist add favorite save
+basket-check|o:basket-check|Commerce|green|groceries done picked order
+scan-eye|o:scan-eye|Commerce|cyan|inspect scan view check
+cube-send|o:cube-send|Commerce|indigo|dispatch send box ship
+calendar-dollar|o:calendar-dollar|Commerce|green|subscription renewal billing date
+crown|o:crown|Commerce|amber|premium vip pro plan
+diamond|f:diamond|Commerce|cyan|premium gem value luxury
+building-bank|o:building-bank|Finance|emerald|bank institution finance account
+pig-money|o:pig-money|Finance|pink|savings piggy bank save
+report-money|o:report-money|Finance|green|statement report earnings summary
+moneybag|o:moneybag|Finance|amber|bag funds capital wealth
+cash-banknote|f:cash-banknote|Finance|green|banknote bill note paper
+coins|o:coins|Finance|amber|change cents money pile
+transfer|o:transfer|Finance|blue|send move money swap
+arrows-exchange|o:arrows-exchange|Finance|indigo|exchange swap convert trade
+businessplan|o:businessplan|Finance|emerald|plan strategy investment business
+chart-arrows|o:chart-arrows|Finance|teal|growth chart performance direction
+safe|o:lock-square|Finance|ink|vault secure deposit locked
+currency-bitcoin|o:currency-bitcoin|Finance|orange|btc bitcoin crypto coin
+currency-ethereum|o:currency-ethereum|Finance|violet|eth ethereum crypto token
+cash-register|o:cash-register|Finance|green|till register point sale
+credit-card-pay|o:credit-card-pay|Finance|blue|pay card payment charge
+credit-card-refund|o:credit-card-refund|Finance|teal|refund card return money
+receipt-2|o:receipt-2|Finance|amber|bill expense receipt purchase
+invoice-dollar|o:file-dollar|Finance|green|invoice bill billing document
+wallet-off|o:wallet-off|Finance|ink|no funds empty disconnected wallet
+chart-pie-2|f:chart-pie-2|Finance|violet|budget split allocation portfolio
+scale|o:scale|Finance|indigo|balance justice weigh fair
+cash-off|o:cash-off|Finance|ink|cashless no cash payment card
+mobile-pay|o:device-mobile-dollar|Finance|emerald|phone payment mobile pay
+contract|o:contract|Finance|sky|contract agreement sign legal
+pennant|f:pennant|Finance|rose|milestone goal marker flag
+audit|f:zoom-money|Finance|green|inspect money audit review
+cash-move|o:cash-move|Finance|teal|move money transfer payout
+cash-plus|o:cash-plus|Finance|green|deposit add money income
+cash-minus|o:cash-minus|Finance|rose|withdraw expense spend outgoing
+bitcoin|f:coin-bitcoin|Finance|orange|crypto coin bitcoin token
+coin-euro|f:coin-euro|Finance|blue|euro coin money change
+coin-pound|f:coin-pound|Finance|violet|pound coin sterling change
+coin-yen|f:coin-yen|Finance|rose|yen coin japan change
+coin-rupee|f:coin-rupee|Finance|orange|rupee coin india change
+contactless|o:nfc|Finance|sky|tap pay nfc wireless card
+packages|o:packages|Commerce|orange|parcels boxes bulk shipment
 fan|a:fan|Abstract|orange|arcs radar signal spread quarter
 strata|a:strata|Abstract|blue|layers discs stack levels sparkle
 pinch|a:pinch|Abstract|pink|hourglass waist time curve

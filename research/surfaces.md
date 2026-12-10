@@ -67,7 +67,7 @@ Icons: book, book-2, notebook, file-text, code, terminal, rocket, bulb, alert-tr
 
 Stores, carts, checkout, orders and shipping.
 
-Icons: shopping-cart, shopping-bag, shopping-cart-plus, basket, building-store, tag, tags, discount, receipt, receipt-refund, credit-card, wallet, cash, coin, gift, gift-card, truck, truck-delivery, truck-return, package, package-export, barcode, scan, star, heart, filter, sort-descending, rosette, box-seam, building-warehouse, map-pin, clock, ticket, award, percentage, currency-dollar, currency-euro, currency-pound
+Icons: shopping-cart, shopping-bag, shopping-cart-plus, basket, building-store, tag, tags, discount, receipt, receipt-refund, credit-card, wallet, cash, coin, gift, gift-card, truck, truck-delivery, truck-return, package, package-export, barcode, scan, star, heart, filter, sort-descending, rosette, box, building-warehouse, map-pin, clock, ticket, award, percentage, currency-dollar, currency-euro, currency-pound
 
 ## Finance
 
