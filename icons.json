@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "hues": {
     "red": [
       "#ff6467",
@@ -109,6 +109,7 @@
         "dev"
       ],
       "style": "stroke",
+      "label": "Code",
       "component": "CodeIcon"
     },
     {
@@ -122,6 +123,7 @@
         "command"
       ],
       "style": "stroke",
+      "label": "Terminal",
       "component": "TerminalIcon"
     },
     {
@@ -135,6 +137,7 @@
         "fork"
       ],
       "style": "stroke",
+      "label": "Branch",
       "component": "GitBranchIcon"
     },
     {
@@ -147,6 +150,7 @@
         "merge"
       ],
       "style": "stroke",
+      "label": "Pull request",
       "component": "GitPullRequestIcon"
     },
     {
@@ -158,6 +162,7 @@
         "history"
       ],
       "style": "stroke",
+      "label": "Commit",
       "component": "GitCommitIcon"
     },
     {
@@ -170,6 +175,7 @@
         "debug"
       ],
       "style": "fill",
+      "label": "Report a bug",
       "component": "BugIcon"
     },
     {
@@ -182,6 +188,7 @@
         "code"
       ],
       "style": "stroke",
+      "label": "JSON",
       "component": "BracesIcon"
     },
     {
@@ -193,6 +200,7 @@
         "rest"
       ],
       "style": "stroke",
+      "label": "Api",
       "component": "ApiIcon"
     },
     {
@@ -205,6 +213,7 @@
         "trigger"
       ],
       "style": "stroke",
+      "label": "Webhook",
       "component": "WebhookIcon"
     },
     {
@@ -218,6 +227,7 @@
         "bundle"
       ],
       "style": "stroke",
+      "label": "Package",
       "component": "PackageIcon"
     },
     {
@@ -230,6 +240,7 @@
         "addon"
       ],
       "style": "fill",
+      "label": "Integrations",
       "component": "PuzzleIcon"
     },
     {
@@ -242,6 +253,7 @@
         "fx"
       ],
       "style": "fill",
+      "label": "Functions",
       "component": "FunctionIcon"
     },
     {
@@ -255,6 +267,7 @@
         "object"
       ],
       "style": "stroke",
+      "label": "3D",
       "component": "CubeIcon"
     },
     {
@@ -267,6 +280,7 @@
         "pile"
       ],
       "style": "fill",
+      "label": "Layers",
       "component": "StackIcon"
     },
     {
@@ -279,6 +293,7 @@
         "hierarchy"
       ],
       "style": "fill",
+      "label": "Structure",
       "component": "BinaryTreeIcon"
     },
     {
@@ -291,6 +306,7 @@
         "navigation"
       ],
       "style": "fill",
+      "label": "Sitemap",
       "component": "SitemapIcon"
     },
     {
@@ -303,6 +319,7 @@
         "db"
       ],
       "style": "stroke",
+      "label": "Database",
       "component": "DatabaseIcon"
     },
     {
@@ -315,6 +332,7 @@
         "backend"
       ],
       "style": "stroke",
+      "label": "Server",
       "component": "ServerIcon"
     },
     {
@@ -327,6 +345,7 @@
         "sky"
       ],
       "style": "fill",
+      "label": "Cloud",
       "component": "CloudIcon"
     },
     {
@@ -339,6 +358,7 @@
         "sync"
       ],
       "style": "stroke",
+      "label": "Back up",
       "component": "CloudUploadIcon"
     },
     {
@@ -350,6 +370,7 @@
         "sync"
       ],
       "style": "stroke",
+      "label": "Restore",
       "component": "CloudDownloadIcon"
     },
     {
@@ -362,6 +383,7 @@
         "hosting"
       ],
       "style": "fill",
+      "label": "Cloud",
       "component": "CloudComputingIcon"
     },
     {
@@ -374,6 +396,7 @@
         "deploy"
       ],
       "style": "fill",
+      "label": "Containers",
       "component": "ContainerIcon"
     },
     {
@@ -386,6 +409,7 @@
         "hardware"
       ],
       "style": "stroke",
+      "label": "Cpu",
       "component": "CpuIcon"
     },
     {
@@ -398,6 +422,7 @@
         "power"
       ],
       "style": "stroke",
+      "label": "Connect",
       "component": "PlugIcon"
     },
     {
@@ -410,6 +435,7 @@
         "repeat"
       ],
       "style": "stroke",
+      "label": "Sync",
       "component": "RefreshIcon"
     },
     {
@@ -422,6 +448,7 @@
         "backup"
       ],
       "style": "fill",
+      "label": "Archive",
       "component": "ArchiveIcon"
     },
     {
@@ -435,6 +462,7 @@
         "new"
       ],
       "style": "stroke",
+      "label": "AI",
       "component": "SparklesIcon"
     },
     {
@@ -447,6 +475,7 @@
         "ai"
       ],
       "style": "stroke",
+      "label": "Generate",
       "component": "WandIcon"
     },
     {
@@ -459,6 +488,7 @@
         "think"
       ],
       "style": "stroke",
+      "label": "Brain",
       "component": "BrainIcon"
     },
     {
@@ -471,6 +501,7 @@
         "automation"
       ],
       "style": "stroke",
+      "label": "Robot",
       "component": "RobotIcon"
     },
     {
@@ -484,6 +515,7 @@
         "assistant"
       ],
       "style": "fill",
+      "label": "Assistant",
       "component": "MessageChatbotIcon"
     },
     {
@@ -496,6 +528,7 @@
         "physics"
       ],
       "style": "fill",
+      "label": "Atom",
       "component": "AtomIcon"
     },
     {
@@ -508,6 +541,7 @@
         "tip"
       ],
       "style": "fill",
+      "label": "Ideas",
       "component": "BulbIcon"
     },
     {
@@ -521,6 +555,7 @@
         "energy"
       ],
       "style": "fill",
+      "label": "Instant",
       "component": "BoltIcon"
     },
     {
@@ -533,6 +568,7 @@
         "trending"
       ],
       "style": "fill",
+      "label": "Trending",
       "component": "FlameIcon"
     },
     {
@@ -545,6 +581,7 @@
         "startup"
       ],
       "style": "stroke",
+      "label": "Launch",
       "component": "RocketIcon"
     },
     {
@@ -557,6 +594,7 @@
         "safe"
       ],
       "style": "fill",
+      "label": "Verified",
       "component": "ShieldCheckIcon"
     },
     {
@@ -569,6 +607,7 @@
         "protected"
       ],
       "style": "fill",
+      "label": "Private",
       "component": "ShieldLockIcon"
     },
     {
@@ -581,6 +620,7 @@
         "locked"
       ],
       "style": "fill",
+      "label": "Lock",
       "component": "LockIcon"
     },
     {
@@ -593,6 +633,7 @@
         "auth"
       ],
       "style": "fill",
+      "label": "Sign in",
       "component": "KeyIcon"
     },
     {
@@ -605,6 +646,7 @@
         "id"
       ],
       "style": "stroke",
+      "label": "Fingerprint",
       "component": "FingerprintIcon"
     },
     {
@@ -616,6 +658,7 @@
         "scan"
       ],
       "style": "stroke",
+      "label": "Face id",
       "component": "FaceIdIcon"
     },
     {
@@ -628,6 +671,7 @@
         "show"
       ],
       "style": "fill",
+      "label": "Show",
       "component": "EyeIcon"
     },
     {
@@ -640,6 +684,7 @@
         "invisible"
       ],
       "style": "stroke",
+      "label": "Hide",
       "component": "EyeOffIcon"
     },
     {
@@ -652,6 +697,7 @@
         "protected"
       ],
       "style": "stroke",
+      "label": "Admin",
       "component": "UserShieldIcon"
     },
     {
@@ -664,6 +710,7 @@
         "inbox"
       ],
       "style": "fill",
+      "label": "Mail",
       "component": "MailIcon"
     },
     {
@@ -675,6 +722,7 @@
         "read"
       ],
       "style": "fill",
+      "label": "Read mail",
       "component": "MailOpenedIcon"
     },
     {
@@ -687,6 +735,7 @@
         "share"
       ],
       "style": "stroke",
+      "label": "Send",
       "component": "SendIcon"
     },
     {
@@ -698,6 +747,7 @@
         "mail"
       ],
       "style": "stroke",
+      "label": "Inbox",
       "component": "InboxIcon"
     },
     {
@@ -710,6 +760,7 @@
         "bubble"
       ],
       "style": "fill",
+      "label": "Message",
       "component": "MessageIcon"
     },
     {
@@ -722,6 +773,7 @@
         "bubble"
       ],
       "style": "fill",
+      "label": "Message",
       "component": "MessageCircleIcon"
     },
     {
@@ -734,6 +786,7 @@
         "thread"
       ],
       "style": "stroke",
+      "label": "Conversations",
       "component": "MessagesIcon"
     },
     {
@@ -745,6 +798,7 @@
         "telephone"
       ],
       "style": "fill",
+      "label": "Phone",
       "component": "PhoneIcon"
     },
     {
@@ -757,6 +811,7 @@
         "meeting"
       ],
       "style": "fill",
+      "label": "Video",
       "component": "VideoIcon"
     },
     {
@@ -769,6 +824,7 @@
         "record"
       ],
       "style": "fill",
+      "label": "Microphone",
       "component": "MicrophoneIcon"
     },
     {
@@ -780,6 +836,7 @@
         "email"
       ],
       "style": "stroke",
+      "label": "Mention",
       "component": "AtIcon"
     },
     {
@@ -791,6 +848,7 @@
         "network"
       ],
       "style": "stroke",
+      "label": "Share",
       "component": "ShareIcon"
     },
     {
@@ -802,6 +860,7 @@
         "alert"
       ],
       "style": "fill",
+      "label": "Notifications",
       "component": "BellIcon"
     },
     {
@@ -814,6 +873,7 @@
         "alert"
       ],
       "style": "fill",
+      "label": "New alerts",
       "component": "BellRingingIcon"
     },
     {
@@ -826,6 +886,7 @@
         "timer"
       ],
       "style": "fill",
+      "label": "Alarm",
       "component": "AlarmIcon"
     },
     {
@@ -837,6 +898,7 @@
         "watch"
       ],
       "style": "fill",
+      "label": "Clock",
       "component": "ClockIcon"
     },
     {
@@ -849,6 +911,7 @@
         "timer"
       ],
       "style": "fill",
+      "label": "Pending",
       "component": "HourglassIcon"
     },
     {
@@ -861,6 +924,7 @@
         "event"
       ],
       "style": "fill",
+      "label": "Calendar",
       "component": "CalendarIcon"
     },
     {
@@ -873,6 +937,7 @@
         "day"
       ],
       "style": "fill",
+      "label": "Event",
       "component": "CalendarEventIcon"
     },
     {
@@ -884,6 +949,7 @@
         "caution"
       ],
       "style": "fill",
+      "label": "Warning",
       "component": "AlertTriangleIcon"
     },
     {
@@ -895,6 +961,7 @@
         "warning"
       ],
       "style": "fill",
+      "label": "Error",
       "component": "AlertCircleIcon"
     },
     {
@@ -906,6 +973,7 @@
         "help"
       ],
       "style": "fill",
+      "label": "Info",
       "component": "InfoCircleIcon"
     },
     {
@@ -919,6 +987,7 @@
         "tick"
       ],
       "style": "fill",
+      "label": "Done",
       "component": "CircleCheckIcon"
     },
     {
@@ -931,6 +1000,7 @@
         "error"
       ],
       "style": "fill",
+      "label": "Cancel",
       "component": "CircleXIcon"
     },
     {
@@ -943,6 +1013,7 @@
         "support"
       ],
       "style": "fill",
+      "label": "Help",
       "component": "HelpCircleIcon"
     },
     {
@@ -955,6 +1026,7 @@
         "report"
       ],
       "style": "fill",
+      "label": "Chart pie",
       "component": "ChartPieIcon"
     },
     {
@@ -966,6 +1038,7 @@
         "stats"
       ],
       "style": "stroke",
+      "label": "Chart bar",
       "component": "ChartBarIcon"
     },
     {
@@ -978,6 +1051,7 @@
         "stats"
       ],
       "style": "stroke",
+      "label": "Chart line",
       "component": "ChartLineIcon"
     },
     {
@@ -990,6 +1064,7 @@
         "report"
       ],
       "style": "fill",
+      "label": "Chart donut",
       "component": "ChartDonutIcon"
     },
     {
@@ -1001,6 +1076,7 @@
         "graph"
       ],
       "style": "fill",
+      "label": "Chart area",
       "component": "ChartAreaIcon"
     },
     {
@@ -1013,6 +1089,7 @@
         "finance"
       ],
       "style": "fill",
+      "label": "Markets",
       "component": "ChartCandleIcon"
     },
     {
@@ -1024,6 +1101,7 @@
         "increase"
       ],
       "style": "stroke",
+      "label": "Growth",
       "component": "TrendingUpIcon"
     },
     {
@@ -1035,6 +1113,7 @@
         "decrease"
       ],
       "style": "stroke",
+      "label": "Decline",
       "component": "TrendingDownIcon"
     },
     {
@@ -1047,6 +1126,7 @@
         "performance"
       ],
       "style": "fill",
+      "label": "Performance",
       "component": "GaugeIcon"
     },
     {
@@ -1059,6 +1139,7 @@
         "overview"
       ],
       "style": "fill",
+      "label": "Dashboard",
       "component": "DashboardIcon"
     },
     {
@@ -1071,6 +1152,7 @@
         "focus"
       ],
       "style": "stroke",
+      "label": "Goals",
       "component": "TargetIcon"
     },
     {
@@ -1083,6 +1165,7 @@
         "pitch"
       ],
       "style": "fill",
+      "label": "Presentation",
       "component": "PresentationIcon"
     },
     {
@@ -1095,6 +1178,7 @@
         "gallery"
       ],
       "style": "fill",
+      "label": "Photo",
       "component": "PhotoIcon"
     },
     {
@@ -1106,6 +1190,7 @@
         "capture"
       ],
       "style": "fill",
+      "label": "Camera",
       "component": "CameraIcon"
     },
     {
@@ -1118,6 +1203,7 @@
         "video"
       ],
       "style": "fill",
+      "label": "Play",
       "component": "PlayerPlayIcon"
     },
     {
@@ -1129,6 +1215,7 @@
         "stop"
       ],
       "style": "fill",
+      "label": "Pause",
       "component": "PlayerPauseIcon"
     },
     {
@@ -1140,6 +1227,7 @@
         "skip"
       ],
       "style": "fill",
+      "label": "Next",
       "component": "PlayerSkipForwardIcon"
     },
     {
@@ -1152,6 +1240,7 @@
         "audio"
       ],
       "style": "stroke",
+      "label": "Music",
       "component": "MusicIcon"
     },
     {
@@ -1164,6 +1253,7 @@
         "sound"
       ],
       "style": "fill",
+      "label": "Headphones",
       "component": "HeadphonesIcon"
     },
     {
@@ -1176,6 +1266,7 @@
         "audio"
       ],
       "style": "stroke",
+      "label": "Sound",
       "component": "VolumeIcon"
     },
     {
@@ -1188,6 +1279,7 @@
         "signal"
       ],
       "style": "stroke",
+      "label": "Audio",
       "component": "WaveformIcon"
     },
     {
@@ -1200,6 +1292,7 @@
         "video"
       ],
       "style": "stroke",
+      "label": "Movie",
       "component": "MovieIcon"
     },
     {
@@ -1212,6 +1305,7 @@
         "play"
       ],
       "style": "fill",
+      "label": "Games",
       "component": "DeviceGamepadIcon"
     },
     {
@@ -1224,6 +1318,7 @@
         "record"
       ],
       "style": "fill",
+      "label": "Disc",
       "component": "DiscIcon"
     },
     {
@@ -1235,6 +1330,7 @@
         "page"
       ],
       "style": "fill",
+      "label": "File",
       "component": "FileIcon"
     },
     {
@@ -1247,6 +1343,7 @@
         "page"
       ],
       "style": "fill",
+      "label": "Document",
       "component": "FileTextIcon"
     },
     {
@@ -1258,6 +1355,7 @@
         "document"
       ],
       "style": "fill",
+      "label": "Source file",
       "component": "FileCodeIcon"
     },
     {
@@ -1269,6 +1367,7 @@
         "document"
       ],
       "style": "fill",
+      "label": "Approved",
       "component": "FileCheckIcon"
     },
     {
@@ -1281,6 +1380,7 @@
         "chart"
       ],
       "style": "fill",
+      "label": "Report",
       "component": "FileAnalyticsIcon"
     },
     {
@@ -1292,6 +1392,7 @@
         "receipt"
       ],
       "style": "fill",
+      "label": "Invoice",
       "component": "FileInvoiceIcon"
     },
     {
@@ -1303,6 +1404,7 @@
         "files"
       ],
       "style": "fill",
+      "label": "Folder",
       "component": "FolderIcon"
     },
     {
@@ -1314,6 +1416,7 @@
         "files"
       ],
       "style": "fill",
+      "label": "Folders",
       "component": "FoldersIcon"
     },
     {
@@ -1326,6 +1429,7 @@
         "list"
       ],
       "style": "fill",
+      "label": "Tasks",
       "component": "ClipboardCheckIcon"
     },
     {
@@ -1338,6 +1442,7 @@
         "guide"
       ],
       "style": "fill",
+      "label": "Docs",
       "component": "BookIcon"
     },
     {
@@ -1349,6 +1454,7 @@
         "favorite"
       ],
       "style": "fill",
+      "label": "Save",
       "component": "BookmarkIcon"
     },
     {
@@ -1360,6 +1466,7 @@
         "clone"
       ],
       "style": "stroke",
+      "label": "Copy",
       "component": "CopyIcon"
     },
     {
@@ -1372,6 +1479,7 @@
         "bin"
       ],
       "style": "fill",
+      "label": "Delete",
       "component": "TrashIcon"
     },
     {
@@ -1384,6 +1492,7 @@
         "theme"
       ],
       "style": "fill",
+      "label": "Theme",
       "component": "PaletteIcon"
     },
     {
@@ -1395,6 +1504,7 @@
         "draw"
       ],
       "style": "stroke",
+      "label": "Brush",
       "component": "BrushIcon"
     },
     {
@@ -1406,6 +1516,7 @@
         "write"
       ],
       "style": "stroke",
+      "label": "Edit",
       "component": "PencilIcon"
     },
     {
@@ -1418,6 +1529,7 @@
         "sign"
       ],
       "style": "fill",
+      "label": "Sign",
       "component": "BallpenIcon"
     },
     {
@@ -1430,6 +1542,7 @@
         "image"
       ],
       "style": "stroke",
+      "label": "Crop",
       "component": "CropIcon"
     },
     {
@@ -1441,6 +1554,7 @@
         "frame"
       ],
       "style": "fill",
+      "label": "Canvas",
       "component": "ArtboardIcon"
     },
     {
@@ -1453,6 +1567,7 @@
         "apps"
       ],
       "style": "fill",
+      "label": "Grid",
       "component": "LayoutGridIcon"
     },
     {
@@ -1464,6 +1579,7 @@
         "layout"
       ],
       "style": "fill",
+      "label": "Dashboard",
       "component": "LayoutDashboardIcon"
     },
     {
@@ -1475,6 +1591,7 @@
         "panel"
       ],
       "style": "fill",
+      "label": "Sidebar",
       "component": "LayoutSidebarIcon"
     },
     {
@@ -1486,6 +1603,7 @@
         "colors"
       ],
       "style": "stroke",
+      "label": "Colours",
       "component": "ColorSwatchIcon"
     },
     {
@@ -1497,6 +1615,7 @@
         "path"
       ],
       "style": "stroke",
+      "label": "Vector",
       "component": "VectorIcon"
     },
     {
@@ -1509,6 +1628,7 @@
         "letter"
       ],
       "style": "stroke",
+      "label": "Text",
       "component": "TypographyIcon"
     },
     {
@@ -1520,6 +1640,7 @@
         "center"
       ],
       "style": "stroke",
+      "label": "Focus",
       "component": "FocusIcon"
     },
     {
@@ -1532,6 +1653,7 @@
         "start"
       ],
       "style": "fill",
+      "label": "Home",
       "component": "HomeIcon"
     },
     {
@@ -1543,6 +1665,7 @@
         "magnify"
       ],
       "style": "stroke",
+      "label": "Search",
       "component": "SearchIcon"
     },
     {
@@ -1554,6 +1677,7 @@
         "explore"
       ],
       "style": "fill",
+      "label": "Explore",
       "component": "CompassIcon"
     },
     {
@@ -1565,6 +1689,7 @@
         "directions"
       ],
       "style": "stroke",
+      "label": "Map",
       "component": "MapIcon"
     },
     {
@@ -1577,6 +1702,7 @@
         "marker"
       ],
       "style": "fill",
+      "label": "Location",
       "component": "MapPinIcon"
     },
     {
@@ -1589,6 +1715,7 @@
         "gps"
       ],
       "style": "fill",
+      "label": "Directions",
       "component": "NavigationIcon"
     },
     {
@@ -1601,6 +1728,7 @@
         "language"
       ],
       "style": "stroke",
+      "label": "Language",
       "component": "WorldIcon"
     },
     {
@@ -1612,6 +1740,7 @@
         "chain"
       ],
       "style": "stroke",
+      "label": "Copy link",
       "component": "LinkIcon"
     },
     {
@@ -1624,6 +1753,7 @@
         "window"
       ],
       "style": "stroke",
+      "label": "Open in new tab",
       "component": "ExternalLinkIcon"
     },
     {
@@ -1636,6 +1766,7 @@
         "send"
       ],
       "style": "stroke",
+      "label": "Upload",
       "component": "UploadIcon"
     },
     {
@@ -1648,6 +1779,7 @@
         "save"
       ],
       "style": "stroke",
+      "label": "Download",
       "component": "DownloadIcon"
     },
     {
@@ -1659,6 +1791,7 @@
         "go"
       ],
       "style": "stroke",
+      "label": "Go",
       "component": "ArrowUpRightIcon"
     },
     {
@@ -1670,6 +1803,7 @@
         "expand"
       ],
       "style": "stroke",
+      "label": "Full screen",
       "component": "MaximizeIcon"
     },
     {
@@ -1681,6 +1815,7 @@
         "resize"
       ],
       "style": "stroke",
+      "label": "Expand",
       "component": "ArrowsDiagonalIcon"
     },
     {
@@ -1693,6 +1828,7 @@
         "cog"
       ],
       "style": "fill",
+      "label": "Settings",
       "component": "SettingsIcon"
     },
     {
@@ -1705,6 +1841,7 @@
         "tune"
       ],
       "style": "fill",
+      "label": "Adjust",
       "component": "AdjustmentsIcon"
     },
     {
@@ -1716,6 +1853,7 @@
         "sort"
       ],
       "style": "fill",
+      "label": "Filter",
       "component": "FilterIcon"
     },
     {
@@ -1727,6 +1865,7 @@
         "on"
       ],
       "style": "fill",
+      "label": "Turn on",
       "component": "ToggleRightIcon"
     },
     {
@@ -1739,6 +1878,7 @@
         "launcher"
       ],
       "style": "fill",
+      "label": "Apps",
       "component": "AppsIcon"
     },
     {
@@ -1751,6 +1891,7 @@
         "nav"
       ],
       "style": "stroke",
+      "label": "Menu",
       "component": "MenuIcon"
     },
     {
@@ -1763,6 +1904,7 @@
         "options"
       ],
       "style": "stroke",
+      "label": "More",
       "component": "DotsIcon"
     },
     {
@@ -1775,6 +1917,7 @@
         "create"
       ],
       "style": "stroke",
+      "label": "Add",
       "component": "PlusIcon"
     },
     {
@@ -1787,6 +1930,7 @@
         "ok"
       ],
       "style": "stroke",
+      "label": "Confirm",
       "component": "CheckIcon"
     },
     {
@@ -1799,6 +1943,7 @@
         "remove"
       ],
       "style": "stroke",
+      "label": "Close",
       "component": "XIcon"
     },
     {
@@ -1810,6 +1955,7 @@
         "new"
       ],
       "style": "fill",
+      "label": "Create",
       "component": "CirclePlusIcon"
     },
     {
@@ -1821,6 +1967,7 @@
         "price"
       ],
       "style": "fill",
+      "label": "Label",
       "component": "TagIcon"
     },
     {
@@ -1832,6 +1979,7 @@
         "rating"
       ],
       "style": "fill",
+      "label": "Favourite",
       "component": "StarIcon"
     },
     {
@@ -1844,6 +1992,7 @@
         "favorite"
       ],
       "style": "fill",
+      "label": "Like",
       "component": "HeartIcon"
     },
     {
@@ -1855,6 +2004,7 @@
         "approve"
       ],
       "style": "fill",
+      "label": "Approve",
       "component": "ThumbUpIcon"
     },
     {
@@ -1866,6 +2016,7 @@
         "keep"
       ],
       "style": "fill",
+      "label": "Pin",
       "component": "PinIcon"
     },
     {
@@ -1878,6 +2029,7 @@
         "store"
       ],
       "style": "fill",
+      "label": "Cart",
       "component": "ShoppingCartIcon"
     },
     {
@@ -1889,6 +2041,7 @@
         "buy"
       ],
       "style": "fill",
+      "label": "Basket",
       "component": "BasketIcon"
     },
     {
@@ -1900,6 +2053,7 @@
         "card"
       ],
       "style": "fill",
+      "label": "Payment",
       "component": "CreditCardIcon"
     },
     {
@@ -1911,6 +2065,7 @@
         "payment"
       ],
       "style": "stroke",
+      "label": "Wallet",
       "component": "WalletIcon"
     },
     {
@@ -1922,6 +2077,7 @@
         "bill"
       ],
       "style": "fill",
+      "label": "Cash",
       "component": "CashIcon"
     },
     {
@@ -1933,6 +2089,7 @@
         "currency"
       ],
       "style": "fill",
+      "label": "Credits",
       "component": "CoinIcon"
     },
     {
@@ -1944,6 +2101,7 @@
         "bill"
       ],
       "style": "fill",
+      "label": "Receipts",
       "component": "ReceiptIcon"
     },
     {
@@ -1955,6 +2113,7 @@
         "reward"
       ],
       "style": "fill",
+      "label": "Gift",
       "component": "GiftIcon"
     },
     {
@@ -1967,6 +2126,7 @@
         "offer"
       ],
       "style": "fill",
+      "label": "Offers",
       "component": "DiscountIcon"
     },
     {
@@ -1978,6 +2138,7 @@
         "shipping"
       ],
       "style": "fill",
+      "label": "Shipping",
       "component": "TruckIcon"
     },
     {
@@ -1989,6 +2150,7 @@
         "storefront"
       ],
       "style": "stroke",
+      "label": "Store",
       "component": "BuildingStoreIcon"
     },
     {
@@ -2001,6 +2163,7 @@
         "prize"
       ],
       "style": "fill",
+      "label": "Achievements",
       "component": "TrophyIcon"
     },
     {
@@ -2012,6 +2175,7 @@
         "badge"
       ],
       "style": "fill",
+      "label": "Badges",
       "component": "AwardIcon"
     },
     {
@@ -2024,6 +2188,7 @@
         "day"
       ],
       "style": "fill",
+      "label": "Light mode",
       "component": "SunIcon"
     },
     {
@@ -2036,6 +2201,7 @@
         "mode"
       ],
       "style": "fill",
+      "label": "Dark mode",
       "component": "MoonIcon"
     },
     {
@@ -2047,6 +2213,7 @@
         "rain"
       ],
       "style": "stroke",
+      "label": "Weather",
       "component": "CloudRainIcon"
     },
     {
@@ -2059,6 +2226,7 @@
         "liquid"
       ],
       "style": "fill",
+      "label": "Water",
       "component": "DropletIcon"
     },
     {
@@ -2071,6 +2239,7 @@
         "nature"
       ],
       "style": "stroke",
+      "label": "Leaf",
       "component": "LeafIcon"
     },
     {
@@ -2083,6 +2252,7 @@
         "sprout"
       ],
       "style": "fill",
+      "label": "Grow",
       "component": "SeedlingIcon"
     },
     {
@@ -2094,6 +2264,7 @@
         "plant"
       ],
       "style": "fill",
+      "label": "Flower",
       "component": "FlowerIcon"
     },
     {
@@ -2105,6 +2276,7 @@
         "outdoor"
       ],
       "style": "fill",
+      "label": "Mountain",
       "component": "MountainIcon"
     },
     {
@@ -2117,6 +2289,7 @@
         "breeze"
       ],
       "style": "stroke",
+      "label": "Wind",
       "component": "WindIcon"
     },
     {
@@ -2128,6 +2301,7 @@
         "winter"
       ],
       "style": "stroke",
+      "label": "Snowflake",
       "component": "SnowflakeIcon"
     },
     {
@@ -2141,6 +2315,7 @@
         "cat"
       ],
       "style": "fill",
+      "label": "Pets",
       "component": "PawIcon"
     },
     {
@@ -2152,6 +2327,7 @@
         "nature"
       ],
       "style": "fill",
+      "label": "Butterfly",
       "component": "ButterflyIcon"
     },
     {
@@ -2164,6 +2340,7 @@
         "account"
       ],
       "style": "fill",
+      "label": "Profile",
       "component": "UserIcon"
     },
     {
@@ -2176,6 +2353,7 @@
         "people"
       ],
       "style": "stroke",
+      "label": "Team",
       "component": "UsersIcon"
     },
     {
@@ -2188,6 +2366,7 @@
         "member"
       ],
       "style": "stroke",
+      "label": "Invite",
       "component": "UserPlusIcon"
     },
     {
@@ -2199,6 +2378,7 @@
         "account"
       ],
       "style": "stroke",
+      "label": "Account",
       "component": "UserCircleIcon"
     },
     {
@@ -2211,6 +2391,7 @@
         "emoji"
       ],
       "style": "fill",
+      "label": "Feedback",
       "component": "MoodSmileIcon"
     },
     {
@@ -2223,6 +2404,7 @@
         "emoji"
       ],
       "style": "fill",
+      "label": "Happy",
       "component": "MoodHappyIcon"
     },
     {
@@ -2234,6 +2416,7 @@
         "celebrate"
       ],
       "style": "fill",
+      "label": "Celebrate",
       "component": "ConfettiIcon"
     },
     {
@@ -2246,6 +2429,7 @@
         "screen"
       ],
       "style": "fill",
+      "label": "Desktop",
       "component": "DeviceDesktopIcon"
     },
     {
@@ -2257,6 +2441,7 @@
         "notebook"
       ],
       "style": "stroke",
+      "label": "Laptop",
       "component": "DeviceLaptopIcon"
     },
     {
@@ -2268,6 +2453,7 @@
         "smartphone"
       ],
       "style": "fill",
+      "label": "Mobile",
       "component": "DeviceMobileIcon"
     },
     {
@@ -2279,6 +2465,7 @@
         "tablet"
       ],
       "style": "fill",
+      "label": "Tablet",
       "component": "DeviceTabletIcon"
     },
     {
@@ -2290,6 +2477,7 @@
         "wearable"
       ],
       "style": "fill",
+      "label": "Watch",
       "component": "DeviceWatchIcon"
     },
     {
@@ -2301,6 +2489,7 @@
         "keys"
       ],
       "style": "fill",
+      "label": "Keyboard",
       "component": "KeyboardIcon"
     },
     {
@@ -2312,6 +2501,7 @@
         "click"
       ],
       "style": "fill",
+      "label": "Mouse",
       "component": "MouseIcon"
     },
     {
@@ -2323,6 +2513,7 @@
         "charge"
       ],
       "style": "fill",
+      "label": "Battery",
       "component": "BatteryIcon"
     },
     {
@@ -2335,6 +2526,7 @@
         "internet"
       ],
       "style": "stroke",
+      "label": "Wifi",
       "component": "WifiIcon"
     },
     {
@@ -2346,6 +2538,7 @@
         "pair"
       ],
       "style": "stroke",
+      "label": "Bluetooth",
       "component": "BluetoothIcon"
     },
     {
@@ -2357,6 +2550,7 @@
         "paper"
       ],
       "style": "stroke",
+      "label": "Printer",
       "component": "PrinterIcon"
     },
     {
@@ -2371,6 +2565,7 @@
         "break"
       ],
       "style": "stroke",
+      "label": "Coffee",
       "component": "CoffeeIcon"
     },
     {
@@ -2384,6 +2579,7 @@
         "protect"
       ],
       "style": "fill",
+      "label": "Umbrella",
       "component": "UmbrellaIcon"
     },
     {
@@ -2397,6 +2593,7 @@
         "consent"
       ],
       "style": "fill",
+      "label": "Cookie",
       "component": "CookieIcon"
     },
     {
@@ -2410,6 +2607,7 @@
         "delivery"
       ],
       "style": "fill",
+      "label": "Pizza",
       "component": "PizzaIcon"
     },
     {
@@ -2423,6 +2621,7 @@
         "commute"
       ],
       "style": "stroke",
+      "label": "Bike",
       "component": "BikeIcon"
     },
     {
@@ -2436,6 +2635,7 @@
         "travel"
       ],
       "style": "fill",
+      "label": "Car",
       "component": "CarIcon"
     },
     {
@@ -2449,6 +2649,7 @@
         "trip"
       ],
       "style": "stroke",
+      "label": "Plane",
       "component": "PlaneIcon"
     },
     {
@@ -2462,6 +2663,7 @@
         "night"
       ],
       "style": "fill",
+      "label": "Bed",
       "component": "BedIcon"
     },
     {
@@ -2476,6 +2678,7 @@
         "home"
       ],
       "style": "stroke",
+      "label": "Sofa",
       "component": "SofaIcon"
     },
     {
@@ -2489,6 +2692,7 @@
         "trim"
       ],
       "style": "stroke",
+      "label": "Scissors",
       "component": "ScissorsIcon"
     },
     {
@@ -2501,6 +2705,7 @@
         "clip"
       ],
       "style": "stroke",
+      "label": "Attach",
       "component": "PaperclipIcon"
     },
     {
@@ -2514,6 +2719,7 @@
         "bag"
       ],
       "style": "fill",
+      "label": "Work",
       "component": "BriefcaseIcon"
     },
     {
@@ -2527,6 +2733,7 @@
         "count"
       ],
       "style": "fill",
+      "label": "Calculator",
       "component": "CalculatorIcon"
     },
     {
@@ -2540,6 +2747,7 @@
         "test"
       ],
       "style": "fill",
+      "label": "Labs",
       "component": "FlaskIcon"
     },
     {
@@ -2553,6 +2761,7 @@
         "coupon"
       ],
       "style": "stroke",
+      "label": "Tickets",
       "component": "TicketIcon"
     },
     {
@@ -2566,6 +2775,7 @@
         "country"
       ],
       "style": "fill",
+      "label": "Report",
       "component": "FlagIcon"
     },
     {
@@ -2579,6 +2789,7 @@
         "warm"
       ],
       "style": "fill",
+      "label": "Campfire",
       "component": "CampfireIcon"
     },
     {
@@ -2592,6 +2803,7 @@
         "snack"
       ],
       "style": "fill",
+      "label": "Apple",
       "component": "AppleIcon"
     },
     {
@@ -2605,6 +2817,7 @@
         "apparel"
       ],
       "style": "fill",
+      "label": "Shirt",
       "component": "ShirtIcon"
     },
     {
@@ -2618,6 +2831,7 @@
         "dose"
       ],
       "style": "fill",
+      "label": "Health",
       "component": "PillIcon"
     },
     {
@@ -2634,6 +2848,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Fan",
       "component": "FanIcon"
     },
     {
@@ -2650,6 +2865,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Strata",
       "component": "StrataIcon"
     },
     {
@@ -2665,6 +2881,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Pinch",
       "component": "PinchIcon"
     },
     {
@@ -2680,6 +2897,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Pinwheel",
       "component": "PinwheelIcon"
     },
     {
@@ -2695,6 +2913,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Halves",
       "component": "HalvesIcon"
     },
     {
@@ -2710,6 +2929,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Arches",
       "component": "ArchesIcon"
     },
     {
@@ -2725,6 +2945,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Sparkle",
       "component": "SparkleIcon"
     },
     {
@@ -2740,6 +2961,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Bowl",
       "component": "BowlIcon"
     },
     {
@@ -2755,6 +2977,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Open book",
       "component": "OpenBookIcon"
     },
     {
@@ -2770,6 +2993,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Ripple",
       "component": "RippleIcon"
     },
     {
@@ -2785,6 +3009,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Doorway",
       "component": "DoorwayIcon"
     },
     {
@@ -2800,6 +3025,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Sunburst",
       "component": "SunburstIcon"
     },
     {
@@ -2814,6 +3040,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Crescents",
       "component": "CrescentsIcon"
     },
     {
@@ -2829,6 +3056,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Clover",
       "component": "CloverIcon"
     },
     {
@@ -2843,6 +3071,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Peaks",
       "component": "PeaksIcon"
     },
     {
@@ -2858,6 +3087,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Tide",
       "component": "TideIcon"
     },
     {
@@ -2873,6 +3103,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Vortex",
       "component": "VortexIcon"
     },
     {
@@ -2888,6 +3119,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Chalice",
       "component": "ChaliceIcon"
     },
     {
@@ -2903,6 +3135,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Sprout",
       "component": "SproutIcon"
     },
     {
@@ -2918,6 +3151,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Rainbow",
       "component": "RainbowIcon"
     },
     {
@@ -2933,6 +3167,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Quatrefoil",
       "component": "QuatrefoilIcon"
     },
     {
@@ -2948,6 +3183,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Turn",
       "component": "TurnIcon"
     },
     {
@@ -2963,6 +3199,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Cubic",
       "component": "CubicIcon"
     },
     {
@@ -2977,6 +3214,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Mirror",
       "component": "MirrorIcon"
     },
     {
@@ -2991,6 +3229,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Bloom",
       "component": "BloomIcon"
     },
     {
@@ -3006,6 +3245,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Lodestar",
       "component": "LodestarIcon"
     },
     {
@@ -3020,6 +3260,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Venn",
       "component": "VennIcon"
     },
     {
@@ -3034,6 +3275,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Horizon",
       "component": "HorizonIcon"
     },
     {
@@ -3049,6 +3291,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Gaze",
       "component": "GazeIcon"
     },
     {
@@ -3063,6 +3306,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Pillar",
       "component": "PillarIcon"
     },
     {
@@ -3077,6 +3321,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Grove",
       "component": "GroveIcon"
     },
     {
@@ -3091,6 +3336,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Phases",
       "component": "PhasesIcon"
     },
     {
@@ -3106,6 +3352,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Slope",
       "component": "SlopeIcon"
     },
     {
@@ -3120,6 +3367,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Window",
       "component": "WindowIcon"
     },
     {
@@ -3135,6 +3383,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Gust",
       "component": "GustIcon"
     },
     {
@@ -3150,6 +3399,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Lotus",
       "component": "LotusIcon"
     },
     {
@@ -3165,6 +3415,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Stairs",
       "component": "StairsIcon"
     },
     {
@@ -3180,6 +3431,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Orbit",
       "component": "OrbitIcon"
     },
     {
@@ -3194,6 +3446,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Petals",
       "component": "PetalsIcon"
     },
     {
@@ -3208,6 +3461,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Seed",
       "component": "SeedIcon"
     },
     {
@@ -3223,6 +3477,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Eclipse",
       "component": "EclipseIcon"
     },
     {
@@ -3238,6 +3493,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Mosaic",
       "component": "MosaicIcon"
     },
     {
@@ -3253,6 +3509,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Cairn",
       "component": "CairnIcon"
     },
     {
@@ -3268,6 +3525,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Comet",
       "component": "CometIcon"
     },
     {
@@ -3283,6 +3541,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Prism",
       "component": "PrismIcon"
     },
     {
@@ -3297,6 +3556,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Hive",
       "component": "HiveIcon"
     },
     {
@@ -3312,6 +3572,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Dew",
       "component": "DewIcon"
     },
     {
@@ -3327,6 +3588,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Nautilus",
       "component": "NautilusIcon"
     },
     {
@@ -3342,6 +3604,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Ascend",
       "component": "AscendIcon"
     },
     {
@@ -3357,6 +3620,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Octagram",
       "component": "OctagramIcon"
     },
     {
@@ -3372,6 +3636,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Aqueduct",
       "component": "AqueductIcon"
     },
     {
@@ -3387,6 +3652,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Meander",
       "component": "MeanderIcon"
     },
     {
@@ -3403,6 +3669,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Weave",
       "component": "WeaveIcon"
     },
     {
@@ -3418,6 +3685,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Tunnel",
       "component": "TunnelIcon"
     },
     {
@@ -3433,6 +3701,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Lattice",
       "component": "LatticeIcon"
     },
     {
@@ -3448,6 +3717,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Cadence",
       "component": "CadenceIcon"
     },
     {
@@ -3463,6 +3733,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Facets",
       "component": "FacetsIcon"
     },
     {
@@ -3478,6 +3749,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Tiers",
       "component": "TiersIcon"
     },
     {
@@ -3493,6 +3765,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Bubbles",
       "component": "BubblesIcon"
     },
     {
@@ -3508,6 +3781,7 @@
       "style": "fill",
       "ink": "#141414",
       "glyph": 20,
+      "label": "Keystone",
       "component": "KeystoneIcon"
     },
     {
@@ -3532,6 +3806,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Aster",
       "component": "AsterIcon"
     },
     {
@@ -3555,6 +3830,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Begonia",
       "component": "BegoniaIcon"
     },
     {
@@ -3577,6 +3853,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Bluebell",
       "component": "BluebellIcon"
     },
     {
@@ -3599,6 +3876,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Butterfly pea",
       "component": "ButterflyPeaIcon"
     },
     {
@@ -3622,6 +3900,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Camellia",
       "component": "CamelliaIcon"
     },
     {
@@ -3645,6 +3924,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Carnation",
       "component": "CarnationIcon"
     },
     {
@@ -3668,6 +3948,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Champa",
       "component": "ChampaIcon"
     },
     {
@@ -3691,6 +3972,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Chrysanthemum",
       "component": "ChrysanthemumIcon"
     },
     {
@@ -3714,6 +3996,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Cornflower",
       "component": "CornflowerIcon"
     },
     {
@@ -3736,6 +4019,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Cosmos",
       "component": "CosmosIcon"
     },
     {
@@ -3761,6 +4045,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Crocus",
       "component": "CrocusIcon"
     },
     {
@@ -3784,6 +4069,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Dahlia",
       "component": "DahliaIcon"
     },
     {
@@ -3806,6 +4092,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Forget me not",
       "component": "ForgetMeNotIcon"
     },
     {
@@ -3830,6 +4117,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Frangipani",
       "component": "FrangipaniIcon"
     },
     {
@@ -3852,6 +4140,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Geranium",
       "component": "GeraniumIcon"
     },
     {
@@ -3875,6 +4164,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Gerbera",
       "component": "GerberaIcon"
     },
     {
@@ -3898,6 +4188,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Gulmohar",
       "component": "GulmoharIcon"
     },
     {
@@ -3921,6 +4212,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Hibiscus",
       "component": "HibiscusIcon"
     },
     {
@@ -3944,6 +4236,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Iris",
       "component": "IrisIcon"
     },
     {
@@ -3967,6 +4260,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Jasmine",
       "component": "JasmineIcon"
     },
     {
@@ -3991,6 +4285,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Kamal",
       "component": "KamalIcon"
     },
     {
@@ -4015,6 +4310,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Kolam",
       "component": "KolamIcon"
     },
     {
@@ -4038,6 +4334,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Lantana",
       "component": "LantanaIcon"
     },
     {
@@ -4061,6 +4358,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Lily",
       "component": "LilyIcon"
     },
     {
@@ -4085,6 +4383,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Magnolia",
       "component": "MagnoliaIcon"
     },
     {
@@ -4108,6 +4407,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Mallow",
       "component": "MallowIcon"
     },
     {
@@ -4133,6 +4433,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Mandala",
       "component": "MandalaIcon"
     },
     {
@@ -4156,6 +4457,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Marigold",
       "component": "MarigoldIcon"
     },
     {
@@ -4178,6 +4480,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Marsh marigold",
       "component": "MarshMarigoldIcon"
     },
     {
@@ -4200,6 +4503,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Mogra",
       "component": "MograIcon"
     },
     {
@@ -4222,6 +4526,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Orchid",
       "component": "OrchidIcon"
     },
     {
@@ -4245,6 +4550,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Oxalis",
       "component": "OxalisIcon"
     },
     {
@@ -4268,6 +4574,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Pansy",
       "component": "PansyIcon"
     },
     {
@@ -4292,6 +4599,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Peony",
       "component": "PeonyIcon"
     },
     {
@@ -4315,6 +4623,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Periwinkle",
       "component": "PeriwinkleIcon"
     },
     {
@@ -4337,6 +4646,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Phlox",
       "component": "PhloxIcon"
     },
     {
@@ -4362,6 +4672,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Pinwheel bloom",
       "component": "PinwheelBloomIcon"
     },
     {
@@ -4385,6 +4696,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Plumeria",
       "component": "PlumeriaIcon"
     },
     {
@@ -4407,6 +4719,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Poppy",
       "component": "PoppyIcon"
     },
     {
@@ -4430,6 +4743,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Primrose",
       "component": "PrimroseIcon"
     },
     {
@@ -4454,6 +4768,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Rangoli",
       "component": "RangoliIcon"
     },
     {
@@ -4477,6 +4792,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Ranunculus",
       "component": "RanunculusIcon"
     },
     {
@@ -4499,6 +4815,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Sakura",
       "component": "SakuraIcon"
     },
     {
@@ -4521,6 +4838,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Shamrock",
       "component": "ShamrockIcon"
     },
     {
@@ -4544,6 +4862,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Star jasmine",
       "component": "StarJasmineIcon"
     },
     {
@@ -4568,6 +4887,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Sunflower",
       "component": "SunflowerIcon"
     },
     {
@@ -4592,6 +4912,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Waterlily",
       "component": "WaterlilyIcon"
     },
     {
@@ -4615,6 +4936,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Zinnia",
       "component": "ZinniaIcon"
     },
     {
@@ -4638,6 +4960,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Daisy",
       "component": "DaisyIcon"
     },
     {
@@ -4661,6 +4984,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Rose",
       "component": "RoseIcon"
     },
     {
@@ -4686,6 +5010,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Tulip",
       "component": "TulipIcon"
     },
     {
@@ -4710,6 +5035,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Daffodil",
       "component": "DaffodilIcon"
     },
     {
@@ -4732,6 +5058,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Anemone",
       "component": "AnemoneIcon"
     },
     {
@@ -4757,6 +5084,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Edelweiss",
       "component": "EdelweissIcon"
     },
     {
@@ -4782,6 +5110,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Passionflower",
       "component": "PassionflowerIcon"
     },
     {
@@ -4805,6 +5134,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Protea",
       "component": "ProteaIcon"
     },
     {
@@ -4829,6 +5159,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Clematis",
       "component": "ClematisIcon"
     },
     {
@@ -4853,6 +5184,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Hydrangea",
       "component": "HydrangeaIcon"
     },
     {
@@ -4877,6 +5209,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Allium",
       "component": "AlliumIcon"
     },
     {
@@ -4902,6 +5235,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Morning glory",
       "component": "MorningGloryIcon"
     },
     {
@@ -4927,6 +5261,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Snowdrop",
       "component": "SnowdropIcon"
     },
     {
@@ -4952,6 +5287,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Lavender",
       "component": "LavenderIcon"
     },
     {
@@ -4976,6 +5312,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Azalea",
       "component": "AzaleaIcon"
     },
     {
@@ -5001,6 +5338,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Parijat",
       "component": "ParijatIcon"
     },
     {
@@ -5025,6 +5363,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Kadamba",
       "component": "KadambaIcon"
     },
     {
@@ -5049,6 +5388,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Buttercup",
       "component": "ButtercupIcon"
     },
     {
@@ -5072,6 +5412,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Borage",
       "component": "BorageIcon"
     },
     {
@@ -5097,6 +5438,7 @@
       ],
       "glyph": 24,
       "shadow": 0.3,
+      "label": "Thistle",
       "component": "ThistleIcon"
     }
   ]

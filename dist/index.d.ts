@@ -26,6 +26,8 @@ export interface GlazeOptions {
   shadow?: number;
   /** Line weight for outline glyphs, 1 to 3. Default 2. */
   stroke?: number;
+  /** Optical sizing: below 28px the tile lightens its gloss and rim and enlarges its glyph. Default true. */
+  optical?: boolean;
   /** Accessible name. Without it the icon is decorative. */
   title?: string;
 }
@@ -35,7 +37,29 @@ export declare const DEFAULTS: Required<Pick<GlazeOptions, 'size' | 'glyph' | 'g
 export declare const RIM_STYLES: GlazeRimStyle[];
 export declare function shadesFrom(hex: string): [string, string, string];
 export declare const hues: Record<GlazeHue, [string, string, string]>;
-export declare const icons: { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; ink?: string; multi?: boolean; palette?: string[] }[];
+export declare const icons: { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; label: string; ink?: string; multi?: boolean; palette?: string[] }[];
 export declare function repaint(icon: { body: string; palette?: string[] }, colors?: GlazeOptions['colors']): string;
 export declare function isDarkInk(hex: string): boolean;
 export declare function glaze(name: GlazeIconName, opts?: GlazeOptions): string;
+export declare const version: string;
+export declare const OPTICAL: [number, number, number, number, GlazeRimStyle | null, number, number | null][];
+export declare function optical(size: number): { glyph: number; gloss: number; rim: number; rimStyle: GlazeRimStyle | null; shadow: number; stroke: number | null } | null;
+export interface SearchHit { name: GlazeIconName; score: number; why: 'name' | 'intent' | 'tag' | 'label' | 'category' | 'mood' | 'fuzzy'; via?: string }
+/** Finds icons by meaning: search('delete')[0].name === 'trash'. */
+export declare function search(query: string, opts?: { limit?: number; category?: string }): SearchHit[];
+export declare const synonyms: { intents: Record<string, GlazeIconName[]>; moods: Record<string, GlazeHue[]> };
+/** The recommended visible label for an icon: labelFor('trash') === 'Delete'. */
+export declare function labelFor(name: GlazeIconName): string;
+/** Any SVG string to a Glazed tile. Colours become the ink unless keepColors is true. */
+export declare function glazeSvg(svg: string, opts?: GlazeOptions & { name?: string; keepColors?: boolean }): string;
+export interface GlazeTheme {
+  options: { color: string; ink: string; rimStyle: GlazeRimStyle };
+  colorFor(name: GlazeIconName | string): string;
+  harmony: string[];
+  css: string;
+  tokens: Record<string, unknown>;
+}
+/** A brand theme from one colour. */
+export declare function theme(color: string, opts?: { mode?: 'brand' | 'harmony' | 'mono'; spread?: number }): GlazeTheme;
+export declare function toOklch(hex: string): [number, number, number];
+export declare function fromOklch(l: number, c: number, h: number): string;
