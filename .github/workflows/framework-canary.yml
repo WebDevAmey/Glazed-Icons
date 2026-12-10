@@ -1,0 +1,63 @@
+# Weekly check that every framework wrapper still server-renders on the newest releases.
+# "latest" installs each framework's latest dist-tag, "next" its next tag (when newer).
+# A failure opens (or comments on) an issue; a passing "latest" run refreshes COMPATIBILITY.md.
+name: framework canary
+
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  ssr:
+    name: ssr (${{ matrix.channel }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: [latest, next]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Install ${{ matrix.channel }} framework releases
+        run: |
+          node scripts/canary.mjs specs ${{ matrix.channel }} | tee specs.txt
+          xargs -d '\n' npm install --no-save --no-audit --no-fund < specs.txt
+      - name: Versions under test
+        run: node scripts/canary.mjs table | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Build and server-render every wrapper
+        run: npm run build && node --test test/ssr/*.test.mjs
+
+      - name: Refresh COMPATIBILITY.md
+        if: success() && matrix.channel == 'latest' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/canary.mjs table --write
+          git diff --quiet -- COMPATIBILITY.md && exit 0
+          branch="canary/compat-$(date +%Y%m%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add COMPATIBILITY.md
+          git commit -m "updated compatibility table"
+          git push -u origin "$branch"
+          gh pr create --title "updated compatibility table" --body "Framework canary passed on the latest releases."
+
+      - name: Open an issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Framework canary failing on ${{ matrix.channel }}"
+          body="$(printf 'Run: %s/%s/actions/runs/%s\n\nVersions:\n\n```\n%s\n```' "$GITHUB_SERVER_URL" "$GITHUB_REPOSITORY" "$GITHUB_RUN_ID" "$(cat specs.txt 2>/dev/null)")"
+          existing="$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')"
+          if [ -n "$existing" ]; then gh issue comment "$existing" --body "$body"; else gh issue create --title "$title" --body "$body"; fi
