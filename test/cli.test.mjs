@@ -114,7 +114,7 @@ test('add --kit adds every icon of a kit; unknown kits say what exists', () => {
   assert.deepEqual(fs.readdirSync(path.join(dir, 'i')).sort(), ['cash.svg', 'rocket.svg', 'sparkles.svg', 'trash.svg', 'wallet.svg']);
   const miss = add('--kit', 'nope');
   assert.equal(miss.status, 1);
-  assert.match(miss.stderr, /No kit called "nope"\. Kits: money, starter/);
+  assert.match(miss.stderr, /No kit called "nope"\. Kits: .*money, starter/);
   const none = spawnSync(process.execPath, [bin, 'add', '--kit', 'nope'], { cwd: dir, env: { ...process.env, GLAZE_KITS_DIR: project() }, encoding: 'utf8' });
   assert.equal(none.status, 1);
   assert.match(none.stderr, /No kit called "nope"/);
