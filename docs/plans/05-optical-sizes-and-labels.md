@@ -10,7 +10,7 @@ thinner rim, no glyph shadow and a larger glyph when small; full gloss when larg
 page shows a **recognition score** from real tests, which no icon library publishes (NN/g found
 almost no icon is universal, so the label is part of the icon).
 
-**Status:** Phase 1 built (optical sizing in `src/core.mjs`, `labelFor()`, `src/labels.json`).
+**Status:** Phases 1, 2 and 4 built; phase 3 tooling built, first test round not yet run.
 
 **Owns:** the size logic in `src/core.mjs` (`optical()`), `src/labels.json`, `labelFor`,
 `research/recognition/*`, the size row on icon pages.
@@ -66,10 +66,19 @@ Default output at 32 px is unchanged byte for byte.
 - [ ] Run the first round: the 60 most-used icons first (telemetry-free proxy: site page views).
   No scores exist until this is done; never fill them in by estimate.
 
-## Phase 4 · Small-size glyph swaps
+## Phase 4 · Small-size glyph swaps ✅
 
-- [ ] Where a glyph still fails at 16 px, draw a simplified 16-grid variant in
-  `src/glyphs/small/<name>.svg`; `toSvg` uses it when `size <= 18`.
+- [x] Every stroke and fill glyph was rasterised at its real 16 px optical rendering and checked
+  by eye. Ten stroke icons read worst and now have simplified 16-grid variants in
+  `src/glyphs/small/<name>.svg`: cpu, fingerprint, snowflake, target, user-circle,
+  building-store, robot, printer, coffee, sofa. `toSvg` uses one when `size < 20` (`SMALL_BELOW`),
+  scaling by `glyph / 16` and drawing the line at `stroke × 16/24` so the weight matches.
+  `optical: false` keeps the full glyph. 32 px output and every file in `svg/` are unchanged.
+- [x] Records gain `small?` (the 16-grid body) in `dist/index.js` and the site data; `icons.json`
+  leaves it out.
+- [ ] Still weak at 16 px, no clean simplification found yet: brain, world (tried; no better
+  than the full glyph). Fill-style icons that blur: keyboard, bug, stack, compass, cookie,
+  discount, chart-candle (fill variants would need filled small paths; not attempted).
 
 ## Skills to use
 
