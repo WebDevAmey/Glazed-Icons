@@ -490,6 +490,32 @@ button { font: inherit; color: inherit; }
 .crumbs a:hover { color: var(--ink); }
 .related { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 4px; padding: 12px; }
 
+/* size strip + recommended label (plan 05) */
+.sizes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 8px; }
+.size-ground { position: relative; display: flex; flex-direction: column; gap: 18px; padding: 18px 22px 20px; border-radius: 22px; }
+.size-ground[data-ground='light'] { background: #fbfafc; box-shadow: inset 0 0 0 1px rgb(19 19 22 / 0.06); }
+.size-ground[data-ground='dark'] { background: #12142a; }
+.size-ground-name { font-size: 0.8125rem; color: #5b5f7a; }
+.size-ground[data-ground='dark'] .size-ground-name { color: #b9bbd6; }
+.size-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.size-cell { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.size-tile { display: inline-flex; flex: none; line-height: 0; }
+.size-px { font-family: var(--font-geist-mono), monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: #5b5f7a; }
+.size-ground[data-ground='dark'] .size-px { color: #b9bbd6; }
+.size-label { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 16px 22px 18px; }
+.size-label-copy { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.size-label-copy .small { margin: 0; max-width: 46em; text-wrap: pretty; }
+.size-label-copy code { padding: 2px 6px; border-radius: 6px; background: var(--sunken); font-size: 0.85em; color: var(--ink); }
+.size-label-demo { display: flex; align-items: center; gap: 28px; flex: none; }
+.label-pair { display: inline-flex; align-items: center; gap: 8px; font-size: 0.875rem; font-weight: 500; color: var(--ink); }
+.label-pair-col { flex-direction: column; font-size: 0.8125rem; }
+@media (max-width: 960px) { .sizes { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .size-ground { padding: 16px 14px 18px; }
+  .size-row { gap: 6px; }
+  .size-label { flex-direction: column; align-items: flex-start; padding: 14px; }
+}
+
 /* ---------- docs ---------- */
 .docs { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 56px; padding-top: 48px; padding-bottom: 40px; }
 .docs-nav { position: sticky; top: 104px; align-self: start; display: flex; flex-direction: column; gap: 2px; }

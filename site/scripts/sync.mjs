@@ -13,4 +13,6 @@ const data = JSON.parse(fs.readFileSync(path.join(src, 'data.json'), 'utf8'));
 data.icons = data.icons.map(({ name, category, hue, tags, style, body, ink, glyph, multi, shadow, palette }) => ({ name, category, hue, tags, style, body, ...(ink && { ink }), ...(glyph && { glyph }), ...(multi && { multi }), ...(shadow !== undefined && { shadow }), ...(palette && { palette }) }));
 fs.writeFileSync(path.join(lib, 'data.json'), JSON.stringify(data));
 for (const f of ['core.mjs', 'meaning.mjs', 'synonyms.json']) fs.copyFileSync(path.join(src, f), path.join(lib, f));
+// plan 05: recommended labels for the size strip and label preview
+fs.copyFileSync(path.join(src, 'labels.json'), path.join(lib, 'labels.json'));
 console.log(`synced ${data.icons.length} icons`);

@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { HUE_NAMES, ICONS, SITE, component, getIcon, label } from '@/lib/icons';
 import { IconStudio } from '@/components/IconStudio';
 import { Tile } from '@/components/Tile';
+import { SizeStrip } from '@/components/SizeStrip';
 
 type Props = { params: Promise<{ name: string }> };
 
@@ -48,6 +49,8 @@ export default async function IconPage({ params }: Props) {
       </nav>
 
       <IconStudio icon={ic} />
+
+      <SizeStrip icon={ic} />
 
       <section className="section" style={{ paddingBottom: 0 }} aria-labelledby="rel-title">
         <div className="section-head" style={{ marginBottom: 20 }}>

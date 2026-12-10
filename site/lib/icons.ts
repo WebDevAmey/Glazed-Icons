@@ -154,3 +154,16 @@ export function matchReason(name: string, q: string): string | null {
 
 /** Raw meaning-search hits with their reason, e.g. to skip typo-only guesses. */
 export const searchHits = (q: string, limit = 8) => meaning(q, { limit }) as { name: string; score: number; why: string; via?: string }[];
+// --- plan 05: recommended visible labels, same rule as the package's labelFor() ---
+import reviewedLabels from './generated/labels.json';
+const LABEL_DROP = new Set(['device', 'player', 'circle']);
+/** labelFor('trash') -> 'Delete'; otherwise the name in sentence case without filler words. */
+export function labelFor(name: string): string {
+  const own = (reviewedLabels as Record<string, string>)[name];
+  if (own) return own;
+  const w = name.split('-').filter((p) => !LABEL_DROP.has(p));
+  const s = (w.length ? w : name.split('-')).join(' ');
+  return s[0].toUpperCase() + s.slice(1);
+}
+/** Sizes the icon page shows side by side, to show optical sizing at work. */
+export const STRIP_SIZES = [16, 20, 24, 32, 48, 64];
