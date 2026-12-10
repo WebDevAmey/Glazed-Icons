@@ -148,7 +148,10 @@ export const FINISHES = ['glass', 'flat', 'outline', 'duotone', 'bare'];
  * before one shared assembly; resolve() still supplies the optical glyph size and stroke.
  */
 function finished(icon, o, opts, finish) {
-  const [, c5, c6] = o.colors;
+  const [c4, c5, c6] = o.colors;
+  // On a dark ground the tinted finishes step up a shade: 400 for lines, a 300 for the duotone glyph.
+  const dark = opts.scheme === 'dark';
+  const line = dark ? c4 : c5;
   let tile = '', ink = o.ink, glyph = o.glyph;
   switch (finish) {
     case 'flat':
@@ -157,19 +160,21 @@ function finished(icon, o, opts, finish) {
     case 'outline': {
       // 1.5 real pixels at any size, drawn inside the tile edge
       const w = f3(clamp(48 / o.size, 0.5, 3));
-      tile = ring(f3(w / 2), o.r, `fill="none" stroke="${c5}" stroke-width="${w}"`);
-      ink = c5;
+      tile = ring(f3(w / 2), o.r, `fill="none" stroke="${line}" stroke-width="${w}"`);
+      ink = line;
       // a thick border at small sizes eats into the tile; give the glyph that room back
       if (typeof opts.glyph !== 'number') glyph = f3(glyph - Math.max(0, w - 1.5));
       break;
     }
     case 'duotone':
-      tile = `<rect width="32" height="32" rx="${o.r}" fill="${c5}" fill-opacity="0.14"/>`;
-      ink = c6;
+      tile = dark
+        ? `<rect width="32" height="32" rx="${o.r}" fill="${c4}" fill-opacity="0.16"/>`
+        : `<rect width="32" height="32" rx="${o.r}" fill="${c5}" fill-opacity="0.14"/>`;
+      ink = dark ? toHex(mix(hexToRgb(c4), [255, 255, 255], 0.35)) : c6;
       break;
     case 'bare':
       // no tile to sit in, so the glyph takes the whole 24-unit live area, like a plain icon
-      ink = c5;
+      ink = line;
       if (typeof opts.glyph !== 'number') glyph = 24;
       break;
   }

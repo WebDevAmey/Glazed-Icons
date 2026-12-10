@@ -52,6 +52,7 @@ Every option works as a React prop and as a `glaze()` option:
 | `stroke` | line weight for outline glyphs, 1 to 3 | 2 |
 | `title` | accessible name; without it the icon is decorative | none |
 | `finish` | the material: `glass`, `flat` (solid tile), `outline` (1.5 px border, glyph in the hue), `duotone` (hue at 14%, glyph in the dark shade) or `bare` (glyph only) | glass |
+| `scheme` | `light` or `dark`; dark lifts `outline`, `duotone` and `bare` to lighter shades. React also takes `auto`, which follows `prefers-color-scheme` | light |
 
 Hues: red, orange, amber, yellow, lime, green, emerald, teal, cyan, sky, blue, indigo, violet, purple, fuchsia, pink, rose, cream and ink. All but cream come from the Tailwind CSS v4 palette.
 

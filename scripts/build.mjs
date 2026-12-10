@@ -77,14 +77,29 @@ export function theme(color, opts) {
 
 // 4. React components, one named export per icon, tree-shakable.
 fs.writeFileSync(path.join(out, 'dist', 'react.js'),
-`import { createElement, forwardRef } from 'react';
+`import { createElement, forwardRef, useEffect, useState } from 'react';
 import { glaze } from './index.js';
+const DARK = '(prefers-color-scheme: dark)';
+/** scheme="auto" follows the OS; it renders light on the server and settles after mount. */
+function useScheme(scheme) {
+  const [dark, setDark] = useState(false);
+  useEffect(() => {
+    if (scheme !== 'auto' || typeof matchMedia === 'undefined') return;
+    const mq = matchMedia(DARK);
+    const on = () => setDark(mq.matches);
+    on();
+    mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, [scheme]);
+  return scheme === 'auto' ? (dark ? 'dark' : 'light') : scheme;
+}
 function make(name, displayName) {
-  const C = forwardRef(function GlazeIcon({ size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish, title, className, style, ...rest }, ref) {
+  const C = forwardRef(function GlazeIcon({ size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish, scheme: schemeProp, title, className, style, ...rest }, ref) {
+    const scheme = useScheme(schemeProp);
     return createElement('span', {
       ref, className, role: title ? 'img' : undefined, 'aria-label': title, 'aria-hidden': title ? undefined : true,
       style: { display: 'inline-flex', width: size, height: size, lineHeight: 0, filter: 'drop-shadow(0 6px 10px rgb(0 0 0 / 0.12)) drop-shadow(0 2px 3px rgb(0 0 0 / 0.08))', ...style },
-      dangerouslySetInnerHTML: { __html: glaze(name, { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish }) }, ...rest,
+      dangerouslySetInnerHTML: { __html: glaze(name, { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish, scheme }) }, ...rest,
     });
   });
   C.displayName = displayName;
@@ -128,6 +143,8 @@ export interface GlazeOptions {
   optical?: boolean;
   /** The material: glass (default), flat, outline, duotone or bare. The drawing stays the same. */
   finish?: 'glass' | 'flat' | 'outline' | 'duotone' | 'bare';
+  /** The ground the icon sits on. 'dark' lifts outline, duotone and bare to lighter shades. Default light. */
+  scheme?: 'light' | 'dark';
   /** Accessible name. Without it the icon is decorative. */
   title?: string;
 }
@@ -174,7 +191,11 @@ declare global { interface HTMLElementTagNameMap { 'glaze-icon': GlazeIconElemen
 `);
 fs.writeFileSync(path.join(out, 'dist', 'react.d.ts'), `import type { ForwardRefExoticComponent, HTMLAttributes, RefAttributes } from 'react';
 import type { GlazeOptions } from './index';
-export interface GlazeIconProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'color'>, Omit<GlazeOptions, 'title'> { title?: string }
+export interface GlazeIconProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'color'>, Omit<GlazeOptions, 'title' | 'scheme'> {
+  title?: string;
+  /** 'auto' follows prefers-color-scheme. */
+  scheme?: 'light' | 'dark' | 'auto';
+}
 type C = ForwardRefExoticComponent<GlazeIconProps & RefAttributes<HTMLSpanElement>>;
 ${icons.map((i) => `export declare const ${pascal(i.name)}Icon: C;`).join('\n')}
 `);

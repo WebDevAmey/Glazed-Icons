@@ -79,3 +79,27 @@ test('finish reaches glazeSvg, <glaze-icon finish> and the React components', ()
   const types = fs.readFileSync(path.join(root, 'dist', 'index.d.ts'), 'utf8');
   assert.ok(types.includes("finish?: 'glass' | 'flat' | 'outline' | 'duotone' | 'bare';"));
 });
+
+test("scheme 'dark': outline and duotone switch to lighter shades, the rest stay put", () => {
+  const outline = glaze('rocket', { finish: 'outline', scheme: 'dark' });
+  assert.ok(outline.match(/<rect [^>]*\/>/)[0].includes('stroke="#ff6467"'), 'border in 400');
+  assert.ok(outline.includes('fill="none" stroke="#ff6467" stroke-width="2"'), 'glyph in 400');
+  const duo = glaze('rocket', { finish: 'duotone', scheme: 'dark' });
+  assert.ok(duo.includes('fill="#ff6467" fill-opacity="0.16"'), 'tile tint from 400');
+  assert.ok(duo.includes('stroke="#ff9a9c"'), 'glyph a 300 shade: 400 lifted 35% toward white');
+  assert.ok(glaze('rocket', { finish: 'bare', scheme: 'dark' }).includes('stroke="#ff6467"'));
+  assert.equal(glaze('rocket', { finish: 'flat', scheme: 'dark' }), glaze('rocket', { finish: 'flat' }));
+  assert.equal(glaze('rocket', { scheme: 'dark' }), file('rocket'), 'glass ignores scheme');
+  assert.equal(glaze('rocket', { finish: 'outline', scheme: 'light' }), glaze('rocket', { finish: 'outline' }));
+  const attrs = { name: 'rocket', finish: 'outline', scheme: 'dark' };
+  assert.deepEqual(optionsFrom((a) => attrs[a] ?? null), { finish: 'outline', scheme: 'dark' });
+});
+
+test("React components take scheme, and 'auto' follows prefers-color-scheme", () => {
+  const react = fs.readFileSync(path.join(root, 'dist', 'react.js'), 'utf8');
+  assert.match(react, /glaze\(name, \{[^}]*\bscheme\b/);
+  assert.ok(react.includes('(prefers-color-scheme: dark)'));
+  const types = fs.readFileSync(path.join(root, 'dist', 'index.d.ts'), 'utf8');
+  assert.ok(types.includes("scheme?: 'light' | 'dark';"));
+  assert.ok(fs.readFileSync(path.join(root, 'dist', 'react.d.ts'), 'utf8').includes("scheme?: 'light' | 'dark' | 'auto'"));
+});
