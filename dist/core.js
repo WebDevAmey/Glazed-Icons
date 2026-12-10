@@ -139,7 +139,61 @@ function rim(o, id) {
   }
 }
 
+// ---- finishes (plan 10) ------------------------------------------------------
+/** Every material, in the order the site shows them. `glass` is the default tile above. */
+export const FINISHES = ['glass', 'flat', 'outline', 'duotone', 'bare'];
+
+/**
+ * The quieter finishes keep the drawing and swap the material. Each case picks its layers
+ * before one shared assembly; resolve() still supplies the optical glyph size and stroke.
+ */
+function finished(icon, o, opts, finish) {
+  const [c4, c5, c6] = o.colors;
+  // On a dark ground the tinted finishes step up a shade: 400 for lines, a 300 for the duotone glyph.
+  const dark = opts.scheme === 'dark';
+  const line = dark ? c4 : c5;
+  let tile = '', ink = o.ink, glyph = o.glyph;
+  switch (finish) {
+    case 'flat':
+      tile = `<rect width="32" height="32" rx="${o.r}" fill="${c5}"/>`;
+      break;
+    case 'outline': {
+      // 1.5 real pixels at any size, drawn inside the tile edge
+      const w = f3(clamp(48 / o.size, 0.5, 3));
+      tile = ring(f3(w / 2), o.r, `fill="none" stroke="${line}" stroke-width="${w}"`);
+      ink = line;
+      // a thick border at small sizes eats into the tile; give the glyph that room back
+      if (typeof opts.glyph !== 'number') glyph = f3(glyph - Math.max(0, w - 1.5));
+      break;
+    }
+    case 'duotone':
+      tile = dark
+        ? `<rect width="32" height="32" rx="${o.r}" fill="${c4}" fill-opacity="0.16"/>`
+        : `<rect width="32" height="32" rx="${o.r}" fill="${c5}" fill-opacity="0.14"/>`;
+      ink = dark ? toHex(mix(hexToRgb(c4), [255, 255, 255], 0.35)) : c6;
+      break;
+    case 'bare':
+      // no tile to sit in, so the glyph takes the whole 24-unit live area, like a plain icon
+      ink = line;
+      if (typeof opts.glyph !== 'number') glyph = 24;
+      break;
+  }
+  if (opts.ink) ink = opts.ink;
+  const off = (32 - glyph) / 2;
+  const k = (glyph / 24).toFixed(4);
+  const paint = icon.style === 'fill'
+    ? `fill="${ink}" stroke="none"`
+    : `fill="none" stroke="${ink}" stroke-width="${o.stroke}" stroke-linecap="round" stroke-linejoin="round"`;
+  const title = opts.title ? `<title>${String(opts.title).replace(/</g, '&lt;')}</title>` : '';
+  const a11y = opts.title ? 'role="img"' : 'aria-hidden="true"';
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${o.size}" height="${o.size}" viewBox="0 0 32 32" fill="none" ${a11y} data-finish="${finish}">${title}`
+    + tile
+    + `<g transform="translate(${off} ${off}) scale(${k})" ${paint}>${repaint(icon, opts.colors)}</g>`
+    + `</svg>`;
+}
+
 export function toSvg(icon, hues, opts = {}) {
+  if (opts.finish && opts.finish !== 'glass' && FINISHES.includes(opts.finish)) return finished(icon, resolve(icon, hues, opts), opts, opts.finish);
   const o = resolve(icon, hues, opts);
   const [c4, , c6] = o.colors;
   const { ink: _ink, ...plain } = o;

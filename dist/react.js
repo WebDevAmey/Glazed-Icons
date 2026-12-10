@@ -1,11 +1,26 @@
-import { createElement, forwardRef } from 'react';
+import { createElement, forwardRef, useEffect, useState } from 'react';
 import { glaze } from './index.js';
+const DARK = '(prefers-color-scheme: dark)';
+/** scheme="auto" follows the OS; it renders light on the server and settles after mount. */
+function useScheme(scheme) {
+  const [dark, setDark] = useState(false);
+  useEffect(() => {
+    if (scheme !== 'auto' || typeof matchMedia === 'undefined') return;
+    const mq = matchMedia(DARK);
+    const on = () => setDark(mq.matches);
+    on();
+    mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, [scheme]);
+  return scheme === 'auto' ? (dark ? 'dark' : 'light') : scheme;
+}
 function make(name, displayName) {
-  const C = forwardRef(function GlazeIcon({ size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, title, className, style, ...rest }, ref) {
+  const C = forwardRef(function GlazeIcon({ size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish, scheme: schemeProp, title, className, style, ...rest }, ref) {
+    const scheme = useScheme(schemeProp);
     return createElement('span', {
       ref, className, role: title ? 'img' : undefined, 'aria-label': title, 'aria-hidden': title ? undefined : true,
       style: { display: 'inline-flex', width: size, height: size, lineHeight: 0, filter: 'drop-shadow(0 6px 10px rgb(0 0 0 / 0.12)) drop-shadow(0 2px 3px rgb(0 0 0 / 0.08))', ...style },
-      dangerouslySetInnerHTML: { __html: glaze(name, { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical }) }, ...rest,
+      dangerouslySetInnerHTML: { __html: glaze(name, { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish, scheme }) }, ...rest,
     });
   });
   C.displayName = displayName;

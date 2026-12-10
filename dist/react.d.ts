@@ -1,6 +1,10 @@
 import type { ForwardRefExoticComponent, HTMLAttributes, RefAttributes } from 'react';
 import type { GlazeOptions } from './index';
-export interface GlazeIconProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'color'>, Omit<GlazeOptions, 'title'> { title?: string }
+export interface GlazeIconProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'color'>, Omit<GlazeOptions, 'title' | 'scheme'> {
+  title?: string;
+  /** 'auto' follows prefers-color-scheme. */
+  scheme?: 'light' | 'dark' | 'auto';
+}
 type C = ForwardRefExoticComponent<GlazeIconProps & RefAttributes<HTMLSpanElement>>;
 export declare const CodeIcon: C;
 export declare const TerminalIcon: C;

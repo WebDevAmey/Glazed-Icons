@@ -28,6 +28,10 @@ export interface GlazeOptions {
   stroke?: number;
   /** Optical sizing: below 28px the tile lightens its gloss and rim and enlarges its glyph. Default true. */
   optical?: boolean;
+  /** The material: glass (default), flat, outline, duotone or bare. The drawing stays the same. */
+  finish?: 'glass' | 'flat' | 'outline' | 'duotone' | 'bare';
+  /** The ground the icon sits on. 'dark' lifts outline, duotone and bare to lighter shades. Default light. */
+  scheme?: 'light' | 'dark';
   /** Accessible name. Without it the icon is decorative. */
   title?: string;
 }
@@ -35,6 +39,7 @@ export type GlazeIconName = 'code' | 'terminal' | 'git-branch' | 'git-pull-reque
 export declare const RADII: Record<'sharp' | 'soft' | 'round' | 'circle', number>;
 export declare const DEFAULTS: Required<Pick<GlazeOptions, 'size' | 'glyph' | 'gloss' | 'rim' | 'shadow' | 'stroke'>> & { radius: 'soft'; rimStyle: 'glass' };
 export declare const RIM_STYLES: GlazeRimStyle[];
+export declare const FINISHES: NonNullable<GlazeOptions['finish']>[];
 export declare function shadesFrom(hex: string): [string, string, string];
 export declare const hues: Record<GlazeHue, [string, string, string]>;
 export declare const icons: { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; label: string; ink?: string; multi?: boolean; palette?: string[] }[];

@@ -3,7 +3,9 @@
 import { glaze, glazeSvg } from './index.js';
 
 const NUMERIC = new Set(['size', 'glyph', 'gloss', 'rim', 'shadow', 'stroke']);
-export const ATTRIBUTES = ['name', 'src', 'size', 'hue', 'color', 'ink', 'radius', 'glyph', 'gloss', 'rim', 'rim-style', 'shadow', 'stroke', 'title', 'optical'];
+export const ATTRIBUTES = ['name', 'src', 'size', 'hue', 'color', 'ink', 'radius', 'glyph', 'gloss', 'rim', 'rim-style', 'shadow', 'stroke', 'title', 'optical',
+  // plan 10: finishes, and scheme="dark" | "auto" for the lighter dark-mode shades
+  'finish', 'scheme'];
 
 /** Turns element attributes into glaze() options. Exported for tests and SSR. */
 export function optionsFrom(get) {
@@ -15,6 +17,7 @@ export function optionsFrom(get) {
     if (NUMERIC.has(attr)) { const n = Number(v); if (Number.isFinite(n)) opts[key] = n; }
     else if (attr === 'radius') opts.radius = /^\d+(\.\d+)?$/.test(v) ? Number(v) : v;
     else if (attr === 'optical') opts.optical = v !== 'false';
+    else if (attr === 'scheme') opts.scheme = v === 'auto' ? (globalThis.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : v;
     else opts[key] = v;
   }
   return opts;
