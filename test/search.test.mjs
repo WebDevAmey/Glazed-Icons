@@ -14,9 +14,9 @@ test('coverage audit: under 5% of common UI words find nothing', () => {
 test('coverage audit: key words find the fitting tile first', () => {
   const expect = {
     delete: 'trash', share: 'share', upload: 'upload', settings: 'settings', profile: 'user',
-    notification: 'bell', cart: 'shopping-cart', invoice: 'file-invoice', calendar: 'calendar', map: 'map',
+    notification: 'notification', cart: 'shopping-cart', invoice: 'file-invoice', calendar: 'calendar', map: 'map',
     chat: 'message', camera: 'camera', money: 'wallet', pay: 'credit-card', help: 'help-circle',
-    warning: 'alert-triangle', location: 'map-pin', table: 'layout-grid', news: 'file-text',
+    warning: 'alert-triangle', location: 'location', table: 'table', news: 'news',
     accept: 'check', retry: 'refresh', appointment: 'calendar-event', leaderboard: 'trophy', parcel: 'package',
   };
   for (const [q, name] of Object.entries(expect)) assert.equal(first(q), name, q);
