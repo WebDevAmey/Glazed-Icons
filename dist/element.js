@@ -1,6 +1,9 @@
 // <glaze-icon name="rocket" size="40" hue="pink" rim-style="gold"></glaze-icon>
 // A framework-free custom element: works in plain HTML, Vue, Svelte, Angular, Solid and React 19.
 import { glaze, glazeSvg } from './index.js';
+// motion: live / loading / success states (glaze-icons/motion.css styles them)
+import { radiusPercent, setLoading, setSuccess, successGlyph } from './motion.js';
+export const STATES = ['live', 'loading', 'success'];
 
 const NUMERIC = new Set(['size', 'glyph', 'gloss', 'rim', 'shadow', 'stroke']);
 export const ATTRIBUTES = ['name', 'src', 'size', 'hue', 'color', 'ink', 'radius', 'glyph', 'gloss', 'rim', 'rim-style', 'shadow', 'stroke', 'title', 'optical',
@@ -37,9 +40,28 @@ export function renderGlazeIcon(get) {
 const Base = typeof HTMLElement === 'undefined' ? class {} : HTMLElement;
 
 export class GlazeIconElement extends Base {
-  static get observedAttributes() { return ATTRIBUTES; }
+  static get observedAttributes() { return [...ATTRIBUTES, ...STATES]; }
   connectedCallback() { this.render(); }
-  attributeChangedCallback() { if (this.isConnected) this.render(); }
+  attributeChangedCallback(attr) {
+    if (!this.isConnected) return;
+    if (STATES.includes(attr)) this.applyStates();
+    else this.render();
+  }
+  /** The glaze() options this element renders with. */
+  glazeOptions() { return optionsFrom((a) => this.getAttribute(a)); }
+  /** Motion states live outside the SVG, so changing them never re-renders the tile. */
+  applyStates(fresh = false) {
+    const has = (a) => this.hasAttribute(a);
+    this.classList.toggle('glaze-live', has('live'));
+    if (has('live') || has('loading') || has('success')) this.style.setProperty('--glaze-radius', radiusPercent(this.glazeOptions().radius));
+    setLoading(this, has('loading'));
+    // a fresh render shows the resting glyph, so a held success is re-applied without motion
+    if (fresh) this._success = false;
+    if (has('success') !== Boolean(this._success)) {
+      this._success = has('success');
+      setSuccess(this, this._success, { to: successGlyph(this.getAttribute('name'), this.getAttribute('success')), instant: fresh });
+    }
+  }
   render() {
     const title = this.getAttribute('title');
     this.style.display ||= 'inline-flex';
@@ -47,6 +69,7 @@ export class GlazeIconElement extends Base {
     if (title) { this.setAttribute('role', 'img'); this.setAttribute('aria-label', title); this.removeAttribute('aria-hidden'); }
     else { this.removeAttribute('role'); this.removeAttribute('aria-label'); this.setAttribute('aria-hidden', 'true'); }
     this.innerHTML = renderGlazeIcon((a) => this.getAttribute(a));
+    this.applyStates(true);
   }
 }
 

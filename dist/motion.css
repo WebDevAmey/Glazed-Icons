@@ -1,0 +1,158 @@
+/*
+ * glaze-icons/motion.css: tiles that move like glass catching light.
+ *
+ *   .glaze-live         a sheen sweeps across once per hover (pointer devices only)
+ *   [data-pressable]    the tile presses in and its gloss dips while held
+ *   glaze-icon[loading] a highlight orbits the rim until the attribute goes away
+ *   glaze-icon[success] one sheen pass, then the glyph morphs to a check
+ *   (setLoading / setSuccess from glaze-icons/motion do the same on any tile host)
+ *
+ * Only transform, opacity and clip-path animate. Under prefers-reduced-motion (or inside any
+ * [data-reduce-motion] ancestor, for an in-app setting) the sheen becomes a 150ms gloss
+ * crossfade, the press stops scaling and the loading rim holds still.
+ *
+ * Put `live` / `data-pressable` on the tile itself (the React component or <glaze-icon>),
+ * not on a padded button around it, so the effects line up with the tile's corners.
+ * The corner radius comes from --glaze-radius, which the components set for you.
+ */
+
+:root {
+  --glaze-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.glaze-live,
+[data-pressable],
+[data-glaze-sheen],
+glaze-icon[loading],
+:has(> .glaze-orbit) {
+  position: relative;
+}
+
+/* The sheen: a soft band of light, parked off the tile and clipped to its corners. */
+.glaze-live,
+[data-glaze-sheen] {
+  overflow: hidden;
+  border-radius: var(--glaze-radius, 25%);
+}
+
+.glaze-live::after,
+[data-glaze-sheen]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 30%, rgb(255 255 255 / 0.42) 50%, transparent 70%);
+  transform: translateX(-100%);
+  opacity: 0;
+  /* on leave: fade out where it is, then park it again unseen */
+  transition: opacity 150ms ease, transform 0s linear 150ms;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .glaze-live:hover::after {
+    transform: translateX(100%);
+    opacity: 1;
+    transition: transform 600ms ease, opacity 0s;
+  }
+}
+
+[data-glaze-sheen="run"]::after {
+  transform: translateX(100%);
+  opacity: 1;
+  transition: transform 600ms ease, opacity 0s;
+}
+
+/* Press: in by 3%, and the top light dims as if the glass were pushed away from it. */
+[data-pressable] {
+  transition: transform 160ms var(--glaze-ease-out);
+}
+
+[data-pressable]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  border-radius: var(--glaze-radius, 25%);
+  background: linear-gradient(rgb(0 0 0 / 0.16), rgb(0 0 0 / 0.04) 55%, transparent);
+  opacity: 0;
+  transition: opacity 160ms var(--glaze-ease-out);
+}
+
+[data-pressable]:active {
+  transform: scale(0.97);
+}
+
+[data-pressable]:active::before {
+  opacity: 1;
+}
+
+/* Loading: a conic highlight turning inside a ring-shaped mask that never moves. */
+.glaze-orbit {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+  border-radius: var(--glaze-radius, 25%);
+  padding: 5%;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  transition: opacity 200ms ease;
+}
+
+.glaze-orbit[data-state="done"] {
+  opacity: 0;
+}
+
+.glaze-orbit > span {
+  position: absolute;
+  inset: -25%;
+  background: conic-gradient(transparent 0turn 0.55turn, rgb(255 255 255 / 0.95) 0.92turn, transparent 1turn);
+  animation: glaze-orbit 1.2s linear infinite;
+}
+
+@keyframes glaze-orbit {
+  to { transform: rotate(1turn); }
+}
+
+/* Reduced motion: fewer and gentler, not none. */
+@media (prefers-reduced-motion: reduce) {
+  .glaze-live::after,
+  [data-glaze-sheen]::after,
+  .glaze-live:hover::after,
+  [data-glaze-sheen="run"]::after {
+    transform: none;
+    background: linear-gradient(rgb(255 255 255 / 0.24), transparent 60%);
+    transition: opacity 150ms ease;
+  }
+  [data-pressable],
+  [data-pressable]:active {
+    transform: none;
+  }
+  .glaze-orbit > span {
+    animation: none;
+    background: rgb(255 255 255 / 0.7);
+  }
+}
+
+[data-reduce-motion] .glaze-live::after,
+[data-reduce-motion] [data-glaze-sheen]::after,
+[data-reduce-motion] .glaze-live:hover::after,
+[data-reduce-motion] [data-glaze-sheen="run"]::after {
+  transform: none;
+  background: linear-gradient(rgb(255 255 255 / 0.24), transparent 60%);
+  transition: opacity 150ms ease;
+}
+
+[data-reduce-motion] [data-pressable],
+[data-reduce-motion] [data-pressable]:active {
+  transform: none;
+}
+
+[data-reduce-motion] .glaze-orbit > span {
+  animation: none;
+  background: rgb(255 255 255 / 0.7);
+}

@@ -4,6 +4,8 @@ export interface GlazeIconProps extends Omit<HTMLAttributes<HTMLSpanElement>, 't
   title?: string;
   /** 'auto' follows prefers-color-scheme. */
   scheme?: 'light' | 'dark' | 'auto';
+  /** Adds the glaze-live class: a sheen on hover. Needs glaze-icons/motion.css. */
+  live?: boolean;
 }
 type C = ForwardRefExoticComponent<GlazeIconProps & RefAttributes<HTMLSpanElement>>;
 export declare const CodeIcon: C;
@@ -363,3 +365,15 @@ export interface GlazeLabelProps extends Omit<HTMLAttributes<HTMLSpanElement>, '
   gap?: number;
 }
 export declare const GlazeLabel: ForwardRefExoticComponent<GlazeLabelProps & RefAttributes<HTMLSpanElement>>;
+
+import type { MorphName } from './motion';
+export interface MorphIconProps extends GlazeIconProps {
+  /** The glyph at rest. The tile's colour comes from this icon. */
+  from: MorphName;
+  /** The glyph shown while active. */
+  to: MorphName;
+  active?: boolean;
+  /** Milliseconds. Default 200, or 150 under reduced motion. */
+  duration?: number;
+}
+export declare const MorphIcon: ForwardRefExoticComponent<MorphIconProps & RefAttributes<HTMLSpanElement>>;
