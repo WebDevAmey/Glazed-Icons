@@ -43,22 +43,22 @@ icons and a copy-paste component that already looks finished in your theme (plan
 - [x] Package entry `glaze-icons/kits` exporting the JSON; CLI `add --kit <id>` (plan 04, not done here).
 - Built as `{ id, name, description, icons: string[] }` (roles and sizes live in the site's layout map, `site/lib/kits.ts`). The /kits page has React, JS and CLI tabs plus a zip download of the SVGs.
 
-## Phase 3 · Home page says it loudly
+## Phase 3 · Home page says it loudly ✅
 
 Persuade mode (impeccable), run `design-taste-frontend` checks.
 
-- [ ] First screen: what it is ("Glossy app-tile icons for the places people look"), the hard fact
+- [x] First screen: what it is ("Glossy app-tile icons for the places people look"), the hard fact
   ("342 icons, MIT, no sign-up"), one action (Install), the hero is a live kit, not a mood.
-- [ ] A "Glaze anything" section with the paste demo (plan 02).
-- [ ] A licence line in plain words: "Free for commercial use. No sign-up, no watermark, no
+- [x] A "Glaze anything" section with the paste demo (plan 02).
+- [x] A licence line in plain words: "Free for commercial use. No sign-up, no watermark, no
   paywall. MIT."
-- [ ] Remove gradient text the detector flagged in `globals.css`.
+- [x] Remove gradient text the detector flagged in `globals.css`.
 
-## Phase 4 · Docs
+## Phase 4 · Docs ✅
 
-- [ ] Docs restructured: Get started → Search → Options → Optical sizes and labels → Themes →
-  Glaze any icon → Frameworks → CLI → Kits → Motion → Licence.
-- [ ] Each page has a runnable snippet and a live tile.
+- [x] Docs restructured: Get started → Search → Options → Optical sizes and labels → Themes →
+  Glaze any icon → Frameworks → CLI → Kits → Licence. Motion waits for plan 07.
+- [x] Each page has a runnable snippet and a live tile.
 
 ## Skills to use
 
