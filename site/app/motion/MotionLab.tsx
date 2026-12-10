@@ -1,10 +1,10 @@
 'use client';
 
-import { useState, type CSSProperties, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { Seg } from '@/components/Seg';
 // The package's own modules, copied by scripts/sync.mjs, so the demo runs what ships.
 import { glaze } from '@/lib/generated/index.js';
-import { radiusPercent } from '@/lib/generated/motion.mjs';
+import { radiusPercent, morph, renderTile, MORPHS } from '@/lib/generated/motion.mjs';
 import '@/lib/generated/motion.css';
 
 type Mode = 'full' | 'reduced';
@@ -21,6 +21,24 @@ function Card({ title, note, code, children }: { title: string; note: string; co
         <pre className="ml-code"><code>{code}</code></pre>
       </div>
     </section>
+  );
+}
+
+/** One pair from MORPHS: click to swap the glyph inside a tile that stays still. */
+function MorphTile({ from, to }: { from: string; to: string }) {
+  const [on, setOn] = useState(false);
+  const tile = useRef<HTMLSpanElement>(null);
+  const [html] = useState(() => ({ __html: renderTile(from, { size: 64 }) as string }));
+  const moved = useRef(false);
+  useEffect(() => {
+    if (!tile.current || (!moved.current && !on)) return;
+    moved.current = true;
+    morph(tile.current, on ? to : from, { from, options: { size: 64 } });
+  }, [on, from, to]);
+  return (
+    <button type="button" className="ml-press" data-pressable="" style={radius()} aria-pressed={on} aria-label={`${from} to ${to}`} onClick={() => setOn((v) => !v)}>
+      <span ref={tile} className="ml-tile" dangerouslySetInnerHTML={html} />
+    </button>
   );
 }
 
@@ -60,6 +78,14 @@ export function MotionLab() {
               <span className="ml-tile" dangerouslySetInnerHTML={svg(n)} />
             </button>
           ))}
+        </Card>
+
+        <Card
+          title="Glyph morphs"
+          note="The tile stays; only the glyph changes. Opacity, a 10% scale and a brief blur over 200ms. Click quickly: it reverses from wherever it is."
+          code={`import { MorphIcon } from 'glaze-icons/react';\n\n<MorphIcon from="copy" to="check" active={copied} />\n\n// or anywhere: morph(el, 'check') from 'glaze-icons/motion'`}
+        >
+          {(MORPHS as [string, string][]).map(([a, b]) => <MorphTile key={a} from={a} to={b} />)}
         </Card>
 
         <Card

@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import * as motion from '../dist/motion.js';
 import { STATES } from '../dist/element.js';
+import { glaze } from '../dist/index.js';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
@@ -23,7 +24,7 @@ export const useEffect = () => {};
 export const useLayoutEffect = () => {};
 `);
   const src = fs.readFileSync(path.join(dist, 'react.js'), 'utf8')
-    .replace("from 'react'", "from './react-stub.js'")
+    .replaceAll("from 'react'", "from './react-stub.js'")
     .replace(/from '\.\/(\w+)\.js'/g, (_, m) => `from '${pathToFileURL(path.join(dist, m + '.js')).href}'`);
   fs.writeFileSync(path.join(dir, 'react.js'), src);
   return import(pathToFileURL(path.join(dir, 'react.js')).href);
@@ -70,4 +71,60 @@ test('react: live adds the glaze-live class and the corner radius', async () => 
 
 test('element observes the motion states', () => {
   assert.ok(STATES.includes('live'));
+});
+
+// ---------- phase 2: morphs ----------
+
+test('splitTile: head + glyph rebuild the tile exactly', () => {
+  for (const [name, opts] of [['rocket', {}], ['copy', { size: 16 }], ['trash', { shadow: 0, rimStyle: 'gold' }]]) {
+    const svg = glaze(name, opts);
+    const { head, glyph, filter, id } = motion.splitTile(svg);
+    assert.equal(head + glyph + '</svg>', svg);
+    assert.match(glyph, /^<g/);
+    assert.ok(id.startsWith(`glz-${name}-`));
+    assert.equal(Boolean(filter), opts.shadow !== 0 && opts.size !== 16, 'shadow filter only when the glyph has a shadow');
+  }
+  assert.throws(() => motion.splitTile('<svg></svg>'));
+});
+
+test('morph pairs: every shipped glyph renders, heart-outline strokes the heart tile', () => {
+  for (const pair of motion.MORPHS) for (const n of pair) assert.match(motion.renderTile(n), /^<svg/);
+  const outline = motion.splitTile(motion.renderTile('heart-outline', { stroke: 2.5 }));
+  assert.match(outline.glyph, /fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/);
+  assert.ok(outline.glyph.endsWith('</g></g>'));
+  assert.equal(outline.head, motion.splitTile(glaze('heart', { stroke: 2.5 })).head, 'same tile underneath');
+});
+
+test('glyphMarkup wraps the glyph in a named group with its shadow filter', () => {
+  const { group, filter } = motion.glyphMarkup('check', { size: 48 });
+  assert.match(group, /^<g class="glaze-glyph" data-glyph="check"><g/);
+  assert.match(filter, /^<filter id="glz-check-[^"]+-s"/);
+  assert.ok(motion.glyphMarkup('a"b<c', {}, () => glaze('check')).group.includes('data-glyph="abc"'), 'name is sanitised');
+});
+
+test('glyph styles: opacity, small scale and a blur scaled to size; reduced is opacity only', () => {
+  const full = motion.glyphStyles({ size: 32 });
+  assert.deepEqual(full.hidden, { opacity: '0', transform: 'scale(0.9)', filter: 'blur(2px)' });
+  assert.deepEqual(full.shown, { opacity: '1', transform: 'scale(1)', filter: 'blur(0px)' });
+  assert.equal(motion.glyphStyles({ size: 64 }).hidden.filter, 'blur(1px)');
+  assert.equal(motion.glyphStyles({ blur: false }).hidden.filter, 'none');
+  assert.deepEqual(motion.glyphStyles({ reduce: true }).hidden, { opacity: '0', transform: 'none', filter: 'none' });
+  assert.equal(motion.glyphTransition(200), 'opacity 200ms cubic-bezier(0.23, 1, 0.32, 1), transform 200ms cubic-bezier(0.23, 1, 0.32, 1), filter 200ms cubic-bezier(0.23, 1, 0.32, 1)');
+  assert.equal(motion.glyphTransition(0), 'none');
+});
+
+test('morph without a DOM or a tile is a safe no-op', () => {
+  assert.equal(motion.morph(null, 'check'), null);
+  assert.equal(motion.morph({ querySelector: () => null }, 'check'), null);
+  assert.equal(motion.prefersReducedMotion({ closest: (s) => (s === '[data-reduce-motion]' ? {} : null) }), true);
+  assert.equal(motion.prefersReducedMotion(null), false);
+});
+
+test('react: MorphIcon renders the from tile and passes through props', async () => {
+  const { MorphIcon } = await loadReact();
+  const el = MorphIcon({ from: 'copy', to: 'check', active: false, size: 40, live: true, 'data-x': 1 });
+  assert.equal(el.props.dangerouslySetInnerHTML.__html, glaze('copy', { size: 40 }));
+  assert.equal(el.props.className, 'glaze-live');
+  assert.equal(el.props['data-x'], 1);
+  assert.equal(el.props.from, undefined);
 });

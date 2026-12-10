@@ -317,6 +317,72 @@ fs.writeFileSync(path.join(out, 'dist', 'motion.d.ts'), `import type { GlazeRadi
 export declare const EASE_OUT: string;
 /** A glaze() radius as a CSS percentage for --glaze-radius: radiusPercent('soft') === '25%'. */
 export declare function radiusPercent(radius?: GlazeRadius): string;
+export type MorphName = GlazeIconName | 'heart-outline';
+/** The shipped glyph pairs: copy -> check, send -> circle-check, play <-> pause, eye <-> eye-off, bell -> bell-ringing, heart-outline -> heart. */
+export declare const MORPHS: [MorphName, MorphName][];
+export interface MorphOptions {
+  /** Milliseconds. Default 200, or 150 under reduced motion. 0 jumps. */
+  duration?: number;
+  /** Blur the glyphs while they cross. Default true. */
+  blur?: boolean;
+  /** Force the gentle variant. Default: prefers-reduced-motion or a [data-reduce-motion] ancestor. */
+  reduce?: boolean;
+  /** glaze() options for the incoming glyph. A <glaze-icon> supplies its own. */
+  options?: GlazeOptions;
+  /** Name of the glyph showing before the first morph. A <glaze-icon> supplies its name. */
+  from?: MorphName;
+}
+/** Crossfades the glyph inside a rendered tile to another icon's glyph; the tile stays still. Interruptible. */
+export declare function morph(el: Element, to: MorphName, opts?: MorphOptions): SVGGElement | null;
+/** glaze() that also knows the motion-only variants such as 'heart-outline'. */
+export declare function renderTile(name: MorphName, opts?: GlazeOptions): string;
+/** Splits a glaze() SVG string into the still tile and its glyph. */
+export declare function splitTile(svg: string): { head: string; glyph: string; filter: string; id: string };
+export declare function glyphMarkup(name: MorphName, opts?: GlazeOptions): { group: string; filter: string };
+export declare function glyphStyles(opts?: { reduce?: boolean; blur?: boolean; size?: number }): { shown: Record<string, string>; hidden: Record<string, string> };
+export declare function glyphTransition(duration: number): string;
+export declare function prefersReducedMotion(el?: Element | null): boolean;
+`.replace("import type { GlazeRadius } from './index';", "import type { GlazeRadius, GlazeOptions, GlazeIconName } from './index';"));
+fs.appendFileSync(path.join(out, 'dist', 'react.js'), `
+// Motion: <MorphIcon from="copy" to="check" active={copied} />
+import { useRef, useEffect, useLayoutEffect } from 'react';
+import { morph, renderTile } from './motion.js';
+const useIsoLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect;
+export const MorphIcon = /*#__PURE__*/ forwardRef(function MorphIcon({ from, to, active = false, duration, size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, title, className, style, live, ...rest }, ref) {
+  const node = useRef(null);
+  const last = useRef(null);
+  const opts = { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical };
+  const html = renderTile(from, opts);
+  useIsoLayoutEffect(() => {
+    if (!node.current) return;
+    // a fresh render (first paint, or new options) starts on the from glyph: jump, don't animate
+    const fresh = last.current !== html;
+    last.current = html;
+    if (fresh && !active) return;
+    morph(node.current, active ? to : from, { from, options: opts, duration: fresh ? 0 : duration });
+  }, [active, from, to, html]);
+  if (live) { className = className ? className + ' glaze-live' : 'glaze-live'; style = { '--glaze-radius': radiusPercent(radius), ...style }; }
+  return createElement('span', {
+    ref: (n) => { node.current = n; if (typeof ref === 'function') ref(n); else if (ref) ref.current = n; },
+    className, role: title ? 'img' : undefined, 'aria-label': title, 'aria-hidden': title ? undefined : true,
+    style: { display: 'inline-flex', width: size, height: size, lineHeight: 0, filter: 'drop-shadow(0 6px 10px rgb(0 0 0 / 0.12)) drop-shadow(0 2px 3px rgb(0 0 0 / 0.08))', ...style },
+    dangerouslySetInnerHTML: { __html: html }, ...rest,
+  });
+});
+MorphIcon.displayName = 'MorphIcon';
+`);
+fs.appendFileSync(path.join(out, 'dist', 'react.d.ts'), `
+import type { MorphName } from './motion';
+export interface MorphIconProps extends GlazeIconProps {
+  /** The glyph at rest. The tile's colour comes from this icon. */
+  from: MorphName;
+  /** The glyph shown while active. */
+  to: MorphName;
+  active?: boolean;
+  /** Milliseconds. Default 200, or 150 under reduced motion. */
+  duration?: number;
+}
+export declare const MorphIcon: ForwardRefExoticComponent<MorphIconProps & RefAttributes<HTMLSpanElement>>;
 `);
 
 console.log('built', icons.length, 'icons');
