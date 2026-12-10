@@ -370,7 +370,7 @@ export declare const STATES: ['live', 'loading', 'success'];
 `);
 fs.appendFileSync(path.join(out, 'dist', 'react.js'), `
 // Motion: <MorphIcon from="copy" to="check" active={copied} />
-import { useRef, useEffect, useLayoutEffect } from 'react';
+import { useRef, useLayoutEffect } from 'react';
 import { morph, renderTile } from './motion.js';
 const useIsoLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect;
 export const MorphIcon = /*#__PURE__*/ forwardRef(function MorphIcon({ from, to, active = false, duration, size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, title, className, style, live, ...rest }, ref) {

@@ -22,6 +22,7 @@ export const forwardRef = (fn) => (props) => fn(props, null);
 export const useRef = (v) => ({ current: v });
 export const useEffect = () => {};
 export const useLayoutEffect = () => {};
+export const useState = (v) => [v, () => {}];
 `);
   const src = fs.readFileSync(path.join(dist, 'react.js'), 'utf8')
     .replaceAll("from 'react'", "from './react-stub.js'")
