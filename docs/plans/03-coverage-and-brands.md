@@ -35,11 +35,15 @@ Status: 1,008 icons in 29 categories; all 23 surfaces in `research/surfaces.md` 
 
 ## Phase 3 · Brand and tech tiles
 
-- [ ] `src/brands/LICENSES.md`: for each candidate (GitHub, GitLab, Figma, Slack, Discord, Notion,
+- [x] `src/brands/LICENSES.md`: for each candidate (GitHub, GitLab, Figma, Slack, Discord, Notion,
   Linear, Vercel, Stripe, npm, Docker, Kubernetes, React, Vue, Svelte, TypeScript, Python, Rust,
   Go, Node, Tailwind, Postgres, Redis, AWS, Google Cloud, Azure, OpenAI, Anthropic, X, YouTube,
   LinkedIn, Instagram), link its brand guideline and record: allowed / allowed with rules / not
   allowed. Ship only the first two.
+
+Status: research done, brand tiles **blocked pending review**. No brand's guidelines were found
+to clearly allow a recoloured mark in a glossy tile (GitHub, Figma, Discord, npm, PostgreSQL
+forbid it; Rust is closest under CC-BY with disclosure). See `src/brands/LICENSES.md`.
 - [ ] Glyphs from Simple Icons (CC0) where the brand allows; the tile fill is the brand colour via
   `color`, never a Tailwind hue; `category: 'Brands'`.
 - [ ] Separate entry point `glaze-icons/brands` so the main bundle stays brand-free.
