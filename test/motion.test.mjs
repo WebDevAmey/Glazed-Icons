@@ -174,3 +174,42 @@ test('orbit markup and css: rotate via transform only, linear 1.2s, static under
   assert.match(css, /\.glaze-orbit > span \{\s*animation: none/);
   assert.ok(STATES.includes('loading') && STATES.includes('success'));
 });
+
+// ---------- phase 4: animated SVG export ----------
+
+const tags = (s) => (s.match(/<[a-zA-Z]/g) || []).length;
+const closes = (s) => (s.match(/<\/[a-zA-Z]+>|\/>/g) || []).length;
+
+test('toAnimatedSvg sheen: SMIL band clipped to the tile, looping by default', () => {
+  const svg = motion.toAnimatedSvg('rocket', { size: 48 });
+  assert.match(svg, /^<svg[^>]*width="48"/);
+  assert.ok(svg.endsWith('</svg>'));
+  assert.equal(tags(svg), closes(svg), 'balanced tags');
+  assert.match(svg, /<clipPath id="glz-rocket-[^"]+-c"><rect width="32" height="32" rx="8"\/>/);
+  assert.match(svg, /<animateTransform attributeName="transform" type="translate" dur="3000ms" calcMode="spline" values="-32 0;32 0;32 0" keyTimes="0;0.2;1"[^>]*repeatCount="indefinite"/);
+  assert.ok(svg.indexOf('-sh)') < svg.lastIndexOf('<g'), 'band sits under the glyph');
+  const once = motion.toAnimatedSvg('rocket', { loop: false, radius: 'circle' });
+  assert.match(once, /fill="freeze"/);
+  assert.match(once, /rx="16"\/><\/clipPath>/);
+  assert.ok(!once.includes('repeatCount'));
+});
+
+test('toAnimatedSvg morph: both glyphs, opposite opacity, scale around the centre', () => {
+  const svg = motion.toAnimatedSvg('copy', { animate: 'morph', to: 'check' });
+  assert.equal(tags(svg), closes(svg), 'balanced tags');
+  assert.match(svg, /values="1;1;0;0;1" keyTimes="0;0.4;0.5;0.9;1"/);
+  assert.match(svg, /values="0;0;1;1;0"/);
+  assert.match(svg, /type="scale" values="0.9;0.9;1;1;0.9"/);
+  assert.match(svg, /<filter id="glz-check-/, 'brings the check glyph shadow');
+  assert.match(svg, /translate\(16 16\)/);
+  const once = motion.toAnimatedSvg('send', { animate: 'morph', loop: false });
+  assert.match(once, /values="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.23 1 0.32 1" dur="300ms" fill="freeze"/);
+  assert.throws(() => motion.toAnimatedSvg('rocket', { animate: 'spin' }), /unknown animation/);
+});
+
+test('animated export leaves the default tile untouched', () => {
+  const plain = glaze('rocket');
+  motion.toAnimatedSvg('rocket');
+  assert.equal(glaze('rocket'), plain);
+  assert.equal(fs.readFileSync(path.join(root, 'svg', 'rocket.svg'), 'utf8'), plain + '\n');
+});

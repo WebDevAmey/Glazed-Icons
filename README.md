@@ -159,6 +159,29 @@ Works in plain HTML, Vue, Svelte, Angular, Solid and React 19.
 <glaze-icon name="rocket" size="40" hue="pink" rim-style="gold" title="Launch"></glaze-icon>
 ```
 
+## Motion
+
+Opt-in, and only `transform`, `opacity` and `clip-path`. Reduced motion gets gentle crossfades.
+
+```js
+import 'glaze-icons/motion.css';
+import { MorphIcon } from 'glaze-icons/react';
+import { morph, toAnimatedSvg } from 'glaze-icons/motion';
+
+<RocketIcon live />                                    // sheen on hover (mouse and trackpad only)
+<button data-pressable><HeartIcon /></button>          // press: scale(0.97), the gloss dips
+<MorphIcon from="copy" to="check" active={copied} />   // the glyph changes, the tile stays
+morph(el, 'check');                                    // the same on any rendered tile
+toAnimatedSvg('rocket', { animate: 'sheen' });         // SMIL, for email and slides
+```
+
+```html
+<glaze-icon name="send" live loading></glaze-icon>     <!-- a highlight orbits the rim -->
+<glaze-icon name="send" success></glaze-icon>          <!-- one sheen, then a check that holds -->
+```
+
+Keep `live` off in toolbars and navigation: an icon seen a hundred times a day should not move.
+
 ## Copy single icons into your project
 
 ```bash

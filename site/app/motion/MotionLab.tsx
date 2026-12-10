@@ -4,11 +4,12 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 import { Seg } from '@/components/Seg';
 // The package's own modules, copied by scripts/sync.mjs, so the demo runs what ships.
 import { glaze } from '@/lib/generated/index.js';
-import { radiusPercent, morph, renderTile, MORPHS, setLoading, setSuccess } from '@/lib/generated/motion.mjs';
+import { radiusPercent, morph, renderTile, MORPHS, setLoading, setSuccess, toAnimatedSvg } from '@/lib/generated/motion.mjs';
 import '@/lib/generated/motion.css';
 
 type Mode = 'full' | 'reduced';
 const radius = (r = 'soft') => ({ '--glaze-radius': radiusPercent(r) }) as CSSProperties;
+const dataUri = (s: string) => `data:image/svg+xml,${encodeURIComponent(s)}`;
 const svg = (name: string, size = 64, opts: Record<string, unknown> = {}) => ({ __html: glaze(name, { size, ...opts }) as string });
 
 function Card({ title, note, code, children }: { title: string; note: string; code: string; children: ReactNode }) {
@@ -133,6 +134,18 @@ export function MotionLab() {
           code={`<glaze-icon name="send" loading></glaze-icon>\n\n// done:\nel.removeAttribute('loading');\nel.setAttribute('success', '');   // or success="circle-check"`}
         >
           <SendDemo />
+        </Card>
+
+        <Card
+          title="Animated SVG"
+          note="For email, slides and READMEs, where there is no CSS or JS: the sheen or the morph runs as SMIL inside the file, so it plays in a plain img tag. Off by default."
+          code={`import { toAnimatedSvg } from 'glaze-icons/motion';\n\ntoAnimatedSvg('rocket', { animate: 'sheen' });\ntoAnimatedSvg('copy', { animate: 'morph', to: 'check' });`}
+        >
+          {/* plain <img> on purpose: this is what an email client gets */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="ml-tile" width={64} height={64} alt="Rocket tile with a looping sheen" src={dataUri(toAnimatedSvg('rocket', { size: 64 }))} />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="ml-tile" width={64} height={64} alt="Copy tile morphing to a check" src={dataUri(toAnimatedSvg('copy', { size: 64, animate: 'morph', to: 'check' }))} />
         </Card>
 
         <Card

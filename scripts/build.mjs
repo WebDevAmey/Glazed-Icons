@@ -350,6 +350,20 @@ export declare function successGlyph(name?: string | null, value?: string | null
 export declare function setLoading(el: Element, on: boolean): void;
 /** One sheen pass and a morph to a check that holds (what <glaze-icon success> does). */
 export declare function setSuccess(el: Element, on: boolean, opts?: { to?: MorphName; from?: MorphName; instant?: boolean }): SVGGElement | null;
+export interface AnimatedSvgOptions extends GlazeOptions {
+  /** sheen: light crosses the tile. morph: the glyph crossfades to \`to\`. Default sheen. */
+  animate?: 'sheen' | 'morph';
+  /** Morph target. Default: the icon's check pair, else 'check'. */
+  to?: MorphName;
+  /** Repeat forever (default) or play once and hold. */
+  loop?: boolean;
+  /** Milliseconds for the move itself. Sheen 600, morph 300. */
+  duration?: number;
+  /** Loop period in milliseconds. Default 3000. */
+  every?: number;
+}
+/** A self-contained animated SVG string (SMIL), for email, slides and READMEs. */
+export declare function toAnimatedSvg(name: MorphName, opts?: AnimatedSvgOptions): string;
 `);
 fs.appendFileSync(path.join(out, 'dist', 'element.d.ts'), `/** Motion attributes: live (hover sheen), loading (rim orbit), success (sheen + morph to a check, or to the glyph it names). */
 export declare const STATES: ['live', 'loading', 'success'];

@@ -215,3 +215,66 @@ export function setSuccess(el, on, opts = {}) {
   if (el.hasAttribute?.('data-glaze-sheen')) el.setAttribute('data-glaze-sheen', '');
   return morph(el, from, { from, duration });
 }
+
+// ---------- animated SVG export (SMIL) ----------
+
+const EASE = '0.25 0.1 0.25 1'; // CSS ease
+const OUT = '0.23 1 0.32 1'; // --glaze-ease-out
+const HOLD = '0 0 1 1';
+const ms = (v) => `${Math.round(v)}ms`;
+const t3 = (v) => +v.toFixed(4);
+
+/**
+ * A self-contained animated tile, for places with no CSS or JS (email, slides, README files).
+ * The motion is SMIL inside the SVG, so it plays in an <img> tag.
+ *
+ *   toAnimatedSvg('rocket', { animate: 'sheen' })            // light crosses every 3s
+ *   toAnimatedSvg('copy', { animate: 'morph', to: 'check' })  // copy <-> check, every 3s
+ *   toAnimatedSvg('copy', { animate: 'morph', to: 'check', loop: false })  // once, then holds
+ *
+ * opts: animate ('sheen' | 'morph'), to (morph target, default from successGlyph), loop (default
+ * true), duration (the move itself; sheen 600ms, morph 300ms), every (loop period, default 3000ms),
+ * plus every glaze() option. SMIL cannot see prefers-reduced-motion; use loop: false where that matters.
+ */
+export function toAnimatedSvg(name, opts = {}) {
+  const { animate = 'sheen', to, loop = true, duration, every = 3000, render = glaze, ...glazeOpts } = opts;
+  const tile = splitTile(renderTile(name, glazeOpts, render));
+  const rx = (tile.head.match(/<rect width="32" height="32" rx="([\d.]+)"/) || [])[1] ?? '8';
+  const id = tile.id || 'glz-anim';
+  const close = (defs, layer) => tile.head.replace('</defs>', defs + '</defs>') + layer + '</svg>';
+
+  if (animate === 'sheen') {
+    const d = duration ?? 600;
+    const period = loop ? Math.max(every, d) : d;
+    const k = t3(d / period);
+    const timing = loop
+      ? `values="-32 0;32 0;32 0" keyTimes="0;${k};1" keySplines="${EASE};${HOLD}" repeatCount="indefinite"`
+      : `values="-32 0;32 0" keyTimes="0;1" keySplines="${EASE}" fill="freeze"`;
+    const defs = `<linearGradient id="${id}-sh" x1="0" y1="0" x2="32" y2="8" gradientUnits="userSpaceOnUse"><stop offset="0.3" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.42"/><stop offset="0.7" stop-color="#fff" stop-opacity="0"/></linearGradient>`
+      + `<clipPath id="${id}-c"><rect width="32" height="32" rx="${rx}"/></clipPath>`;
+    const band = `<g clip-path="url(#${id}-c)"><rect width="32" height="32" fill="url(#${id}-sh)" transform="translate(-32 0)">`
+      + `<animateTransform attributeName="transform" type="translate" dur="${ms(period)}" calcMode="spline" ${timing}/></rect></g>`;
+    // the band passes under the glyph, as on the live tile
+    return close(defs, band + tile.glyph);
+  }
+
+  if (animate === 'morph') {
+    const target = to ?? successGlyph(name);
+    const next = splitTile(renderTile(target, glazeOpts, render));
+    const d = duration ?? 300;
+    const period = loop ? Math.max(every, 4 * d) : d;
+    // loop: hold A, cross to B by the middle, hold B, cross back by the end
+    const a = t3((period / 2 - d) / period), b = t3((period - d) / period);
+    const keys = loop ? { times: `0;${a};0.5;${b};1`, splines: `${HOLD};${OUT};${HOLD};${OUT}` } : { times: '0;1', splines: OUT };
+    const anim = (attr, type) => (vals) => `<${type} attributeName="${attr}"${type === 'animateTransform' ? ' type="scale"' : ''} values="${vals}" keyTimes="${keys.times}" calcMode="spline" keySplines="${keys.splines}" dur="${ms(period)}" ${loop ? 'repeatCount="indefinite"' : 'fill="freeze"'}/>`;
+    const opacity = anim('opacity', 'animate');
+    const scale = anim('transform', 'animateTransform');
+    const layer = (glyph, ops, scales) => `<g opacity="${ops.split(';')[0]}">${opacity(ops)}<g transform="translate(16 16)"><g>${scale(scales)}<g transform="translate(-16 -16)">${glyph}</g></g></g></g>`;
+    const out = loop ? ['1;1;0;0;1', '1;1;0.9;0.9;1'] : ['1;0', '1;0.9'];
+    const into = loop ? ['0;0;1;1;0', '0.9;0.9;1;1;0.9'] : ['0;1', '0.9;1'];
+    const defs = next.filter && !tile.head.includes(next.filter.match(/id="[^"]+"/)[0]) ? next.filter : '';
+    return close(defs, layer(tile.glyph, ...out) + layer(next.glyph, ...into));
+  }
+
+  throw new Error(`glaze-icons: unknown animation "${animate}" (use 'sheen' or 'morph')`);
+}
