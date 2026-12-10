@@ -858,3 +858,15 @@ button { font: inherit; color: inherit; }
 .kit-empty li .tile { margin-bottom: 4px; }
 @media (max-width: 560px) { .kit-empty { grid-template-columns: 1fr; } .kit-empty .tile { --s: 72px !important; } }
 @media (max-width: 560px) { .kit-stage { padding: 16px; } .kit { padding-top: 48px; } .kit + .kit { margin-top: 48px; } }
+
+/* ---------- docs examples: a snippet and what it draws ---------- */
+.doc-example { margin: 18px 0 24px; overflow: hidden; border-radius: 18px; box-shadow: var(--ring); background: var(--surface); }
+.prose .doc-example pre { margin: 0; border-radius: 0; }
+.doc-out { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 18px 20px; }
+.doc-out figcaption { font-size: 0.8125rem; color: var(--muted); }
+.doc-tiles { display: flex; align-items: flex-end; gap: 18px; flex-wrap: wrap; }
+.doc-tile { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; }
+.doc-svg { display: inline-flex; line-height: 0; filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.12)); }
+.doc-raw { stroke: var(--ink); filter: none; }
+.doc-label { font-size: 0.75rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.table-scroll { overflow-x: auto; }

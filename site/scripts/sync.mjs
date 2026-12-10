@@ -27,4 +27,6 @@ const kitDir = path.join(src, 'kits');
 const kits = fs.existsSync(kitDir) ? fs.readdirSync(kitDir).filter((f) => f.endsWith('.json')).sort().map((f) => JSON.parse(fs.readFileSync(path.join(kitDir, f), 'utf8'))) : [];
 fs.writeFileSync(path.join(lib, 'kits.json'), JSON.stringify(kits));
 fs.copyFileSync(path.join(src, 'labels.json'), path.join(lib, 'labels.json'));
+// The docs render live examples of these with the real library code.
+for (const f of ['theme.mjs', 'glaze-any.mjs']) fs.copyFileSync(path.join(src, f), path.join(lib, f));
 console.log(`synced ${data.icons.length} icons`);
