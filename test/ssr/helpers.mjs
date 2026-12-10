@@ -17,8 +17,11 @@ export async function load(...specs) {
   }
 }
 
-/** Serialisers differ on `<stop/>` vs `<stop></stop>`; compare the expanded form. */
-const expand = (html) => html.replace(/<([a-zA-Z]+)([^<>]*?)\s*\/>/g, '<$1$2></$1>');
+/**
+ * Serialisers differ on `<stop/>` vs `<stop></stop>`, and Angular's server DOM (domino) writes
+ * `<fedropshadow>`; browsers restore SVG tag case when parsing, so compare case-insensitively.
+ */
+const expand = (html) => html.replace(/<([a-zA-Z]+)([^<>]*?)\s*\/>/g, '<$1$2></$1>').toLowerCase();
 
 export function checkMarkup(html, { decorative = false } = {}) {
   assert.ok(expand(html).includes(expand(expected())), 'renders the same SVG as glaze()');

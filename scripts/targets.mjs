@@ -118,4 +118,84 @@ export declare const GlazeIcon: Component<GlazeIconProps & { name: import('../in
 type C = Component<GlazeIconProps>;
 ${each((n, C) => `export declare const ${C}: C;`)}
 `);
+
+  writeAngular({ dist, icons, pascal, each });
+}
+
+// Angular: standalone components with signal inputs, written in Angular's partial-compilation
+// format (ɵɵngDeclareComponent), the format ng-packagr publishes libraries in. The Angular CLI's
+// linker turns it into final code at app build time, so no decorators and no JIT compiler are
+// needed. Hand-written from `ngc` partial output (Angular 22); minVersion is 17.1 (signal inputs).
+function writeAngular({ dist, icons, pascal, each }) {
+  const INPUTS = ['name', 'size', ...PROPS, 'title'];
+  const decl = (k, required = false) => `${k}: { classPropertyName: "${k}", publicName: "${k}", isSignal: true, isRequired: ${required}, transformFunction: null }`;
+  const host = {
+    innerHTML: 'html()',
+    'attr.role': 'title() ? "img" : null',
+    'attr.aria-label': 'title() ?? null',
+    'attr.aria-hidden': 'title() ? null : "true"',
+    'style.display': '"inline-flex"',
+    'style.width.px': 'size()',
+    'style.height.px': 'size()',
+    'style.line-height': '"0"',
+    'style.filter': JSON.stringify(FILTER),
+  };
+  const meta = (type, deps) => `i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ${type}, deps: ${deps}, target: i0.ɵɵFactoryTarget.Component })`;
+  fs.writeFileSync(path.join(dist, 'angular.js'), `${header('Angular (standalone components, signal inputs)')}import * as i0 from '@angular/core';
+import { input, computed, inject } from '@angular/core';
+import { DomSanitizer } from '@angular/platform-browser';
+import { glaze } from './index.js';
+const KEYS = ${JSON.stringify(PROPS)};
+
+/** <glaze-icon-ng name="rocket" [size]="40" hue="pink" />: any icon by name. */
+export class GlazeIconComponent {
+  constructor() {
+    this.name = input.required();
+    this.size = input(32);
+${PROPS.map((k) => `    this.${k} = input();`).join('\n')}
+    this.title = input();
+    this.sanitizer = inject(DomSanitizer);
+    this.html = computed(() => {
+      const opts = { size: this.size() };
+      for (const k of KEYS) { const v = this[k](); if (v !== undefined) opts[k] = v; }
+      let svg = '';
+      try { svg = glaze(this.name(), opts); } catch {}
+      // glaze() output is built from the package's own data; it is safe to trust.
+      return this.sanitizer.bypassSecurityTrustHtml(svg);
+    });
+  }
+  static { this.ɵfac = ${meta('GlazeIconComponent', '[]')}; }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GlazeIconComponent, isStandalone: true, selector: "glaze-icon-ng", inputs: { ${decl('name', true)}, ${INPUTS.slice(1).map((k) => decl(k)).join(', ')} }, host: { properties: ${JSON.stringify(host)} }, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+
+${icons.map((i) => { const C = pascal(i.name) + 'Icon'; return `/** <glaze-${i.name}-icon /> */
+export class ${C} extends GlazeIconComponent {
+  constructor() { super(); this.name = input('${i.name}'); }
+  static { this.ɵfac = ${meta(C, 'null')}; }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ${C}, isStandalone: true, selector: "glaze-${i.name}-icon", inputs: { ${decl('name')} }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}`; }).join('\n')}
+`);
+  const inputsType = (names, req = []) => `{ ${names.map((k) => `"${k}": { "alias": "${k}"; "required": ${req.includes(k)}; "isSignal": true; }`).join('; ')}; }`;
+  fs.writeFileSync(path.join(dist, 'angular.d.ts'), `import * as i0 from '@angular/core';
+import type { InputSignal, Signal } from '@angular/core';
+import type { SafeHtml } from '@angular/platform-browser';
+import type { GlazeOptions, GlazeIconName } from './index';
+type O<K extends keyof GlazeOptions> = InputSignal<GlazeOptions[K] | undefined>;
+export declare class GlazeIconComponent {
+  name: InputSignal<GlazeIconName>;
+  size: InputSignal<number>;
+${PROPS.map((k) => `  ${k}: O<'${k}'>;`).join('\n')}
+  title: InputSignal<string | undefined>;
+  protected html: Signal<SafeHtml>;
+  static ɵfac: i0.ɵɵFactoryDeclaration<GlazeIconComponent, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GlazeIconComponent, "glaze-icon-ng", never, ${inputsType(INPUTS, ['name'])}, {}, never, never, true, never>;
+}
+${icons.map((i) => {
+    const C = pascal(i.name) + 'Icon';
+    return `export declare class ${C} extends GlazeIconComponent {
+  static ɵfac: i0.ɵɵFactoryDeclaration<${C}, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<${C}, "glaze-${i.name}-icon", never, ${inputsType(['name'])}, {}, never, never, true, never>;
+}`;
+  }).join('\n')}
+`);
 }

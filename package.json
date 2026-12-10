@@ -57,6 +57,10 @@
       "svelte": "./dist/svelte/index.js",
       "default": "./dist/svelte/index.js"
     },
+    "./angular": {
+      "types": "./dist/angular.d.ts",
+      "default": "./dist/angular.js"
+    },
     "./svg/*": "./svg/*",
     "./icons.json": "./icons.json"
   },
@@ -73,7 +77,9 @@
     "vue": ">=3.3",
     "solid-js": ">=2",
     "@solidjs/web": ">=2",
-    "svelte": ">=5"
+    "svelte": ">=5",
+    "@angular/core": ">=17.1",
+    "@angular/platform-browser": ">=17.1"
   },
   "peerDependenciesMeta": {
     "react": {
@@ -89,6 +95,12 @@
       "optional": true
     },
     "svelte": {
+      "optional": true
+    },
+    "@angular/core": {
+      "optional": true
+    },
+    "@angular/platform-browser": {
       "optional": true
     }
   },
