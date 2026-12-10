@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { ICONS, search } from '@/lib/icons';
+import { ICONS, search, matchReason } from '@/lib/icons';
 import { Tile } from './Tile';
 
 /** ⌘K / Ctrl K quick search. Arrow keys move, Enter opens the icon's page. */
@@ -58,7 +58,7 @@ export function SearchPalette() {
             value={q}
             onChange={(e) => { setQ(e.target.value); setSel(0); }}
             onKeyDown={onKey}
-            placeholder="Search by name, tag or colour"
+            placeholder="Search by name or by what it does"
             aria-label="Search icons"
             aria-controls="palette-list"
             aria-activedescendant={results[sel] ? `pal-${results[sel].name}` : undefined}
@@ -83,13 +83,16 @@ export function SearchPalette() {
                 >
                   <Tile icon={ic} size={32} />
                   <strong>{ic.name}</strong>
-                  <small>{ic.category}</small>
+                  <small>{matchReason(ic.name, q) ?? ic.category}</small>
                 </a>
               </li>
             ))}
           </ul>
         ) : (
-          <p className="none">No icon matches “{q}”. Press Enter to search the full set.</p>
+          <p className="none">
+            No tile for “{q}” yet.{' '}
+            <a href={`https://github.com/WebDevAmey/Glazed-Icons/issues/new?labels=icon-request&title=${encodeURIComponent('Icon request: ' + q)}`} target="_blank" rel="noreferrer">Ask for it</a>
+          </p>
         )}
         <div className="palette-foot"><span>↑ ↓ to move, Enter to open</span><span>{ICONS.length} icons</span></div>
       </dialog>

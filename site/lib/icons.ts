@@ -1,5 +1,7 @@
 import data from './generated/data.json';
 // Plain ESM copied from the library by scripts/sync.mjs
+import { makeSearch } from './generated/meaning.mjs';
+import synonyms from './generated/synonyms.json';
 import { toSvg as coreToSvg, shadesFrom, isDarkInk, repaint as coreRepaint, DEFAULTS as CORE_DEFAULTS, RIM_STYLES as CORE_RIM_STYLES } from './generated/core.mjs';
 
 export type Hue = keyof typeof data.hues;
@@ -133,23 +135,19 @@ export type SnippetKind = keyof ReturnType<typeof snippets>;
 export const SNIPPET_LABELS: Record<SnippetKind, string> = { react: 'React', js: 'JS', svg: 'SVG', tailwind: 'Tailwind' };
 
 /** Search: name beats tag beats colour or category. Every word must match something. */
+const meaning = makeSearch(ICONS, synonyms);
+
+/** Meaning search, shared with the package: "delete" finds Trash, "money" finds Wallet. */
 export function search(list: Icon[], q: string): Icon[] {
-  const words = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  if (!words.length) return list;
-  return list
-    .map((ic) => {
-      let s = 0;
-      for (const w of words) {
-        if (ic.name === w) s += 10;
-        else if (ic.name.startsWith(w)) s += 6;
-        else if (ic.name.includes(w)) s += 4;
-        else if (ic.tags.some((t) => t.startsWith(w))) s += 3;
-        else if (ic.hue === w || ic.category.toLowerCase().includes(w)) s += 2;
-        else return [ic, 0] as const;
-      }
-      return [ic, s] as const;
-    })
-    .filter(([, s]) => s > 0)
-    .sort((a, b) => b[1] - a[1])
-    .map(([ic]) => ic);
+  if (!q.trim()) return list;
+  const allowed = list === ICONS ? null : new Set(list.map((i) => i.name));
+  return meaning(q, { limit: 400 })
+    .filter((h) => !allowed || allowed.has(h.name))
+    .map((h) => byName.get(h.name)!);
+}
+
+/** Why a search matched, for showing under a result: "matches delete". */
+export function matchReason(name: string, q: string): string | null {
+  const hit = meaning(q, { limit: 400 }).find((h) => h.name === name);
+  return hit && hit.why !== 'name' && hit.via ? `matches “${hit.via}”` : null;
 }
