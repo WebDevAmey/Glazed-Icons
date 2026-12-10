@@ -1,0 +1,33 @@
+// Shared checks for the server-render tests. Each framework renders <RocketIcon size={40}
+// hue="pink" title="Launch" /> and the result must hold exactly glaze('rocket', ...) in an
+// accessible span.
+import assert from 'node:assert/strict';
+import { glaze } from '../../dist/index.js';
+
+export const PROPS = { size: 40, hue: 'pink', radius: 'round', title: 'Launch' };
+export const expected = () => glaze('rocket', { size: 40, hue: 'pink', radius: 'round' });
+
+/** Loads a framework, or returns null so the test can skip when it is not installed. */
+export async function load(...specs) {
+  try {
+    return await Promise.all(specs.map((s) => import(s)));
+  } catch (e) {
+    if (e.code === 'ERR_MODULE_NOT_FOUND') return null;
+    throw e;
+  }
+}
+
+/** Serialisers differ on `<stop/>` vs `<stop></stop>`; compare the expanded form. */
+const expand = (html) => html.replace(/<([a-zA-Z]+)([^<>]*?)\s*\/>/g, '<$1$2></$1>');
+
+export function checkMarkup(html, { decorative = false } = {}) {
+  assert.ok(expand(html).includes(expand(expected())), 'renders the same SVG as glaze()');
+  assert.match(html, /^<[a-z-]+[^>]*display:\s*inline-flex/, 'inline-flex wrapper');
+  assert.match(html, /width:\s*40px/);
+  if (decorative) assert.match(html, /aria-hidden="true"/);
+  else {
+    assert.match(html, /role="img"/);
+    assert.match(html, /aria-label="Launch"/);
+    assert.doesNotMatch(html.slice(0, html.indexOf('<svg')), /aria-hidden/);
+  }
+}

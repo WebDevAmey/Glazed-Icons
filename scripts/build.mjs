@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { toSvg } from '../src/core.mjs';
+import { writeTargets } from './targets.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const here = path.join(root, 'src');
@@ -409,5 +410,7 @@ export interface MorphIconProps extends GlazeIconProps {
 }
 export declare const MorphIcon: ForwardRefExoticComponent<MorphIconProps & RefAttributes<HTMLSpanElement>>;
 `);
+// 6. Framework wrappers: Vue, Solid, Svelte, Angular (plan 04, see scripts/targets.mjs).
+writeTargets({ out, icons, pascal });
 
 console.log('built', icons.length, 'icons');

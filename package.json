@@ -44,6 +44,10 @@
       "default": "./dist/motion.js"
     },
     "./motion.css": "./dist/motion.css",
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "default": "./dist/vue.js"
+    },
     "./svg/*": "./svg/*",
     "./icons.json": "./icons.json"
   },
@@ -56,10 +60,14 @@
     "svg"
   ],
   "peerDependencies": {
-    "react": ">=17"
+    "react": ">=17",
+    "vue": ">=3.3"
   },
   "peerDependenciesMeta": {
     "react": {
+      "optional": true
+    },
+    "vue": {
       "optional": true
     }
   },
@@ -79,14 +87,27 @@
   "scripts": {
     "icons:extract": "python3 scripts/extract.py",
     "build": "node scripts/build.mjs",
-    "test": "npm run build && node --test test/*.test.mjs",
+    "test": "npm run build && node --test test/*.test.mjs test/ssr/*.test.mjs",
     "search:audit": "node scripts/search-audit.mjs",
     "drop": "node scripts/drop.mjs"
   },
   "devDependencies": {
+    "@angular/common": "^22.3.3",
+    "@angular/compiler": "^22.3.3",
+    "@angular/compiler-cli": "^22.3.3",
+    "@angular/core": "^22.3.3",
+    "@angular/platform-browser": "^22.3.3",
+    "@angular/platform-server": "^22.3.3",
+    "@babel/core": "^8.1.5",
+    "@solidjs/web": "^2.0.5",
     "@tabler/icons": "3.34.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "rxjs": "^7.8.2",
+    "solid-js": "^2.0.5",
+    "svelte": "^5.60.2",
+    "typescript": "^6.0.3",
+    "vue": "^3.5.47"
   },
   "repository": {
     "type": "git",
