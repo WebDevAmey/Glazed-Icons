@@ -9,7 +9,7 @@ Glazed tile with every option the built-in icons have.
 the coverage gap overnight and solves "we have 300 custom icons": they keep their drawings and
 gain the look. No other icon library offers its style as a function.
 
-**Status:** Phase 1 built (`src/glaze-any.mjs`, `glazeSvg()` export, tests).
+**Status:** Phases 1 and 2 built, Phase 3 Vite plugin built (CLI `glaze` left to plan 04).
 
 **Owns:** `src/glaze-any.mjs`, `test/glaze-any.test.mjs`, `site/app/glaze/*`,
 `site/components/GlazeAny*.tsx`, `bin/` subcommand `glaze` (with plan 04).
@@ -42,23 +42,25 @@ Rules the function follows:
 **Accept:** `glazeSvg('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14"/></svg>', { hue: 'teal' })`
 returns a tile with a teal gradient and a white stroked path.
 
-## Phase 2 · The `/glaze` page
+## Phase 2 · The `/glaze` page ✅
 
 Operate mode (impeccable): a tool, not a landing page.
 
-- [ ] Drop zone + textarea + "Pick from Lucide" tab. Lucide's ISC licence allows redistribution
-  with the notice; ship `lucide-static` as a site dev dependency and include the notice on the
-  page footer and in downloaded zips.
-- [ ] Live 16 / 24 / 32 / 64 px previews in a row (plan 05 optical sizes show here).
-- [ ] Presets row first (Glass, Flat, Chrome, Gold, Cream), sliders under "Advanced" (plan 09).
-- [ ] Export: SVG, PNG @1×/2×/3×, React component, and "Copy as code".
-- [ ] Batch: drop up to 500 files, download a zip with a generated `index.ts`.
-- [ ] Drop feedback: the tile presses to `scale(0.97)` for 160 ms on drop; no other motion.
+- [x] Drop zone + textarea + "Pick a glyph" tab. Uses Tabler outline glyphs (MIT, already a dev
+  dependency) instead of Lucide: `site/scripts/sync.mjs` writes `public/glyphs/tabler-outline.json`
+  (about 220 KB gzipped), fetched only when the tab opens. The notice is in the page footer and in
+  zips that contain picked glyphs.
+- [x] Live 16 / 24 / 32 / 64 px previews in a row (plan 05 optical sizes show here).
+- [x] Presets row first (Glass, Flat, Chrome, Gold, Cream), sliders under "Advanced" (plan 09).
+- [x] Export: SVG, PNG @1×/2×/3×, React component, and "Copy as code".
+- [x] Batch: drop up to 500 files, download a zip with a generated `index.ts`.
+- [x] Drop feedback: the tile presses to `scale(0.97)` for 160 ms on drop; no other motion.
 
-## Phase 3 · CLI and build plugin
+## Phase 3 · CLI and build plugin (Vite ✅)
 
 - [ ] `npx glaze-icons glaze ./icons --out ./src/glazed --react` (shared with plan 04).
-- [ ] A Vite plugin `glaze-icons/vite`: `import Logo from './logo.svg?glaze&hue=blue'`.
+- [x] A Vite plugin `glaze-icons/vite`: `import Logo from './logo.svg?glaze&hue=blue'` (default export is
+  the tile SVG string; `&react` returns a component). Types for the imports in `glaze-icons/vite-client`.
 
 ## Phase 4 · Figma (frontier)
 
