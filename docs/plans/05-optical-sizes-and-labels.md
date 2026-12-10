@@ -51,17 +51,20 @@ Default output at 32 px is unchanged byte for byte.
   `aria-hidden`, caption hidden visually only with `hideLabel` (stays as the accessible name).
 - [x] Docs: "Pair icons with labels" section in the README with a link to NN/g.
 
-## Phase 3 · Recognition tests
+## Phase 3 · Recognition tests (tooling built, no test run yet)
 
-- [ ] `research/recognition/protocol.md`: show the tile alone at 32 px, ask "What would this do?"
-  (free text), then show 4 labels and ask to pick. 20 people per icon, run on a cheap panel or the
-  site itself as an opt-in game (plan 08 shares the account-free voting backend).
-- [ ] Score = % correct in the free-text step, matched by a reviewer against the label and its
-  intents. Store in `research/recognition/scores.json` as `{ name: { score, n, date } }`.
-- [ ] Icon pages show "Recognised by 82% of 20 people without a label" and the advice "Use with a
-  label" under 80%.
-- [ ] Priority: the 60 most-used icons first (from npm download telemetry-free proxy: site page
-  views).
+- [x] `research/recognition/protocol.md`: show the tile alone at 32 px, ask "What would happen if
+  you clicked this?" (free text), then show 4 labels and ask to pick. 20 valid people per icon,
+  run on a cheap panel or the site itself as an opt-in game (plan 08 shares the account-free
+  voting backend).
+- [x] Score = % correct in the free-text step, coded by two reviewers against the label and its
+  intents. Stored in `research/recognition/results.json` as an array of
+  `{ name, score, n, date, picked?, size?, panel?, confusions? }` (schema in
+  `results.schema.json`, checked by `test/recognition.test.mjs`). It ships empty.
+- [x] Icon pages show "Recognised by 82% of 20 people without a label." and the advice "Use it
+  with a label." under 80%, only for icons with a real entry and `n >= 20`; otherwise nothing.
+- [ ] Run the first round: the 60 most-used icons first (telemetry-free proxy: site page views).
+  No scores exist until this is done; never fill them in by estimate.
 
 ## Phase 4 · Small-size glyph swaps
 
