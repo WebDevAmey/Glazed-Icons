@@ -23,6 +23,23 @@
 .th-tool svg { width: 19px; height: 19px; }
 .th-starters { margin-top: 14px; }
 
+/* theme from a logo: the whole page takes the drop, this target lights up while dragging */
+.th-logo { margin-top: 16px; }
+.th-logo-target { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 60px; padding: 10px 12px; border: 1px dashed var(--line-2); border-radius: 14px; background: transparent; color: var(--ink-2); text-align: left; cursor: pointer; transition: background-color 150ms ease, border-color 150ms ease, transform 140ms var(--ease-out); }
+.th-logo-target:hover { background: var(--sunken); border-color: var(--muted); }
+.th-logo-target:active { transform: scale(0.98); }
+.th-logo[data-over='true'] .th-logo-target { border-style: solid; border-color: var(--focus); background: color-mix(in srgb, var(--focus) 8%, transparent); }
+.th-logo-target > svg { flex: none; width: 22px; height: 22px; margin: 0 7px; color: var(--muted); }
+.th-logo-img { flex: none; width: 36px; height: 36px; border-radius: 8px; object-fit: contain; background: repeating-conic-gradient(var(--sunken) 0 25%, var(--surface) 0 50%) 0 0 / 10px 10px; box-shadow: inset 0 0 0 1px var(--line); }
+.th-logo-copy { display: flex; flex-direction: column; min-width: 0; line-height: 1.35; }
+.th-logo-copy strong { font-size: 0.875rem; font-weight: 500; color: var(--ink); }
+.th-logo-copy span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.8125rem; color: var(--muted); }
+.th-logo[data-state='error'] .th-logo-copy span { color: #dc2626; }
+:root[data-theme='dark'] .th-logo[data-state='error'] .th-logo-copy span { color: #f87171; }
+.th-logo[data-state='working'] .th-logo-copy span { animation: th-pulse 1.2s ease-in-out infinite; }
+@keyframes th-pulse { 50% { opacity: 0.5; } }
+.th-logo-swatches { margin-top: 12px; }
+
 /* palette: every colour of the theme, click to copy */
 .th-palette { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; }
 .th-palette button { display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 10px; width: 100%; min-height: 36px; padding: 0 8px; border: 0; border-radius: 10px; background: transparent; font-size: 0.875rem; color: var(--ink-2); text-align: left; cursor: pointer; transition: background-color 150ms ease, transform 140ms var(--ease-out); }
@@ -87,4 +104,5 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .th-well, .th-palette i, .th-preview, .th-scroll { transition: none; }
+  .th-logo[data-state='working'] .th-logo-copy span { animation: none; }
 }

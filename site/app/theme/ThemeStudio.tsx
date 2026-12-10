@@ -6,6 +6,7 @@ import { Seg } from '@/components/Seg';
 import { Slider } from '@/components/Slider';
 import { copyText, downloadBlob, toast } from '@/lib/client';
 import { label } from '@/lib/icons';
+import { LogoDrop } from './LogoDrop';
 import {
   CATEGORIES, DEFAULT_INPUT, EXPORTS, ICONS, LICENSE, MODES, SPREADS, STARTERS,
   build, exportText, figmaSheet, normalHex, projectCommand, svgFor, themeJson, tileOpts,
@@ -157,6 +158,7 @@ export function ThemeStudio() {
               <button key={s.hex} type="button" role="radio" className="swatch" aria-checked={input.color === s.hex} aria-label={s.name} title={`${s.name} ${s.hex}`} style={{ background: s.hex }} onClick={() => setColor(s.hex)} />
             ))}
           </div>
+          <LogoDrop value={input.color} onPick={setColor} />
         </div>
 
         <div className="th-group">
