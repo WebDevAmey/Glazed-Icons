@@ -83,6 +83,23 @@ test('first add saves glaze.config.json; later adds need only names', () => {
   assert.equal(files.filter((f) => f.name === 'rocket').length, 1, 're-adding replaces the record');
 });
 
+test('add --theme paints icons with theme() and the config remembers it', async () => {
+  const { theme, glaze } = await import('../dist/index.js');
+  const dir = project();
+  assert.equal(run(dir, 'add', 'settings', 'rocket', '--theme', '#0ea5e9', '--svg', '--out', 'i').code, 0);
+  const t = theme('#0ea5e9');
+  assert.equal(read(dir, 'i', 'settings.svg'), glaze('settings', { ...t.options, color: t.colorFor('settings') }) + '\n');
+  assert.equal(read(dir, 'i', 'rocket.svg'), glaze('rocket', { ...t.options, color: t.colorFor('rocket') }) + '\n');
+  assert.equal(JSON.parse(read(dir, 'glaze.config.json')).theme, '#0ea5e9');
+  run(dir, 'add', 'trash');
+  assert.equal(read(dir, 'i', 'trash.svg'), glaze('trash', { ...t.options, color: t.colorFor('trash') }) + '\n', 'theme reused');
+  run(dir, 'add', 'cash', '--hue', 'pink');
+  assert.ok(read(dir, 'i', 'cash.svg').includes('#fb64b6'), 'an explicit hue wins over the theme');
+  const bad = run(project(), 'add', 'rocket', '--theme', 'blue');
+  assert.equal(bad.code, 1);
+  assert.match(bad.err, /needs a hex colour/);
+});
+
 test('upgrade rewrites only the glaze block and keeps edits around it', () => {
   const dir = project();
   run(dir, 'add', 'rocket', 'trash', '--react', '--out', 'icons');

@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { glaze, glazeSvg, icons, search, labelFor } from '../dist/index.js';
+import { glaze, glazeSvg, icons, search, labelFor, theme } from '../dist/index.js';
 
 const HELP = `glaze-icons
 
@@ -17,6 +17,7 @@ const HELP = `glaze-icons
       --color <hex>    any brand colour instead of a hue
       --size <px>      default size (default 32)
       --radius <r>     sharp | soft | round | circle | 0-16
+      --theme <hex>    a brand theme from one colour (saved in glaze.config.json)
       -y, --yes        do not ask questions on the first run
                    the first add saves glaze.config.json (file type, folder, theme) and
                    records every file, so later adds need only names
@@ -42,6 +43,7 @@ function parse(argv) {
     const a = argv[i];
     if (FORMATS.includes(a.slice(2)) && a.startsWith('--')) args.format = a.slice(2);
     else if (a === '--out') args.out = argv[++i];
+    else if (a === '--theme') args.theme = argv[++i];
     else if (['--hue', '--color', '--radius', '--size'].includes(a)) {
       const v = argv[++i];
       const k = a.slice(2);
@@ -113,7 +115,14 @@ ${END}
 
 /** The file for one built-in icon in one format: [file name, contents]. */
 export function fileFor(name, format, opts = {}) {
-  return fileFrom({ slug: name, label: labelFor(name), render: (o) => glaze(name, o) }, format, opts);
+  return fileFrom({ slug: name, label: labelFor(name), render: (o) => glaze(name, o) }, format, themed(name, opts));
+}
+
+/** { theme: '#hex' } becomes that brand theme's colour, ink and rim for this icon. hue and color win. */
+function themed(name, { theme: hex, ...opts }) {
+  if (!hex || opts.hue || opts.color) return opts;
+  const t = theme(hex);
+  return { ...t.options, color: t.colorFor(name), ...opts };
 }
 
 /** Every .svg under a folder, depth first, sorted so output is stable. */
@@ -134,6 +143,7 @@ function glazeFolder(args) {
   if (!dir || !fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) { console.error('Name a folder of SVGs, e.g. glaze-icons glaze ./icons --out ./src/glazed'); return 1; }
   const files = svgFiles(dir);
   if (!files.length) { console.error(`No .svg files in ${dir}.`); return 1; }
+  if (args.theme) theme(args.theme);
   const out = args.out ?? 'glazed';
   fs.mkdirSync(out, { recursive: true });
   const seen = new Set();
@@ -144,7 +154,7 @@ function glazeFolder(args) {
     seen.add(slug);
     try {
       const src = fs.readFileSync(f, 'utf8');
-      const [file, text] = fileFrom({ slug, label: labelOf(slug), render: (o) => glazeSvg(src, { ...o, name: slug }) }, args.format ?? 'svg', args.opts);
+      const [file, text] = fileFrom({ slug, label: labelOf(slug), render: (o) => glazeSvg(src, { ...o, name: slug }) }, args.format ?? 'svg', themed(slug, { ...args.opts, theme: args.theme }));
       fs.writeFileSync(path.join(out, file), text);
       console.log('glazed', path.join(out, file));
     } catch (e) {
@@ -205,12 +215,14 @@ async function add(args, cwd) {
   let config = readConfig(cwd);
   if (!config) {
     if (process.stdin.isTTY && process.stdout.isTTY && !args.yes && (!args.format || !args.out)) await ask(args);
-    config = { framework: args.format ?? 'svg', out: args.out ?? 'glaze-icons', files: [] };
+    config = { framework: args.format ?? 'svg', out: args.out ?? 'glaze-icons', ...(args.theme && { theme: args.theme }), files: [] };
     console.log(`saved ${CONFIG}: later adds need only names`);
   }
   const format = args.format ?? config.framework ?? 'svg';
   const out = args.out ?? config.out ?? 'glaze-icons';
-  for (const n of args._) writeIcon(cwd, config, n, format, out, { ...args.opts });
+  const brand = args.theme ?? config.theme;
+  if (brand) theme(brand); // fail on a bad colour before anything is written
+  for (const n of args._) writeIcon(cwd, config, n, format, out, { ...args.opts, ...(brand && { theme: brand }) });
   writeConfig(cwd, config);
   return 0;
 }
