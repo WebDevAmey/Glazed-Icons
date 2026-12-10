@@ -1,10 +1,12 @@
 {
   "name": "glaze-icons",
-  "version": "0.1.0",
-  "description": "342 glossy, colour-coded app-tile icons as SVG, React and plain JS.",
+  "version": "0.2.0",
+  "description": "342 glossy app-tile icons that you can search by meaning, theme from one colour, and apply to any SVG. SVG, React, web component and a CLI.",
   "license": "MIT",
   "type": "module",
-  "sideEffects": false,
+  "sideEffects": [
+    "./dist/element.js"
+  ],
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
@@ -16,12 +18,17 @@
       "types": "./dist/react.d.ts",
       "default": "./dist/react.js"
     },
+    "./element": {
+      "types": "./dist/element.d.ts",
+      "default": "./dist/element.js"
+    },
     "./svg/*": "./svg/*",
     "./icons.json": "./icons.json"
   },
   "files": [
     "LICENSE",
     "NOTICE",
+    "bin",
     "dist",
     "icons.json",
     "svg"
@@ -41,11 +48,16 @@
     "glossy",
     "app-icons",
     "gradient",
-    "tailwind"
+    "tailwind",
+    "web-components",
+    "cli",
+    "semantic-search",
+    "theme"
   ],
   "scripts": {
     "icons:extract": "python3 scripts/extract.py",
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test test/*.test.mjs"
   },
   "devDependencies": {
     "@tabler/icons": "3.34.1"
@@ -53,5 +65,11 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/WebDevAmey/Glazed-Icons.git"
+  },
+  "bin": {
+    "glaze-icons": "bin/glaze.mjs"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

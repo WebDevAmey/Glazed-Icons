@@ -13,7 +13,19 @@ for (const d of ['svg', 'dist']) {
 }
 
 const pascal = (n) => n.split('-').map((p) => p[0].toUpperCase() + p.slice(1)).join('');
-const VERSION = '0.1.0';
+const VERSION = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8')).version;
+const synonyms = JSON.parse(fs.readFileSync(path.join(here, 'synonyms.json'), 'utf8'));
+const labels = JSON.parse(fs.readFileSync(path.join(here, 'labels.json'), 'utf8'));
+
+// Every intent must point at icons that exist, or search quietly finds nothing.
+const known = new Set(icons.map((i) => i.name));
+for (const [word, list] of Object.entries(synonyms.intents)) for (const n of list) if (!known.has(n)) throw new Error(`synonyms.json: "${word}" names unknown icon "${n}"`);
+for (const n of Object.keys(labels)) if (!known.has(n)) throw new Error(`labels.json: unknown icon "${n}"`);
+
+// A visible label for every icon: the reviewed one, else the name in sentence case.
+const DROP = new Set(['device', 'player', 'circle']);
+const autoLabel = (n) => { const w = n.split('-').filter((p) => !DROP.has(p)); const s = (w.length ? w : n.split('-')).join(' '); return s[0].toUpperCase() + s.slice(1); };
+for (const ic of icons) ic.label = labels[ic.name] || autoLabel(ic.name);
 
 // 1. Standalone SVGs, one per icon, in its own colour.
 for (const ic of icons) fs.writeFileSync(path.join(out, 'svg', `${ic.name}.svg`), toSvg(ic, hues) + '\n');
@@ -22,19 +34,44 @@ for (const ic of icons) fs.writeFileSync(path.join(out, 'svg', `${ic.name}.svg`)
 const meta = icons.map(({ body, source, ...m }) => ({ ...m, component: pascal(m.name) + 'Icon' }));
 fs.writeFileSync(path.join(out, 'icons.json'), JSON.stringify({ version: VERSION, hues, icons: meta }, null, 2));
 
-// 3. Core ESM: data + toSvg, framework free.
-const coreSrc = fs.readFileSync(path.join(here, 'core.mjs'), 'utf8');
-const data = icons.map(({ name, hue, style, body, category, tags, ink, glyph, multi, shadow, palette }) => ({ name, hue, style, body, category, tags, ...(ink && { ink }), ...(glyph && { glyph }), ...(multi && { multi }), ...(shadow !== undefined && { shadow }), ...(palette && { palette }) }));
+// 3. Core ESM: the recipe modules copied as they are, plus the data and the entry points.
+for (const m of ['core', 'meaning', 'glaze-any', 'theme']) {
+  const src = fs.readFileSync(path.join(here, `${m}.mjs`), 'utf8').replace(/from '\.\/(\w[\w-]*)\.mjs'/g, "from './$1.js'");
+  fs.writeFileSync(path.join(out, 'dist', `${m}.js`), src);
+}
+fs.writeFileSync(path.join(out, 'dist', 'element.js'), fs.readFileSync(path.join(here, 'element.mjs'), 'utf8'));
+const data = icons.map(({ name, hue, style, body, category, tags, label, ink, glyph, multi, shadow, palette }) => ({ name, hue, style, body, category, tags, label, ...(ink && { ink }), ...(glyph && { glyph }), ...(multi && { multi }), ...(shadow !== undefined && { shadow }), ...(palette && { palette }) }));
 fs.writeFileSync(path.join(out, 'dist', 'index.js'),
-`${coreSrc}
+`export * from './core.js';
+import { toSvg } from './core.js';
+import { makeSearch } from './meaning.js';
+import { glazeSource } from './glaze-any.js';
+import { makeTheme } from './theme.js';
+export { toOklch, fromOklch } from './theme.js';
+export const version = ${JSON.stringify(VERSION)};
 export const hues = ${JSON.stringify(hues)};
 export const icons = ${JSON.stringify(data)};
+export const synonyms = ${JSON.stringify(synonyms)};
 const byName = Object.fromEntries(icons.map((i) => [i.name, i]));
 /** glaze('rocket', { size: 48, hue: 'violet', radius: 'round' }) -> SVG string */
 export function glaze(name, opts) {
   const icon = byName[name];
   if (!icon) throw new Error('glaze-icons: unknown icon "' + name + '"');
   return toSvg(icon, hues, opts);
+}
+/** search('delete') -> [{ name: 'trash', score, why: 'intent', via: 'delete' }, ...] best first */
+export const search = /*#__PURE__*/ makeSearch(icons, synonyms);
+/** The recommended visible label: labelFor('trash') -> 'Delete'. */
+export function labelFor(name) {
+  return byName[name]?.label ?? name;
+}
+/** Any SVG string -> a Glazed tile SVG string, with every glaze() option. */
+export function glazeSvg(svg, opts) {
+  return glazeSource(svg, hues, opts);
+}
+/** A brand theme from one colour: theme('#0ea5e9') -> { options, colorFor, harmony, css, tokens } */
+export function theme(color, opts) {
+  return makeTheme(icons, color, opts);
 }
 `);
 
@@ -43,11 +80,11 @@ fs.writeFileSync(path.join(out, 'dist', 'react.js'),
 `import { createElement, forwardRef } from 'react';
 import { glaze } from './index.js';
 function make(name, displayName) {
-  const C = forwardRef(function GlazeIcon({ size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, title, className, style, ...rest }, ref) {
+  const C = forwardRef(function GlazeIcon({ size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, title, className, style, ...rest }, ref) {
     return createElement('span', {
       ref, className, role: title ? 'img' : undefined, 'aria-label': title, 'aria-hidden': title ? undefined : true,
       style: { display: 'inline-flex', width: size, height: size, lineHeight: 0, filter: 'drop-shadow(0 6px 10px rgb(0 0 0 / 0.12)) drop-shadow(0 2px 3px rgb(0 0 0 / 0.08))', ...style },
-      dangerouslySetInnerHTML: { __html: glaze(name, { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke }) }, ...rest,
+      dangerouslySetInnerHTML: { __html: glaze(name, { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical }) }, ...rest,
     });
   });
   C.displayName = displayName;
@@ -87,6 +124,8 @@ export interface GlazeOptions {
   shadow?: number;
   /** Line weight for outline glyphs, 1 to 3. Default 2. */
   stroke?: number;
+  /** Optical sizing: below 28px the tile lightens its gloss and rim and enlarges its glyph. Default true. */
+  optical?: boolean;
   /** Accessible name. Without it the icon is decorative. */
   title?: string;
 }
@@ -97,10 +136,38 @@ export declare const DEFAULTS: Required<Pick<GlazeOptions, 'size' | 'glyph' | 'g
 export declare const RIM_STYLES: GlazeRimStyle[];
 export declare function shadesFrom(hex: string): [string, string, string];
 export declare const hues: Record<GlazeHue, [string, string, string]>;
-export declare const icons: { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; ink?: string; multi?: boolean; palette?: string[] }[];
+export declare const icons: { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; label: string; ink?: string; multi?: boolean; palette?: string[] }[];
 export declare function repaint(icon: { body: string; palette?: string[] }, colors?: GlazeOptions['colors']): string;
 export declare function isDarkInk(hex: string): boolean;
 export declare function glaze(name: GlazeIconName, opts?: GlazeOptions): string;
+export declare const version: string;
+export declare const OPTICAL: [number, number, number, number, GlazeRimStyle | null, number, number | null][];
+export declare function optical(size: number): { glyph: number; gloss: number; rim: number; rimStyle: GlazeRimStyle | null; shadow: number; stroke: number | null } | null;
+export interface SearchHit { name: GlazeIconName; score: number; why: 'name' | 'intent' | 'tag' | 'label' | 'category' | 'mood' | 'fuzzy'; via?: string }
+/** Finds icons by meaning: search('delete')[0].name === 'trash'. */
+export declare function search(query: string, opts?: { limit?: number; category?: string }): SearchHit[];
+export declare const synonyms: { intents: Record<string, GlazeIconName[]>; moods: Record<string, GlazeHue[]> };
+/** The recommended visible label for an icon: labelFor('trash') === 'Delete'. */
+export declare function labelFor(name: GlazeIconName): string;
+/** Any SVG string to a Glazed tile. Colours become the ink unless keepColors is true. */
+export declare function glazeSvg(svg: string, opts?: GlazeOptions & { name?: string; keepColors?: boolean }): string;
+export interface GlazeTheme {
+  options: { color: string; ink: string; rimStyle: GlazeRimStyle };
+  colorFor(name: GlazeIconName | string): string;
+  harmony: string[];
+  css: string;
+  tokens: Record<string, unknown>;
+}
+/** A brand theme from one colour. */
+export declare function theme(color: string, opts?: { mode?: 'brand' | 'harmony' | 'mono'; spread?: number }): GlazeTheme;
+export declare function toOklch(hex: string): [number, number, number];
+export declare function fromOklch(l: number, c: number, h: number): string;
+`);
+fs.writeFileSync(path.join(out, 'dist', 'element.d.ts'), `export declare const ATTRIBUTES: string[];
+export declare function optionsFrom(get: (attr: string) => string | null): import('./index').GlazeOptions;
+export declare function renderGlazeIcon(get: (attr: string) => string | null): string;
+export declare class GlazeIconElement extends HTMLElement {}
+declare global { interface HTMLElementTagNameMap { 'glaze-icon': GlazeIconElement } }
 `);
 fs.writeFileSync(path.join(out, 'dist', 'react.d.ts'), `import type { ForwardRefExoticComponent, HTMLAttributes, RefAttributes } from 'react';
 import type { GlazeOptions } from './index';
