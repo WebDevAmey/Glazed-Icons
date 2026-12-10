@@ -145,7 +145,7 @@ Icons: school, book, book-2, books, notebook, pencil, ballpen, backpack, certifi
 
 Forecasts, conditions and alerts.
 
-Icons: sun, moon, cloud, cloud-rain, cloud-storm, cloud-snow, cloud-fog, snowflake, wind, temperature, temperature-sun, temperature-snow, droplet, umbrella, sunrise, sunset, haze, tornado, rainbow, moon-stars, cloud-sun, bolt, alert-triangle, gauge
+Icons: sun, moon, cloud, cloud-rain, cloud-storm, cloud-snow, cloud-fog, snowflake, wind, temperature, temperature-sun, temperature-snow, droplet, umbrella, sunrise, sunset, haze, tornado, rainbow, moon-stars, sun-low, bolt, alert-triangle, gauge
 
 ## Food
 
