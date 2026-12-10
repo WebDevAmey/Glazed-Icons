@@ -55,25 +55,49 @@ export function isDarkInk(hex) {
   return 0.2126 * r + 0.7152 * g + 0.0722 * b < 128;
 }
 
+/**
+ * Optical sizes: a small tile redraws itself so it stays readable, like optical sizes in type.
+ * Less gloss, a lighter rim, no glyph shadow, a larger glyph and a firmer line. At 28px and up
+ * nothing changes. Only options the caller did not set are adjusted.
+ */
+export const OPTICAL = [
+  // [max px, glyph +units, gloss x, rim x, rim style, shadow x, stroke]
+  [16, 3, 0.35, 0.5, 'hairline', 0, 2.4],
+  [20, 2, 0.55, 0.7, null, 0, 2.2],
+  [27, 1, 0.8, 0.9, null, 0.6, null],
+];
+export function optical(size) {
+  const row = OPTICAL.find(([max]) => size <= max);
+  if (!row) return null;
+  const [, glyph, gloss, rim, rimStyle, shadow, stroke] = row;
+  return { glyph, gloss, rim, rimStyle, shadow, stroke };
+}
+
 /** Resolves options to concrete numbers on the 32-unit grid. */
 export function resolve(icon, hues, opts = {}) {
   const colors = opts.color ? shadesFrom(opts.color) : hues[opts.hue ?? icon.hue] ?? hues[icon.hue];
   const r = typeof opts.radius === 'number' ? clamp(opts.radius, 0, 16) : RADII[opts.radius ?? DEFAULTS.radius] ?? RADII.soft;
   const ink = opts.ink || icon.ink || '#fff';
   const dark = isDarkInk(ink);
+  const size = num(opts.size, DEFAULTS.size);
+  const t = opts.optical === false ? null : optical(size);
+  const set = (k) => typeof opts[k] === 'number' && Number.isFinite(opts[k]);
+  const baseGlyph = num(icon.glyph, DEFAULTS.glyph);
+  const baseShadow = num(icon.shadow, dark ? 0 : DEFAULTS.shadow);
+  const rimStyle = RIM_STYLES.includes(opts.rimStyle) ? opts.rimStyle : (t?.rimStyle ?? 'glass');
   return {
     ink,
     ...(opts.colors && { colors: opts.colors }),
-    size: num(opts.size, DEFAULTS.size),
+    size,
     colors,
     r,
-    glyph: clamp(num(opts.glyph, num(icon.glyph, DEFAULTS.glyph)), 8, 26),
-    gloss: clamp(num(opts.gloss, DEFAULTS.gloss), 0, 1),
-    rim: clamp(num(opts.rim, DEFAULTS.rim), 0, 1),
+    glyph: clamp(set('glyph') ? opts.glyph : baseGlyph + (t?.glyph ?? 0), 8, 26),
+    gloss: clamp(set('gloss') ? opts.gloss : DEFAULTS.gloss * (t?.gloss ?? 1), 0, 1),
+    rim: clamp(set('rim') ? opts.rim : DEFAULTS.rim * (t?.rim ?? 1), 0, 1),
     // only recorded when it differs, so default tiles keep their exact output
-    ...(RIM_STYLES.includes(opts.rimStyle) && opts.rimStyle !== 'glass' && { rimStyle: opts.rimStyle }),
-    shadow: clamp(num(opts.shadow, num(icon.shadow, dark ? 0 : DEFAULTS.shadow)), 0, 1),
-    stroke: clamp(num(opts.stroke, DEFAULTS.stroke), 1, 3),
+    ...(rimStyle !== 'glass' && { rimStyle }),
+    shadow: clamp(set('shadow') ? opts.shadow : baseShadow * (t?.shadow ?? 1), 0, 1),
+    stroke: clamp(set('stroke') ? opts.stroke : (t?.stroke ?? DEFAULTS.stroke), 1, 3),
   };
 }
 
