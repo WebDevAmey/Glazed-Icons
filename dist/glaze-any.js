@@ -11,8 +11,9 @@ export function sanitize(body) {
     .replace(/<!--[\s\S]*?-->/g, '')
     .replace(/<(script|style|foreignObject|iframe|object|embed|audio|video)\b[\s\S]*?<\/\1\s*>/gi, '')
     .replace(/<(script|style|foreignObject|iframe|object|embed|audio|video|image)\b[^>]*\/?>/gi, '')
-    .replace(/\s+on[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '')
+    .replace(/[\s/]+on[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, ' ')
     .replace(/\s+(?:xlink:)?href\s*=\s*("(?!#)[^"]*"|'(?!#)[^']*')/gi, '')
+    .replace(/url\(\s*(?!['"]?\s*#)[^)]*\)/gi, 'none')
     .replace(/javascript:/gi, '');
 }
 
