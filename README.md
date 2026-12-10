@@ -193,6 +193,32 @@ npx glaze-icons list delete
 Each file stands alone: no import from `glaze-icons`, nothing to keep in sync, edit it freely.
 Formats: `--svg` (default), `--react`, `--vue`, `--svelte`, `--html`.
 
+<!-- plan 04: frameworks and cli -->
+The first `add` saves `glaze.config.json` (file type, folder, theme) and records every file, so
+later calls need only names. `--theme '#0ea5e9'` paints icons with `theme()`, `--kit <id>` adds a
+whole kit, and `upgrade` re-renders recorded files with the current recipe, rewriting only the
+`/* glaze:begin */ … /* glaze:end */` block so your edits stay.
+
+```bash
+npx glaze-icons add rocket --react --out src/icons --theme '#0ea5e9'
+npx glaze-icons add trash sparkles          # same type, folder and theme
+npx glaze-icons upgrade
+npx glaze-icons glaze ./my-svgs --out src/glazed --react   # glaze a whole folder
+```
+
+## Vue, Svelte, Solid and Angular
+
+Same props as the React components (`size`, `hue`, `color`, `radius`, `rimStyle`, `optical`,
+`title`…). Tested versions are in [COMPATIBILITY.md](COMPATIBILITY.md).
+
+```js
+import { RocketIcon } from 'glaze-icons/vue';     // <RocketIcon :size="40" hue="pink" />
+import { RocketIcon } from 'glaze-icons/svelte';  // Svelte 5, shipped as .svelte source
+import { RocketIcon } from 'glaze-icons/solid';   // Solid 2
+import { RocketIcon } from 'glaze-icons/angular'; // <glaze-rocket-icon [size]="40" hue="pink" />
+```
+<!-- /plan 04 -->
+
 ## SVG files
 
 Every icon ships as `svg/<name>.svg` in its default colour. Use it as an `<img>`,
