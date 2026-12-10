@@ -40,14 +40,16 @@ Default output at 32 px is unchanged byte for byte.
 - [x] Tests: 32 px output identical to before; 16 px output has no glyph filter and a hairline rim;
   explicit `gloss` at 16 px is respected.
 
-## Phase 2 · Show it
+## Phase 2 · Show it ✅
 
-- [ ] Icon page: a size strip at 16 / 20 / 24 / 32 / 48 / 64 on light and dark grounds.
-- [ ] `<GlazeLabel icon="trash">` React component (and element `<glaze-label>`): tile plus caption,
-  gap 8 px, label from `labelFor`, caption hidden visually only with `hideLabel` (stays as the
-  accessible name).
-- [ ] Docs: "Pair icons with labels" section quoting the rule (keep text labels) with a link to
-  NN/g.
+- [x] Icon page: a size strip at 16 / 20 / 24 / 32 / 48 / 64 on light and dark grounds
+  (`site/components/SizeStrip.tsx`, real package SVGs so the optical redraw is visible), with the
+  recommended label and a `<GlazeLabel>` preview.
+- [x] `<GlazeLabel icon="trash">` React component (generated in `scripts/build.mjs`) and element
+  `<glaze-label>` (`src/label-element.mjs`, exported as `glaze-icons/label`): tile plus caption,
+  gap 8 px, label from `labelFor` (overridable with `label`), `layout` row or column, tile
+  `aria-hidden`, caption hidden visually only with `hideLabel` (stays as the accessible name).
+- [x] Docs: "Pair icons with labels" section in the README with a link to NN/g.
 
 ## Phase 3 · Recognition tests
 
