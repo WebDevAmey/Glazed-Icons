@@ -6,9 +6,13 @@
 
 const SCORE = { name: 100, prefix: 80, intent: 70, tag: 60, label: 55, category: 40, mood: 30, fuzzy: 20 };
 
+// Words that end in s but are not plurals, where cutting the s would land on another word.
+const KEEP = new Set(['news', 'status', 'canvas', 'bus', 'gas', 'lens']);
+
 /** Lower-case singular form: "files" -> "file", "categories" -> "category". */
 export function stem(word) {
   const w = String(word).toLowerCase();
+  if (KEEP.has(w)) return w;
   if (w.length > 4 && w.endsWith('ies')) return w.slice(0, -3) + 'y';
   if (w.length > 4 && /(ch|sh|x|ss)es$/.test(w)) return w.slice(0, -2);
   if (w.length > 3 && w.endsWith('s') && !w.endsWith('ss')) return w.slice(0, -1);
