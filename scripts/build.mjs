@@ -102,9 +102,11 @@ function useScheme(scheme) {
   }, [scheme]);
   return scheme === 'auto' ? (dark ? 'dark' : 'light') : scheme;
 }
+import { radiusPercent } from './motion.js';
 function make(name, displayName) {
-  const C = forwardRef(function GlazeIcon({ size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish, scheme: schemeProp, title, className, style, ...rest }, ref) {
+  const C = forwardRef(function GlazeIcon({ size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish, scheme: schemeProp, title, className, style, live, ...rest }, ref) {
     const scheme = useScheme(schemeProp);
+    if (live) { className = className ? className + ' glaze-live' : 'glaze-live'; style = { '--glaze-radius': radiusPercent(radius), ...style }; }
     return createElement('span', {
       ref, className, role: title ? 'img' : undefined, 'aria-label': title, 'aria-hidden': title ? undefined : true,
       style: { display: 'inline-flex', width: size, height: size, lineHeight: 0, filter: 'drop-shadow(0 6px 10px rgb(0 0 0 / 0.12)) drop-shadow(0 2px 3px rgb(0 0 0 / 0.08))', ...style },
@@ -208,6 +210,8 @@ export interface GlazeIconProps extends Omit<HTMLAttributes<HTMLSpanElement>, 't
   title?: string;
   /** 'auto' follows prefers-color-scheme. */
   scheme?: 'light' | 'dark' | 'auto';
+  /** Adds the glaze-live class: a sheen on hover. Needs glaze-icons/motion.css. */
+  live?: boolean;
 }
 type C = ForwardRefExoticComponent<GlazeIconProps & RefAttributes<HTMLSpanElement>>;
 ${icons.map((i) => `export declare const ${pascal(i.name)}Icon: C;`).join('\n')}
@@ -305,6 +309,14 @@ declare module '*&react' {
   export const svg: string;
   export default Icon;
 }
+`);
+// 6. Motion (plan 07): glaze-icons/motion and glaze-icons/motion.css.
+fs.writeFileSync(path.join(out, 'dist', 'motion.js'), fs.readFileSync(path.join(here, 'motion.mjs'), 'utf8'));
+fs.copyFileSync(path.join(here, 'motion.css'), path.join(out, 'dist', 'motion.css'));
+fs.writeFileSync(path.join(out, 'dist', 'motion.d.ts'), `import type { GlazeRadius } from './index';
+export declare const EASE_OUT: string;
+/** A glaze() radius as a CSS percentage for --glaze-radius: radiusPercent('soft') === '25%'. */
+export declare function radiusPercent(radius?: GlazeRadius): string;
 `);
 
 console.log('built', icons.length, 'icons');

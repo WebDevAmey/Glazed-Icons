@@ -28,6 +28,18 @@ const kits = fs.existsSync(kitDir) ? fs.readdirSync(kitDir).filter((f) => f.ends
 fs.writeFileSync(path.join(lib, 'kits.json'), JSON.stringify(kits));
 // The docs render live examples of these with the real library code.
 for (const f of ['theme.mjs', 'glaze-any.mjs']) fs.copyFileSync(path.join(src, f), path.join(lib, f));
+// Motion (plan 07): motion.mjs imports glaze() from './index.js', so give it a small one.
+for (const f of ['motion.mjs', 'motion.css']) fs.copyFileSync(path.join(src, f), path.join(lib, f));
+fs.writeFileSync(path.join(lib, 'index.js'), `import data from './data.json';
+import { toSvg, RADII } from './core.mjs';
+export { RADII };
+const byName = new Map(data.icons.map((i) => [i.name, i]));
+export function glaze(name, opts) {
+  const icon = byName.get(name);
+  if (!icon) throw new Error('glaze-icons: unknown icon "' + name + '"');
+  return toSvg(icon, data.hues, opts);
+}
+`);
 console.log(`synced ${data.icons.length} icons`);
 
 // --- glaze any (plan 02): the glazeSvg recipe, plus Tabler outline glyphs for the /glaze picker.

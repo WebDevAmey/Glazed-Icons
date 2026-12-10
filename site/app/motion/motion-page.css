@@ -1,0 +1,17 @@
+/* /motion: the living-tiles demo. */
+.ml { display: flex; flex-direction: column; gap: 20px; padding-bottom: 128px; }
+.ml-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.ml-bar .small { margin: 0; max-width: 40em; }
+.ml-bar code { padding: 2px 6px; border-radius: 6px; background: var(--sunken); font-size: 0.85em; color: var(--ink); }
+.ml-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.ml-card { display: flex; flex-direction: column; overflow: hidden; }
+.ml-stage { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 18px; min-height: 180px; padding: 32px 20px; background: var(--sunken); border-bottom: 1px solid var(--line); }
+.ml-copy { display: flex; flex-direction: column; gap: 6px; padding: 20px 22px 22px; }
+.ml-copy .small { margin: 0; }
+.ml-code { margin: 8px 0 0; padding: 14px 16px; border-radius: 14px; background: var(--code-bg); color: var(--code-ink); font-size: 0.78rem; line-height: 1.65; overflow-x: auto; }
+.ml-tile { display: inline-flex; line-height: 0; filter: drop-shadow(0 6px 10px rgb(0 0 0 / 0.12)) drop-shadow(0 2px 3px rgb(0 0 0 / 0.08)); }
+.ml-press { display: inline-flex; padding: 0; border: 0; background: none; cursor: pointer; line-height: 0; border-radius: var(--glaze-radius); }
+.ml-press:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.ml-toolbar { display: flex; gap: 6px; padding: 8px; border-radius: 16px; background: var(--surface); box-shadow: var(--ring); }
+.ml-btn { min-height: 40px; padding: 0 16px; font-size: 0.875rem; }
+@media (max-width: 860px) { .ml-grid { grid-template-columns: minmax(0, 1fr); } }

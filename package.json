@@ -6,7 +6,8 @@
   "type": "module",
   "sideEffects": [
     "./dist/element.js",
-    "./dist/label-element.js"
+    "./dist/label-element.js",
+    "*.css"
   ],
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -38,6 +39,11 @@
     "./vite-client": {
       "types": "./dist/vite-client.d.ts"
     },
+    "./motion": {
+      "types": "./dist/motion.d.ts",
+      "default": "./dist/motion.js"
+    },
+    "./motion.css": "./dist/motion.css",
     "./svg/*": "./svg/*",
     "./icons.json": "./icons.json"
   },
