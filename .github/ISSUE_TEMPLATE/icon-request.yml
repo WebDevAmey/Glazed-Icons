@@ -1,0 +1,33 @@
+name: Icon request
+description: Ask for an icon that Glazed does not have yet. Others vote with a 👍.
+title: "Icon request: "
+labels: ["icon-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search first at https://glazed-icons.vercel.app/requests/ — search understands meaning, so "delete" finds the bin. If someone already asked, give their issue a 👍 instead. The most-voted requests ship in the next drop.
+  - type: input
+    id: name
+    attributes:
+      label: Icon name
+      description: One or two words, the way you would search for it.
+      placeholder: e.g. kanban, oven, passkey
+    validations:
+      required: true
+  - type: input
+    id: use
+    attributes:
+      label: What is it for?
+      description: One line on where you would use it. This helps us draw the right thing.
+      placeholder: e.g. the "board view" button in a project tool
+    validations:
+      required: true
+  - type: input
+    id: example
+    attributes:
+      label: Example
+      description: Optional link to a similar icon elsewhere, or a screenshot of where it would go.
+      placeholder: https://
+    validations:
+      required: false
