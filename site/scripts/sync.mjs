@@ -30,3 +30,25 @@ fs.copyFileSync(path.join(src, 'labels.json'), path.join(lib, 'labels.json'));
 // The docs render live examples of these with the real library code.
 for (const f of ['theme.mjs', 'glaze-any.mjs']) fs.copyFileSync(path.join(src, f), path.join(lib, f));
 console.log(`synced ${data.icons.length} icons`);
+
+// --- glaze any (plan 02): the glazeSvg recipe, plus Tabler outline glyphs for the /glaze picker.
+// The glyphs are written to public/ and fetched only when the picker opens, so the page stays light.
+fs.copyFileSync(path.join(src, 'glaze-any.mjs'), path.join(lib, 'glaze-any.mjs'));
+const tabler = path.join(site, '..', 'node_modules', '@tabler', 'icons');
+const glyphsOut = path.join(site, 'public', 'glyphs');
+fs.mkdirSync(glyphsOut, { recursive: true });
+if (fs.existsSync(path.join(tabler, 'icons', 'outline'))) {
+  const dir = path.join(tabler, 'icons', 'outline');
+  const glyphs = {};
+  for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.svg')).sort()) {
+    const inner = /<svg[^>]*>([\s\S]*)<\/svg>/.exec(fs.readFileSync(path.join(dir, f), 'utf8'))?.[1] ?? '';
+    glyphs[f.slice(0, -4)] = inner.replace(/<path stroke="none" d="M0 0h24v24H0z" fill="none"\s*\/>/, '').replace(/\s*\n\s*/g, '').replace(/\s+\/>/g, '/>');
+  }
+  const { version } = JSON.parse(fs.readFileSync(path.join(tabler, 'package.json'), 'utf8'));
+  const license = fs.readFileSync(path.join(tabler, 'LICENSE'), 'utf8');
+  fs.writeFileSync(path.join(glyphsOut, 'tabler-outline.json'), JSON.stringify({ source: 'Tabler Icons', version, license, glyphs }));
+  console.log(`synced ${Object.keys(glyphs).length} tabler glyphs`);
+} else {
+  fs.writeFileSync(path.join(glyphsOut, 'tabler-outline.json'), JSON.stringify({ source: 'Tabler Icons', version: null, license: '', glyphs: {} }));
+  console.warn('tabler icons not installed; the /glaze picker will be empty');
+}
