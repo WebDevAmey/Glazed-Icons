@@ -1,7 +1,10 @@
 'use client';
 
-import { HUES, HUE_NAMES, RADIUS_NAMES, type Hue, type Radius } from '@/lib/icons';
+import { useId, useState, type ReactNode } from 'react';
+import { HUES, HUE_NAMES, RADIUS_NAMES, type Hue, type Icon, type Radius, type TileOptions } from '@/lib/icons';
+import { PRESETS, presetOpts, type PresetId } from '@/lib/presets';
 import { Seg } from './Seg';
+import { Tile } from './Tile';
 
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
 
@@ -40,4 +43,37 @@ export function HuePicker({ value, onChange, allowOwn = true, label = 'Colour', 
 
 export function RadiusPicker({ value, onChange }: { value: Radius; onChange: (r: Radius) => void }) {
   return <Seg label="Corners" value={value} onChange={onChange} options={RADIUS_NAMES.map((r) => ({ value: r, label: cap(r) }))} />;
+}
+
+/** Six finishes as tile buttons, each drawn with the icon it will change. */
+export function PresetPicker({ icon, value, onChange, opts = {}, size = 44, label = 'Finish' }: {
+  icon: Icon; value: PresetId | null; onChange: (id: PresetId) => void; opts?: TileOptions; size?: number; label?: string;
+}) {
+  return (
+    <div className="presets" role="radiogroup" aria-label={label}>
+      {PRESETS.map((p) => (
+        <button key={p.id} type="button" role="radio" aria-checked={value === p.id} className="preset" title={p.note} onClick={() => onChange(p.id)}>
+          <Tile icon={icon} {...opts} {...presetOpts(p, icon)} size={size} />
+          <span>{p.name}</span>
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/** A closed-by-default section. Opens by growing its row from 0fr to 1fr, so no height is measured. */
+export function Disclosure({ title, children, defaultOpen = false }: { title: string; children: ReactNode; defaultOpen?: boolean }) {
+  const [open, setOpen] = useState(defaultOpen);
+  const id = useId();
+  return (
+    <div className="disclosure" data-open={open}>
+      <button type="button" className="disclosure-head" aria-expanded={open} aria-controls={id} onClick={() => setOpen((o) => !o)}>
+        <span>{title}</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+      </button>
+      <div className="disclosure-body" id={id} inert={!open}>
+        <div className="disclosure-inner">{children}</div>
+      </div>
+    </div>
+  );
 }

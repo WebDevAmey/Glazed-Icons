@@ -362,6 +362,28 @@ button { font: inherit; color: inherit; }
 .rim-option:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .control-label { font-size: 0.8125rem; color: var(--muted); margin-bottom: 8px; display: block; }
 
+/* presets: named finishes as tile buttons, shown before any slider */
+.control-note { color: var(--muted); opacity: 0.8; }
+.presets { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+.preset { display: flex; flex-direction: column; align-items: center; gap: 7px; min-height: 44px; padding: 10px 2px 8px; border: 1px solid transparent; border-radius: 14px; background: transparent; color: var(--muted); font: inherit; font-size: 0.75rem; font-weight: 500; cursor: pointer; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 160ms var(--ease-out); }
+.preset:active { transform: scale(0.97); }
+.preset[aria-checked='true'] { border-color: var(--line-2); background: var(--surface); color: var(--ink); box-shadow: var(--ring); }
+.preset:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+@media (hover: hover) and (pointer: fine) { .preset:hover { background: var(--sunken); color: var(--ink); } .preset[aria-checked='true']:hover { background: var(--surface); } }
+@media (max-width: 420px) { .presets { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* disclosure: the one accordion; rows grow 0fr to 1fr so nothing is measured */
+.disclosure { border-top: 1px solid var(--line); }
+.disclosure-head { display: flex; width: 100%; align-items: center; justify-content: space-between; min-height: 44px; padding: 10px 0 0; border: 0; background: none; color: var(--ink); font: inherit; font-size: 0.875rem; font-weight: 500; cursor: pointer; transition: transform 160ms var(--ease-out); }
+.disclosure-head:active { transform: scale(0.97); }
+.disclosure-head:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 8px; }
+.disclosure-head svg { width: 16px; height: 16px; color: var(--muted); transition: transform 200ms var(--ease-out); }
+.disclosure[data-open='true'] .disclosure-head svg { transform: rotate(180deg); }
+.disclosure-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 200ms var(--ease-out); }
+.disclosure[data-open='true'] .disclosure-body { grid-template-rows: 1fr; }
+.disclosure-inner { min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 20px; }
+.disclosure-inner > :first-child { margin-top: 16px; }
+
 /* anatomy */
 .anat { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); overflow: hidden; }
 .anat-stage { position: relative; display: grid; place-items: center; min-height: 460px; perspective: 1200px; }

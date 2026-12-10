@@ -4,7 +4,8 @@ import { useEffect, useState } from 'react';
 import { DEFAULTS, INK, RADII, RIM_LABELS, RIM_STYLES, WHITE, component, glyphOf, shades, shadowOf, toSvg, type Hue, type Icon, type RimStyle } from '@/lib/icons';
 import { copyText, downloadBlob, svgToPng, toast } from '@/lib/client';
 import { Tile } from './Tile';
-import { HuePicker } from './Controls';
+import { Disclosure, HuePicker, PresetPicker } from './Controls';
+import { PRESETS, presetById, presetOpts, usePreset, type PresetId } from '@/lib/presets';
 import { CodeTabs } from './CodeTabs';
 import { Seg } from './Seg';
 import { Slider } from './Slider';
@@ -12,13 +13,14 @@ import { Slider } from './Slider';
 type Ground = 'light' | 'dark';
 
 /** One-click palettes for multi-colour glyphs. Applied to every slot after the outline, in turn. */
-const PRESETS: { name: string; colors: string[] }[] = [
+const PALETTES: { name: string; colors: string[] }[] = [
   { name: 'Sunset', colors: ['#ff6b4a', '#ffb347', '#ffd166', '#ff8fab'] },
   { name: 'Ocean', colors: ['#1e6fd9', '#4cc9f0', '#a9e6f5', '#0b3d91'] },
   { name: 'Forest', colors: ['#2d6a4f', '#52b788', '#b7e4c7', '#ffd166'] },
   { name: 'Berry', colors: ['#9d4edd', '#e0aaff', '#ff6fb5', '#5a189a'] },
   { name: 'Candy', colors: ['#ff6f9e', '#ffaecb', '#7fd3a8', '#ffc21a'] },
 ];
+const CREAM = presetById('cream')!.opts.ink!;
 const slotName = (i: number) => (i === 0 ? 'Outline' : `Colour ${i}`);
 const pct = (v: number) => `${Math.round(v * 100)}%`;
 
@@ -30,6 +32,20 @@ export function IconStudio({ icon }: { icon: Icon }) {
   const [ground, setGround] = useState<Ground>('light');
   useEffect(() => { if (document.documentElement.dataset.theme === 'dark') setGround('dark'); }, []);
   const set = <K extends keyof typeof s>(k: K, v: (typeof s)[K]) => setS((p) => ({ ...p, [k]: v }));
+
+  // Presets are bundles of the same options the sliders set; the last one chosen is remembered.
+  const [stored, savePreset, ready] = usePreset();
+  const applyPreset = (id: PresetId, remember = true) => {
+    const po = presetOpts(presetById(id)!, icon);
+    setS((p) => ({ ...p, ...po, ink: po.ink ?? ownInk }));
+    if (remember) savePreset(id);
+  };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  useEffect(() => { if (ready && stored !== 'glass') applyPreset(stored, false); }, [ready]);
+  const active = PRESETS.find((p) => {
+    const po = presetOpts(p, icon);
+    return po.radius === s.radius && po.gloss === s.gloss && po.rim === s.rim && po.rimStyle === s.rimStyle && po.shadow === s.shadow && (po.ink ?? ownInk) === s.ink;
+  })?.id ?? null;
 
   const opts = { hue: s.hue, color: s.color ?? undefined, ink: s.ink, colors: Object.keys(s.colors).length ? s.colors : undefined, radius: s.radius, glyph: s.glyph, gloss: s.gloss, rim: s.rim, rimStyle: s.rimStyle, shadow: s.shadow, stroke: s.stroke };
   const svg = (px: number) => toSvg(icon, { ...opts, size: px });
@@ -62,7 +78,7 @@ export function IconStudio({ icon }: { icon: Icon }) {
         <section className="panel customise" aria-labelledby="cust-title">
           <div className="customise-head">
             <h2 id="cust-title" className="h3">Customise</h2>
-            <button type="button" className="text-btn" onClick={() => setS(fresh)} disabled={!dirty}>Reset</button>
+            <button type="button" className="text-btn" onClick={() => { setS(fresh); savePreset('glass'); }} disabled={!dirty}>Reset</button>
           </div>
 
           <div>
@@ -74,6 +90,11 @@ export function IconStudio({ icon }: { icon: Icon }) {
               custom={s.color}
               onCustom={(hex) => set('color', hex)}
             />
+          </div>
+
+          <div>
+            <span className="control-label" id="preset-label">Finish{!active && <span className="control-note"> · Custom</span>}</span>
+            <PresetPicker icon={icon} value={active} onChange={(id) => applyPreset(id)} opts={{ hue: s.hue, color: s.color ?? undefined, colors: Object.keys(s.colors).length ? s.colors : undefined, glyph: Math.min(s.glyph, 17) }} label="Finish" />
           </div>
 
           {icon.multi && icon.palette && (
@@ -95,7 +116,7 @@ export function IconStudio({ icon }: { icon: Icon }) {
                 })}
               </div>
               <div className="paint-presets" role="group" aria-label="Colour presets">
-                {PRESETS.map((pr) => (
+                {PALETTES.map((pr) => (
                   <button
                     key={pr.name}
                     type="button"
@@ -110,17 +131,18 @@ export function IconStudio({ icon }: { icon: Icon }) {
             </div>
           )}
 
+          <Disclosure title="Advanced">
           {!icon.multi && <div>
             <span className="control-label">Glyph colour</span>
             <Seg
               label="Glyph colour"
-              value={s.ink === WHITE ? 'white' : 'ink'}
+              value={s.ink === CREAM ? 'cream' : s.ink === WHITE ? 'white' : 'ink'}
               onChange={(v) => setS((p) => {
-                const ink = v === 'white' ? WHITE : INK;
+                const ink = v === 'white' ? WHITE : v === 'cream' ? CREAM : INK;
                 const shadowWasDefault = p.shadow === shadowOf(icon, { ink: p.ink });
                 return { ...p, ink, shadow: shadowWasDefault ? shadowOf(icon, { ink }) : p.shadow };
               })}
-              options={[{ value: 'white', label: 'White' }, { value: 'ink', label: 'Ink' }]}
+              options={[{ value: 'white', label: 'White' }, { value: 'cream', label: 'Cream' }, { value: 'ink', label: 'Ink' }]}
             />
           </div>}
 
@@ -154,6 +176,7 @@ export function IconStudio({ icon }: { icon: Icon }) {
               <Slider label="Line weight" value={s.stroke} min={1} max={3} step={0.25} onChange={(v) => set('stroke', v)} format={(v) => `${v}`} />
             )}
           </div>
+          </Disclosure>
         </section>
 
         <CodeTabs icon={icon} opts={opts} size={s.size} showOutput={false} />
