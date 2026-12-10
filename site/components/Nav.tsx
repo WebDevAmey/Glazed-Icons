@@ -12,6 +12,7 @@ const LINKS = [
   { href: '/kits/', label: 'Kits', match: '/kits' },
   { href: '/docs/', label: 'Docs', match: '/docs' },
   { href: '/glaze/', label: 'Glaze', match: '/glaze', wide: true },
+  { href: '/theme/', label: 'Theme', match: '/theme', wide: true },
   { href: '/#compare', label: 'Compare', wide: true },
   { href: SITE.repo, label: 'GitHub', external: true, wide: true },
 ];
