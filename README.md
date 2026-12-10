@@ -232,6 +232,13 @@ glaze('rocket', { rimStyle: 'bevel', rim: 1 })
 - Abstract: 60
 - Blossom: 68
 
+## Missing an icon? Ask for it
+
+[Open an icon request](https://github.com/WebDevAmey/Glazed-Icons/issues/new?template=icon-request.yml)
+or give an existing one a 👍. The board at [/requests](https://glazed-icons.vercel.app/requests/)
+lists open requests by votes, and the most-voted ones ship in the next drop (see
+[`CHANGELOG.md`](CHANGELOG.md)).
+
 ## Contributing
 
 Icons are listed in `src/catalog.py`, one line each: name, glyph source, category, hue and search tags.

@@ -54,7 +54,8 @@ export function Footer() {
             <h2 id="f-project">Project</h2>
             <ul>
               <li><a href={SITE.repo} target="_blank" rel="noopener">GitHub</a></li>
-              <li><a href={`${SITE.repo}/issues/new`} target="_blank" rel="noopener">Request an icon</a></li>
+              <li><a href={`${SITE.repo}/issues/new?template=icon-request.yml`} target="_blank" rel="noopener">Missing an icon? Ask for it</a></li>
+              <li><Link href="/requests/">Request board</Link></li>
               <li><a href={`${SITE.repo}/blob/main/LICENSE`} target="_blank" rel="noopener">MIT licence</a></li>
               <li><a href="https://tabler.io/icons" target="_blank" rel="noopener">Tabler Icons</a></li>
             </ul>

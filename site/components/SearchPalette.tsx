@@ -91,7 +91,7 @@ export function SearchPalette() {
         ) : (
           <p className="none">
             No tile for “{q}” yet.{' '}
-            <a href={`https://github.com/WebDevAmey/Glazed-Icons/issues/new?labels=icon-request&title=${encodeURIComponent('Icon request: ' + q)}`} target="_blank" rel="noreferrer">Ask for it</a>
+            <a href={`https://github.com/WebDevAmey/Glazed-Icons/issues/new?template=icon-request.yml&title=${encodeURIComponent('Icon request: ' + q)}&name=${encodeURIComponent(q)}`} target="_blank" rel="noreferrer">Ask for it</a>
           </p>
         )}
         <div className="palette-foot"><span>↑ ↓ to move, Enter to open</span><span>{ICONS.length} icons</span></div>
