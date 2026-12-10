@@ -27,20 +27,21 @@ icons and a copy-paste component that already looks finished in your theme (plan
 
 `src/kits/<id>.json`: `{ id, title, icons: [{ name, role, label }], sizes }`.
 
-## Phase 1 · Presets before sliders
+## Phase 1 · Presets before sliders ✅
 
-- [ ] Studio: a row of 6 named presets (Glass, Flat, Soft, Chrome, Gold, Cream) as tile buttons;
+- [x] Studio: a row of 6 named presets (Glass, Flat, Soft, Chrome, Gold, Cream) as tile buttons;
   all sliders move into a closed "Advanced" disclosure. Presets are option objects in
   `site/lib/presets.ts`.
-- [ ] Remember the last preset in `localStorage`.
-- [ ] Every control press: `scale(0.97)` 160 ms; disclosure open uses `grid-template-rows` 200 ms
+- [x] Remember the last preset in `localStorage`.
+- [x] Every control press: `scale(0.97)` 160 ms; disclosure open uses `grid-template-rows` 200 ms
   (the accordion exception), reduced motion instant.
 
-## Phase 2 · Kits
+## Phase 2 · Kits ✅
 
-- [ ] Six kit JSON files; `/kits` page shows each kit rendered live in the current preset and
+- [x] Six kit JSON files; `/kits` page shows each kit rendered live in the current preset and
   theme, with React, HTML and Tailwind code tabs (reuse `CodeTabs.tsx`).
-- [ ] Package entry `glaze-icons/kits` exporting the JSON; CLI `add --kit <id>` (plan 04).
+- [x] Package entry `glaze-icons/kits` exporting the JSON; CLI `add --kit <id>` (plan 04, not done here).
+- Built as `{ id, name, description, icons: string[] }` (roles and sizes live in the site's layout map, `site/lib/kits.ts`). The /kits page has React, JS and CLI tabs plus a zip download of the SVGs.
 
 ## Phase 3 · Home page says it loudly
 
