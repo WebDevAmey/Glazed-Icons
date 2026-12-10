@@ -10,7 +10,8 @@ current with each framework's major releases, and can be copied in one icon at a
 your saved brand colour (plan 06). The framework layer is one web component plus thin wrappers,
 so a new framework release never leaves Glazed behind.
 
-**Status:** Phase 1 built (`<glaze-icon>` element, `glaze-icons` CLI with `add` and `list`).
+**Status:** Phases 1 to 4 built: `<glaze-icon>` element; Vue, Svelte, Solid and Angular wrappers
+with SSR tests; weekly framework canary; CLI `add` (config, theme, kits), `upgrade`, `glaze`, `list`.
 
 **Owns:** `src/element.mjs`, `bin/glaze.mjs`, the target section of `scripts/build.mjs`,
 `package.json` `exports`/`bin`, `test/cli.test.mjs`, `test/element.test.mjs`.
@@ -53,12 +54,16 @@ icon, tree-shakable, typed.
 - [x] Release rule: a new major of any of these frameworks gets a tested Glazed release within
   7 days.
 
-## Phase 4 · `add` that remembers
+## Phase 4 · `add` that remembers ✅
 
-- [ ] `glaze.config.json` in the project root: `{ framework, out, theme }`, written on first `add`
-  after asking 2 questions. Later `add` calls need only names.
-- [ ] `glaze-icons add --all-kit settings` adds every icon of a kit (plan 09).
-- [ ] `glaze-icons upgrade` re-renders previously added files with the current recipe, keeping
+- [x] `glaze.config.json` in the project root: `{ framework, out, theme, files }`, written on first
+  `add` after asking 2 questions (only in a terminal; `--yes` or flags skip them). Later `add`
+  calls need only names. `--theme '#hex'` applies `theme()` and is remembered.
+- [x] `glaze-icons add --kit settings` (alias `--all-kit`) adds every icon of a kit (plan 09):
+  reads the `glaze-icons/kits` build (`dist/kits.js`) or `src/kits/<id>.json`, accepts icons as
+  names or `{ name }`, and lists the kits that exist when the id is unknown.
+- [x] `glaze-icons glaze <dir> --out <dir> [--react|--svg…]` glazes every SVG in a folder (plan 02).
+- [x] `glaze-icons upgrade` re-renders previously added files with the current recipe, keeping
   user edits outside the generated SVG block (marked with `/* glaze:begin */ … /* glaze:end */`).
 
 ## Skills to use

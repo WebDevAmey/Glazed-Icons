@@ -58,7 +58,7 @@ Operate mode (impeccable): a tool, not a landing page.
 
 ## Phase 3 · CLI and build plugin (Vite ✅)
 
-- [ ] `npx glaze-icons glaze ./icons --out ./src/glazed --react` (shared with plan 04).
+- [x] `npx glaze-icons glaze ./icons --out ./src/glazed --react` (shared with plan 04).
 - [x] A Vite plugin `glaze-icons/vite`: `import Logo from './logo.svg?glaze&hue=blue'` (default export is
   the tile SVG string; `&react` returns a component). Types for the imports in `glaze-icons/vite-client`.
 
