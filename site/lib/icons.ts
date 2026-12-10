@@ -151,3 +151,6 @@ export function matchReason(name: string, q: string): string | null {
   const hit = meaning(q, { limit: 400 }).find((h) => h.name === name);
   return hit && hit.why !== 'name' && hit.via ? `matches “${hit.via}”` : null;
 }
+
+/** Raw meaning-search hits with their reason, e.g. to skip typo-only guesses. */
+export const searchHits = (q: string, limit = 8) => meaning(q, { limit }) as { name: string; score: number; why: string; via?: string }[];
