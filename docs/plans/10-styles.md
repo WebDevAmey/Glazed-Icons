@@ -31,10 +31,10 @@ switch on the site.
   to emit, reusing `resolve()` so optical sizes, `color`, themes apply.
 - [x] Types: `finish?: 'glass' | 'flat' | 'outline' | 'duotone' | 'bare'`.
 
-## Phase 2 · Site and docs
+## Phase 2 · Site and docs ✅
 
-- [ ] A finish switch in the browser toolbar, next to the hue picker; the grid re-renders.
-- [ ] Docs page "Finishes" with all five side by side at 16, 24, 40 px.
+- [x] A finish switch in the browser toolbar, next to the hue picker; the grid re-renders.
+- [x] Docs page "Finishes" with all five side by side at 16, 24, 40 px.
 
 ## Phase 3 · Dark mode pairs
 
