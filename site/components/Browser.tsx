@@ -9,6 +9,7 @@ import { Tile } from './Tile';
 import { HuePicker, RadiusPicker } from './Controls';
 import { Slider } from './Slider';
 import { FINISHES, FINISH_LABELS, FinishPicker, FinishTile, type Finish } from './Finish';
+import { useDark } from './ThemeToggle';
 
 const ALL = 'All icons';
 
@@ -56,6 +57,7 @@ export function Browser() {
   const [radius, setRadius] = useState<Radius>('soft');
   const [size, setSize] = useState(48);
   const [finish, setFinish] = useState<Finish>('glass');
+  const scheme = useDark() ? 'dark' : 'light';
   const [open, setOpen] = useState(true);
   const input = useRef<HTMLInputElement>(null);
 
@@ -131,7 +133,7 @@ export function Browser() {
               </div>
               <div>
                 <span className="control-label">Finish <span className="control-value">{FINISH_LABELS[finish]}</span></span>
-                <FinishPicker value={finish} onChange={setFinish} />
+                <FinishPicker value={finish} onChange={setFinish} scheme={scheme} />
               </div>
               <div>
                 <span className="control-label">Corners</span>
@@ -161,7 +163,7 @@ export function Browser() {
             <Link key={ic.name} href={`/icons/${ic.name}/`} className="cell" aria-label={`${label(ic.name)} icon`} style={{ ['--i' as string]: Math.min(i, 24) }}>
               {finish === 'glass'
                 ? <Tile icon={ic} hue={hue ?? undefined} radius={RADII[radius]} size={size} />
-                : <FinishTile icon={ic} hue={hue ?? undefined} radius={RADII[radius]} size={size} finish={finish} />}
+                : <FinishTile icon={ic} hue={hue ?? undefined} radius={RADII[radius]} size={size} finish={finish} scheme={scheme} />}
               <span aria-hidden="true">{ic.name}</span>
             </Link>
           ))}

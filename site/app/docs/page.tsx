@@ -66,6 +66,7 @@ export function Launch() {
               <tr><td><code>shadow</code></td><td>glyph shadow, 0 to 1</td><td>0.6</td></tr>
               <tr><td><code>stroke</code></td><td>line weight for outline glyphs, 1 to 3</td><td>2</td></tr>
               <tr><td><code>finish</code></td><td>the material: <code>glass</code>, <code>flat</code>, <code>outline</code>, <code>duotone</code> or <code>bare</code></td><td>glass</td></tr>
+              <tr><td><code>scheme</code></td><td><code>light</code>, <code>dark</code> or <code>auto</code>; dark lifts outline, duotone and bare to lighter shades</td><td>light</td></tr>
               <tr><td><code>title</code></td><td>string, the accessible name</td><td>none, so the icon is decorative</td></tr>
             </tbody>
           </table>
@@ -98,7 +99,8 @@ console.log(icons.length); // ${SITE.count}`}</code></pre>
           <h2 id="finishes">Finishes</h2>
           <p>One name, five materials. <code>finish</code> swaps the tile and keeps the drawing, so a feature grid can use the glossy tile while a dense toolbar uses a quieter version of the same icon. Small sizes still get the optical adjustments.</p>
           <pre><code>{`<RocketIcon size={24} finish="outline" />
-glaze('rocket', { size: 16, finish: 'duotone' })`}</code></pre>
+glaze('rocket', { size: 16, finish: 'duotone', scheme: 'dark' })`}</code></pre>
+          <p>On a dark ground pass <code>scheme: &apos;dark&apos;</code>: outline, duotone and bare step up to lighter shades so they keep their contrast. React components also take <code>scheme=&quot;auto&quot;</code>, which follows the system setting.</p>
           <table className="finish-table">
             <thead><tr><th>Finish</th><th>16 px</th><th>24 px</th><th>40 px</th></tr></thead>
             <tbody>
@@ -108,7 +110,12 @@ glaze('rocket', { size: 16, finish: 'duotone' })`}</code></pre>
                   {[16, 24, 40].map((px) => (
                     <td key={px}>
                       <span className="finish-sizes">
-                        {SAMPLES.map((n) => <FinishTile key={n} icon={icon(n)} finish={f} size={px} />)}
+                        {SAMPLES.map((n) => (f === 'glass'
+                          // glass ignores scheme; one copy keeps its gradient ids unique on the page
+                          ? <FinishTile key={n} icon={icon(n)} finish={f} size={px} />
+                          : (['light', 'dark'] as const).map((scheme) => (
+                            <span key={n + scheme} className={`on-${scheme}`}><FinishTile icon={icon(n)} finish={f} size={px} scheme={scheme} /></span>
+                          ))))}
                       </span>
                     </td>
                   ))}

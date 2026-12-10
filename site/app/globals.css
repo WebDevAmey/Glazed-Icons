@@ -729,3 +729,5 @@ button { font: inherit; color: inherit; }
 .finish-sizes { display: flex; align-items: center; gap: 18px; }
 .finish-name { font-weight: 500; color: var(--ink); }
 .finish-use { display: block; font-size: 0.8125rem; color: var(--muted); }
+.finish-sizes > span { display: inline-flex; }
+:root:not([data-theme='dark']) .finish-sizes .on-dark, :root[data-theme='dark'] .finish-sizes .on-light { display: none; }
