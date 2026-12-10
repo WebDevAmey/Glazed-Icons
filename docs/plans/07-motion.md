@@ -27,32 +27,37 @@ All of it: `transform`, `opacity`, `clip-path` only. `prefers-reduced-motion`: s
 become a 150 ms opacity crossfade; loading becomes a static rim. Hover gated by
 `@media (hover: hover) and (pointer: fine)`.
 
-## Phase 1 · CSS layer
+## Phase 1 · CSS layer ✅
 
-- [ ] `src/motion.css` (exported as `glaze-icons/motion.css`): `.glaze-live` adds a masked
+- [x] `src/motion.css` (exported as `glaze-icons/motion.css`): `.glaze-live` adds a masked
   pseudo-element sheen; `[data-pressable]` adds press; tokens `--glaze-ease-out:
   cubic-bezier(0.23, 1, 0.32, 1)`.
-- [ ] The React components and `<glaze-icon>` accept `live` (boolean) which sets the class.
-- [ ] A demo page `/motion` with each behaviour and a "reduce motion" toggle.
+- [x] The React components and `<glaze-icon>` accept `live` (boolean) which sets the class.
+- [x] A demo page `/motion` with each behaviour and a "reduce motion" toggle.
 
-## Phase 2 · State morphs
+## Phase 2 · State morphs ✅
 
-- [ ] `src/motion.mjs`: `morph(el, toName)` crossfades two glyph groups inside the same tile with
+- [x] `src/motion.mjs`: `morph(el, toName)` crossfades two glyph groups inside the same tile with
   `opacity` and `filter: blur(2px)` mid-way (blur masks the crossfade), 250 ms, using WAAPI.
-- [ ] Pairs worth shipping: copy→check, send→circle-check, play↔pause, eye↔eye-off, lock↔unlock,
+- [x] Pairs worth shipping: copy→check, send→circle-check, play↔pause, eye↔eye-off, lock↔unlock,
   bell→bell-ringing, heart→heart-filled.
-- [ ] React: `<MorphIcon from="copy" to="circle-check" active={copied} />`.
+  *Shipped:* morph uses CSS transitions (interruptible) at 200 ms with opacity, scale 0.9 and a
+  size-scaled blur. lock↔unlock is waiting on a `lock-open` icon in the catalog. The catalog heart
+  is already filled, so the pair is `heart-outline`→`heart` (outline is a motion-only variant).
+- [x] React: `<MorphIcon from="copy" to="circle-check" active={copied} />`.
 
-## Phase 3 · Loading and success
+## Phase 3 · Loading and success ✅
 
-- [ ] `<glaze-icon loading>`: a conic highlight on the rim rotating with `transform: rotate` on a
+- [x] `<glaze-icon loading>`: a conic highlight on the rim rotating with `transform: rotate` on a
   masked layer, linear 1.2 s; on `loading` removal the highlight fades in 200 ms.
-- [ ] `success` attribute: one sheen pass plus the morph to a check, then holds.
+- [x] `success` attribute: one sheen pass plus the morph to a check, then holds.
 
-## Phase 4 · Animated SVG export
+## Phase 4 · Animated SVG export ✅
 
-- [ ] For Lottie-free environments (email, slides), export the sheen and morph as SMIL inside the
+- [x] For Lottie-free environments (email, slides), export the sheen and morph as SMIL inside the
   SVG (`glaze('rocket', { animate: 'sheen' })`), off by default.
+  *Shipped as* `toAnimatedSvg(name, { animate: 'sheen' | 'morph', to, loop, every })` in
+  `glaze-icons/motion`, so `glaze()` and the default SVGs stay byte-identical.
 
 ## Acceptance
 
