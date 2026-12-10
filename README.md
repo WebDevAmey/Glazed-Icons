@@ -75,14 +75,43 @@ search('money');   // wallet, cash, coin, credit-card
 search('calm');    // tiles in sky, teal, cyan, emerald and blue
 ```
 
-## Labels
+## Pair icons with labels
 
-Pair icons with a visible label. Every icon carries a recommended one.
+Keep a visible text label next to the icon. Nielsen Norman Group's research found that almost
+no icon is understood the same way by everyone, and that a label is what makes an icon usable
+([Icon Usability, NN/g](https://www.nngroup.com/articles/icon-usability/)). Hiding the text and
+relying on a tooltip makes people guess. So every icon carries a recommended label: the word for
+what it *does*, not what it shows.
 
 ```js
 import { labelFor } from 'glaze-icons';
 labelFor('trash');     // 'Delete'
 labelFor('circle-x');  // 'Cancel'
+```
+
+`<GlazeLabel>` puts the tile and its label together, 8 px apart. The tile is decorative
+(`aria-hidden`), and the text is the accessible name, so a screen reader says "Delete", not
+"trash".
+
+```jsx
+import { GlazeLabel } from 'glaze-icons/react';
+
+<GlazeLabel icon="trash" />                              // [tile] Delete
+<GlazeLabel icon="trash" label="Remove file" />          // your own words
+<GlazeLabel icon="settings" layout="column" size={48} /> // tile above the text
+<GlazeLabel icon="x" hideLabel />                        // text hidden visually, still read out
+```
+
+It takes every tile option (`size`, `hue`, `radius`, ...) plus `label`, `layout` (`row` or
+`column`), `gap` and `hideLabel`. Use `hideLabel` only where the meaning is already obvious from
+the context, such as a close button in a dialog's corner.
+
+Without React:
+
+```html
+<script type="module">import 'glaze-icons/label';</script>
+<glaze-label icon="trash"></glaze-label>
+<glaze-label icon="settings" layout="column" size="48" label="Preferences"></glaze-label>
 ```
 
 ## Optical sizes
