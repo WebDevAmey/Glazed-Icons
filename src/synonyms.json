@@ -708,8 +708,7 @@
     "funnel": ["chart-funnel"],
     "conversion": ["chart-funnel"],
     "radar": ["chart-radar"],
-    "pulse": ["activity"],
-    "monitor": ["activity"]
+    "pulse": ["activity"]
   },
   "moods": {
     "calm": ["sky", "teal", "cyan", "emerald", "blue"],
