@@ -100,6 +100,26 @@ test('add --theme paints icons with theme() and the config remembers it', async 
   assert.match(bad.err, /needs a hex colour/);
 });
 
+test('add --kit adds every icon of a kit; unknown kits say what exists', () => {
+  const kits = project();
+  fs.writeFileSync(path.join(kits, 'starter.json'), JSON.stringify({ id: 'starter', name: 'Starter', icons: ['rocket', 'trash'] }));
+  // plan 09's richer shape: icons as { name, role, label }
+  fs.writeFileSync(path.join(kits, 'money.json'), JSON.stringify({ id: 'money', title: 'Money', icons: [{ name: 'wallet', role: 'primary' }, { name: 'cash' }] }));
+  const env = { ...process.env, GLAZE_KITS_DIR: kits };
+  const dir = project();
+  const add = (...a) => spawnSync(process.execPath, [bin, 'add', ...a], { cwd: dir, env, encoding: 'utf8' });
+  assert.equal(add('--kit', 'starter', '--out', 'i').status, 0);
+  assert.deepEqual(fs.readdirSync(path.join(dir, 'i')).sort(), ['rocket.svg', 'trash.svg']);
+  assert.equal(add('sparkles', '--kit', 'money').status, 0);
+  assert.deepEqual(fs.readdirSync(path.join(dir, 'i')).sort(), ['cash.svg', 'rocket.svg', 'sparkles.svg', 'trash.svg', 'wallet.svg']);
+  const miss = add('--kit', 'nope');
+  assert.equal(miss.status, 1);
+  assert.match(miss.stderr, /No kit called "nope"\. Kits: money, starter/);
+  const none = spawnSync(process.execPath, [bin, 'add', '--kit', 'nope'], { cwd: dir, env: { ...process.env, GLAZE_KITS_DIR: project() }, encoding: 'utf8' });
+  assert.equal(none.status, 1);
+  assert.match(none.stderr, /No kit called "nope"/);
+});
+
 test('upgrade rewrites only the glaze block and keeps edits around it', () => {
   const dir = project();
   run(dir, 'add', 'rocket', 'trash', '--react', '--out', 'icons');

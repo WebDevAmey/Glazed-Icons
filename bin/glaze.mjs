@@ -5,12 +5,13 @@
 // Copies single icons into your project as files you own: no runtime import, fully editable.
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { glaze, glazeSvg, icons, search, labelFor, theme } from '../dist/index.js';
 
 const HELP = `glaze-icons
 
   add <names...>   write icons into your project as files you own
+      --kit <id>       add every icon of a kit, e.g. --kit settings
       --svg | --react | --vue | --svelte | --html   file type (default svg)
       --out <dir>      where to write (default ./glaze-icons)
       --hue <hue>      tile hue, e.g. pink
@@ -44,6 +45,7 @@ function parse(argv) {
     if (FORMATS.includes(a.slice(2)) && a.startsWith('--')) args.format = a.slice(2);
     else if (a === '--out') args.out = argv[++i];
     else if (a === '--theme') args.theme = argv[++i];
+    else if (a === '--kit' || a === '--all-kit') (args.kits ??= []).push(argv[++i]);
     else if (['--hue', '--color', '--radius', '--size'].includes(a)) {
       const v = argv[++i];
       const k = a.slice(2);
@@ -165,6 +167,42 @@ function glazeFolder(args) {
   return failed ? 1 : 0;
 }
 
+// ---- kits (plan 09): { id, name|title, icons: (string | { name })[] } ----
+
+const pkgRoot = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+/** Every kit this install knows: the glaze-icons/kits export, then src/kits/*.json. */
+async function allKits() {
+  const found = new Map();
+  const put = (k) => { if (k && typeof k.id === 'string' && Array.isArray(k.icons) && !found.has(k.id)) found.set(k.id, k); };
+  const entry = path.join(pkgRoot, 'dist', 'kits.js');
+  if (fs.existsSync(entry)) {
+    const mod = await import(pathToFileURL(entry).href);
+    const list = mod.kits ?? mod.default ?? mod;
+    for (const k of Array.isArray(list) ? list : Object.values(list)) put(k);
+  }
+  // GLAZE_KITS_DIR points at a folder of kit JSON files (used by the tests).
+  for (const dir of [process.env.GLAZE_KITS_DIR, path.join(pkgRoot, 'src', 'kits')]) {
+    if (!dir || !fs.existsSync(dir)) continue;
+    for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
+      try { put({ id: f.slice(0, -5), ...JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')) }); } catch { /* not a kit */ }
+    }
+  }
+  return found;
+}
+
+/** The icon names of a kit, or an Error that says what kits exist. */
+async function kitIcons(id) {
+  const kits = await allKits();
+  const kit = kits.get(id);
+  if (!kit) {
+    return new Error(kits.size
+      ? `No kit called "${id}". Kits: ${[...kits.keys()].join(', ')}`
+      : `No kit called "${id}": this version of glaze-icons ships no kits yet. Name icons instead, e.g. glaze-icons add rocket`);
+  }
+  return kit.icons.map((i) => (typeof i === 'string' ? i : i?.name)).filter(Boolean);
+}
+
 // ---- glaze.config.json: remembers framework, folder and theme, and every file added ----
 
 function readConfig(cwd) {
@@ -203,6 +241,11 @@ function writeIcon(cwd, config, name, format, out, options) {
 }
 
 async function add(args, cwd) {
+  for (const id of args.kits ?? []) {
+    const list = await kitIcons(id);
+    if (list instanceof Error) { console.error(list.message); return 1; }
+    for (const n of list) if (!args._.includes(n)) args._.push(n);
+  }
   if (!args._.length) { console.error('Name at least one icon, e.g. glaze-icons add rocket'); return 1; }
   const unknown = args._.filter((n) => !names.has(n));
   if (unknown.length) {
