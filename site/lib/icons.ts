@@ -165,5 +165,14 @@ export function labelFor(name: string): string {
   const s = (w.length ? w : name.split('-')).join(' ');
   return s[0].toUpperCase() + s.slice(1);
 }
+import recognitionResults from './generated/recognition.json';
+export interface Recognition { name: string; score: number; n: number; date: string; picked?: number; size?: number; panel?: string }
+/** Fewer people than this and the page shows nothing. */
+export const RECOGNITION_MIN_N = 20;
+/** The latest real recognition result for an icon (research/recognition/results.json), or null. Never estimated. */
+export function recognitionFor(name: string): Recognition | null {
+  const hits = (recognitionResults as Recognition[]).filter((r) => r.name === name && r.n >= RECOGNITION_MIN_N);
+  return hits.sort((a, b) => b.date.localeCompare(a.date))[0] ?? null;
+}
 /** Sizes the icon page shows side by side, to show optical sizing at work. */
 export const STRIP_SIZES = [16, 20, 24, 32, 48, 64];

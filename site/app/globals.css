@@ -506,6 +506,8 @@ button { font: inherit; color: inherit; }
 .size-label-copy { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .size-label-copy .small { margin: 0; max-width: 46em; text-wrap: pretty; }
 .size-label-copy code { padding: 2px 6px; border-radius: 6px; background: var(--sunken); font-size: 0.85em; color: var(--ink); }
+.recognition { margin: 0; font-size: 0.9375rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.recognition strong { color: var(--ink); font-weight: 600; }
 .size-label-demo { display: flex; align-items: center; gap: 28px; flex: none; }
 .label-pair { display: inline-flex; align-items: center; gap: 8px; font-size: 0.875rem; font-weight: 500; color: var(--ink); }
 .label-pair-col { flex-direction: column; font-size: 0.8125rem; }

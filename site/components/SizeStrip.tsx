@@ -1,4 +1,4 @@
-import { STRIP_SIZES, labelFor, toSvg, type Icon } from '@/lib/icons';
+import { STRIP_SIZES, labelFor, recognitionFor, toSvg, type Icon } from '@/lib/icons';
 
 /**
  * The icon at the sizes it ships at, on both grounds. Each tile is the package's own SVG, so
@@ -7,6 +7,7 @@ import { STRIP_SIZES, labelFor, toSvg, type Icon } from '@/lib/icons';
  */
 export function SizeStrip({ icon }: { icon: Icon }) {
   const word = labelFor(icon.name);
+  const seen = recognitionFor(icon.name);
   const grounds = [
     { key: 'light', name: 'On light' },
     { key: 'dark', name: 'On dark' },
@@ -39,6 +40,12 @@ export function SizeStrip({ icon }: { icon: Icon }) {
         <div className="size-label">
           <div className="size-label-copy">
             <h3 className="h3">Recommended label: “{word}”</h3>
+            {seen && (
+              <p className="recognition">
+                Recognised by {seen.score}% of {seen.n} people without a label.
+                {seen.score < 80 && <strong> Use it with a label.</strong>}
+              </p>
+            )}
             <p className="small">
               Almost no icon is understood without words, so show this next to it.{' '}
               <code>{`<GlazeLabel icon="${icon.name}" />`}</code> renders both, with the text as the accessible name.

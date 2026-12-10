@@ -15,4 +15,5 @@ fs.writeFileSync(path.join(lib, 'data.json'), JSON.stringify(data));
 for (const f of ['core.mjs', 'meaning.mjs', 'synonyms.json']) fs.copyFileSync(path.join(src, f), path.join(lib, f));
 // plan 05: recommended labels for the size strip and label preview
 fs.copyFileSync(path.join(src, 'labels.json'), path.join(lib, 'labels.json'));
+fs.copyFileSync(path.join(site, '..', 'research', 'recognition', 'results.json'), path.join(lib, 'recognition.json'));
 console.log(`synced ${data.icons.length} icons`);
