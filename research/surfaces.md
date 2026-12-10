@@ -109,7 +109,7 @@ Icons: player-play, player-pause, player-stop, player-skip-forward, player-skip-
 
 File managers, uploads, attachments and storage.
 
-Icons: file, file-text, file-code, file-zip, file-music, file-video, file-spreadsheet, file-type-pdf, file-plus, file-upload, file-download, file-search, file-off, folder, folder-open, folder-plus, folder-share, folders, copy, clipboard, trash, archive, paperclip, cloud-upload, cloud-download, upload, download, link, lock, share, star, history, database
+Icons: file, file-text, file-code, file-zip, file-music, file-type-ppt, file-spreadsheet, file-type-pdf, file-plus, file-upload, file-download, file-search, file-off, folder, folder-open, folder-plus, folder-share, folders, copy, clipboard, trash, archive, paperclip, cloud-upload, cloud-download, upload, download, link, lock, share, star, history, database
 
 ## Dev tools
 
