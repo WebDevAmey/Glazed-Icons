@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE.url}/docs/`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE.url}/requests/`, lastModified: now, changeFrequency: 'daily', priority: 0.5 },
     { url: `${SITE.url}/kits/`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE.url}/glaze/`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     ...ICONS.map((i) => ({ url: `${SITE.url}/icons/${i.name}/`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.6 })),
   ];
 }
