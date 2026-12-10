@@ -191,6 +191,8 @@ function finished(icon, o, opts, finish) {
     + `<g transform="translate(${off} ${off}) scale(${k})" ${paint}>${repaint(icon, opts.colors)}</g>`
     + `</svg>`;
 }
+/** Tiles smaller than this use an icon's simplified 16-grid glyph (`icon.small`) when it has one. */
+export const SMALL_BELOW = 20;
 
 export function toSvg(icon, hues, opts = {}) {
   if (opts.finish && opts.finish !== 'glass' && FINISHES.includes(opts.finish)) return finished(icon, resolve(icon, hues, opts), opts, opts.finish);
@@ -198,13 +200,16 @@ export function toSvg(icon, hues, opts = {}) {
   const [c4, , c6] = o.colors;
   const { ink: _ink, ...plain } = o;
   const id = `glz-${icon.name}-${hash(JSON.stringify(o.ink === '#fff' ? plain : o))}`;
-  const body = repaint(icon, opts.colors);
+  // Optical sizes, part two: below 20px an icon with a simplified 16-grid glyph uses it.
+  const small = typeof icon.small === 'string' && o.size < SMALL_BELOW && opts.optical !== false;
+  const body = small ? icon.small : repaint(icon, opts.colors);
   const off = (32 - o.glyph) / 2;
   const [rimDefs, rimShape] = rim(o, id);
-  const k = (o.glyph / 24).toFixed(4);
+  const k = (o.glyph / (small ? 16 : 24)).toFixed(4);
+  const line = small ? f3(o.stroke * 16 / 24) : o.stroke;
   const paint = icon.style === 'fill'
     ? `fill="${o.ink}" stroke="none"`
-    : `fill="none" stroke="${o.ink}" stroke-width="${o.stroke}" stroke-linecap="round" stroke-linejoin="round"`;
+    : `fill="none" stroke="${o.ink}" stroke-width="${line}" stroke-linecap="round" stroke-linejoin="round"`;
   const title = opts.title ? `<title>${String(opts.title).replace(/</g, '&lt;')}</title>` : '';
   const a11y = opts.title ? 'role="img"' : 'aria-hidden="true"';
   const shadow = o.shadow > 0

@@ -121,6 +121,10 @@ no glyph shadow, a bigger glyph and a firmer line. At 16 px the rim becomes a ha
 you set yourself are never changed, and `optical: false` turns it off. At 28 px and up the output
 is exactly what it always was.
 
+Below 20 px, icons whose detail would turn to mush (cpu, fingerprint, snowflake, target,
+user-circle, building-store, robot, printer, coffee, sofa) switch to a simpler glyph drawn on a
+16 grid, from `src/glyphs/small/`.
+
 ## Glaze any icon
 
 Give `glazeSvg()` any SVG string and get a Glazed tile back, with every option above. Stroke icons

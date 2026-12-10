@@ -11,6 +11,12 @@ fs.mkdirSync(lib, { recursive: true });
 
 const data = JSON.parse(fs.readFileSync(path.join(src, 'data.json'), 'utf8'));
 data.icons = data.icons.map(({ name, category, hue, tags, style, body, ink, glyph, multi, shadow, palette }) => ({ name, category, hue, tags, style, body, ...(ink && { ink }), ...(glyph && { glyph }), ...(multi && { multi }), ...(shadow !== undefined && { shadow }), ...(palette && { palette }) }));
+// plan 05: simplified 16-grid glyphs for tiles under 20px, same as scripts/build.mjs
+const smallDir = path.join(src, 'glyphs', 'small');
+for (const f of fs.existsSync(smallDir) ? fs.readdirSync(smallDir).filter((x) => x.endsWith('.svg')) : []) {
+  const ic = data.icons.find((i) => i.name === f.slice(0, -4));
+  if (ic) ic.small = fs.readFileSync(path.join(smallDir, f), 'utf8').replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>[\s\S]*$/, '').trim();
+}
 fs.writeFileSync(path.join(lib, 'data.json'), JSON.stringify(data));
 for (const f of ['core.mjs', 'meaning.mjs', 'synonyms.json']) fs.copyFileSync(path.join(src, f), path.join(lib, f));
 // plan 05: recommended labels for the size strip and label preview

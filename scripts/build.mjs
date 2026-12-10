@@ -27,11 +27,20 @@ const DROP = new Set(['device', 'player', 'circle']);
 const autoLabel = (n) => { const w = n.split('-').filter((p) => !DROP.has(p)); const s = (w.length ? w : n.split('-')).join(' '); return s[0].toUpperCase() + s.slice(1); };
 for (const ic of icons) ic.label = labels[ic.name] || autoLabel(ic.name);
 
+// --- plan 05: simplified 16-grid glyphs for tiles under 20px (src/glyphs/small/<name>.svg) ---
+const smallDir = path.join(here, 'glyphs', 'small');
+for (const f of fs.existsSync(smallDir) ? fs.readdirSync(smallDir).filter((x) => x.endsWith('.svg')) : []) {
+  const ic = icons.find((i) => i.name === f.slice(0, -4));
+  if (!ic || ic.style !== 'stroke') throw new Error(`glyphs/small/${f}: needs a stroke icon of the same name`);
+  ic.small = fs.readFileSync(path.join(smallDir, f), 'utf8').replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>[\s\S]*$/, '').trim();
+}
+// --- end plan 05 ---
+
 // 1. Standalone SVGs, one per icon, in its own colour.
 for (const ic of icons) fs.writeFileSync(path.join(out, 'svg', `${ic.name}.svg`), toSvg(ic, hues) + '\n');
 
 // 2. Metadata
-const meta = icons.map(({ body, source, ...m }) => ({ ...m, component: pascal(m.name) + 'Icon' }));
+const meta = icons.map(({ body, source, small: _small, ...m }) => ({ ...m, component: pascal(m.name) + 'Icon' }));
 fs.writeFileSync(path.join(out, 'icons.json'), JSON.stringify({ version: VERSION, hues, icons: meta }, null, 2));
 
 // 3. Core ESM: the recipe modules copied as they are, plus the data and the entry points.
@@ -40,7 +49,7 @@ for (const m of ['core', 'meaning', 'glaze-any', 'theme']) {
   fs.writeFileSync(path.join(out, 'dist', `${m}.js`), src);
 }
 fs.writeFileSync(path.join(out, 'dist', 'element.js'), fs.readFileSync(path.join(here, 'element.mjs'), 'utf8'));
-const data = icons.map(({ name, hue, style, body, category, tags, label, ink, glyph, multi, shadow, palette }) => ({ name, hue, style, body, category, tags, label, ...(ink && { ink }), ...(glyph && { glyph }), ...(multi && { multi }), ...(shadow !== undefined && { shadow }), ...(palette && { palette }) }));
+const data = icons.map(({ name, hue, style, body, category, tags, label, ink, glyph, multi, shadow, palette, small }) => ({ name, hue, style, body, category, tags, label, ...(ink && { ink }), ...(glyph && { glyph }), ...(multi && { multi }), ...(shadow !== undefined && { shadow }), ...(palette && { palette }), ...(small && { small }) }));
 fs.writeFileSync(path.join(out, 'dist', 'index.js'),
 `export * from './core.js';
 import { toSvg } from './core.js';
@@ -156,11 +165,13 @@ export declare const RIM_STYLES: GlazeRimStyle[];
 export declare const FINISHES: NonNullable<GlazeOptions['finish']>[];
 export declare function shadesFrom(hex: string): [string, string, string];
 export declare const hues: Record<GlazeHue, [string, string, string]>;
-export declare const icons: { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; label: string; ink?: string; multi?: boolean; palette?: string[] }[];
+export declare const icons: { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; label: string; ink?: string; multi?: boolean; palette?: string[]; small?: string }[];
 export declare function repaint(icon: { body: string; palette?: string[] }, colors?: GlazeOptions['colors']): string;
 export declare function isDarkInk(hex: string): boolean;
 export declare function glaze(name: GlazeIconName, opts?: GlazeOptions): string;
 export declare const version: string;
+/** Tiles below this size use an icon's simplified 16-grid glyph when it has one. */
+export declare const SMALL_BELOW: number;
 export declare const OPTICAL: [number, number, number, number, GlazeRimStyle | null, number, number | null][];
 export declare function optical(size: number): { glyph: number; gloss: number; rim: number; rimStyle: GlazeRimStyle | null; shadow: number; stroke: number | null } | null;
 export interface SearchHit { name: GlazeIconName; score: number; why: 'name' | 'intent' | 'tag' | 'label' | 'category' | 'mood' | 'fuzzy'; via?: string }
