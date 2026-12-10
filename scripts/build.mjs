@@ -80,11 +80,11 @@ fs.writeFileSync(path.join(out, 'dist', 'react.js'),
 `import { createElement, forwardRef } from 'react';
 import { glaze } from './index.js';
 function make(name, displayName) {
-  const C = forwardRef(function GlazeIcon({ size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, title, className, style, ...rest }, ref) {
+  const C = forwardRef(function GlazeIcon({ size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish, title, className, style, ...rest }, ref) {
     return createElement('span', {
       ref, className, role: title ? 'img' : undefined, 'aria-label': title, 'aria-hidden': title ? undefined : true,
       style: { display: 'inline-flex', width: size, height: size, lineHeight: 0, filter: 'drop-shadow(0 6px 10px rgb(0 0 0 / 0.12)) drop-shadow(0 2px 3px rgb(0 0 0 / 0.08))', ...style },
-      dangerouslySetInnerHTML: { __html: glaze(name, { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical }) }, ...rest,
+      dangerouslySetInnerHTML: { __html: glaze(name, { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish }) }, ...rest,
     });
   });
   C.displayName = displayName;
@@ -126,6 +126,8 @@ export interface GlazeOptions {
   stroke?: number;
   /** Optical sizing: below 28px the tile lightens its gloss and rim and enlarges its glyph. Default true. */
   optical?: boolean;
+  /** The material: glass (default), flat, outline, duotone or bare. The drawing stays the same. */
+  finish?: 'glass' | 'flat' | 'outline' | 'duotone' | 'bare';
   /** Accessible name. Without it the icon is decorative. */
   title?: string;
 }
@@ -134,6 +136,7 @@ fs.writeFileSync(path.join(out, 'dist', 'index.d.ts'), `${optsType}
 export declare const RADII: Record<'sharp' | 'soft' | 'round' | 'circle', number>;
 export declare const DEFAULTS: Required<Pick<GlazeOptions, 'size' | 'glyph' | 'gloss' | 'rim' | 'shadow' | 'stroke'>> & { radius: 'soft'; rimStyle: 'glass' };
 export declare const RIM_STYLES: GlazeRimStyle[];
+export declare const FINISHES: NonNullable<GlazeOptions['finish']>[];
 export declare function shadesFrom(hex: string): [string, string, string];
 export declare const hues: Record<GlazeHue, [string, string, string]>;
 export declare const icons: { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; label: string; ink?: string; multi?: boolean; palette?: string[] }[];

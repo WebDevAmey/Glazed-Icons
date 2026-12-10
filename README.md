@@ -51,6 +51,7 @@ Every option works as a React prop and as a `glaze()` option:
 | `shadow` | glyph shadow, 0 to 1 | 0.6; 0 for dark ink |
 | `stroke` | line weight for outline glyphs, 1 to 3 | 2 |
 | `title` | accessible name; without it the icon is decorative | none |
+| `finish` | the material: `glass`, `flat` (solid tile), `outline` (1.5 px border, glyph in the hue), `duotone` (hue at 14%, glyph in the dark shade) or `bare` (glyph only) | glass |
 
 Hues: red, orange, amber, yellow, lime, green, emerald, teal, cyan, sky, blue, indigo, violet, purple, fuchsia, pink, rose, cream and ink. All but cream come from the Tailwind CSS v4 palette.
 
