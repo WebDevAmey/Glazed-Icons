@@ -23,13 +23,13 @@ switch on the site.
 | `duotone` | hue at 14% on transparent | glyph in hue 600 | sidebars, tags, light UI |
 | `bare` | nothing | glyph in the hue 500 | inline with text |
 
-## Phase 1 · `finish` option
+## Phase 1 · `finish` option ✅
 
-- [ ] Write failing tests: `glaze('rocket', { finish: 'flat' })` has no gloss gradient;
+- [x] Write failing tests: `glaze('rocket', { finish: 'flat' })` has no gloss gradient;
   `outline` has `fill="none"` on the tile rect and a stroke in the hue; default output unchanged.
-- [ ] Implement in `toSvg` as a switch before the layer assembly; each finish chooses which layers
+- [x] Implement in `toSvg` as a switch before the layer assembly; each finish chooses which layers
   to emit, reusing `resolve()` so optical sizes, `color`, themes apply.
-- [ ] Types: `finish?: 'glass' | 'flat' | 'outline' | 'duotone' | 'bare'`.
+- [x] Types: `finish?: 'glass' | 'flat' | 'outline' | 'duotone' | 'bare'`.
 
 ## Phase 2 · Site and docs
 
