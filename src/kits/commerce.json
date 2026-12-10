@@ -1,0 +1,17 @@
+{
+  "id": "commerce",
+  "name": "Commerce",
+  "description": "A shop from browsing to delivery: store, cart, basket, checkout, offers, receipts and shipping.",
+  "icons": [
+    "building-store",
+    "shopping-cart",
+    "basket",
+    "credit-card",
+    "wallet",
+    "discount",
+    "gift",
+    "receipt",
+    "truck",
+    "tag"
+  ]
+}

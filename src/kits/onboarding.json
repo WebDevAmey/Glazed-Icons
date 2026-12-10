@@ -1,0 +1,11 @@
+{
+  "id": "onboarding",
+  "name": "Onboarding",
+  "description": "Four steps for a first run: make an account, connect, set up, and go.",
+  "icons": [
+    "user-plus",
+    "plug",
+    "adjustments",
+    "rocket"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "feature-grid",
+  "name": "Feature grid",
+  "description": "Product features for a landing page: speed, security, sync, insight, teamwork, support, cloud, an API and a little magic.",
+  "icons": [
+    "bolt",
+    "shield-lock",
+    "refresh",
+    "chart-bar",
+    "users",
+    "message-chatbot",
+    "cloud",
+    "api",
+    "sparkles"
+  ]
+}

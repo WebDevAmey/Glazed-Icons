@@ -1,0 +1,23 @@
+{
+  "id": "launcher",
+  "name": "App launcher",
+  "description": "A home screen of everyday apps for a dock, a launcher or a workspace switcher.",
+  "icons": [
+    "mail",
+    "calendar",
+    "photo",
+    "camera",
+    "music",
+    "map",
+    "messages",
+    "phone",
+    "clock",
+    "file-text",
+    "chart-line",
+    "settings",
+    "shopping-cart",
+    "headphones",
+    "book",
+    "wallet"
+  ]
+}

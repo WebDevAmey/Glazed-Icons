@@ -27,6 +27,10 @@
       "types": "./dist/label-element.d.ts",
       "default": "./dist/label-element.js"
     },
+    "./kits": {
+      "types": "./dist/kits.d.ts",
+      "default": "./dist/kits.js"
+    },
     "./svg/*": "./svg/*",
     "./icons.json": "./icons.json"
   },

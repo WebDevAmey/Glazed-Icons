@@ -1,0 +1,19 @@
+{
+  "id": "settings",
+  "name": "Settings",
+  "description": "The sections of a settings screen: account, notifications, privacy, appearance and the rest, one tile per row.",
+  "icons": [
+    "user-circle",
+    "bell",
+    "lock",
+    "shield-check",
+    "palette",
+    "wifi",
+    "battery",
+    "device-mobile",
+    "credit-card",
+    "users",
+    "world",
+    "help-circle"
+  ]
+}

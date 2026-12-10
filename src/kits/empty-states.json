@@ -1,0 +1,13 @@
+{
+  "id": "empty-states",
+  "name": "Empty states",
+  "description": "Large tiles for screens with nothing to show yet: no results, an empty inbox, all done, offline, an error, nothing uploaded.",
+  "icons": [
+    "search",
+    "inbox",
+    "circle-check",
+    "cloud",
+    "alert-triangle",
+    "cloud-upload"
+  ]
+}

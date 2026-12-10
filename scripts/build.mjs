@@ -257,5 +257,33 @@ export declare class GlazeLabelElement extends HTMLElement {}
 declare global { interface HTMLElementTagNameMap { 'glaze-label': GlazeLabelElement } }
 `);
 // --- end plan 05 ---
+// --- kits (plan 09): named sets of icons, validated against the catalog ---
+const kitDir = path.join(here, 'kits');
+const kits = fs.existsSync(kitDir) ? fs.readdirSync(kitDir).filter((f) => f.endsWith('.json')).sort().map((f) => {
+  const k = JSON.parse(fs.readFileSync(path.join(kitDir, f), 'utf8'));
+  const where = `src/kits/${f}`;
+  if (k.id !== f.replace(/\.json$/, '')) throw new Error(`${where}: id "${k.id}" must match the file name`);
+  for (const key of ['name', 'description']) if (typeof k[key] !== 'string' || !k[key].trim()) throw new Error(`${where}: "${key}" must be a non-empty string`);
+  if (!Array.isArray(k.icons) || !k.icons.length) throw new Error(`${where}: "icons" must be a non-empty array`);
+  for (const n of k.icons) if (!known.has(n)) throw new Error(`${where}: unknown icon "${n}"`);
+  if (new Set(k.icons).size !== k.icons.length) throw new Error(`${where}: an icon is listed twice`);
+  return { id: k.id, name: k.name, description: k.description, icons: k.icons };
+}) : [];
+fs.writeFileSync(path.join(out, 'dist', 'kits.js'),
+`/** Ready-made sets of icons: kits[0] -> { id, name, description, icons: ['bell', ...] } */
+export const kits = ${JSON.stringify(kits, null, 2)};
+const byId = Object.fromEntries(kits.map((k) => [k.id, k]));
+/** kit('settings') -> the kit, or undefined */
+export function kit(id) {
+  return byId[id];
+}
+`);
+fs.writeFileSync(path.join(out, 'dist', 'kits.d.ts'), `import type { GlazeIconName } from './index';
+export type GlazeKitId = ${kits.map((k) => `'${k.id}'`).join(' | ') || 'never'};
+export interface GlazeKit { id: GlazeKitId; name: string; description: string; icons: GlazeIconName[] }
+export declare const kits: GlazeKit[];
+export declare function kit(id: GlazeKitId | string): GlazeKit | undefined;
+`);
+// --- end kits ---
 
 console.log('built', icons.length, 'icons');
