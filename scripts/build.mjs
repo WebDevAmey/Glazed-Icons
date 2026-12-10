@@ -200,4 +200,51 @@ type C = ForwardRefExoticComponent<GlazeIconProps & RefAttributes<HTMLSpanElemen
 ${icons.map((i) => `export declare const ${pascal(i.name)}Icon: C;`).join('\n')}
 `);
 
+// --- plan 05: icon + visible label (React <GlazeLabel>, element <glaze-label>) ---
+fs.appendFileSync(path.join(out, 'dist', 'react.js'), `
+import { labelFor } from './index.js';
+const HIDDEN = { position: 'absolute', width: 1, height: 1, margin: -1, padding: 0, overflow: 'hidden', clip: 'rect(0 0 0 0)', whiteSpace: 'nowrap', border: 0 };
+/** <GlazeLabel icon="trash" /> -> tile + "Delete". The tile is decorative; the text is the accessible name. */
+export const GlazeLabel = /*#__PURE__*/ forwardRef(function GlazeLabel({ icon, label, layout = 'row', hideLabel = false, gap = 8, size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, className, style, ...rest }, ref) {
+  const text = label ?? labelFor(icon);
+  return createElement('span', {
+    ref, className, ...rest,
+    style: { display: 'inline-flex', position: 'relative', alignItems: 'center', flexDirection: layout === 'column' ? 'column' : 'row', gap, ...style },
+  },
+    createElement('span', {
+      'aria-hidden': true,
+      style: { display: 'inline-flex', flex: 'none', width: size, height: size, lineHeight: 0 },
+      dangerouslySetInnerHTML: { __html: glaze(icon, { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical }) },
+    }),
+    createElement('span', { style: hideLabel ? HIDDEN : undefined }, text));
+});
+`);
+fs.appendFileSync(path.join(out, 'dist', 'react.d.ts'), `
+import type { GlazeIconName } from './index';
+export interface GlazeLabelProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'color'>, Omit<GlazeOptions, 'title'> {
+  /** The icon to show. */
+  icon: GlazeIconName;
+  /** Visible text. Default: labelFor(icon), e.g. trash -> "Delete". */
+  label?: string;
+  /** Tile beside the text (row, default) or above it (column). */
+  layout?: 'row' | 'column';
+  /** Hide the text visually; it stays the accessible name. Default false. */
+  hideLabel?: boolean;
+  /** Space between tile and text in px. Default 8. */
+  gap?: number;
+}
+export declare const GlazeLabel: ForwardRefExoticComponent<GlazeLabelProps & RefAttributes<HTMLSpanElement>>;
+`);
+fs.writeFileSync(path.join(out, 'dist', 'label-element.js'), fs.readFileSync(path.join(here, 'label-element.mjs'), 'utf8'));
+fs.writeFileSync(path.join(out, 'dist', 'label-element.d.ts'), `export declare const LABEL_ATTRIBUTES: string[];
+export declare const VISUALLY_HIDDEN: string;
+/** The caption: the label attribute, else labelFor(icon). */
+export declare function labelText(get: (attr: string) => string | null): string;
+/** Inner markup for <glaze-label>: a decorative tile and the caption. '' for an unknown icon. */
+export declare function renderGlazeLabel(get: (attr: string) => string | null): string;
+export declare class GlazeLabelElement extends HTMLElement {}
+declare global { interface HTMLElementTagNameMap { 'glaze-label': GlazeLabelElement } }
+`);
+// --- end plan 05 ---
+
 console.log('built', icons.length, 'icons');

@@ -5,7 +5,8 @@
   "license": "MIT",
   "type": "module",
   "sideEffects": [
-    "./dist/element.js"
+    "./dist/element.js",
+    "./dist/label-element.js"
   ],
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -21,6 +22,10 @@
     "./element": {
       "types": "./dist/element.d.ts",
       "default": "./dist/element.js"
+    },
+    "./label": {
+      "types": "./dist/label-element.d.ts",
+      "default": "./dist/label-element.js"
     },
     "./svg/*": "./svg/*",
     "./icons.json": "./icons.json"
@@ -62,7 +67,9 @@
     "drop": "node scripts/drop.mjs"
   },
   "devDependencies": {
-    "@tabler/icons": "3.34.1"
+    "@tabler/icons": "3.34.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "repository": {
     "type": "git",
