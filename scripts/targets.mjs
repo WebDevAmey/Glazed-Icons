@@ -50,4 +50,37 @@ export type GlazeIconProps = ${propsDoc};
 type C = DefineComponent<GlazeIconProps>;
 ${each((n, C) => `export declare const ${C}: C;`)}
 `);
+
+  // Solid 2: no JSX, so no compiler step. <Dynamic component="span"> renders on the client and
+  // through @solidjs/web's server build alike. Props stay reactive through getters.
+  fs.writeFileSync(path.join(dist, 'solid.js'), `${header('Solid 2')}import { createComponent, merge, omit } from 'solid-js';
+import { Dynamic } from '@solidjs/web';
+import { glaze } from './index.js';
+const KEYS = ${JSON.stringify(PROPS)};
+function make(name) {
+  return function GlazeIcon(props) {
+    const size = () => props.size ?? 32;
+    return createComponent(Dynamic, merge(omit(props, 'size', 'title', 'style', ...KEYS), {
+      component: 'span',
+      get role() { return props.title ? 'img' : undefined; },
+      get 'aria-label'() { return props.title; },
+      get 'aria-hidden'() { return props.title ? undefined : 'true'; },
+      get style() {
+        return { display: 'inline-flex', width: size() + 'px', height: size() + 'px', 'line-height': 0, filter: ${JSON.stringify(FILTER)}, ...props.style };
+      },
+      get innerHTML() {
+        const opts = { size: size() };
+        for (const k of KEYS) if (props[k] !== undefined) opts[k] = props[k];
+        return glaze(name, opts);
+      },
+    }));
+  };
+}
+${each((n, C) => `export const ${C} = /*#__PURE__*/ make('${n}');`)}
+`);
+  fs.writeFileSync(path.join(dist, 'solid.d.ts'), `import type { Component, JSX } from 'solid-js';
+export type GlazeIconProps = ${propsDoc} & { class?: string; style?: JSX.CSSProperties } & Omit<JSX.HTMLAttributes<HTMLSpanElement>, 'title' | 'color' | 'style'>;
+type C = Component<GlazeIconProps>;
+${each((n, C) => `export declare const ${C}: C;`)}
+`);
 }
