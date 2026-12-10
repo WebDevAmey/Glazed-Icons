@@ -2835,6 +2835,9352 @@
       "component": "PillIcon"
     },
     {
+      "name": "user-cog",
+      "category": "Settings",
+      "hue": "indigo",
+      "tags": [
+        "account",
+        "profile",
+        "preferences",
+        "manage",
+        "personal"
+      ],
+      "style": "stroke",
+      "label": "User cog",
+      "component": "UserCogIcon"
+    },
+    {
+      "name": "adjustments-horizontal",
+      "category": "Settings",
+      "hue": "blue",
+      "tags": [
+        "sliders",
+        "controls",
+        "tune",
+        "preferences",
+        "options"
+      ],
+      "style": "stroke",
+      "label": "Adjustments horizontal",
+      "component": "AdjustmentsHorizontalIcon"
+    },
+    {
+      "name": "toggle-left",
+      "category": "Settings",
+      "hue": "ink",
+      "tags": [
+        "switch",
+        "off",
+        "disabled",
+        "setting"
+      ],
+      "style": "fill",
+      "label": "Toggle left",
+      "component": "ToggleLeftIcon"
+    },
+    {
+      "name": "sun-moon",
+      "category": "Settings",
+      "hue": "amber",
+      "tags": [
+        "appearance",
+        "theme",
+        "dark",
+        "light",
+        "mode"
+      ],
+      "style": "stroke",
+      "label": "Sun moon",
+      "component": "SunMoonIcon"
+    },
+    {
+      "name": "language",
+      "category": "Settings",
+      "hue": "sky",
+      "tags": [
+        "translate",
+        "locale",
+        "international",
+        "i18n"
+      ],
+      "style": "stroke",
+      "label": "Language",
+      "component": "LanguageIcon"
+    },
+    {
+      "name": "bell-cog",
+      "category": "Settings",
+      "hue": "amber",
+      "tags": [
+        "notifications",
+        "preferences",
+        "alerts",
+        "manage"
+      ],
+      "style": "stroke",
+      "label": "Bell cog",
+      "component": "BellCogIcon"
+    },
+    {
+      "name": "bell-off",
+      "category": "Settings",
+      "hue": "ink",
+      "tags": [
+        "mute",
+        "silence",
+        "notifications",
+        "disabled",
+        "quiet"
+      ],
+      "style": "stroke",
+      "label": "Bell off",
+      "component": "BellOffIcon"
+    },
+    {
+      "name": "lock-cog",
+      "category": "Settings",
+      "hue": "indigo",
+      "tags": [
+        "security",
+        "preferences",
+        "privacy",
+        "manage"
+      ],
+      "style": "stroke",
+      "label": "Lock cog",
+      "component": "LockCogIcon"
+    },
+    {
+      "name": "shield-cog",
+      "category": "Settings",
+      "hue": "blue",
+      "tags": [
+        "security",
+        "preferences",
+        "protection",
+        "manage"
+      ],
+      "style": "stroke",
+      "label": "Shield cog",
+      "component": "ShieldCogIcon"
+    },
+    {
+      "name": "shield-half",
+      "category": "Settings",
+      "hue": "violet",
+      "tags": [
+        "privacy",
+        "protection",
+        "partial",
+        "security"
+      ],
+      "style": "fill",
+      "label": "Shield half",
+      "component": "ShieldHalfIcon"
+    },
+    {
+      "name": "database-cog",
+      "category": "Settings",
+      "hue": "orange",
+      "tags": [
+        "storage",
+        "preferences",
+        "data",
+        "manage"
+      ],
+      "style": "stroke",
+      "label": "Database cog",
+      "component": "DatabaseCogIcon"
+    },
+    {
+      "name": "device-desktop-cog",
+      "category": "Settings",
+      "hue": "sky",
+      "tags": [
+        "display",
+        "system",
+        "preferences",
+        "computer"
+      ],
+      "style": "stroke",
+      "label": "Desktop cog",
+      "component": "DeviceDesktopCogIcon"
+    },
+    {
+      "name": "brightness",
+      "category": "Settings",
+      "hue": "yellow",
+      "tags": [
+        "display",
+        "contrast",
+        "screen",
+        "light"
+      ],
+      "style": "fill",
+      "label": "Brightness",
+      "component": "BrightnessIcon"
+    },
+    {
+      "name": "brightness-up",
+      "category": "Settings",
+      "hue": "amber",
+      "tags": [
+        "brighter",
+        "display",
+        "screen",
+        "increase"
+      ],
+      "style": "fill",
+      "label": "Brightness up",
+      "component": "BrightnessUpIcon"
+    },
+    {
+      "name": "brightness-down",
+      "category": "Settings",
+      "hue": "ink",
+      "tags": [
+        "dimmer",
+        "display",
+        "screen",
+        "decrease"
+      ],
+      "style": "fill",
+      "label": "Brightness down",
+      "component": "BrightnessDownIcon"
+    },
+    {
+      "name": "plug-connected",
+      "category": "Settings",
+      "hue": "teal",
+      "tags": [
+        "integrations",
+        "connected",
+        "linked",
+        "apps"
+      ],
+      "style": "stroke",
+      "label": "Plug connected",
+      "component": "PlugConnectedIcon"
+    },
+    {
+      "name": "building",
+      "category": "Settings",
+      "hue": "blue",
+      "tags": [
+        "organization",
+        "workspace",
+        "company",
+        "office"
+      ],
+      "style": "stroke",
+      "label": "Building",
+      "component": "BuildingIcon"
+    },
+    {
+      "name": "world-cog",
+      "category": "Settings",
+      "hue": "cyan",
+      "tags": [
+        "region",
+        "locale",
+        "international",
+        "preferences"
+      ],
+      "style": "stroke",
+      "label": "World cog",
+      "component": "WorldCogIcon"
+    },
+    {
+      "name": "clock-cog",
+      "category": "Settings",
+      "hue": "amber",
+      "tags": [
+        "timezone",
+        "schedule",
+        "time",
+        "preferences"
+      ],
+      "style": "stroke",
+      "label": "Clock cog",
+      "component": "ClockCogIcon"
+    },
+    {
+      "name": "calendar-cog",
+      "category": "Settings",
+      "hue": "orange",
+      "tags": [
+        "calendar",
+        "preferences",
+        "schedule",
+        "manage"
+      ],
+      "style": "stroke",
+      "label": "Calendar cog",
+      "component": "CalendarCogIcon"
+    },
+    {
+      "name": "mail-cog",
+      "category": "Settings",
+      "hue": "pink",
+      "tags": [
+        "email",
+        "preferences",
+        "inbox",
+        "manage"
+      ],
+      "style": "stroke",
+      "label": "Mail cog",
+      "component": "MailCogIcon"
+    },
+    {
+      "name": "message-cog",
+      "category": "Settings",
+      "hue": "indigo",
+      "tags": [
+        "chat",
+        "preferences",
+        "messaging",
+        "manage"
+      ],
+      "style": "stroke",
+      "label": "Message cog",
+      "component": "MessageCogIcon"
+    },
+    {
+      "name": "file-settings",
+      "category": "Settings",
+      "hue": "blue",
+      "tags": [
+        "document",
+        "preferences",
+        "config",
+        "properties"
+      ],
+      "style": "stroke",
+      "label": "File settings",
+      "component": "FileSettingsIcon"
+    },
+    {
+      "name": "cloud-cog",
+      "category": "Settings",
+      "hue": "sky",
+      "tags": [
+        "cloud",
+        "preferences",
+        "sync",
+        "storage"
+      ],
+      "style": "stroke",
+      "label": "Cloud cog",
+      "component": "CloudCogIcon"
+    },
+    {
+      "name": "server-cog",
+      "category": "Settings",
+      "hue": "violet",
+      "tags": [
+        "server",
+        "config",
+        "backend",
+        "admin"
+      ],
+      "style": "stroke",
+      "label": "Server cog",
+      "component": "ServerCogIcon"
+    },
+    {
+      "name": "tool",
+      "category": "Settings",
+      "hue": "amber",
+      "tags": [
+        "wrench",
+        "repair",
+        "maintenance",
+        "fix"
+      ],
+      "style": "stroke",
+      "label": "Tool",
+      "component": "ToolIcon"
+    },
+    {
+      "name": "tools",
+      "category": "Settings",
+      "hue": "orange",
+      "tags": [
+        "repair",
+        "toolkit",
+        "maintenance",
+        "build"
+      ],
+      "style": "stroke",
+      "label": "Tools",
+      "component": "ToolsIcon"
+    },
+    {
+      "name": "history",
+      "category": "Settings",
+      "hue": "amber",
+      "tags": [
+        "recent",
+        "activity",
+        "past",
+        "timeline"
+      ],
+      "style": "stroke",
+      "label": "History",
+      "component": "HistoryIcon"
+    },
+    {
+      "name": "database-export",
+      "category": "Settings",
+      "hue": "green",
+      "tags": [
+        "export",
+        "backup",
+        "data",
+        "download"
+      ],
+      "style": "stroke",
+      "label": "Database export",
+      "component": "DatabaseExportIcon"
+    },
+    {
+      "name": "database-import",
+      "category": "Settings",
+      "hue": "blue",
+      "tags": [
+        "import",
+        "restore",
+        "data",
+        "upload"
+      ],
+      "style": "stroke",
+      "label": "Database import",
+      "component": "DatabaseImportIcon"
+    },
+    {
+      "name": "restore",
+      "category": "Settings",
+      "hue": "teal",
+      "tags": [
+        "restore",
+        "revert",
+        "backup",
+        "recover"
+      ],
+      "style": "stroke",
+      "label": "Restore",
+      "component": "RestoreIcon"
+    },
+    {
+      "name": "power",
+      "category": "Settings",
+      "hue": "red",
+      "tags": [
+        "shutdown",
+        "off",
+        "on",
+        "button"
+      ],
+      "style": "stroke",
+      "label": "Power",
+      "component": "PowerIcon"
+    },
+    {
+      "name": "eye-cog",
+      "category": "Settings",
+      "hue": "blue",
+      "tags": [
+        "visibility",
+        "preferences",
+        "display",
+        "view"
+      ],
+      "style": "stroke",
+      "label": "Eye cog",
+      "component": "EyeCogIcon"
+    },
+    {
+      "name": "incognito",
+      "category": "Settings",
+      "hue": "ink",
+      "tags": [
+        "private",
+        "browsing",
+        "anonymous",
+        "hidden"
+      ],
+      "style": "stroke",
+      "label": "Incognito",
+      "component": "IncognitoIcon"
+    },
+    {
+      "name": "filter-cog",
+      "category": "Settings",
+      "hue": "cyan",
+      "tags": [
+        "filter",
+        "preferences",
+        "rules",
+        "manage"
+      ],
+      "style": "stroke",
+      "label": "Filter cog",
+      "component": "FilterCogIcon"
+    },
+    {
+      "name": "notification",
+      "category": "Settings",
+      "hue": "rose",
+      "tags": [
+        "badge",
+        "unread",
+        "alert",
+        "dot"
+      ],
+      "style": "stroke",
+      "label": "Notification",
+      "component": "NotificationIcon"
+    },
+    {
+      "name": "device-mobile-vibration",
+      "category": "Settings",
+      "hue": "violet",
+      "tags": [
+        "vibrate",
+        "haptics",
+        "phone",
+        "buzz"
+      ],
+      "style": "stroke",
+      "label": "Mobile vibration",
+      "component": "DeviceMobileVibrationIcon"
+    },
+    {
+      "name": "command",
+      "category": "Settings",
+      "hue": "ink",
+      "tags": [
+        "shortcut",
+        "keyboard",
+        "hotkey",
+        "mac"
+      ],
+      "style": "stroke",
+      "label": "Command",
+      "component": "CommandIcon"
+    },
+    {
+      "name": "wifi-off",
+      "category": "Settings",
+      "hue": "ink",
+      "tags": [
+        "offline",
+        "disconnected",
+        "network",
+        "airplane"
+      ],
+      "style": "stroke",
+      "label": "Wifi off",
+      "component": "WifiOffIcon"
+    },
+    {
+      "name": "bluetooth-off",
+      "category": "Settings",
+      "hue": "ink",
+      "tags": [
+        "disconnected",
+        "wireless",
+        "disabled",
+        "pairing"
+      ],
+      "style": "stroke",
+      "label": "Bluetooth off",
+      "component": "BluetoothOffIcon"
+    },
+    {
+      "name": "map-pin-off",
+      "category": "Settings",
+      "hue": "ink",
+      "tags": [
+        "location",
+        "off",
+        "privacy",
+        "tracking"
+      ],
+      "style": "stroke",
+      "label": "Map pin off",
+      "component": "MapPinOffIcon"
+    },
+    {
+      "name": "users-group",
+      "category": "Settings",
+      "hue": "indigo",
+      "tags": [
+        "team",
+        "members",
+        "workspace",
+        "organization"
+      ],
+      "style": "stroke",
+      "label": "Users group",
+      "component": "UsersGroupIcon"
+    },
+    {
+      "name": "api-app",
+      "category": "Settings",
+      "hue": "teal",
+      "tags": [
+        "developer",
+        "app",
+        "tokens",
+        "integration"
+      ],
+      "style": "stroke",
+      "label": "Api app",
+      "component": "ApiAppIcon"
+    },
+    {
+      "name": "receipt-tax",
+      "category": "Settings",
+      "hue": "green",
+      "tags": [
+        "tax",
+        "billing",
+        "vat",
+        "invoice"
+      ],
+      "style": "stroke",
+      "label": "Receipt tax",
+      "component": "ReceiptTaxIcon"
+    },
+    {
+      "name": "sign-in",
+      "category": "Auth",
+      "hue": "blue",
+      "tags": [
+        "enter",
+        "account",
+        "session",
+        "access",
+        "door"
+      ],
+      "style": "stroke",
+      "label": "Sign in",
+      "component": "SignInIcon"
+    },
+    {
+      "name": "sign-out",
+      "category": "Auth",
+      "hue": "rose",
+      "tags": [
+        "leave",
+        "exit",
+        "session",
+        "account",
+        "quit"
+      ],
+      "style": "stroke",
+      "label": "Sign out",
+      "component": "SignOutIcon"
+    },
+    {
+      "name": "user-check",
+      "category": "Auth",
+      "hue": "green",
+      "tags": [
+        "verified",
+        "account",
+        "approved",
+        "member"
+      ],
+      "style": "stroke",
+      "label": "User check",
+      "component": "UserCheckIcon"
+    },
+    {
+      "name": "user-x",
+      "category": "Auth",
+      "hue": "red",
+      "tags": [
+        "remove",
+        "blocked",
+        "account",
+        "denied"
+      ],
+      "style": "stroke",
+      "label": "User x",
+      "component": "UserXIcon"
+    },
+    {
+      "name": "user-minus",
+      "category": "Auth",
+      "hue": "rose",
+      "tags": [
+        "remove",
+        "unfollow",
+        "member",
+        "account"
+      ],
+      "style": "stroke",
+      "label": "User minus",
+      "component": "UserMinusIcon"
+    },
+    {
+      "name": "user-edit",
+      "category": "Auth",
+      "hue": "blue",
+      "tags": [
+        "edit",
+        "profile",
+        "account",
+        "update"
+      ],
+      "style": "stroke",
+      "label": "User edit",
+      "component": "UserEditIcon"
+    },
+    {
+      "name": "user-question",
+      "category": "Auth",
+      "hue": "amber",
+      "tags": [
+        "forgot",
+        "account",
+        "unknown",
+        "recover"
+      ],
+      "style": "stroke",
+      "label": "User question",
+      "component": "UserQuestionIcon"
+    },
+    {
+      "name": "users-plus",
+      "category": "Auth",
+      "hue": "indigo",
+      "tags": [
+        "invite",
+        "team",
+        "members",
+        "join"
+      ],
+      "style": "stroke",
+      "label": "Users plus",
+      "component": "UsersPlusIcon"
+    },
+    {
+      "name": "id",
+      "category": "Auth",
+      "hue": "indigo",
+      "tags": [
+        "identity",
+        "card",
+        "badge",
+        "license"
+      ],
+      "style": "stroke",
+      "label": "Id",
+      "component": "IdIcon"
+    },
+    {
+      "name": "id-badge",
+      "category": "Auth",
+      "hue": "blue",
+      "tags": [
+        "employee",
+        "badge",
+        "pass",
+        "identity"
+      ],
+      "style": "stroke",
+      "label": "Id badge",
+      "component": "IdBadgeIcon"
+    },
+    {
+      "name": "lock-open",
+      "category": "Auth",
+      "hue": "green",
+      "tags": [
+        "unlocked",
+        "open",
+        "access",
+        "unlock"
+      ],
+      "style": "stroke",
+      "label": "Lock open",
+      "component": "LockOpenIcon"
+    },
+    {
+      "name": "lock-password",
+      "category": "Auth",
+      "hue": "violet",
+      "tags": [
+        "pin",
+        "code",
+        "secret",
+        "passcode"
+      ],
+      "style": "stroke",
+      "label": "Lock password",
+      "component": "LockPasswordIcon"
+    },
+    {
+      "name": "lock-access",
+      "category": "Auth",
+      "hue": "indigo",
+      "tags": [
+        "restricted",
+        "secure",
+        "area",
+        "access"
+      ],
+      "style": "stroke",
+      "label": "Lock access",
+      "component": "LockAccessIcon"
+    },
+    {
+      "name": "forgot-password",
+      "category": "Auth",
+      "hue": "amber",
+      "tags": [
+        "reset",
+        "recover",
+        "password",
+        "help"
+      ],
+      "style": "stroke",
+      "label": "Forgot password",
+      "component": "ForgotPasswordIcon"
+    },
+    {
+      "name": "password",
+      "category": "Auth",
+      "hue": "indigo",
+      "tags": [
+        "asterisk",
+        "secret",
+        "field",
+        "masked"
+      ],
+      "style": "stroke",
+      "label": "Password",
+      "component": "PasswordIcon"
+    },
+    {
+      "name": "two-factor",
+      "category": "Auth",
+      "hue": "teal",
+      "tags": [
+        "otp",
+        "code",
+        "verification",
+        "second"
+      ],
+      "style": "stroke",
+      "label": "Two factor",
+      "component": "TwoFactorIcon"
+    },
+    {
+      "name": "sms-code",
+      "category": "Auth",
+      "hue": "cyan",
+      "tags": [
+        "otp",
+        "text",
+        "verification",
+        "phone"
+      ],
+      "style": "stroke",
+      "label": "Sms code",
+      "component": "SmsCodeIcon"
+    },
+    {
+      "name": "mail-check",
+      "category": "Auth",
+      "hue": "green",
+      "tags": [
+        "verify",
+        "email",
+        "confirmed",
+        "address"
+      ],
+      "style": "stroke",
+      "label": "Mail check",
+      "component": "MailCheckIcon"
+    },
+    {
+      "name": "magic-link",
+      "category": "Auth",
+      "hue": "violet",
+      "tags": [
+        "passwordless",
+        "email",
+        "link",
+        "instant"
+      ],
+      "style": "stroke",
+      "label": "Magic link",
+      "component": "MagicLinkIcon"
+    },
+    {
+      "name": "qrcode",
+      "category": "Auth",
+      "hue": "ink",
+      "tags": [
+        "scan",
+        "code",
+        "link",
+        "pair"
+      ],
+      "style": "stroke",
+      "label": "Qrcode",
+      "component": "QrcodeIcon"
+    },
+    {
+      "name": "scan",
+      "category": "Auth",
+      "hue": "cyan",
+      "tags": [
+        "scanner",
+        "camera",
+        "read",
+        "capture"
+      ],
+      "style": "stroke",
+      "label": "Scan",
+      "component": "ScanIcon"
+    },
+    {
+      "name": "user-scan",
+      "category": "Auth",
+      "hue": "teal",
+      "tags": [
+        "face",
+        "recognition",
+        "identity",
+        "biometric"
+      ],
+      "style": "stroke",
+      "label": "User scan",
+      "component": "UserScanIcon"
+    },
+    {
+      "name": "fingerprint-scan",
+      "category": "Auth",
+      "hue": "violet",
+      "tags": [
+        "biometric",
+        "touch",
+        "identity",
+        "unlock"
+      ],
+      "style": "stroke",
+      "label": "Fingerprint scan",
+      "component": "FingerprintScanIcon"
+    },
+    {
+      "name": "verified-badge",
+      "category": "Auth",
+      "hue": "blue",
+      "tags": [
+        "verified",
+        "official",
+        "trusted",
+        "check"
+      ],
+      "style": "fill",
+      "label": "Verified badge",
+      "component": "VerifiedBadgeIcon"
+    },
+    {
+      "name": "shield-x",
+      "category": "Auth",
+      "hue": "red",
+      "tags": [
+        "blocked",
+        "threat",
+        "denied",
+        "insecure"
+      ],
+      "style": "stroke",
+      "label": "Shield x",
+      "component": "ShieldXIcon"
+    },
+    {
+      "name": "devices",
+      "category": "Auth",
+      "hue": "sky",
+      "tags": [
+        "sessions",
+        "signed",
+        "devices",
+        "multiple"
+      ],
+      "style": "stroke",
+      "label": "Devices",
+      "component": "DevicesIcon"
+    },
+    {
+      "name": "ban",
+      "category": "Auth",
+      "hue": "red",
+      "tags": [
+        "block",
+        "forbidden",
+        "prohibited",
+        "denied"
+      ],
+      "style": "stroke",
+      "label": "Ban",
+      "component": "BanIcon"
+    },
+    {
+      "name": "door",
+      "category": "Auth",
+      "hue": "amber",
+      "tags": [
+        "entrance",
+        "doorway",
+        "enter",
+        "room"
+      ],
+      "style": "stroke",
+      "label": "Door",
+      "component": "DoorIcon"
+    },
+    {
+      "name": "door-exit",
+      "category": "Auth",
+      "hue": "rose",
+      "tags": [
+        "leave",
+        "exit",
+        "doorway",
+        "out"
+      ],
+      "style": "stroke",
+      "label": "Door exit",
+      "component": "DoorExitIcon"
+    },
+    {
+      "name": "key-off",
+      "category": "Auth",
+      "hue": "ink",
+      "tags": [
+        "revoked",
+        "expired",
+        "access",
+        "disabled"
+      ],
+      "style": "stroke",
+      "label": "Key off",
+      "component": "KeyOffIcon"
+    },
+    {
+      "name": "shopping-bag",
+      "category": "Commerce",
+      "hue": "pink",
+      "tags": [
+        "bag",
+        "store",
+        "purchase",
+        "retail"
+      ],
+      "style": "stroke",
+      "label": "Shopping bag",
+      "component": "ShoppingBagIcon"
+    },
+    {
+      "name": "shopping-cart-plus",
+      "category": "Commerce",
+      "hue": "blue",
+      "tags": [
+        "add",
+        "to",
+        "cart",
+        "buy",
+        "basket"
+      ],
+      "style": "stroke",
+      "label": "Shopping cart plus",
+      "component": "ShoppingCartPlusIcon"
+    },
+    {
+      "name": "shopping-cart-check",
+      "category": "Commerce",
+      "hue": "green",
+      "tags": [
+        "added",
+        "cart",
+        "order",
+        "confirmed"
+      ],
+      "style": "stroke",
+      "label": "Shopping cart check",
+      "component": "ShoppingCartCheckIcon"
+    },
+    {
+      "name": "shopping-cart-x",
+      "category": "Commerce",
+      "hue": "red",
+      "tags": [
+        "remove",
+        "cart",
+        "item",
+        "delete"
+      ],
+      "style": "stroke",
+      "label": "Shopping cart x",
+      "component": "ShoppingCartXIcon"
+    },
+    {
+      "name": "shopping-cart-off",
+      "category": "Commerce",
+      "hue": "ink",
+      "tags": [
+        "empty",
+        "cart",
+        "unavailable",
+        "nothing"
+      ],
+      "style": "stroke",
+      "label": "Shopping cart off",
+      "component": "ShoppingCartOffIcon"
+    },
+    {
+      "name": "tags",
+      "category": "Commerce",
+      "hue": "amber",
+      "tags": [
+        "labels",
+        "price",
+        "tagging",
+        "products"
+      ],
+      "style": "fill",
+      "label": "Tags",
+      "component": "TagsIcon"
+    },
+    {
+      "name": "receipt-refund",
+      "category": "Commerce",
+      "hue": "teal",
+      "tags": [
+        "refund",
+        "return",
+        "money",
+        "back"
+      ],
+      "style": "stroke",
+      "label": "Receipt refund",
+      "component": "ReceiptRefundIcon"
+    },
+    {
+      "name": "gift-card",
+      "category": "Commerce",
+      "hue": "fuchsia",
+      "tags": [
+        "voucher",
+        "present",
+        "credit",
+        "card"
+      ],
+      "style": "fill",
+      "label": "Gift card",
+      "component": "GiftCardIcon"
+    },
+    {
+      "name": "truck-delivery",
+      "category": "Commerce",
+      "hue": "orange",
+      "tags": [
+        "shipping",
+        "courier",
+        "dispatch",
+        "fast"
+      ],
+      "style": "stroke",
+      "label": "Truck delivery",
+      "component": "TruckDeliveryIcon"
+    },
+    {
+      "name": "truck-return",
+      "category": "Commerce",
+      "hue": "amber",
+      "tags": [
+        "returns",
+        "shipping",
+        "back",
+        "exchange"
+      ],
+      "style": "stroke",
+      "label": "Truck return",
+      "component": "TruckReturnIcon"
+    },
+    {
+      "name": "package-export",
+      "category": "Commerce",
+      "hue": "blue",
+      "tags": [
+        "ship",
+        "outbound",
+        "parcel",
+        "send"
+      ],
+      "style": "stroke",
+      "label": "Package export",
+      "component": "PackageExportIcon"
+    },
+    {
+      "name": "package-import",
+      "category": "Commerce",
+      "hue": "teal",
+      "tags": [
+        "received",
+        "inbound",
+        "parcel",
+        "arrive"
+      ],
+      "style": "stroke",
+      "label": "Package import",
+      "component": "PackageImportIcon"
+    },
+    {
+      "name": "barcode",
+      "category": "Commerce",
+      "hue": "ink",
+      "tags": [
+        "scan",
+        "product",
+        "sku",
+        "code"
+      ],
+      "style": "stroke",
+      "label": "Barcode",
+      "component": "BarcodeIcon"
+    },
+    {
+      "name": "sort-descending",
+      "category": "Commerce",
+      "hue": "indigo",
+      "tags": [
+        "order",
+        "sort",
+        "ranking",
+        "list"
+      ],
+      "style": "stroke",
+      "label": "Sort descending",
+      "component": "SortDescendingIcon"
+    },
+    {
+      "name": "rosette",
+      "category": "Commerce",
+      "hue": "amber",
+      "tags": [
+        "badge",
+        "quality",
+        "seal",
+        "award"
+      ],
+      "style": "fill",
+      "label": "Rosette",
+      "component": "RosetteIcon"
+    },
+    {
+      "name": "box",
+      "category": "Commerce",
+      "hue": "orange",
+      "tags": [
+        "parcel",
+        "package",
+        "carton",
+        "shipping"
+      ],
+      "style": "stroke",
+      "label": "Box",
+      "component": "BoxIcon"
+    },
+    {
+      "name": "building-warehouse",
+      "category": "Commerce",
+      "hue": "amber",
+      "tags": [
+        "warehouse",
+        "inventory",
+        "stock",
+        "storage"
+      ],
+      "style": "stroke",
+      "label": "Building warehouse",
+      "component": "BuildingWarehouseIcon"
+    },
+    {
+      "name": "percentage",
+      "category": "Commerce",
+      "hue": "rose",
+      "tags": [
+        "percent",
+        "discount",
+        "rate",
+        "sale"
+      ],
+      "style": "stroke",
+      "label": "Percentage",
+      "component": "PercentageIcon"
+    },
+    {
+      "name": "currency-dollar",
+      "category": "Commerce",
+      "hue": "green",
+      "tags": [
+        "usd",
+        "dollar",
+        "price",
+        "money"
+      ],
+      "style": "stroke",
+      "label": "Currency dollar",
+      "component": "CurrencyDollarIcon"
+    },
+    {
+      "name": "currency-euro",
+      "category": "Commerce",
+      "hue": "blue",
+      "tags": [
+        "eur",
+        "euro",
+        "price",
+        "money"
+      ],
+      "style": "stroke",
+      "label": "Currency euro",
+      "component": "CurrencyEuroIcon"
+    },
+    {
+      "name": "currency-pound",
+      "category": "Commerce",
+      "hue": "violet",
+      "tags": [
+        "gbp",
+        "pound",
+        "sterling",
+        "price"
+      ],
+      "style": "stroke",
+      "label": "Currency pound",
+      "component": "CurrencyPoundIcon"
+    },
+    {
+      "name": "currency-yen",
+      "category": "Commerce",
+      "hue": "rose",
+      "tags": [
+        "jpy",
+        "yen",
+        "japan",
+        "price"
+      ],
+      "style": "stroke",
+      "label": "Currency yen",
+      "component": "CurrencyYenIcon"
+    },
+    {
+      "name": "currency-rupee",
+      "category": "Commerce",
+      "hue": "orange",
+      "tags": [
+        "inr",
+        "rupee",
+        "india",
+        "price"
+      ],
+      "style": "stroke",
+      "label": "Currency rupee",
+      "component": "CurrencyRupeeIcon"
+    },
+    {
+      "name": "shopping-bag-check",
+      "category": "Commerce",
+      "hue": "green",
+      "tags": [
+        "ordered",
+        "bag",
+        "purchase",
+        "done"
+      ],
+      "style": "stroke",
+      "label": "Shopping bag check",
+      "component": "ShoppingBagCheckIcon"
+    },
+    {
+      "name": "ticket-off",
+      "category": "Commerce",
+      "hue": "ink",
+      "tags": [
+        "sold",
+        "out",
+        "cancelled",
+        "ticket",
+        "unavailable"
+      ],
+      "style": "stroke",
+      "label": "Ticket off",
+      "component": "TicketOffIcon"
+    },
+    {
+      "name": "cart-arrow-down",
+      "category": "Commerce",
+      "hue": "sky",
+      "tags": [
+        "checkout",
+        "cart",
+        "down",
+        "order"
+      ],
+      "style": "stroke",
+      "label": "Cart arrow down",
+      "component": "CartArrowDownIcon"
+    },
+    {
+      "name": "clipboard-list",
+      "category": "Commerce",
+      "hue": "blue",
+      "tags": [
+        "order",
+        "list",
+        "items",
+        "checklist"
+      ],
+      "style": "fill",
+      "label": "Clipboard list",
+      "component": "ClipboardListIcon"
+    },
+    {
+      "name": "scale-outline",
+      "category": "Commerce",
+      "hue": "teal",
+      "tags": [
+        "weight",
+        "weigh",
+        "grocery",
+        "kilogram"
+      ],
+      "style": "stroke",
+      "label": "Scale outline",
+      "component": "ScaleOutlineIcon"
+    },
+    {
+      "name": "coupon",
+      "category": "Commerce",
+      "hue": "green",
+      "tags": [
+        "discount",
+        "applied",
+        "coupon",
+        "valid"
+      ],
+      "style": "fill",
+      "label": "Coupon",
+      "component": "CouponIcon"
+    },
+    {
+      "name": "paper-bag",
+      "category": "Commerce",
+      "hue": "amber",
+      "tags": [
+        "grocery",
+        "takeaway",
+        "bag",
+        "shopping"
+      ],
+      "style": "stroke",
+      "label": "Paper bag",
+      "component": "PaperBagIcon"
+    },
+    {
+      "name": "bike-delivery",
+      "category": "Commerce",
+      "hue": "red",
+      "tags": [
+        "scooter",
+        "courier",
+        "delivery",
+        "rider"
+      ],
+      "style": "stroke",
+      "label": "Bike delivery",
+      "component": "BikeDeliveryIcon"
+    },
+    {
+      "name": "star-half",
+      "category": "Commerce",
+      "hue": "yellow",
+      "tags": [
+        "rating",
+        "review",
+        "half",
+        "score"
+      ],
+      "style": "fill",
+      "label": "Star half",
+      "component": "StarHalfIcon"
+    },
+    {
+      "name": "stars",
+      "category": "Commerce",
+      "hue": "amber",
+      "tags": [
+        "rating",
+        "reviews",
+        "quality",
+        "score"
+      ],
+      "style": "fill",
+      "label": "Stars",
+      "component": "StarsIcon"
+    },
+    {
+      "name": "thumb-down",
+      "category": "Commerce",
+      "hue": "rose",
+      "tags": [
+        "dislike",
+        "negative",
+        "review",
+        "bad"
+      ],
+      "style": "fill",
+      "label": "Thumb down",
+      "component": "ThumbDownIcon"
+    },
+    {
+      "name": "heart-plus",
+      "category": "Commerce",
+      "hue": "pink",
+      "tags": [
+        "wishlist",
+        "add",
+        "favorite",
+        "save"
+      ],
+      "style": "stroke",
+      "label": "Heart plus",
+      "component": "HeartPlusIcon"
+    },
+    {
+      "name": "basket-check",
+      "category": "Commerce",
+      "hue": "green",
+      "tags": [
+        "groceries",
+        "done",
+        "picked",
+        "order"
+      ],
+      "style": "stroke",
+      "label": "Basket check",
+      "component": "BasketCheckIcon"
+    },
+    {
+      "name": "scan-eye",
+      "category": "Commerce",
+      "hue": "cyan",
+      "tags": [
+        "inspect",
+        "scan",
+        "view",
+        "check"
+      ],
+      "style": "stroke",
+      "label": "Scan eye",
+      "component": "ScanEyeIcon"
+    },
+    {
+      "name": "cube-send",
+      "category": "Commerce",
+      "hue": "indigo",
+      "tags": [
+        "dispatch",
+        "send",
+        "box",
+        "ship"
+      ],
+      "style": "stroke",
+      "label": "Cube send",
+      "component": "CubeSendIcon"
+    },
+    {
+      "name": "calendar-dollar",
+      "category": "Commerce",
+      "hue": "green",
+      "tags": [
+        "subscription",
+        "renewal",
+        "billing",
+        "date"
+      ],
+      "style": "stroke",
+      "label": "Calendar dollar",
+      "component": "CalendarDollarIcon"
+    },
+    {
+      "name": "crown",
+      "category": "Commerce",
+      "hue": "amber",
+      "tags": [
+        "premium",
+        "vip",
+        "pro",
+        "plan"
+      ],
+      "style": "stroke",
+      "label": "Crown",
+      "component": "CrownIcon"
+    },
+    {
+      "name": "diamond",
+      "category": "Commerce",
+      "hue": "cyan",
+      "tags": [
+        "premium",
+        "gem",
+        "value",
+        "luxury"
+      ],
+      "style": "fill",
+      "label": "Diamond",
+      "component": "DiamondIcon"
+    },
+    {
+      "name": "building-bank",
+      "category": "Finance",
+      "hue": "emerald",
+      "tags": [
+        "bank",
+        "institution",
+        "finance",
+        "account"
+      ],
+      "style": "stroke",
+      "label": "Building bank",
+      "component": "BuildingBankIcon"
+    },
+    {
+      "name": "pig-money",
+      "category": "Finance",
+      "hue": "pink",
+      "tags": [
+        "savings",
+        "piggy",
+        "bank",
+        "save"
+      ],
+      "style": "stroke",
+      "label": "Pig money",
+      "component": "PigMoneyIcon"
+    },
+    {
+      "name": "report-money",
+      "category": "Finance",
+      "hue": "green",
+      "tags": [
+        "statement",
+        "report",
+        "earnings",
+        "summary"
+      ],
+      "style": "stroke",
+      "label": "Report money",
+      "component": "ReportMoneyIcon"
+    },
+    {
+      "name": "moneybag",
+      "category": "Finance",
+      "hue": "amber",
+      "tags": [
+        "bag",
+        "funds",
+        "capital",
+        "wealth"
+      ],
+      "style": "stroke",
+      "label": "Moneybag",
+      "component": "MoneybagIcon"
+    },
+    {
+      "name": "cash-banknote",
+      "category": "Finance",
+      "hue": "green",
+      "tags": [
+        "banknote",
+        "bill",
+        "note",
+        "paper"
+      ],
+      "style": "fill",
+      "label": "Cash banknote",
+      "component": "CashBanknoteIcon"
+    },
+    {
+      "name": "coins",
+      "category": "Finance",
+      "hue": "amber",
+      "tags": [
+        "change",
+        "cents",
+        "money",
+        "pile"
+      ],
+      "style": "stroke",
+      "label": "Coins",
+      "component": "CoinsIcon"
+    },
+    {
+      "name": "transfer",
+      "category": "Finance",
+      "hue": "blue",
+      "tags": [
+        "send",
+        "move",
+        "money",
+        "swap"
+      ],
+      "style": "stroke",
+      "label": "Transfer",
+      "component": "TransferIcon"
+    },
+    {
+      "name": "arrows-exchange",
+      "category": "Finance",
+      "hue": "indigo",
+      "tags": [
+        "exchange",
+        "swap",
+        "convert",
+        "trade"
+      ],
+      "style": "stroke",
+      "label": "Arrows exchange",
+      "component": "ArrowsExchangeIcon"
+    },
+    {
+      "name": "businessplan",
+      "category": "Finance",
+      "hue": "emerald",
+      "tags": [
+        "plan",
+        "strategy",
+        "investment",
+        "business"
+      ],
+      "style": "stroke",
+      "label": "Businessplan",
+      "component": "BusinessplanIcon"
+    },
+    {
+      "name": "chart-arrows",
+      "category": "Finance",
+      "hue": "teal",
+      "tags": [
+        "growth",
+        "chart",
+        "performance",
+        "direction"
+      ],
+      "style": "stroke",
+      "label": "Chart arrows",
+      "component": "ChartArrowsIcon"
+    },
+    {
+      "name": "safe",
+      "category": "Finance",
+      "hue": "ink",
+      "tags": [
+        "vault",
+        "secure",
+        "deposit",
+        "locked"
+      ],
+      "style": "stroke",
+      "label": "Safe",
+      "component": "SafeIcon"
+    },
+    {
+      "name": "currency-bitcoin",
+      "category": "Finance",
+      "hue": "orange",
+      "tags": [
+        "btc",
+        "bitcoin",
+        "crypto",
+        "coin"
+      ],
+      "style": "stroke",
+      "label": "Currency bitcoin",
+      "component": "CurrencyBitcoinIcon"
+    },
+    {
+      "name": "currency-ethereum",
+      "category": "Finance",
+      "hue": "violet",
+      "tags": [
+        "eth",
+        "ethereum",
+        "crypto",
+        "token"
+      ],
+      "style": "stroke",
+      "label": "Currency ethereum",
+      "component": "CurrencyEthereumIcon"
+    },
+    {
+      "name": "cash-register",
+      "category": "Finance",
+      "hue": "green",
+      "tags": [
+        "till",
+        "register",
+        "point",
+        "sale"
+      ],
+      "style": "stroke",
+      "label": "Cash register",
+      "component": "CashRegisterIcon"
+    },
+    {
+      "name": "credit-card-pay",
+      "category": "Finance",
+      "hue": "blue",
+      "tags": [
+        "pay",
+        "card",
+        "payment",
+        "charge"
+      ],
+      "style": "stroke",
+      "label": "Credit card pay",
+      "component": "CreditCardPayIcon"
+    },
+    {
+      "name": "credit-card-refund",
+      "category": "Finance",
+      "hue": "teal",
+      "tags": [
+        "refund",
+        "card",
+        "return",
+        "money"
+      ],
+      "style": "stroke",
+      "label": "Credit card refund",
+      "component": "CreditCardRefundIcon"
+    },
+    {
+      "name": "receipt-2",
+      "category": "Finance",
+      "hue": "amber",
+      "tags": [
+        "bill",
+        "expense",
+        "receipt",
+        "purchase"
+      ],
+      "style": "stroke",
+      "label": "Receipt 2",
+      "component": "Receipt2Icon"
+    },
+    {
+      "name": "invoice-dollar",
+      "category": "Finance",
+      "hue": "green",
+      "tags": [
+        "invoice",
+        "bill",
+        "billing",
+        "document"
+      ],
+      "style": "stroke",
+      "label": "Invoice dollar",
+      "component": "InvoiceDollarIcon"
+    },
+    {
+      "name": "wallet-off",
+      "category": "Finance",
+      "hue": "ink",
+      "tags": [
+        "no",
+        "funds",
+        "empty",
+        "disconnected",
+        "wallet"
+      ],
+      "style": "stroke",
+      "label": "Wallet off",
+      "component": "WalletOffIcon"
+    },
+    {
+      "name": "chart-pie-2",
+      "category": "Finance",
+      "hue": "violet",
+      "tags": [
+        "budget",
+        "split",
+        "allocation",
+        "portfolio"
+      ],
+      "style": "fill",
+      "label": "Chart pie 2",
+      "component": "ChartPie2Icon"
+    },
+    {
+      "name": "scale",
+      "category": "Finance",
+      "hue": "indigo",
+      "tags": [
+        "balance",
+        "justice",
+        "weigh",
+        "fair"
+      ],
+      "style": "stroke",
+      "label": "Scale",
+      "component": "ScaleIcon"
+    },
+    {
+      "name": "cash-off",
+      "category": "Finance",
+      "hue": "ink",
+      "tags": [
+        "cashless",
+        "no",
+        "cash",
+        "payment",
+        "card"
+      ],
+      "style": "stroke",
+      "label": "Cash off",
+      "component": "CashOffIcon"
+    },
+    {
+      "name": "mobile-pay",
+      "category": "Finance",
+      "hue": "emerald",
+      "tags": [
+        "phone",
+        "payment",
+        "mobile",
+        "pay"
+      ],
+      "style": "stroke",
+      "label": "Mobile pay",
+      "component": "MobilePayIcon"
+    },
+    {
+      "name": "contract",
+      "category": "Finance",
+      "hue": "sky",
+      "tags": [
+        "contract",
+        "agreement",
+        "sign",
+        "legal"
+      ],
+      "style": "stroke",
+      "label": "Contract",
+      "component": "ContractIcon"
+    },
+    {
+      "name": "pennant",
+      "category": "Finance",
+      "hue": "rose",
+      "tags": [
+        "milestone",
+        "goal",
+        "marker",
+        "flag"
+      ],
+      "style": "fill",
+      "label": "Pennant",
+      "component": "PennantIcon"
+    },
+    {
+      "name": "audit",
+      "category": "Finance",
+      "hue": "green",
+      "tags": [
+        "inspect",
+        "money",
+        "audit",
+        "review"
+      ],
+      "style": "fill",
+      "label": "Audit",
+      "component": "AuditIcon"
+    },
+    {
+      "name": "cash-move",
+      "category": "Finance",
+      "hue": "teal",
+      "tags": [
+        "move",
+        "money",
+        "transfer",
+        "payout"
+      ],
+      "style": "stroke",
+      "label": "Cash move",
+      "component": "CashMoveIcon"
+    },
+    {
+      "name": "cash-plus",
+      "category": "Finance",
+      "hue": "green",
+      "tags": [
+        "deposit",
+        "add",
+        "money",
+        "income"
+      ],
+      "style": "stroke",
+      "label": "Cash plus",
+      "component": "CashPlusIcon"
+    },
+    {
+      "name": "cash-minus",
+      "category": "Finance",
+      "hue": "rose",
+      "tags": [
+        "withdraw",
+        "expense",
+        "spend",
+        "outgoing"
+      ],
+      "style": "stroke",
+      "label": "Cash minus",
+      "component": "CashMinusIcon"
+    },
+    {
+      "name": "bitcoin",
+      "category": "Finance",
+      "hue": "orange",
+      "tags": [
+        "crypto",
+        "coin",
+        "bitcoin",
+        "token"
+      ],
+      "style": "fill",
+      "label": "Bitcoin",
+      "component": "BitcoinIcon"
+    },
+    {
+      "name": "coin-euro",
+      "category": "Finance",
+      "hue": "blue",
+      "tags": [
+        "euro",
+        "coin",
+        "money",
+        "change"
+      ],
+      "style": "fill",
+      "label": "Coin euro",
+      "component": "CoinEuroIcon"
+    },
+    {
+      "name": "coin-pound",
+      "category": "Finance",
+      "hue": "violet",
+      "tags": [
+        "pound",
+        "coin",
+        "sterling",
+        "change"
+      ],
+      "style": "fill",
+      "label": "Coin pound",
+      "component": "CoinPoundIcon"
+    },
+    {
+      "name": "coin-yen",
+      "category": "Finance",
+      "hue": "rose",
+      "tags": [
+        "yen",
+        "coin",
+        "japan",
+        "change"
+      ],
+      "style": "fill",
+      "label": "Coin yen",
+      "component": "CoinYenIcon"
+    },
+    {
+      "name": "coin-rupee",
+      "category": "Finance",
+      "hue": "orange",
+      "tags": [
+        "rupee",
+        "coin",
+        "india",
+        "change"
+      ],
+      "style": "fill",
+      "label": "Coin rupee",
+      "component": "CoinRupeeIcon"
+    },
+    {
+      "name": "contactless",
+      "category": "Finance",
+      "hue": "sky",
+      "tags": [
+        "tap",
+        "pay",
+        "nfc",
+        "wireless",
+        "card"
+      ],
+      "style": "stroke",
+      "label": "Contactless",
+      "component": "ContactlessIcon"
+    },
+    {
+      "name": "packages",
+      "category": "Commerce",
+      "hue": "orange",
+      "tags": [
+        "parcels",
+        "boxes",
+        "bulk",
+        "shipment"
+      ],
+      "style": "stroke",
+      "label": "Packages",
+      "component": "PackagesIcon"
+    },
+    {
+      "name": "hash",
+      "category": "Communication",
+      "hue": "indigo",
+      "tags": [
+        "hashtag",
+        "channel",
+        "topic",
+        "number"
+      ],
+      "style": "stroke",
+      "label": "Hash",
+      "component": "HashIcon"
+    },
+    {
+      "name": "checks",
+      "category": "Communication",
+      "hue": "sky",
+      "tags": [
+        "read",
+        "delivered",
+        "seen",
+        "double"
+      ],
+      "style": "stroke",
+      "label": "Checks",
+      "component": "ChecksIcon"
+    },
+    {
+      "name": "message-reply",
+      "category": "Communication",
+      "hue": "blue",
+      "tags": [
+        "reply",
+        "respond",
+        "answer",
+        "thread"
+      ],
+      "style": "stroke",
+      "label": "Message reply",
+      "component": "MessageReplyIcon"
+    },
+    {
+      "name": "message-forward",
+      "category": "Communication",
+      "hue": "violet",
+      "tags": [
+        "forward",
+        "share",
+        "pass",
+        "message"
+      ],
+      "style": "stroke",
+      "label": "Message forward",
+      "component": "MessageForwardIcon"
+    },
+    {
+      "name": "message-plus",
+      "category": "Communication",
+      "hue": "green",
+      "tags": [
+        "new",
+        "message",
+        "compose",
+        "start"
+      ],
+      "style": "stroke",
+      "label": "Message plus",
+      "component": "MessagePlusIcon"
+    },
+    {
+      "name": "message-off",
+      "category": "Communication",
+      "hue": "ink",
+      "tags": [
+        "no",
+        "messages",
+        "muted",
+        "empty"
+      ],
+      "style": "stroke",
+      "label": "Message off",
+      "component": "MessageOffIcon"
+    },
+    {
+      "name": "message-dots",
+      "category": "Communication",
+      "hue": "sky",
+      "tags": [
+        "typing",
+        "chatting",
+        "bubble",
+        "ellipsis"
+      ],
+      "style": "stroke",
+      "label": "Message dots",
+      "component": "MessageDotsIcon"
+    },
+    {
+      "name": "message-question",
+      "category": "Communication",
+      "hue": "amber",
+      "tags": [
+        "ask",
+        "question",
+        "support",
+        "help"
+      ],
+      "style": "stroke",
+      "label": "Message question",
+      "component": "MessageQuestionIcon"
+    },
+    {
+      "name": "message-heart",
+      "category": "Communication",
+      "hue": "pink",
+      "tags": [
+        "love",
+        "reaction",
+        "kind",
+        "message"
+      ],
+      "style": "stroke",
+      "label": "Message heart",
+      "component": "MessageHeartIcon"
+    },
+    {
+      "name": "message-report",
+      "category": "Communication",
+      "hue": "red",
+      "tags": [
+        "report",
+        "flag",
+        "abuse",
+        "message"
+      ],
+      "style": "fill",
+      "label": "Message report",
+      "component": "MessageReportIcon"
+    },
+    {
+      "name": "mood-plus",
+      "category": "Communication",
+      "hue": "amber",
+      "tags": [
+        "react",
+        "emoji",
+        "add",
+        "reaction"
+      ],
+      "style": "stroke",
+      "label": "Mood plus",
+      "component": "MoodPlusIcon"
+    },
+    {
+      "name": "mood-heart",
+      "category": "Communication",
+      "hue": "pink",
+      "tags": [
+        "love",
+        "emoji",
+        "adore",
+        "reaction"
+      ],
+      "style": "stroke",
+      "label": "Mood heart",
+      "component": "MoodHeartIcon"
+    },
+    {
+      "name": "sticker",
+      "category": "Communication",
+      "hue": "lime",
+      "tags": [
+        "sticker",
+        "emoji",
+        "fun",
+        "decal"
+      ],
+      "style": "stroke",
+      "label": "Sticker",
+      "component": "StickerIcon"
+    },
+    {
+      "name": "gif",
+      "category": "Communication",
+      "hue": "fuchsia",
+      "tags": [
+        "animation",
+        "gif",
+        "reaction",
+        "meme"
+      ],
+      "style": "stroke",
+      "label": "Gif",
+      "component": "GifIcon"
+    },
+    {
+      "name": "headset",
+      "category": "Communication",
+      "hue": "indigo",
+      "tags": [
+        "support",
+        "agent",
+        "help",
+        "desk"
+      ],
+      "style": "stroke",
+      "label": "Headset",
+      "component": "HeadsetIcon"
+    },
+    {
+      "name": "repeat",
+      "category": "Communication",
+      "hue": "green",
+      "tags": [
+        "repost",
+        "loop",
+        "again",
+        "retweet"
+      ],
+      "style": "stroke",
+      "label": "Repeat",
+      "component": "RepeatIcon"
+    },
+    {
+      "name": "live",
+      "category": "Communication",
+      "hue": "red",
+      "tags": [
+        "livestream",
+        "broadcast",
+        "camera",
+        "live"
+      ],
+      "style": "fill",
+      "label": "Live",
+      "component": "LiveIcon"
+    },
+    {
+      "name": "broadcast",
+      "category": "Communication",
+      "hue": "rose",
+      "tags": [
+        "stream",
+        "on",
+        "air",
+        "signal"
+      ],
+      "style": "stroke",
+      "label": "Broadcast",
+      "component": "BroadcastIcon"
+    },
+    {
+      "name": "rss",
+      "category": "Communication",
+      "hue": "orange",
+      "tags": [
+        "feed",
+        "subscribe",
+        "news",
+        "syndication"
+      ],
+      "style": "stroke",
+      "label": "Rss",
+      "component": "RssIcon"
+    },
+    {
+      "name": "news",
+      "category": "Communication",
+      "hue": "blue",
+      "tags": [
+        "newspaper",
+        "articles",
+        "headlines",
+        "press"
+      ],
+      "style": "stroke",
+      "label": "News",
+      "component": "NewsIcon"
+    },
+    {
+      "name": "speakerphone",
+      "category": "Communication",
+      "hue": "orange",
+      "tags": [
+        "announce",
+        "megaphone",
+        "marketing",
+        "shout"
+      ],
+      "style": "stroke",
+      "label": "Speakerphone",
+      "component": "SpeakerphoneIcon"
+    },
+    {
+      "name": "mail-forward",
+      "category": "Communication",
+      "hue": "violet",
+      "tags": [
+        "forward",
+        "email",
+        "pass",
+        "along"
+      ],
+      "style": "stroke",
+      "label": "Mail forward",
+      "component": "MailForwardIcon"
+    },
+    {
+      "name": "mail-plus",
+      "category": "Communication",
+      "hue": "green",
+      "tags": [
+        "compose",
+        "new",
+        "email",
+        "write"
+      ],
+      "style": "stroke",
+      "label": "Mail plus",
+      "component": "MailPlusIcon"
+    },
+    {
+      "name": "phone-call",
+      "category": "Communication",
+      "hue": "green",
+      "tags": [
+        "calling",
+        "ringing",
+        "call",
+        "active"
+      ],
+      "style": "stroke",
+      "label": "Phone call",
+      "component": "PhoneCallIcon"
+    },
+    {
+      "name": "phone-off",
+      "category": "Communication",
+      "hue": "red",
+      "tags": [
+        "hang",
+        "up",
+        "end",
+        "call",
+        "decline"
+      ],
+      "style": "stroke",
+      "label": "Phone off",
+      "component": "PhoneOffIcon"
+    },
+    {
+      "name": "phone-incoming",
+      "category": "Communication",
+      "hue": "emerald",
+      "tags": [
+        "incoming",
+        "call",
+        "receive",
+        "ring"
+      ],
+      "style": "stroke",
+      "label": "Phone incoming",
+      "component": "PhoneIncomingIcon"
+    },
+    {
+      "name": "phone-outgoing",
+      "category": "Communication",
+      "hue": "sky",
+      "tags": [
+        "outgoing",
+        "call",
+        "dial",
+        "ring"
+      ],
+      "style": "stroke",
+      "label": "Phone outgoing",
+      "component": "PhoneOutgoingIcon"
+    },
+    {
+      "name": "video-off",
+      "category": "Communication",
+      "hue": "ink",
+      "tags": [
+        "camera",
+        "off",
+        "video",
+        "disabled"
+      ],
+      "style": "stroke",
+      "label": "Video off",
+      "component": "VideoOffIcon"
+    },
+    {
+      "name": "microphone-off",
+      "category": "Communication",
+      "hue": "ink",
+      "tags": [
+        "mute",
+        "mic",
+        "silent",
+        "audio"
+      ],
+      "style": "stroke",
+      "label": "Microphone off",
+      "component": "MicrophoneOffIcon"
+    },
+    {
+      "name": "address-book",
+      "category": "Communication",
+      "hue": "amber",
+      "tags": [
+        "contacts",
+        "directory",
+        "people",
+        "book"
+      ],
+      "style": "stroke",
+      "label": "Address book",
+      "component": "AddressBookIcon"
+    },
+    {
+      "name": "contacts",
+      "category": "People",
+      "hue": "blue",
+      "tags": [
+        "contacts",
+        "people",
+        "address",
+        "list"
+      ],
+      "style": "stroke",
+      "label": "Contacts",
+      "component": "ContactsIcon"
+    },
+    {
+      "name": "user-heart",
+      "category": "People",
+      "hue": "pink",
+      "tags": [
+        "friend",
+        "favorite",
+        "person",
+        "follow"
+      ],
+      "style": "stroke",
+      "label": "User heart",
+      "component": "UserHeartIcon"
+    },
+    {
+      "name": "user-star",
+      "category": "People",
+      "hue": "amber",
+      "tags": [
+        "vip",
+        "featured",
+        "person",
+        "star"
+      ],
+      "style": "stroke",
+      "label": "User star",
+      "component": "UserStarIcon"
+    },
+    {
+      "name": "users-minus",
+      "category": "People",
+      "hue": "rose",
+      "tags": [
+        "remove",
+        "members",
+        "team",
+        "group"
+      ],
+      "style": "stroke",
+      "label": "Users minus",
+      "component": "UsersMinusIcon"
+    },
+    {
+      "name": "mood-sad",
+      "category": "People",
+      "hue": "blue",
+      "tags": [
+        "sad",
+        "unhappy",
+        "emoji",
+        "down"
+      ],
+      "style": "fill",
+      "label": "Mood sad",
+      "component": "MoodSadIcon"
+    },
+    {
+      "name": "mood-cry",
+      "category": "People",
+      "hue": "sky",
+      "tags": [
+        "crying",
+        "upset",
+        "emoji",
+        "tears"
+      ],
+      "style": "stroke",
+      "label": "Mood cry",
+      "component": "MoodCryIcon"
+    },
+    {
+      "name": "mood-angry",
+      "category": "People",
+      "hue": "red",
+      "tags": [
+        "angry",
+        "mad",
+        "emoji",
+        "furious"
+      ],
+      "style": "fill",
+      "label": "Mood angry",
+      "component": "MoodAngryIcon"
+    },
+    {
+      "name": "mood-wink",
+      "category": "People",
+      "hue": "amber",
+      "tags": [
+        "wink",
+        "playful",
+        "emoji",
+        "cheeky"
+      ],
+      "style": "stroke",
+      "label": "Mood wink",
+      "component": "MoodWinkIcon"
+    },
+    {
+      "name": "mood-surprised",
+      "category": "People",
+      "hue": "orange",
+      "tags": [
+        "surprised",
+        "shocked",
+        "emoji",
+        "wow"
+      ],
+      "style": "stroke",
+      "label": "Mood surprised",
+      "component": "MoodSurprisedIcon"
+    },
+    {
+      "name": "mood-empty",
+      "category": "People",
+      "hue": "ink",
+      "tags": [
+        "neutral",
+        "blank",
+        "emoji",
+        "meh"
+      ],
+      "style": "fill",
+      "label": "Mood empty",
+      "component": "MoodEmptyIcon"
+    },
+    {
+      "name": "mood-neutral",
+      "category": "People",
+      "hue": "cream",
+      "tags": [
+        "neutral",
+        "okay",
+        "emoji",
+        "flat"
+      ],
+      "style": "fill",
+      "label": "Mood neutral",
+      "component": "MoodNeutralIcon"
+    },
+    {
+      "name": "hand-wave",
+      "category": "People",
+      "hue": "amber",
+      "tags": [
+        "wave",
+        "hello",
+        "greeting",
+        "hand"
+      ],
+      "style": "stroke",
+      "label": "Hand wave",
+      "component": "HandWaveIcon"
+    },
+    {
+      "name": "hand-stop",
+      "category": "People",
+      "hue": "red",
+      "tags": [
+        "stop",
+        "halt",
+        "raise",
+        "hand"
+      ],
+      "style": "stroke",
+      "label": "Hand stop",
+      "component": "HandStopIcon"
+    },
+    {
+      "name": "hand-click",
+      "category": "People",
+      "hue": "blue",
+      "tags": [
+        "tap",
+        "click",
+        "press",
+        "touch"
+      ],
+      "style": "stroke",
+      "label": "Hand click",
+      "component": "HandClickIcon"
+    },
+    {
+      "name": "alert-octagon",
+      "category": "Time & Alerts",
+      "hue": "red",
+      "tags": [
+        "stop",
+        "critical",
+        "error",
+        "danger"
+      ],
+      "style": "fill",
+      "label": "Alert octagon",
+      "component": "AlertOctagonIcon"
+    },
+    {
+      "name": "error-404",
+      "category": "Time & Alerts",
+      "hue": "rose",
+      "tags": [
+        "not",
+        "found",
+        "missing",
+        "page",
+        "broken"
+      ],
+      "style": "stroke",
+      "label": "Error 404",
+      "component": "Error404Icon"
+    },
+    {
+      "name": "server-off",
+      "category": "Time & Alerts",
+      "hue": "ink",
+      "tags": [
+        "down",
+        "outage",
+        "offline",
+        "server"
+      ],
+      "style": "stroke",
+      "label": "Server off",
+      "component": "ServerOffIcon"
+    },
+    {
+      "name": "plug-off",
+      "category": "Time & Alerts",
+      "hue": "ink",
+      "tags": [
+        "disconnected",
+        "unplugged",
+        "offline",
+        "power"
+      ],
+      "style": "stroke",
+      "label": "Plug off",
+      "component": "PlugOffIcon"
+    },
+    {
+      "name": "refresh-alert",
+      "category": "Time & Alerts",
+      "hue": "amber",
+      "tags": [
+        "sync",
+        "failed",
+        "retry",
+        "refresh"
+      ],
+      "style": "stroke",
+      "label": "Refresh alert",
+      "component": "RefreshAlertIcon"
+    },
+    {
+      "name": "loader",
+      "category": "Time & Alerts",
+      "hue": "sky",
+      "tags": [
+        "loading",
+        "spinner",
+        "busy",
+        "wait"
+      ],
+      "style": "stroke",
+      "label": "Loader",
+      "component": "LoaderIcon"
+    },
+    {
+      "name": "loader-2",
+      "category": "Time & Alerts",
+      "hue": "indigo",
+      "tags": [
+        "loading",
+        "spinner",
+        "progress",
+        "circle"
+      ],
+      "style": "stroke",
+      "label": "Loader 2",
+      "component": "Loader2Icon"
+    },
+    {
+      "name": "clock-pause",
+      "category": "Time & Alerts",
+      "hue": "amber",
+      "tags": [
+        "paused",
+        "waiting",
+        "hold",
+        "time"
+      ],
+      "style": "stroke",
+      "label": "Clock pause",
+      "component": "ClockPauseIcon"
+    },
+    {
+      "name": "circle-dashed-check",
+      "category": "Time & Alerts",
+      "hue": "green",
+      "tags": [
+        "partial",
+        "done",
+        "check",
+        "progress"
+      ],
+      "style": "stroke",
+      "label": "Dashed check",
+      "component": "CircleDashedCheckIcon"
+    },
+    {
+      "name": "square-check",
+      "category": "Time & Alerts",
+      "hue": "green",
+      "tags": [
+        "checkbox",
+        "done",
+        "checked",
+        "complete"
+      ],
+      "style": "fill",
+      "label": "Square check",
+      "component": "SquareCheckIcon"
+    },
+    {
+      "name": "square-x",
+      "category": "Time & Alerts",
+      "hue": "red",
+      "tags": [
+        "close",
+        "remove",
+        "box",
+        "cancel"
+      ],
+      "style": "fill",
+      "label": "Square x",
+      "component": "SquareXIcon"
+    },
+    {
+      "name": "exclamation-circle",
+      "category": "Time & Alerts",
+      "hue": "orange",
+      "tags": [
+        "attention",
+        "important",
+        "notice",
+        "warning"
+      ],
+      "style": "fill",
+      "label": "Exclamation",
+      "component": "ExclamationCircleIcon"
+    },
+    {
+      "name": "info-square",
+      "category": "Time & Alerts",
+      "hue": "blue",
+      "tags": [
+        "information",
+        "details",
+        "note",
+        "about"
+      ],
+      "style": "fill",
+      "label": "Info square",
+      "component": "InfoSquareIcon"
+    },
+    {
+      "name": "circle-minus",
+      "category": "Time & Alerts",
+      "hue": "rose",
+      "tags": [
+        "remove",
+        "minus",
+        "subtract",
+        "less"
+      ],
+      "style": "stroke",
+      "label": "Minus",
+      "component": "CircleMinusIcon"
+    },
+    {
+      "name": "bell-plus",
+      "category": "Time & Alerts",
+      "hue": "amber",
+      "tags": [
+        "subscribe",
+        "notify",
+        "alert",
+        "add"
+      ],
+      "style": "fill",
+      "label": "Bell plus",
+      "component": "BellPlusIcon"
+    },
+    {
+      "name": "bell-check",
+      "category": "Time & Alerts",
+      "hue": "green",
+      "tags": [
+        "subscribed",
+        "notified",
+        "alert",
+        "done"
+      ],
+      "style": "stroke",
+      "label": "Bell check",
+      "component": "BellCheckIcon"
+    },
+    {
+      "name": "bell-x",
+      "category": "Time & Alerts",
+      "hue": "red",
+      "tags": [
+        "unsubscribe",
+        "stop",
+        "alerts",
+        "remove"
+      ],
+      "style": "fill",
+      "label": "Bell x",
+      "component": "BellXIcon"
+    },
+    {
+      "name": "alarm-snooze",
+      "category": "Time & Alerts",
+      "hue": "violet",
+      "tags": [
+        "snooze",
+        "later",
+        "delay",
+        "alarm"
+      ],
+      "style": "fill",
+      "label": "Alarm snooze",
+      "component": "AlarmSnoozeIcon"
+    },
+    {
+      "name": "stopwatch",
+      "category": "Time & Alerts",
+      "hue": "orange",
+      "tags": [
+        "timer",
+        "lap",
+        "race",
+        "time"
+      ],
+      "style": "stroke",
+      "label": "Stopwatch",
+      "component": "StopwatchIcon"
+    },
+    {
+      "name": "progress",
+      "category": "Time & Alerts",
+      "hue": "blue",
+      "tags": [
+        "progress",
+        "loading",
+        "partial",
+        "status"
+      ],
+      "style": "stroke",
+      "label": "Progress",
+      "component": "ProgressIcon"
+    },
+    {
+      "name": "inbox-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "empty",
+        "inbox",
+        "nothing",
+        "cleared"
+      ],
+      "style": "stroke",
+      "label": "Inbox off",
+      "component": "InboxOffIcon"
+    },
+    {
+      "name": "search-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "no",
+        "results",
+        "nothing",
+        "found",
+        "empty"
+      ],
+      "style": "stroke",
+      "label": "Search off",
+      "component": "SearchOffIcon"
+    },
+    {
+      "name": "folder-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "empty",
+        "folder",
+        "missing",
+        "nothing"
+      ],
+      "style": "stroke",
+      "label": "Folder off",
+      "component": "FolderOffIcon"
+    },
+    {
+      "name": "file-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "no",
+        "file",
+        "missing",
+        "empty",
+        "document"
+      ],
+      "style": "stroke",
+      "label": "File off",
+      "component": "FileOffIcon"
+    },
+    {
+      "name": "photo-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "no",
+        "image",
+        "missing",
+        "picture",
+        "empty"
+      ],
+      "style": "stroke",
+      "label": "Photo off",
+      "component": "PhotoOffIcon"
+    },
+    {
+      "name": "cloud-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "offline",
+        "no",
+        "cloud",
+        "disconnected",
+        "sync"
+      ],
+      "style": "stroke",
+      "label": "Cloud off",
+      "component": "CloudOffIcon"
+    },
+    {
+      "name": "database-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "no",
+        "data",
+        "empty",
+        "database",
+        "missing"
+      ],
+      "style": "stroke",
+      "label": "Database off",
+      "component": "DatabaseOffIcon"
+    },
+    {
+      "name": "box-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "empty",
+        "box",
+        "nothing",
+        "out",
+        "stock"
+      ],
+      "style": "stroke",
+      "label": "Box off",
+      "component": "BoxOffIcon"
+    },
+    {
+      "name": "calendar-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "no",
+        "events",
+        "free",
+        "empty",
+        "calendar"
+      ],
+      "style": "stroke",
+      "label": "Calendar off",
+      "component": "CalendarOffIcon"
+    },
+    {
+      "name": "list-search",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "search",
+        "list",
+        "results",
+        "lookup"
+      ],
+      "style": "stroke",
+      "label": "List search",
+      "component": "ListSearchIcon"
+    },
+    {
+      "name": "ghost",
+      "category": "Interface",
+      "hue": "violet",
+      "tags": [
+        "empty",
+        "spooky",
+        "nothing",
+        "here"
+      ],
+      "style": "fill",
+      "label": "Ghost",
+      "component": "GhostIcon"
+    },
+    {
+      "name": "telescope",
+      "category": "Interface",
+      "hue": "indigo",
+      "tags": [
+        "explore",
+        "discover",
+        "look",
+        "far"
+      ],
+      "style": "stroke",
+      "label": "Telescope",
+      "component": "TelescopeIcon"
+    },
+    {
+      "name": "plant",
+      "category": "Interface",
+      "hue": "green",
+      "tags": [
+        "grow",
+        "start",
+        "fresh",
+        "empty"
+      ],
+      "style": "stroke",
+      "label": "Plant",
+      "component": "PlantIcon"
+    },
+    {
+      "name": "moon-stars",
+      "category": "Interface",
+      "hue": "indigo",
+      "tags": [
+        "night",
+        "quiet",
+        "sleep",
+        "calm"
+      ],
+      "style": "stroke",
+      "label": "Moon stars",
+      "component": "MoonStarsIcon"
+    },
+    {
+      "name": "player-stop",
+      "category": "Media",
+      "hue": "red",
+      "tags": [
+        "stop",
+        "halt",
+        "end",
+        "playback"
+      ],
+      "style": "fill",
+      "label": "Stop",
+      "component": "PlayerStopIcon"
+    },
+    {
+      "name": "player-skip-back",
+      "category": "Media",
+      "hue": "blue",
+      "tags": [
+        "previous",
+        "back",
+        "rewind",
+        "skip"
+      ],
+      "style": "fill",
+      "label": "Skip back",
+      "component": "PlayerSkipBackIcon"
+    },
+    {
+      "name": "player-track-next",
+      "category": "Media",
+      "hue": "indigo",
+      "tags": [
+        "next",
+        "track",
+        "forward",
+        "song"
+      ],
+      "style": "fill",
+      "label": "Track next",
+      "component": "PlayerTrackNextIcon"
+    },
+    {
+      "name": "player-track-prev",
+      "category": "Media",
+      "hue": "indigo",
+      "tags": [
+        "previous",
+        "track",
+        "back",
+        "song"
+      ],
+      "style": "fill",
+      "label": "Track prev",
+      "component": "PlayerTrackPrevIcon"
+    },
+    {
+      "name": "player-record",
+      "category": "Media",
+      "hue": "red",
+      "tags": [
+        "record",
+        "rec",
+        "capture",
+        "live"
+      ],
+      "style": "fill",
+      "label": "Record",
+      "component": "PlayerRecordIcon"
+    },
+    {
+      "name": "player-eject",
+      "category": "Media",
+      "hue": "ink",
+      "tags": [
+        "eject",
+        "remove",
+        "disc",
+        "media"
+      ],
+      "style": "fill",
+      "label": "Eject",
+      "component": "PlayerEjectIcon"
+    },
+    {
+      "name": "shuffle",
+      "category": "Media",
+      "hue": "fuchsia",
+      "tags": [
+        "random",
+        "shuffle",
+        "mix",
+        "order"
+      ],
+      "style": "stroke",
+      "label": "Shuffle",
+      "component": "ShuffleIcon"
+    },
+    {
+      "name": "volume-off",
+      "category": "Media",
+      "hue": "ink",
+      "tags": [
+        "mute",
+        "silent",
+        "sound",
+        "off"
+      ],
+      "style": "stroke",
+      "label": "Volume off",
+      "component": "VolumeOffIcon"
+    },
+    {
+      "name": "volume-2",
+      "category": "Media",
+      "hue": "sky",
+      "tags": [
+        "low",
+        "volume",
+        "quiet",
+        "sound"
+      ],
+      "style": "stroke",
+      "label": "Volume 2",
+      "component": "Volume2Icon"
+    },
+    {
+      "name": "volume-3",
+      "category": "Media",
+      "hue": "ink",
+      "tags": [
+        "muted",
+        "speaker",
+        "silent",
+        "audio"
+      ],
+      "style": "stroke",
+      "label": "Volume 3",
+      "component": "Volume3Icon"
+    },
+    {
+      "name": "playlist",
+      "category": "Media",
+      "hue": "violet",
+      "tags": [
+        "queue",
+        "list",
+        "songs",
+        "tracks"
+      ],
+      "style": "stroke",
+      "label": "Playlist",
+      "component": "PlaylistIcon"
+    },
+    {
+      "name": "playlist-add",
+      "category": "Media",
+      "hue": "green",
+      "tags": [
+        "add",
+        "queue",
+        "playlist",
+        "song"
+      ],
+      "style": "stroke",
+      "label": "Playlist add",
+      "component": "PlaylistAddIcon"
+    },
+    {
+      "name": "podcast",
+      "category": "Media",
+      "hue": "purple",
+      "tags": [
+        "podcast",
+        "show",
+        "listen",
+        "episode"
+      ],
+      "style": "stroke",
+      "label": "Podcast",
+      "component": "PodcastIcon"
+    },
+    {
+      "name": "radio",
+      "category": "Media",
+      "hue": "orange",
+      "tags": [
+        "fm",
+        "station",
+        "broadcast",
+        "tune"
+      ],
+      "style": "stroke",
+      "label": "Radio",
+      "component": "RadioIcon"
+    },
+    {
+      "name": "slideshow",
+      "category": "Media",
+      "hue": "amber",
+      "tags": [
+        "slides",
+        "gallery",
+        "carousel",
+        "photos"
+      ],
+      "style": "stroke",
+      "label": "Slideshow",
+      "component": "SlideshowIcon"
+    },
+    {
+      "name": "closed-caption",
+      "category": "Media",
+      "hue": "ink",
+      "tags": [
+        "subtitles",
+        "captions",
+        "cc",
+        "accessibility"
+      ],
+      "style": "fill",
+      "label": "Closed caption",
+      "component": "ClosedCaptionIcon"
+    },
+    {
+      "name": "picture-in-picture",
+      "category": "Media",
+      "hue": "blue",
+      "tags": [
+        "pip",
+        "floating",
+        "window",
+        "video"
+      ],
+      "style": "fill",
+      "label": "Picture in picture",
+      "component": "PictureInPictureIcon"
+    },
+    {
+      "name": "cast",
+      "category": "Media",
+      "hue": "sky",
+      "tags": [
+        "stream",
+        "screen",
+        "mirror",
+        "tv"
+      ],
+      "style": "stroke",
+      "label": "Cast",
+      "component": "CastIcon"
+    },
+    {
+      "name": "minimize",
+      "category": "Media",
+      "hue": "ink",
+      "tags": [
+        "shrink",
+        "exit",
+        "fullscreen",
+        "collapse"
+      ],
+      "style": "stroke",
+      "label": "Minimize",
+      "component": "MinimizeIcon"
+    },
+    {
+      "name": "device-tv",
+      "category": "Media",
+      "hue": "indigo",
+      "tags": [
+        "television",
+        "screen",
+        "watch",
+        "show"
+      ],
+      "style": "fill",
+      "label": "Tv",
+      "component": "DeviceTvIcon"
+    },
+    {
+      "name": "device-speaker",
+      "category": "Media",
+      "hue": "ink",
+      "tags": [
+        "speaker",
+        "audio",
+        "hifi",
+        "sound"
+      ],
+      "style": "fill",
+      "label": "Speaker",
+      "component": "DeviceSpeakerIcon"
+    },
+    {
+      "name": "vinyl",
+      "category": "Media",
+      "hue": "ink",
+      "tags": [
+        "record",
+        "album",
+        "music",
+        "retro"
+      ],
+      "style": "stroke",
+      "label": "Vinyl",
+      "component": "VinylIcon"
+    },
+    {
+      "name": "photo-plus",
+      "category": "Media",
+      "hue": "green",
+      "tags": [
+        "add",
+        "photo",
+        "upload",
+        "image"
+      ],
+      "style": "stroke",
+      "label": "Photo plus",
+      "component": "PhotoPlusIcon"
+    },
+    {
+      "name": "photo-edit",
+      "category": "Media",
+      "hue": "blue",
+      "tags": [
+        "edit",
+        "photo",
+        "retouch",
+        "image"
+      ],
+      "style": "stroke",
+      "label": "Photo edit",
+      "component": "PhotoEditIcon"
+    },
+    {
+      "name": "photo-heart",
+      "category": "Media",
+      "hue": "pink",
+      "tags": [
+        "favorite",
+        "photo",
+        "liked",
+        "memory"
+      ],
+      "style": "stroke",
+      "label": "Photo heart",
+      "component": "PhotoHeartIcon"
+    },
+    {
+      "name": "photo-search",
+      "category": "Media",
+      "hue": "sky",
+      "tags": [
+        "find",
+        "photo",
+        "image",
+        "search"
+      ],
+      "style": "stroke",
+      "label": "Photo search",
+      "component": "PhotoSearchIcon"
+    },
+    {
+      "name": "album",
+      "category": "Media",
+      "hue": "purple",
+      "tags": [
+        "album",
+        "collection",
+        "photos",
+        "music"
+      ],
+      "style": "stroke",
+      "label": "Album",
+      "component": "AlbumIcon"
+    },
+    {
+      "name": "camera-rotate",
+      "category": "Media",
+      "hue": "cyan",
+      "tags": [
+        "flip",
+        "selfie",
+        "switch",
+        "camera"
+      ],
+      "style": "stroke",
+      "label": "Camera rotate",
+      "component": "CameraRotateIcon"
+    },
+    {
+      "name": "camera-plus",
+      "category": "Media",
+      "hue": "green",
+      "tags": [
+        "capture",
+        "add",
+        "photo",
+        "shoot"
+      ],
+      "style": "stroke",
+      "label": "Camera plus",
+      "component": "CameraPlusIcon"
+    },
+    {
+      "name": "aperture",
+      "category": "Media",
+      "hue": "ink",
+      "tags": [
+        "lens",
+        "photography",
+        "camera",
+        "shutter"
+      ],
+      "style": "stroke",
+      "label": "Aperture",
+      "component": "ApertureIcon"
+    },
+    {
+      "name": "video-plus",
+      "category": "Media",
+      "hue": "green",
+      "tags": [
+        "add",
+        "video",
+        "upload",
+        "clip"
+      ],
+      "style": "stroke",
+      "label": "Video plus",
+      "component": "VideoPlusIcon"
+    },
+    {
+      "name": "screen-share",
+      "category": "Media",
+      "hue": "blue",
+      "tags": [
+        "share",
+        "screen",
+        "present",
+        "cast"
+      ],
+      "style": "stroke",
+      "label": "Screen share",
+      "component": "ScreenShareIcon"
+    },
+    {
+      "name": "rewind-backward-10",
+      "category": "Media",
+      "hue": "blue",
+      "tags": [
+        "back",
+        "ten",
+        "seconds",
+        "replay"
+      ],
+      "style": "stroke",
+      "label": "Rewind backward 10",
+      "component": "RewindBackward10Icon"
+    },
+    {
+      "name": "rewind-forward-10",
+      "category": "Media",
+      "hue": "blue",
+      "tags": [
+        "forward",
+        "ten",
+        "seconds",
+        "skip"
+      ],
+      "style": "stroke",
+      "label": "Rewind forward 10",
+      "component": "RewindForward10Icon"
+    },
+    {
+      "name": "equalizer",
+      "category": "Media",
+      "hue": "violet",
+      "tags": [
+        "equalizer",
+        "mixer",
+        "sound",
+        "levels"
+      ],
+      "style": "stroke",
+      "label": "Equalizer",
+      "component": "EqualizerIcon"
+    },
+    {
+      "name": "file-zip",
+      "category": "Files",
+      "hue": "amber",
+      "tags": [
+        "archive",
+        "zip",
+        "compressed",
+        "bundle"
+      ],
+      "style": "stroke",
+      "label": "File zip",
+      "component": "FileZipIcon"
+    },
+    {
+      "name": "file-music",
+      "category": "Files",
+      "hue": "purple",
+      "tags": [
+        "audio",
+        "song",
+        "track",
+        "file"
+      ],
+      "style": "stroke",
+      "label": "File music",
+      "component": "FileMusicIcon"
+    },
+    {
+      "name": "file-type-ppt",
+      "category": "Files",
+      "hue": "orange",
+      "tags": [
+        "slides",
+        "powerpoint",
+        "deck",
+        "presentation"
+      ],
+      "style": "stroke",
+      "label": "File type ppt",
+      "component": "FileTypePptIcon"
+    },
+    {
+      "name": "file-spreadsheet",
+      "category": "Files",
+      "hue": "green",
+      "tags": [
+        "sheet",
+        "excel",
+        "table",
+        "csv"
+      ],
+      "style": "stroke",
+      "label": "File spreadsheet",
+      "component": "FileSpreadsheetIcon"
+    },
+    {
+      "name": "file-type-pdf",
+      "category": "Files",
+      "hue": "red",
+      "tags": [
+        "pdf",
+        "document",
+        "acrobat",
+        "print"
+      ],
+      "style": "stroke",
+      "label": "File type pdf",
+      "component": "FileTypePdfIcon"
+    },
+    {
+      "name": "file-type-doc",
+      "category": "Files",
+      "hue": "blue",
+      "tags": [
+        "word",
+        "document",
+        "doc",
+        "text"
+      ],
+      "style": "stroke",
+      "label": "File type doc",
+      "component": "FileTypeDocIcon"
+    },
+    {
+      "name": "file-type-csv",
+      "category": "Files",
+      "hue": "green",
+      "tags": [
+        "csv",
+        "data",
+        "table",
+        "export"
+      ],
+      "style": "stroke",
+      "label": "File type csv",
+      "component": "FileTypeCsvIcon"
+    },
+    {
+      "name": "file-type-jpg",
+      "category": "Files",
+      "hue": "amber",
+      "tags": [
+        "jpg",
+        "image",
+        "photo",
+        "picture"
+      ],
+      "style": "stroke",
+      "label": "File type jpg",
+      "component": "FileTypeJpgIcon"
+    },
+    {
+      "name": "file-type-svg",
+      "category": "Files",
+      "hue": "orange",
+      "tags": [
+        "svg",
+        "vector",
+        "graphic",
+        "image"
+      ],
+      "style": "stroke",
+      "label": "File type svg",
+      "component": "FileTypeSvgIcon"
+    },
+    {
+      "name": "file-type-js",
+      "category": "Files",
+      "hue": "yellow",
+      "tags": [
+        "javascript",
+        "script",
+        "code",
+        "js"
+      ],
+      "style": "stroke",
+      "label": "File type js",
+      "component": "FileTypeJsIcon"
+    },
+    {
+      "name": "file-plus",
+      "category": "Files",
+      "hue": "green",
+      "tags": [
+        "new",
+        "file",
+        "create",
+        "add"
+      ],
+      "style": "stroke",
+      "label": "File plus",
+      "component": "FilePlusIcon"
+    },
+    {
+      "name": "file-upload",
+      "category": "Files",
+      "hue": "blue",
+      "tags": [
+        "upload",
+        "file",
+        "send",
+        "attach"
+      ],
+      "style": "stroke",
+      "label": "File upload",
+      "component": "FileUploadIcon"
+    },
+    {
+      "name": "file-download",
+      "category": "Files",
+      "hue": "sky",
+      "tags": [
+        "download",
+        "file",
+        "save",
+        "get"
+      ],
+      "style": "fill",
+      "label": "File download",
+      "component": "FileDownloadIcon"
+    },
+    {
+      "name": "file-search",
+      "category": "Files",
+      "hue": "indigo",
+      "tags": [
+        "find",
+        "file",
+        "search",
+        "lookup"
+      ],
+      "style": "stroke",
+      "label": "File search",
+      "component": "FileSearchIcon"
+    },
+    {
+      "name": "file-x",
+      "category": "Files",
+      "hue": "red",
+      "tags": [
+        "delete",
+        "file",
+        "remove",
+        "error"
+      ],
+      "style": "fill",
+      "label": "File x",
+      "component": "FileXIcon"
+    },
+    {
+      "name": "file-shield",
+      "category": "Files",
+      "hue": "ink",
+      "tags": [
+        "private",
+        "file",
+        "protected",
+        "secure"
+      ],
+      "style": "stroke",
+      "label": "File shield",
+      "component": "FileShieldIcon"
+    },
+    {
+      "name": "file-star",
+      "category": "Files",
+      "hue": "amber",
+      "tags": [
+        "starred",
+        "favorite",
+        "file",
+        "important"
+      ],
+      "style": "fill",
+      "label": "File star",
+      "component": "FileStarIcon"
+    },
+    {
+      "name": "file-pencil",
+      "category": "Files",
+      "hue": "blue",
+      "tags": [
+        "edit",
+        "file",
+        "write",
+        "draft"
+      ],
+      "style": "stroke",
+      "label": "File pencil",
+      "component": "FilePencilIcon"
+    },
+    {
+      "name": "file-diff",
+      "category": "Files",
+      "hue": "teal",
+      "tags": [
+        "compare",
+        "changes",
+        "diff",
+        "version"
+      ],
+      "style": "fill",
+      "label": "File diff",
+      "component": "FileDiffIcon"
+    },
+    {
+      "name": "file-certificate",
+      "category": "Files",
+      "hue": "amber",
+      "tags": [
+        "certificate",
+        "diploma",
+        "credential",
+        "document"
+      ],
+      "style": "stroke",
+      "label": "File certificate",
+      "component": "FileCertificateIcon"
+    },
+    {
+      "name": "file-report",
+      "category": "Files",
+      "hue": "violet",
+      "tags": [
+        "report",
+        "summary",
+        "document",
+        "analysis"
+      ],
+      "style": "stroke",
+      "label": "File report",
+      "component": "FileReportIcon"
+    },
+    {
+      "name": "files",
+      "category": "Files",
+      "hue": "blue",
+      "tags": [
+        "documents",
+        "multiple",
+        "stack",
+        "pages"
+      ],
+      "style": "stroke",
+      "label": "Files",
+      "component": "FilesIcon"
+    },
+    {
+      "name": "folder-open",
+      "category": "Files",
+      "hue": "amber",
+      "tags": [
+        "open",
+        "folder",
+        "browse",
+        "directory"
+      ],
+      "style": "stroke",
+      "label": "Folder open",
+      "component": "FolderOpenIcon"
+    },
+    {
+      "name": "folder-plus",
+      "category": "Files",
+      "hue": "green",
+      "tags": [
+        "new",
+        "folder",
+        "create",
+        "directory"
+      ],
+      "style": "stroke",
+      "label": "Folder plus",
+      "component": "FolderPlusIcon"
+    },
+    {
+      "name": "folder-share",
+      "category": "Files",
+      "hue": "sky",
+      "tags": [
+        "shared",
+        "folder",
+        "collaborate",
+        "team"
+      ],
+      "style": "stroke",
+      "label": "Folder share",
+      "component": "FolderShareIcon"
+    },
+    {
+      "name": "folder-cog",
+      "category": "Files",
+      "hue": "ink",
+      "tags": [
+        "folder",
+        "settings",
+        "config",
+        "manage"
+      ],
+      "style": "stroke",
+      "label": "Folder cog",
+      "component": "FolderCogIcon"
+    },
+    {
+      "name": "folder-star",
+      "category": "Files",
+      "hue": "yellow",
+      "tags": [
+        "starred",
+        "folder",
+        "favorite",
+        "important"
+      ],
+      "style": "stroke",
+      "label": "Folder star",
+      "component": "FolderStarIcon"
+    },
+    {
+      "name": "folder-up",
+      "category": "Files",
+      "hue": "blue",
+      "tags": [
+        "upload",
+        "folder",
+        "parent",
+        "up"
+      ],
+      "style": "stroke",
+      "label": "Folder up",
+      "component": "FolderUpIcon"
+    },
+    {
+      "name": "folder-x",
+      "category": "Files",
+      "hue": "red",
+      "tags": [
+        "delete",
+        "folder",
+        "remove",
+        "error"
+      ],
+      "style": "stroke",
+      "label": "Folder x",
+      "component": "FolderXIcon"
+    },
+    {
+      "name": "clipboard",
+      "category": "Files",
+      "hue": "amber",
+      "tags": [
+        "clipboard",
+        "paste",
+        "board",
+        "notes"
+      ],
+      "style": "fill",
+      "label": "Clipboard",
+      "component": "ClipboardIcon"
+    },
+    {
+      "name": "clipboard-copy",
+      "category": "Files",
+      "hue": "blue",
+      "tags": [
+        "copy",
+        "clipboard",
+        "duplicate",
+        "paste"
+      ],
+      "style": "stroke",
+      "label": "Clipboard copy",
+      "component": "ClipboardCopyIcon"
+    },
+    {
+      "name": "clipboard-text",
+      "category": "Files",
+      "hue": "teal",
+      "tags": [
+        "notes",
+        "text",
+        "clipboard",
+        "brief"
+      ],
+      "style": "fill",
+      "label": "Clipboard text",
+      "component": "ClipboardTextIcon"
+    },
+    {
+      "name": "notes",
+      "category": "Files",
+      "hue": "yellow",
+      "tags": [
+        "notes",
+        "memo",
+        "jot",
+        "text"
+      ],
+      "style": "stroke",
+      "label": "Notes",
+      "component": "NotesIcon"
+    },
+    {
+      "name": "notebook",
+      "category": "Files",
+      "hue": "orange",
+      "tags": [
+        "notebook",
+        "journal",
+        "diary",
+        "notes"
+      ],
+      "style": "stroke",
+      "label": "Notebook",
+      "component": "NotebookIcon"
+    },
+    {
+      "name": "book-2",
+      "category": "Files",
+      "hue": "indigo",
+      "tags": [
+        "manual",
+        "guide",
+        "handbook",
+        "reference"
+      ],
+      "style": "stroke",
+      "label": "Book 2",
+      "component": "Book2Icon"
+    },
+    {
+      "name": "books",
+      "category": "Files",
+      "hue": "amber",
+      "tags": [
+        "library",
+        "collection",
+        "reading",
+        "shelf"
+      ],
+      "style": "stroke",
+      "label": "Books",
+      "component": "BooksIcon"
+    },
+    {
+      "name": "cloud-lock",
+      "category": "Files",
+      "hue": "indigo",
+      "tags": [
+        "secure",
+        "cloud",
+        "private",
+        "storage"
+      ],
+      "style": "stroke",
+      "label": "Cloud lock",
+      "component": "CloudLockIcon"
+    },
+    {
+      "name": "hard-drive",
+      "category": "Files",
+      "hue": "ink",
+      "tags": [
+        "storage",
+        "card",
+        "memory",
+        "sd"
+      ],
+      "style": "stroke",
+      "label": "Hard drive",
+      "component": "HardDriveIcon"
+    },
+    {
+      "name": "antenna",
+      "category": "Media",
+      "hue": "ink",
+      "tags": [
+        "signal",
+        "broadcast",
+        "reception",
+        "aerial"
+      ],
+      "style": "stroke",
+      "label": "Antenna",
+      "component": "AntennaIcon"
+    },
+    {
+      "name": "folder-search",
+      "category": "Files",
+      "hue": "indigo",
+      "tags": [
+        "find",
+        "folder",
+        "search",
+        "browse"
+      ],
+      "style": "stroke",
+      "label": "Folder search",
+      "component": "FolderSearchIcon"
+    },
+    {
+      "name": "file-type-png",
+      "category": "Files",
+      "hue": "teal",
+      "tags": [
+        "png",
+        "image",
+        "picture",
+        "transparent"
+      ],
+      "style": "stroke",
+      "label": "File type png",
+      "component": "FileTypePngIcon"
+    },
+    {
+      "name": "file-unknown",
+      "category": "Files",
+      "hue": "ink",
+      "tags": [
+        "unknown",
+        "file",
+        "type",
+        "unrecognized"
+      ],
+      "style": "stroke",
+      "label": "File unknown",
+      "component": "FileUnknownIcon"
+    },
+    {
+      "name": "git-merge",
+      "category": "Development",
+      "hue": "violet",
+      "tags": [
+        "merge",
+        "branch",
+        "combine",
+        "version"
+      ],
+      "style": "stroke",
+      "label": "Git merge",
+      "component": "GitMergeIcon"
+    },
+    {
+      "name": "git-fork",
+      "category": "Development",
+      "hue": "indigo",
+      "tags": [
+        "fork",
+        "copy",
+        "repository",
+        "branch"
+      ],
+      "style": "stroke",
+      "label": "Git fork",
+      "component": "GitForkIcon"
+    },
+    {
+      "name": "git-compare",
+      "category": "Development",
+      "hue": "teal",
+      "tags": [
+        "compare",
+        "diff",
+        "branches",
+        "review"
+      ],
+      "style": "stroke",
+      "label": "Git compare",
+      "component": "GitCompareIcon"
+    },
+    {
+      "name": "git-cherry-pick",
+      "category": "Development",
+      "hue": "rose",
+      "tags": [
+        "cherry",
+        "pick",
+        "commit",
+        "select"
+      ],
+      "style": "stroke",
+      "label": "Git cherry pick",
+      "component": "GitCherryPickIcon"
+    },
+    {
+      "name": "brackets",
+      "category": "Development",
+      "hue": "sky",
+      "tags": [
+        "square",
+        "brackets",
+        "array",
+        "code"
+      ],
+      "style": "stroke",
+      "label": "Brackets",
+      "component": "BracketsIcon"
+    },
+    {
+      "name": "binary",
+      "category": "Development",
+      "hue": "ink",
+      "tags": [
+        "bits",
+        "zeros",
+        "ones",
+        "machine"
+      ],
+      "style": "stroke",
+      "label": "Binary",
+      "component": "BinaryIcon"
+    },
+    {
+      "name": "regex",
+      "category": "Development",
+      "hue": "fuchsia",
+      "tags": [
+        "regular",
+        "expression",
+        "pattern",
+        "match"
+      ],
+      "style": "stroke",
+      "label": "Regex",
+      "component": "RegexIcon"
+    },
+    {
+      "name": "variable",
+      "category": "Development",
+      "hue": "cyan",
+      "tags": [
+        "var",
+        "variable",
+        "math",
+        "placeholder"
+      ],
+      "style": "stroke",
+      "label": "Variable",
+      "component": "VariableIcon"
+    },
+    {
+      "name": "test-pipe",
+      "category": "Development",
+      "hue": "lime",
+      "tags": [
+        "test",
+        "tube",
+        "experiment",
+        "lab"
+      ],
+      "style": "stroke",
+      "label": "Test pipe",
+      "component": "TestPipeIcon"
+    },
+    {
+      "name": "bug-off",
+      "category": "Development",
+      "hue": "green",
+      "tags": [
+        "fixed",
+        "bug",
+        "resolved",
+        "clean"
+      ],
+      "style": "stroke",
+      "label": "Bug off",
+      "component": "BugOffIcon"
+    },
+    {
+      "name": "list-tree",
+      "category": "Development",
+      "hue": "blue",
+      "tags": [
+        "tree",
+        "hierarchy",
+        "outline",
+        "nested"
+      ],
+      "style": "stroke",
+      "label": "List tree",
+      "component": "ListTreeIcon"
+    },
+    {
+      "name": "terminal-2",
+      "category": "Development",
+      "hue": "ink",
+      "tags": [
+        "prompt",
+        "shell",
+        "cli",
+        "command"
+      ],
+      "style": "stroke",
+      "label": "Terminal 2",
+      "component": "Terminal2Icon"
+    },
+    {
+      "name": "source-code",
+      "category": "Development",
+      "hue": "indigo",
+      "tags": [
+        "source",
+        "code",
+        "repository",
+        "program"
+      ],
+      "style": "stroke",
+      "label": "Source code",
+      "component": "SourceCodeIcon"
+    },
+    {
+      "name": "code-dots",
+      "category": "Development",
+      "hue": "blue",
+      "tags": [
+        "code",
+        "snippet",
+        "embed",
+        "ellipsis"
+      ],
+      "style": "stroke",
+      "label": "Code dots",
+      "component": "CodeDotsIcon"
+    },
+    {
+      "name": "code-plus",
+      "category": "Development",
+      "hue": "green",
+      "tags": [
+        "add",
+        "code",
+        "snippet",
+        "insert"
+      ],
+      "style": "stroke",
+      "label": "Code plus",
+      "component": "CodePlusIcon"
+    },
+    {
+      "name": "git-branch-deleted",
+      "category": "Development",
+      "hue": "ink",
+      "tags": [
+        "deleted",
+        "branch",
+        "removed",
+        "git"
+      ],
+      "style": "stroke",
+      "label": "Git branch deleted",
+      "component": "GitBranchDeletedIcon"
+    },
+    {
+      "name": "device-desktop-code",
+      "category": "Development",
+      "hue": "sky",
+      "tags": [
+        "ide",
+        "editor",
+        "coding",
+        "computer"
+      ],
+      "style": "stroke",
+      "label": "Desktop code",
+      "component": "DeviceDesktopCodeIcon"
+    },
+    {
+      "name": "keyboard-show",
+      "category": "Development",
+      "hue": "ink",
+      "tags": [
+        "keyboard",
+        "input",
+        "typing",
+        "show"
+      ],
+      "style": "stroke",
+      "label": "Keyboard show",
+      "component": "KeyboardShowIcon"
+    },
+    {
+      "name": "http-get",
+      "category": "Development",
+      "hue": "green",
+      "tags": [
+        "get",
+        "request",
+        "http",
+        "fetch"
+      ],
+      "style": "stroke",
+      "label": "Http get",
+      "component": "HttpGetIcon"
+    },
+    {
+      "name": "http-post",
+      "category": "Development",
+      "hue": "blue",
+      "tags": [
+        "post",
+        "request",
+        "http",
+        "send"
+      ],
+      "style": "stroke",
+      "label": "Http post",
+      "component": "HttpPostIcon"
+    },
+    {
+      "name": "schema",
+      "category": "Development",
+      "hue": "violet",
+      "tags": [
+        "schema",
+        "diagram",
+        "model",
+        "data"
+      ],
+      "style": "stroke",
+      "label": "Schema",
+      "component": "SchemaIcon"
+    },
+    {
+      "name": "hierarchy",
+      "category": "Development",
+      "hue": "teal",
+      "tags": [
+        "hierarchy",
+        "tree",
+        "org",
+        "structure"
+      ],
+      "style": "stroke",
+      "label": "Hierarchy",
+      "component": "HierarchyIcon"
+    },
+    {
+      "name": "topology-star",
+      "category": "Development",
+      "hue": "indigo",
+      "tags": [
+        "network",
+        "nodes",
+        "graph",
+        "topology"
+      ],
+      "style": "stroke",
+      "label": "Topology star",
+      "component": "TopologyStarIcon"
+    },
+    {
+      "name": "route-2",
+      "category": "Development",
+      "hue": "amber",
+      "tags": [
+        "routing",
+        "path",
+        "flow",
+        "steps"
+      ],
+      "style": "stroke",
+      "label": "Route 2",
+      "component": "Route2Icon"
+    },
+    {
+      "name": "bolt-off",
+      "category": "Development",
+      "hue": "ink",
+      "tags": [
+        "disabled",
+        "power",
+        "off",
+        "energy"
+      ],
+      "style": "stroke",
+      "label": "Bolt off",
+      "component": "BoltOffIcon"
+    },
+    {
+      "name": "logs",
+      "category": "Development",
+      "hue": "ink",
+      "tags": [
+        "logs",
+        "output",
+        "records",
+        "lines"
+      ],
+      "style": "stroke",
+      "label": "Logs",
+      "component": "LogsIcon"
+    },
+    {
+      "name": "versions",
+      "category": "Development",
+      "hue": "indigo",
+      "tags": [
+        "versions",
+        "history",
+        "copies",
+        "stack"
+      ],
+      "style": "fill",
+      "label": "Versions",
+      "component": "VersionsIcon"
+    },
+    {
+      "name": "cloud-code",
+      "category": "Cloud & Data",
+      "hue": "sky",
+      "tags": [
+        "serverless",
+        "functions",
+        "cloud",
+        "code"
+      ],
+      "style": "stroke",
+      "label": "Cloud code",
+      "component": "CloudCodeIcon"
+    },
+    {
+      "name": "server-2",
+      "category": "Cloud & Data",
+      "hue": "indigo",
+      "tags": [
+        "servers",
+        "rack",
+        "hosting",
+        "cluster"
+      ],
+      "style": "stroke",
+      "label": "Server 2",
+      "component": "Server2Icon"
+    },
+    {
+      "name": "database-search",
+      "category": "Cloud & Data",
+      "hue": "amber",
+      "tags": [
+        "query",
+        "search",
+        "data",
+        "lookup"
+      ],
+      "style": "stroke",
+      "label": "Database search",
+      "component": "DatabaseSearchIcon"
+    },
+    {
+      "name": "table",
+      "category": "Analytics",
+      "hue": "blue",
+      "tags": [
+        "table",
+        "grid",
+        "rows",
+        "columns"
+      ],
+      "style": "fill",
+      "label": "Table",
+      "component": "TableIcon"
+    },
+    {
+      "name": "table-plus",
+      "category": "Analytics",
+      "hue": "green",
+      "tags": [
+        "add",
+        "row",
+        "table",
+        "insert"
+      ],
+      "style": "stroke",
+      "label": "Table plus",
+      "component": "TablePlusIcon"
+    },
+    {
+      "name": "infinity",
+      "category": "Development",
+      "hue": "violet",
+      "tags": [
+        "unlimited",
+        "loop",
+        "endless",
+        "forever"
+      ],
+      "style": "stroke",
+      "label": "Infinity",
+      "component": "InfinityIcon"
+    },
+    {
+      "name": "bold",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "bold",
+        "strong",
+        "text",
+        "weight"
+      ],
+      "style": "stroke",
+      "label": "Bold",
+      "component": "BoldIcon"
+    },
+    {
+      "name": "italic",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "italic",
+        "emphasis",
+        "slant",
+        "text"
+      ],
+      "style": "stroke",
+      "label": "Italic",
+      "component": "ItalicIcon"
+    },
+    {
+      "name": "underline",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "underline",
+        "text",
+        "emphasis",
+        "line"
+      ],
+      "style": "stroke",
+      "label": "Underline",
+      "component": "UnderlineIcon"
+    },
+    {
+      "name": "strikethrough",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "strike",
+        "delete",
+        "text",
+        "line"
+      ],
+      "style": "stroke",
+      "label": "Strikethrough",
+      "component": "StrikethroughIcon"
+    },
+    {
+      "name": "heading",
+      "category": "Design",
+      "hue": "blue",
+      "tags": [
+        "heading",
+        "title",
+        "header",
+        "text"
+      ],
+      "style": "stroke",
+      "label": "Heading",
+      "component": "HeadingIcon"
+    },
+    {
+      "name": "list",
+      "category": "Design",
+      "hue": "indigo",
+      "tags": [
+        "bulleted",
+        "list",
+        "items",
+        "unordered"
+      ],
+      "style": "stroke",
+      "label": "List",
+      "component": "ListIcon"
+    },
+    {
+      "name": "list-numbers",
+      "category": "Design",
+      "hue": "indigo",
+      "tags": [
+        "numbered",
+        "ordered",
+        "list",
+        "steps"
+      ],
+      "style": "stroke",
+      "label": "List numbers",
+      "component": "ListNumbersIcon"
+    },
+    {
+      "name": "list-check",
+      "category": "Design",
+      "hue": "green",
+      "tags": [
+        "checklist",
+        "tasks",
+        "todo",
+        "list"
+      ],
+      "style": "stroke",
+      "label": "List check",
+      "component": "ListCheckIcon"
+    },
+    {
+      "name": "list-details",
+      "category": "Design",
+      "hue": "blue",
+      "tags": [
+        "details",
+        "list",
+        "rows",
+        "info"
+      ],
+      "style": "stroke",
+      "label": "List details",
+      "component": "ListDetailsIcon"
+    },
+    {
+      "name": "quote",
+      "category": "Design",
+      "hue": "violet",
+      "tags": [
+        "quote",
+        "blockquote",
+        "citation",
+        "speech"
+      ],
+      "style": "fill",
+      "label": "Quote",
+      "component": "QuoteIcon"
+    },
+    {
+      "name": "align-left",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "align",
+        "left",
+        "text",
+        "paragraph"
+      ],
+      "style": "stroke",
+      "label": "Align left",
+      "component": "AlignLeftIcon"
+    },
+    {
+      "name": "align-center",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "align",
+        "center",
+        "text",
+        "middle"
+      ],
+      "style": "stroke",
+      "label": "Align center",
+      "component": "AlignCenterIcon"
+    },
+    {
+      "name": "align-right",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "align",
+        "right",
+        "text",
+        "paragraph"
+      ],
+      "style": "stroke",
+      "label": "Align right",
+      "component": "AlignRightIcon"
+    },
+    {
+      "name": "align-justified",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "justify",
+        "text",
+        "paragraph",
+        "block"
+      ],
+      "style": "stroke",
+      "label": "Align justified",
+      "component": "AlignJustifiedIcon"
+    },
+    {
+      "name": "indent-increase",
+      "category": "Design",
+      "hue": "sky",
+      "tags": [
+        "indent",
+        "tab",
+        "nest",
+        "increase"
+      ],
+      "style": "stroke",
+      "label": "Indent increase",
+      "component": "IndentIncreaseIcon"
+    },
+    {
+      "name": "indent-decrease",
+      "category": "Design",
+      "hue": "sky",
+      "tags": [
+        "outdent",
+        "unindent",
+        "decrease",
+        "tab"
+      ],
+      "style": "stroke",
+      "label": "Indent decrease",
+      "component": "IndentDecreaseIcon"
+    },
+    {
+      "name": "text-size",
+      "category": "Design",
+      "hue": "blue",
+      "tags": [
+        "font",
+        "size",
+        "text",
+        "scale"
+      ],
+      "style": "stroke",
+      "label": "Text size",
+      "component": "TextSizeIcon"
+    },
+    {
+      "name": "highlight",
+      "category": "Design",
+      "hue": "yellow",
+      "tags": [
+        "highlighter",
+        "marker",
+        "emphasis",
+        "text"
+      ],
+      "style": "stroke",
+      "label": "Highlight",
+      "component": "HighlightIcon"
+    },
+    {
+      "name": "color-picker",
+      "category": "Design",
+      "hue": "fuchsia",
+      "tags": [
+        "eyedropper",
+        "pick",
+        "color",
+        "sample"
+      ],
+      "style": "stroke",
+      "label": "Color picker",
+      "component": "ColorPickerIcon"
+    },
+    {
+      "name": "eraser",
+      "category": "Design",
+      "hue": "pink",
+      "tags": [
+        "erase",
+        "rubber",
+        "clear",
+        "remove"
+      ],
+      "style": "stroke",
+      "label": "Eraser",
+      "component": "EraserIcon"
+    },
+    {
+      "name": "arrow-back-up",
+      "category": "Design",
+      "hue": "blue",
+      "tags": [
+        "undo",
+        "back",
+        "revert",
+        "step"
+      ],
+      "style": "stroke",
+      "label": "Arrow back up",
+      "component": "ArrowBackUpIcon"
+    },
+    {
+      "name": "arrow-forward-up",
+      "category": "Design",
+      "hue": "blue",
+      "tags": [
+        "redo",
+        "forward",
+        "repeat",
+        "step"
+      ],
+      "style": "stroke",
+      "label": "Arrow forward up",
+      "component": "ArrowForwardUpIcon"
+    },
+    {
+      "name": "layers",
+      "category": "Design",
+      "hue": "violet",
+      "tags": [
+        "layers",
+        "stack",
+        "order",
+        "depth"
+      ],
+      "style": "fill",
+      "label": "Layers",
+      "component": "LayersIcon"
+    },
+    {
+      "name": "shapes",
+      "category": "Design",
+      "hue": "orange",
+      "tags": [
+        "shapes",
+        "geometry",
+        "vector",
+        "draw"
+      ],
+      "style": "stroke",
+      "label": "Shapes",
+      "component": "ShapesIcon"
+    },
+    {
+      "name": "letter-case",
+      "category": "Design",
+      "hue": "indigo",
+      "tags": [
+        "case",
+        "uppercase",
+        "lowercase",
+        "text"
+      ],
+      "style": "stroke",
+      "label": "Letter case",
+      "component": "LetterCaseIcon"
+    },
+    {
+      "name": "separator-horizontal",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "divider",
+        "rule",
+        "line",
+        "separator"
+      ],
+      "style": "stroke",
+      "label": "Separator horizontal",
+      "component": "SeparatorHorizontalIcon"
+    },
+    {
+      "name": "clear-formatting",
+      "category": "Design",
+      "hue": "rose",
+      "tags": [
+        "clear",
+        "format",
+        "plain",
+        "reset"
+      ],
+      "style": "stroke",
+      "label": "Clear formatting",
+      "component": "ClearFormattingIcon"
+    },
+    {
+      "name": "zoom-in",
+      "category": "Design",
+      "hue": "blue",
+      "tags": [
+        "zoom",
+        "in",
+        "magnify",
+        "enlarge"
+      ],
+      "style": "fill",
+      "label": "Zoom in",
+      "component": "ZoomInIcon"
+    },
+    {
+      "name": "zoom-out",
+      "category": "Design",
+      "hue": "blue",
+      "tags": [
+        "zoom",
+        "out",
+        "shrink",
+        "reduce"
+      ],
+      "style": "fill",
+      "label": "Zoom out",
+      "component": "ZoomOutIcon"
+    },
+    {
+      "name": "grid-dots",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "grid",
+        "dots",
+        "snap",
+        "canvas"
+      ],
+      "style": "stroke",
+      "label": "Grid dots",
+      "component": "GridDotsIcon"
+    },
+    {
+      "name": "ruler",
+      "category": "Design",
+      "hue": "amber",
+      "tags": [
+        "measure",
+        "ruler",
+        "size",
+        "length"
+      ],
+      "style": "stroke",
+      "label": "Ruler",
+      "component": "RulerIcon"
+    },
+    {
+      "name": "pencil-plus",
+      "category": "Design",
+      "hue": "green",
+      "tags": [
+        "draft",
+        "new",
+        "write",
+        "add"
+      ],
+      "style": "stroke",
+      "label": "Pencil plus",
+      "component": "PencilPlusIcon"
+    },
+    {
+      "name": "paint",
+      "category": "Design",
+      "hue": "pink",
+      "tags": [
+        "paint",
+        "roller",
+        "fill",
+        "wall"
+      ],
+      "style": "fill",
+      "label": "Paint",
+      "component": "PaintIcon"
+    },
+    {
+      "name": "bucket",
+      "category": "Design",
+      "hue": "cyan",
+      "tags": [
+        "fill",
+        "bucket",
+        "paint",
+        "color"
+      ],
+      "style": "stroke",
+      "label": "Bucket",
+      "component": "BucketIcon"
+    },
+    {
+      "name": "pen-tool",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "pen",
+        "tool",
+        "vector",
+        "path"
+      ],
+      "style": "stroke",
+      "label": "Pen tool",
+      "component": "PenToolIcon"
+    },
+    {
+      "name": "lasso",
+      "category": "Design",
+      "hue": "teal",
+      "tags": [
+        "lasso",
+        "select",
+        "freeform",
+        "selection"
+      ],
+      "style": "stroke",
+      "label": "Lasso",
+      "component": "LassoIcon"
+    },
+    {
+      "name": "marquee",
+      "category": "Design",
+      "hue": "sky",
+      "tags": [
+        "select",
+        "marquee",
+        "area",
+        "rectangle"
+      ],
+      "style": "stroke",
+      "label": "Marquee",
+      "component": "MarqueeIcon"
+    },
+    {
+      "name": "frame",
+      "category": "Design",
+      "hue": "indigo",
+      "tags": [
+        "frame",
+        "artboard",
+        "crop",
+        "canvas"
+      ],
+      "style": "stroke",
+      "label": "Frame",
+      "component": "FrameIcon"
+    },
+    {
+      "name": "blur",
+      "category": "Design",
+      "hue": "cyan",
+      "tags": [
+        "blur",
+        "soften",
+        "effect",
+        "focus"
+      ],
+      "style": "stroke",
+      "label": "Blur",
+      "component": "BlurIcon"
+    },
+    {
+      "name": "contrast",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "contrast",
+        "tone",
+        "levels",
+        "image"
+      ],
+      "style": "fill",
+      "label": "Contrast",
+      "component": "ContrastIcon"
+    },
+    {
+      "name": "flip-horizontal",
+      "category": "Design",
+      "hue": "teal",
+      "tags": [
+        "flip",
+        "mirror",
+        "horizontal",
+        "transform"
+      ],
+      "style": "stroke",
+      "label": "Flip horizontal",
+      "component": "FlipHorizontalIcon"
+    },
+    {
+      "name": "rotate",
+      "category": "Design",
+      "hue": "teal",
+      "tags": [
+        "rotate",
+        "turn",
+        "transform",
+        "angle"
+      ],
+      "style": "stroke",
+      "label": "Rotate",
+      "component": "RotateIcon"
+    },
+    {
+      "name": "link-off",
+      "category": "Design",
+      "hue": "ink",
+      "tags": [
+        "unlink",
+        "remove",
+        "link",
+        "break"
+      ],
+      "style": "stroke",
+      "label": "Link off",
+      "component": "LinkOffIcon"
+    },
+    {
+      "name": "chart-dots",
+      "category": "Analytics",
+      "hue": "violet",
+      "tags": [
+        "scatter",
+        "plot",
+        "points",
+        "data"
+      ],
+      "style": "fill",
+      "label": "Chart dots",
+      "component": "ChartDotsIcon"
+    },
+    {
+      "name": "chart-histogram",
+      "category": "Analytics",
+      "hue": "blue",
+      "tags": [
+        "histogram",
+        "distribution",
+        "frequency",
+        "bars"
+      ],
+      "style": "stroke",
+      "label": "Chart histogram",
+      "component": "ChartHistogramIcon"
+    },
+    {
+      "name": "chart-funnel",
+      "category": "Analytics",
+      "hue": "orange",
+      "tags": [
+        "funnel",
+        "conversion",
+        "pipeline",
+        "stages"
+      ],
+      "style": "fill",
+      "label": "Chart funnel",
+      "component": "ChartFunnelIcon"
+    },
+    {
+      "name": "chart-radar",
+      "category": "Analytics",
+      "hue": "teal",
+      "tags": [
+        "radar",
+        "spider",
+        "chart",
+        "compare"
+      ],
+      "style": "stroke",
+      "label": "Chart radar",
+      "component": "ChartRadarIcon"
+    },
+    {
+      "name": "chart-bubble",
+      "category": "Analytics",
+      "hue": "pink",
+      "tags": [
+        "bubble",
+        "chart",
+        "data",
+        "points"
+      ],
+      "style": "fill",
+      "label": "Chart bubble",
+      "component": "ChartBubbleIcon"
+    },
+    {
+      "name": "activity",
+      "category": "Analytics",
+      "hue": "green",
+      "tags": [
+        "pulse",
+        "activity",
+        "monitor",
+        "heartbeat"
+      ],
+      "style": "stroke",
+      "label": "Activity",
+      "component": "ActivityIcon"
+    },
+    {
+      "name": "report",
+      "category": "Analytics",
+      "hue": "indigo",
+      "tags": [
+        "report",
+        "document",
+        "summary",
+        "analysis"
+      ],
+      "style": "stroke",
+      "label": "Report",
+      "component": "ReportIcon"
+    },
+    {
+      "name": "report-analytics",
+      "category": "Analytics",
+      "hue": "blue",
+      "tags": [
+        "report",
+        "chart",
+        "analytics",
+        "summary"
+      ],
+      "style": "stroke",
+      "label": "Report analytics",
+      "component": "ReportAnalyticsIcon"
+    },
+    {
+      "name": "timeline",
+      "category": "Analytics",
+      "hue": "amber",
+      "tags": [
+        "timeline",
+        "events",
+        "history",
+        "progression"
+      ],
+      "style": "stroke",
+      "label": "Timeline",
+      "component": "TimelineIcon"
+    },
+    {
+      "name": "chart-grid-dots",
+      "category": "Analytics",
+      "hue": "cyan",
+      "tags": [
+        "matrix",
+        "grid",
+        "data",
+        "dots"
+      ],
+      "style": "fill",
+      "label": "Chart grid dots",
+      "component": "ChartGridDotsIcon"
+    },
+    {
+      "name": "map-2",
+      "category": "Navigation",
+      "hue": "teal",
+      "tags": [
+        "map",
+        "folded",
+        "atlas",
+        "guide"
+      ],
+      "style": "stroke",
+      "label": "Map 2",
+      "component": "Map2Icon"
+    },
+    {
+      "name": "map-pins",
+      "category": "Navigation",
+      "hue": "rose",
+      "tags": [
+        "locations",
+        "pins",
+        "places",
+        "multiple"
+      ],
+      "style": "stroke",
+      "label": "Map pins",
+      "component": "MapPinsIcon"
+    },
+    {
+      "name": "route",
+      "category": "Navigation",
+      "hue": "amber",
+      "tags": [
+        "route",
+        "path",
+        "journey",
+        "directions"
+      ],
+      "style": "stroke",
+      "label": "Route",
+      "component": "RouteIcon"
+    },
+    {
+      "name": "location",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "location",
+        "arrow",
+        "pointer",
+        "gps"
+      ],
+      "style": "fill",
+      "label": "Location",
+      "component": "LocationIcon"
+    },
+    {
+      "name": "current-location",
+      "category": "Navigation",
+      "hue": "sky",
+      "tags": [
+        "my",
+        "location",
+        "locate",
+        "gps"
+      ],
+      "style": "fill",
+      "label": "Current location",
+      "component": "CurrentLocationIcon"
+    },
+    {
+      "name": "gps",
+      "category": "Navigation",
+      "hue": "indigo",
+      "tags": [
+        "gps",
+        "satellite",
+        "positioning",
+        "locate"
+      ],
+      "style": "fill",
+      "label": "Gps",
+      "component": "GpsIcon"
+    },
+    {
+      "name": "directions",
+      "category": "Navigation",
+      "hue": "green",
+      "tags": [
+        "signpost",
+        "directions",
+        "way",
+        "sign"
+      ],
+      "style": "fill",
+      "label": "Directions",
+      "component": "DirectionsIcon"
+    },
+    {
+      "name": "road",
+      "category": "Navigation",
+      "hue": "ink",
+      "tags": [
+        "road",
+        "street",
+        "highway",
+        "lane"
+      ],
+      "style": "stroke",
+      "label": "Road",
+      "component": "RoadIcon"
+    },
+    {
+      "name": "traffic-lights",
+      "category": "Navigation",
+      "hue": "red",
+      "tags": [
+        "traffic",
+        "signal",
+        "lights",
+        "stop"
+      ],
+      "style": "stroke",
+      "label": "Traffic lights",
+      "component": "TrafficLightsIcon"
+    },
+    {
+      "name": "parking",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "parking",
+        "lot",
+        "car",
+        "park"
+      ],
+      "style": "stroke",
+      "label": "Parking",
+      "component": "ParkingIcon"
+    },
+    {
+      "name": "map-search",
+      "category": "Navigation",
+      "hue": "cyan",
+      "tags": [
+        "find",
+        "place",
+        "map",
+        "search"
+      ],
+      "style": "stroke",
+      "label": "Map search",
+      "component": "MapSearchIcon"
+    },
+    {
+      "name": "map-pin-plus",
+      "category": "Navigation",
+      "hue": "green",
+      "tags": [
+        "add",
+        "place",
+        "pin",
+        "location"
+      ],
+      "style": "stroke",
+      "label": "Map pin plus",
+      "component": "MapPinPlusIcon"
+    },
+    {
+      "name": "map-pin-check",
+      "category": "Navigation",
+      "hue": "emerald",
+      "tags": [
+        "arrived",
+        "visited",
+        "checked",
+        "location"
+      ],
+      "style": "stroke",
+      "label": "Map pin check",
+      "component": "MapPinCheckIcon"
+    },
+    {
+      "name": "map-pin-heart",
+      "category": "Navigation",
+      "hue": "pink",
+      "tags": [
+        "favorite",
+        "place",
+        "saved",
+        "location"
+      ],
+      "style": "stroke",
+      "label": "Map pin heart",
+      "component": "MapPinHeartIcon"
+    },
+    {
+      "name": "arrow-guide",
+      "category": "Navigation",
+      "hue": "amber",
+      "tags": [
+        "turn",
+        "guide",
+        "navigation",
+        "route"
+      ],
+      "style": "fill",
+      "label": "Arrow guide",
+      "component": "ArrowGuideIcon"
+    },
+    {
+      "name": "arrows-split",
+      "category": "Navigation",
+      "hue": "violet",
+      "tags": [
+        "split",
+        "fork",
+        "junction",
+        "branch"
+      ],
+      "style": "stroke",
+      "label": "Arrows split",
+      "component": "ArrowsSplitIcon"
+    },
+    {
+      "name": "building-community",
+      "category": "Navigation",
+      "hue": "orange",
+      "tags": [
+        "neighborhood",
+        "community",
+        "town",
+        "houses"
+      ],
+      "style": "stroke",
+      "label": "Building community",
+      "component": "BuildingCommunityIcon"
+    },
+    {
+      "name": "building-skyscraper",
+      "category": "Travel",
+      "hue": "sky",
+      "tags": [
+        "city",
+        "tower",
+        "skyscraper",
+        "urban"
+      ],
+      "style": "stroke",
+      "label": "Building skyscraper",
+      "component": "BuildingSkyscraperIcon"
+    },
+    {
+      "name": "bus",
+      "category": "Navigation",
+      "hue": "amber",
+      "tags": [
+        "bus",
+        "transit",
+        "public",
+        "transport"
+      ],
+      "style": "fill",
+      "label": "Bus",
+      "component": "BusIcon"
+    },
+    {
+      "name": "walk",
+      "category": "Navigation",
+      "hue": "green",
+      "tags": [
+        "walking",
+        "pedestrian",
+        "foot",
+        "stroll"
+      ],
+      "style": "stroke",
+      "label": "Walk",
+      "component": "WalkIcon"
+    },
+    {
+      "name": "gas-station",
+      "category": "Navigation",
+      "hue": "orange",
+      "tags": [
+        "fuel",
+        "petrol",
+        "gas",
+        "pump"
+      ],
+      "style": "fill",
+      "label": "Gas station",
+      "component": "GasStationIcon"
+    },
+    {
+      "name": "charging-pile",
+      "category": "Navigation",
+      "hue": "green",
+      "tags": [
+        "ev",
+        "charging",
+        "electric",
+        "station"
+      ],
+      "style": "fill",
+      "label": "Charging pile",
+      "component": "ChargingPileIcon"
+    },
+    {
+      "name": "motorbike",
+      "category": "Navigation",
+      "hue": "red",
+      "tags": [
+        "motorcycle",
+        "bike",
+        "ride",
+        "moto"
+      ],
+      "style": "fill",
+      "label": "Motorbike",
+      "component": "MotorbikeIcon"
+    },
+    {
+      "name": "scooter",
+      "category": "Navigation",
+      "hue": "lime",
+      "tags": [
+        "scooter",
+        "kick",
+        "ride",
+        "commute"
+      ],
+      "style": "stroke",
+      "label": "Scooter",
+      "component": "ScooterIcon"
+    },
+    {
+      "name": "steering-wheel",
+      "category": "Navigation",
+      "hue": "ink",
+      "tags": [
+        "drive",
+        "steering",
+        "car",
+        "driver"
+      ],
+      "style": "fill",
+      "label": "Steering wheel",
+      "component": "SteeringWheelIcon"
+    },
+    {
+      "name": "plane-departure",
+      "category": "Travel",
+      "hue": "sky",
+      "tags": [
+        "takeoff",
+        "departure",
+        "flight",
+        "leave"
+      ],
+      "style": "stroke",
+      "label": "Plane departure",
+      "component": "PlaneDepartureIcon"
+    },
+    {
+      "name": "plane-arrival",
+      "category": "Travel",
+      "hue": "blue",
+      "tags": [
+        "landing",
+        "arrival",
+        "flight",
+        "arrive"
+      ],
+      "style": "stroke",
+      "label": "Plane arrival",
+      "component": "PlaneArrivalIcon"
+    },
+    {
+      "name": "plane-tilt",
+      "category": "Travel",
+      "hue": "indigo",
+      "tags": [
+        "flight",
+        "airplane",
+        "fly",
+        "trip"
+      ],
+      "style": "stroke",
+      "label": "Plane tilt",
+      "component": "PlaneTiltIcon"
+    },
+    {
+      "name": "luggage",
+      "category": "Travel",
+      "hue": "amber",
+      "tags": [
+        "suitcase",
+        "baggage",
+        "trip",
+        "packing"
+      ],
+      "style": "stroke",
+      "label": "Luggage",
+      "component": "LuggageIcon"
+    },
+    {
+      "name": "passport",
+      "category": "Travel",
+      "hue": "indigo",
+      "tags": [
+        "passport",
+        "travel",
+        "document",
+        "id"
+      ],
+      "style": "stroke",
+      "label": "Passport",
+      "component": "PassportIcon"
+    },
+    {
+      "name": "beach",
+      "category": "Travel",
+      "hue": "yellow",
+      "tags": [
+        "beach",
+        "holiday",
+        "vacation",
+        "sea"
+      ],
+      "style": "stroke",
+      "label": "Beach",
+      "component": "BeachIcon"
+    },
+    {
+      "name": "tent",
+      "category": "Travel",
+      "hue": "green",
+      "tags": [
+        "camping",
+        "tent",
+        "outdoors",
+        "trip"
+      ],
+      "style": "stroke",
+      "label": "Tent",
+      "component": "TentIcon"
+    },
+    {
+      "name": "sailboat",
+      "category": "Travel",
+      "hue": "sky",
+      "tags": [
+        "sailing",
+        "boat",
+        "sea",
+        "yacht"
+      ],
+      "style": "stroke",
+      "label": "Sailboat",
+      "component": "SailboatIcon"
+    },
+    {
+      "name": "ship",
+      "category": "Travel",
+      "hue": "blue",
+      "tags": [
+        "cruise",
+        "ship",
+        "ferry",
+        "sea"
+      ],
+      "style": "stroke",
+      "label": "Ship",
+      "component": "ShipIcon"
+    },
+    {
+      "name": "train",
+      "category": "Travel",
+      "hue": "indigo",
+      "tags": [
+        "train",
+        "rail",
+        "railway",
+        "commute"
+      ],
+      "style": "fill",
+      "label": "Train",
+      "component": "TrainIcon"
+    },
+    {
+      "name": "taxi",
+      "category": "Travel",
+      "hue": "yellow",
+      "tags": [
+        "taxi",
+        "cab",
+        "ride",
+        "suv"
+      ],
+      "style": "fill",
+      "label": "Taxi",
+      "component": "TaxiIcon"
+    },
+    {
+      "name": "globe",
+      "category": "Travel",
+      "hue": "cyan",
+      "tags": [
+        "globe",
+        "earth",
+        "world",
+        "travel"
+      ],
+      "style": "fill",
+      "label": "Globe",
+      "component": "GlobeIcon"
+    },
+    {
+      "name": "sightseeing",
+      "category": "Travel",
+      "hue": "amber",
+      "tags": [
+        "monument",
+        "landmark",
+        "sightseeing",
+        "tourism"
+      ],
+      "style": "stroke",
+      "label": "Sightseeing",
+      "component": "SightseeingIcon"
+    },
+    {
+      "name": "swimming",
+      "category": "Travel",
+      "hue": "cyan",
+      "tags": [
+        "swim",
+        "pool",
+        "water",
+        "sport"
+      ],
+      "style": "stroke",
+      "label": "Swimming",
+      "component": "SwimmingIcon"
+    },
+    {
+      "name": "air-conditioning",
+      "category": "Travel",
+      "hue": "sky",
+      "tags": [
+        "ac",
+        "cooling",
+        "climate",
+        "amenity"
+      ],
+      "style": "stroke",
+      "label": "Air conditioning",
+      "component": "AirConditioningIcon"
+    },
+    {
+      "name": "building-castle",
+      "category": "Travel",
+      "hue": "purple",
+      "tags": [
+        "castle",
+        "landmark",
+        "history",
+        "fairytale"
+      ],
+      "style": "stroke",
+      "label": "Building castle",
+      "component": "BuildingCastleIcon"
+    },
+    {
+      "name": "building-bridge",
+      "category": "Travel",
+      "hue": "ink",
+      "tags": [
+        "bridge",
+        "crossing",
+        "landmark",
+        "city"
+      ],
+      "style": "stroke",
+      "label": "Building bridge",
+      "component": "BuildingBridgeIcon"
+    },
+    {
+      "name": "building-lighthouse",
+      "category": "Travel",
+      "hue": "red",
+      "tags": [
+        "lighthouse",
+        "coast",
+        "harbor",
+        "beacon"
+      ],
+      "style": "stroke",
+      "label": "Building lighthouse",
+      "component": "BuildingLighthouseIcon"
+    },
+    {
+      "name": "building-carousel",
+      "category": "Travel",
+      "hue": "pink",
+      "tags": [
+        "carousel",
+        "fair",
+        "amusement",
+        "park"
+      ],
+      "style": "stroke",
+      "label": "Building carousel",
+      "component": "BuildingCarouselIcon"
+    },
+    {
+      "name": "building-circus",
+      "category": "Travel",
+      "hue": "rose",
+      "tags": [
+        "circus",
+        "show",
+        "tent",
+        "fun"
+      ],
+      "style": "stroke",
+      "label": "Building circus",
+      "component": "BuildingCircusIcon"
+    },
+    {
+      "name": "pool",
+      "category": "Travel",
+      "hue": "sky",
+      "tags": [
+        "pool",
+        "swimming",
+        "resort",
+        "hotel"
+      ],
+      "style": "stroke",
+      "label": "Pool",
+      "component": "PoolIcon"
+    },
+    {
+      "name": "bed-flat",
+      "category": "Travel",
+      "hue": "violet",
+      "tags": [
+        "hotel",
+        "room",
+        "stay",
+        "night"
+      ],
+      "style": "fill",
+      "label": "Bed flat",
+      "component": "BedFlatIcon"
+    },
+    {
+      "name": "calendar-time",
+      "category": "Travel",
+      "hue": "orange",
+      "tags": [
+        "trip",
+        "date",
+        "itinerary",
+        "schedule"
+      ],
+      "style": "stroke",
+      "label": "Calendar time",
+      "component": "CalendarTimeIcon"
+    },
+    {
+      "name": "world-pin",
+      "category": "Travel",
+      "hue": "rose",
+      "tags": [
+        "destination",
+        "world",
+        "location",
+        "trip"
+      ],
+      "style": "stroke",
+      "label": "World pin",
+      "component": "WorldPinIcon"
+    },
+    {
+      "name": "backpack",
+      "category": "Travel",
+      "hue": "orange",
+      "tags": [
+        "backpack",
+        "bag",
+        "school",
+        "hiking"
+      ],
+      "style": "stroke",
+      "label": "Backpack",
+      "component": "BackpackIcon"
+    },
+    {
+      "name": "binoculars",
+      "category": "Travel",
+      "hue": "ink",
+      "tags": [
+        "binoculars",
+        "view",
+        "watch",
+        "explore"
+      ],
+      "style": "fill",
+      "label": "Binoculars",
+      "component": "BinocularsIcon"
+    },
+    {
+      "name": "camper",
+      "category": "Travel",
+      "hue": "amber",
+      "tags": [
+        "caravan",
+        "camper",
+        "rv",
+        "road"
+      ],
+      "style": "fill",
+      "label": "Camper",
+      "component": "CamperIcon"
+    },
+    {
+      "name": "helicopter",
+      "category": "Travel",
+      "hue": "red",
+      "tags": [
+        "helicopter",
+        "flight",
+        "air",
+        "chopper"
+      ],
+      "style": "fill",
+      "label": "Helicopter",
+      "component": "HelicopterIcon"
+    },
+    {
+      "name": "planet",
+      "category": "Travel",
+      "hue": "indigo",
+      "tags": [
+        "space",
+        "universe",
+        "cosmos",
+        "saturn"
+      ],
+      "style": "stroke",
+      "label": "Planet",
+      "component": "PlanetIcon"
+    },
+    {
+      "name": "anchor",
+      "category": "Travel",
+      "hue": "blue",
+      "tags": [
+        "anchor",
+        "harbor",
+        "port",
+        "marina"
+      ],
+      "style": "stroke",
+      "label": "Anchor",
+      "component": "AnchorIcon"
+    },
+    {
+      "name": "bus-stop",
+      "category": "Travel",
+      "hue": "amber",
+      "tags": [
+        "stop",
+        "transit",
+        "station",
+        "bus"
+      ],
+      "style": "stroke",
+      "label": "Bus stop",
+      "component": "BusStopIcon"
+    },
+    {
+      "name": "map-route",
+      "category": "Travel",
+      "hue": "teal",
+      "tags": [
+        "itinerary",
+        "route",
+        "plan",
+        "trip"
+      ],
+      "style": "stroke",
+      "label": "Map route",
+      "component": "MapRouteIcon"
+    },
+    {
+      "name": "hotel-service",
+      "category": "Travel",
+      "hue": "amber",
+      "tags": [
+        "concierge",
+        "bell",
+        "service",
+        "reception"
+      ],
+      "style": "stroke",
+      "label": "Hotel service",
+      "component": "HotelServiceIcon"
+    },
+    {
+      "name": "car-garage",
+      "category": "Navigation",
+      "hue": "ink",
+      "tags": [
+        "garage",
+        "parking",
+        "home",
+        "car"
+      ],
+      "style": "stroke",
+      "label": "Car garage",
+      "component": "CarGarageIcon"
+    },
+    {
+      "name": "license",
+      "category": "Travel",
+      "hue": "blue",
+      "tags": [
+        "license",
+        "certificate",
+        "permit",
+        "document"
+      ],
+      "style": "stroke",
+      "label": "License",
+      "component": "LicenseIcon"
+    },
+    {
+      "name": "heart-rate-monitor",
+      "category": "Health",
+      "hue": "red",
+      "tags": [
+        "heart",
+        "rate",
+        "ecg",
+        "monitor"
+      ],
+      "style": "stroke",
+      "label": "Heart rate monitor",
+      "component": "HeartRateMonitorIcon"
+    },
+    {
+      "name": "heartbeat",
+      "category": "Health",
+      "hue": "rose",
+      "tags": [
+        "pulse",
+        "heart",
+        "beat",
+        "cardio"
+      ],
+      "style": "stroke",
+      "label": "Heartbeat",
+      "component": "HeartbeatIcon"
+    },
+    {
+      "name": "stethoscope",
+      "category": "Health",
+      "hue": "teal",
+      "tags": [
+        "doctor",
+        "checkup",
+        "medical",
+        "exam"
+      ],
+      "style": "stroke",
+      "label": "Stethoscope",
+      "component": "StethoscopeIcon"
+    },
+    {
+      "name": "vaccine",
+      "category": "Health",
+      "hue": "sky",
+      "tags": [
+        "vaccine",
+        "injection",
+        "shot",
+        "syringe"
+      ],
+      "style": "stroke",
+      "label": "Vaccine",
+      "component": "VaccineIcon"
+    },
+    {
+      "name": "first-aid-kit",
+      "category": "Health",
+      "hue": "red",
+      "tags": [
+        "first",
+        "aid",
+        "kit",
+        "emergency"
+      ],
+      "style": "stroke",
+      "label": "First aid kit",
+      "component": "FirstAidKitIcon"
+    },
+    {
+      "name": "medical-cross",
+      "category": "Health",
+      "hue": "red",
+      "tags": [
+        "medical",
+        "cross",
+        "health",
+        "care"
+      ],
+      "style": "fill",
+      "label": "Medical cross",
+      "component": "MedicalCrossIcon"
+    },
+    {
+      "name": "thermometer",
+      "category": "Health",
+      "hue": "orange",
+      "tags": [
+        "fever",
+        "thermometer",
+        "temperature",
+        "sick"
+      ],
+      "style": "stroke",
+      "label": "Thermometer",
+      "component": "ThermometerIcon"
+    },
+    {
+      "name": "ambulance",
+      "category": "Health",
+      "hue": "red",
+      "tags": [
+        "ambulance",
+        "emergency",
+        "hospital",
+        "urgent"
+      ],
+      "style": "stroke",
+      "label": "Ambulance",
+      "component": "AmbulanceIcon"
+    },
+    {
+      "name": "hospital",
+      "category": "Health",
+      "hue": "rose",
+      "tags": [
+        "hospital",
+        "clinic",
+        "medical",
+        "building"
+      ],
+      "style": "stroke",
+      "label": "Hospital",
+      "component": "HospitalIcon"
+    },
+    {
+      "name": "dental",
+      "category": "Health",
+      "hue": "cyan",
+      "tags": [
+        "tooth",
+        "dentist",
+        "dental",
+        "teeth"
+      ],
+      "style": "stroke",
+      "label": "Dental",
+      "component": "DentalIcon"
+    },
+    {
+      "name": "eyeglass",
+      "category": "Health",
+      "hue": "indigo",
+      "tags": [
+        "glasses",
+        "vision",
+        "eyes",
+        "optician"
+      ],
+      "style": "fill",
+      "label": "Eyeglass",
+      "component": "EyeglassIcon"
+    },
+    {
+      "name": "report-medical",
+      "category": "Health",
+      "hue": "teal",
+      "tags": [
+        "medical",
+        "record",
+        "chart",
+        "report"
+      ],
+      "style": "stroke",
+      "label": "Report medical",
+      "component": "ReportMedicalIcon"
+    },
+    {
+      "name": "lungs",
+      "category": "Health",
+      "hue": "pink",
+      "tags": [
+        "lungs",
+        "breath",
+        "respiratory",
+        "breathe"
+      ],
+      "style": "fill",
+      "label": "Lungs",
+      "component": "LungsIcon"
+    },
+    {
+      "name": "virus",
+      "category": "Health",
+      "hue": "lime",
+      "tags": [
+        "virus",
+        "germ",
+        "infection",
+        "bacteria"
+      ],
+      "style": "stroke",
+      "label": "Virus",
+      "component": "VirusIcon"
+    },
+    {
+      "name": "pills",
+      "category": "Health",
+      "hue": "violet",
+      "tags": [
+        "medication",
+        "tablets",
+        "capsules",
+        "pharmacy"
+      ],
+      "style": "stroke",
+      "label": "Pills",
+      "component": "PillsIcon"
+    },
+    {
+      "name": "prescription",
+      "category": "Health",
+      "hue": "blue",
+      "tags": [
+        "prescription",
+        "rx",
+        "medicine",
+        "pharmacy"
+      ],
+      "style": "stroke",
+      "label": "Prescription",
+      "component": "PrescriptionIcon"
+    },
+    {
+      "name": "bandage",
+      "category": "Health",
+      "hue": "amber",
+      "tags": [
+        "plaster",
+        "bandage",
+        "wound",
+        "injury"
+      ],
+      "style": "fill",
+      "label": "Bandage",
+      "component": "BandageIcon"
+    },
+    {
+      "name": "emergency-bed",
+      "category": "Health",
+      "hue": "red",
+      "tags": [
+        "stretcher",
+        "patient",
+        "emergency",
+        "hospital"
+      ],
+      "style": "stroke",
+      "label": "Emergency bed",
+      "component": "EmergencyBedIcon"
+    },
+    {
+      "name": "nurse",
+      "category": "Health",
+      "hue": "sky",
+      "tags": [
+        "nurse",
+        "care",
+        "hospital",
+        "medical"
+      ],
+      "style": "fill",
+      "label": "Nurse",
+      "component": "NurseIcon"
+    },
+    {
+      "name": "massage",
+      "category": "Health",
+      "hue": "emerald",
+      "tags": [
+        "massage",
+        "spa",
+        "relax",
+        "therapy"
+      ],
+      "style": "stroke",
+      "label": "Massage",
+      "component": "MassageIcon"
+    },
+    {
+      "name": "microscope",
+      "category": "Education",
+      "hue": "blue",
+      "tags": [
+        "microscope",
+        "lab",
+        "science",
+        "biology"
+      ],
+      "style": "fill",
+      "label": "Microscope",
+      "component": "MicroscopeIcon"
+    },
+    {
+      "name": "dna",
+      "category": "Health",
+      "hue": "fuchsia",
+      "tags": [
+        "dna",
+        "genetics",
+        "biology",
+        "helix"
+      ],
+      "style": "stroke",
+      "label": "Dna",
+      "component": "DnaIcon"
+    },
+    {
+      "name": "blood-drop",
+      "category": "Health",
+      "hue": "red",
+      "tags": [
+        "blood",
+        "donation",
+        "drop",
+        "heart"
+      ],
+      "style": "stroke",
+      "label": "Blood drop",
+      "component": "BloodDropIcon"
+    },
+    {
+      "name": "weight",
+      "category": "Health",
+      "hue": "ink",
+      "tags": [
+        "weight",
+        "kettlebell",
+        "gym",
+        "heavy"
+      ],
+      "style": "stroke",
+      "label": "Weight",
+      "component": "WeightIcon"
+    },
+    {
+      "name": "yoga",
+      "category": "Health",
+      "hue": "purple",
+      "tags": [
+        "yoga",
+        "meditation",
+        "mindful",
+        "calm"
+      ],
+      "style": "stroke",
+      "label": "Yoga",
+      "component": "YogaIcon"
+    },
+    {
+      "name": "sleep",
+      "category": "Health",
+      "hue": "indigo",
+      "tags": [
+        "sleep",
+        "rest",
+        "snore",
+        "night"
+      ],
+      "style": "stroke",
+      "label": "Sleep",
+      "component": "SleepIcon"
+    },
+    {
+      "name": "heart-handshake",
+      "category": "Health",
+      "hue": "pink",
+      "tags": [
+        "care",
+        "support",
+        "kindness",
+        "help"
+      ],
+      "style": "stroke",
+      "label": "Heart handshake",
+      "component": "HeartHandshakeIcon"
+    },
+    {
+      "name": "wheelchair",
+      "category": "Accessibility",
+      "hue": "blue",
+      "tags": [
+        "wheelchair",
+        "accessible",
+        "mobility",
+        "disabled"
+      ],
+      "style": "stroke",
+      "label": "Wheelchair",
+      "component": "WheelchairIcon"
+    },
+    {
+      "name": "ear",
+      "category": "Health",
+      "hue": "amber",
+      "tags": [
+        "ear",
+        "hearing",
+        "listen",
+        "sound"
+      ],
+      "style": "stroke",
+      "label": "Ear",
+      "component": "EarIcon"
+    },
+    {
+      "name": "bone",
+      "category": "Health",
+      "hue": "cream",
+      "tags": [
+        "bone",
+        "skeleton",
+        "fracture",
+        "xray"
+      ],
+      "style": "fill",
+      "label": "Bone",
+      "component": "BoneIcon"
+    },
+    {
+      "name": "baby-carriage",
+      "category": "Health",
+      "hue": "pink",
+      "tags": [
+        "baby",
+        "stroller",
+        "pram",
+        "infant"
+      ],
+      "style": "fill",
+      "label": "Baby carriage",
+      "component": "BabyCarriageIcon"
+    },
+    {
+      "name": "baby-bottle",
+      "category": "Health",
+      "hue": "sky",
+      "tags": [
+        "baby",
+        "bottle",
+        "feeding",
+        "milk"
+      ],
+      "style": "stroke",
+      "label": "Baby bottle",
+      "component": "BabyBottleIcon"
+    },
+    {
+      "name": "calendar-heart",
+      "category": "Health",
+      "hue": "rose",
+      "tags": [
+        "appointment",
+        "care",
+        "date",
+        "wellness"
+      ],
+      "style": "stroke",
+      "label": "Calendar heart",
+      "component": "CalendarHeartIcon"
+    },
+    {
+      "name": "run",
+      "category": "Sports",
+      "hue": "orange",
+      "tags": [
+        "running",
+        "jog",
+        "sprint",
+        "exercise"
+      ],
+      "style": "stroke",
+      "label": "Run",
+      "component": "RunIcon"
+    },
+    {
+      "name": "barbell",
+      "category": "Sports",
+      "hue": "ink",
+      "tags": [
+        "gym",
+        "weights",
+        "lifting",
+        "strength"
+      ],
+      "style": "fill",
+      "label": "Barbell",
+      "component": "BarbellIcon"
+    },
+    {
+      "name": "stretching",
+      "category": "Sports",
+      "hue": "teal",
+      "tags": [
+        "stretch",
+        "flexibility",
+        "warmup",
+        "exercise"
+      ],
+      "style": "stroke",
+      "label": "Stretching",
+      "component": "StretchingIcon"
+    },
+    {
+      "name": "ball-football",
+      "category": "Sports",
+      "hue": "ink",
+      "tags": [
+        "soccer",
+        "football",
+        "ball",
+        "sport"
+      ],
+      "style": "stroke",
+      "label": "Ball football",
+      "component": "BallFootballIcon"
+    },
+    {
+      "name": "ball-basketball",
+      "category": "Sports",
+      "hue": "orange",
+      "tags": [
+        "basketball",
+        "hoop",
+        "ball",
+        "sport"
+      ],
+      "style": "stroke",
+      "label": "Ball basketball",
+      "component": "BallBasketballIcon"
+    },
+    {
+      "name": "ball-tennis",
+      "category": "Sports",
+      "hue": "lime",
+      "tags": [
+        "tennis",
+        "ball",
+        "racket",
+        "sport"
+      ],
+      "style": "stroke",
+      "label": "Ball tennis",
+      "component": "BallTennisIcon"
+    },
+    {
+      "name": "ball-baseball",
+      "category": "Sports",
+      "hue": "red",
+      "tags": [
+        "baseball",
+        "ball",
+        "bat",
+        "sport"
+      ],
+      "style": "stroke",
+      "label": "Ball baseball",
+      "component": "BallBaseballIcon"
+    },
+    {
+      "name": "ball-volleyball",
+      "category": "Sports",
+      "hue": "yellow",
+      "tags": [
+        "volleyball",
+        "beach",
+        "ball",
+        "sport"
+      ],
+      "style": "stroke",
+      "label": "Ball volleyball",
+      "component": "BallVolleyballIcon"
+    },
+    {
+      "name": "ball-american-football",
+      "category": "Sports",
+      "hue": "amber",
+      "tags": [
+        "american",
+        "football",
+        "rugby",
+        "ball"
+      ],
+      "style": "stroke",
+      "label": "Ball american football",
+      "component": "BallAmericanFootballIcon"
+    },
+    {
+      "name": "ball-bowling",
+      "category": "Sports",
+      "hue": "violet",
+      "tags": [
+        "bowling",
+        "ball",
+        "pins",
+        "alley"
+      ],
+      "style": "stroke",
+      "label": "Ball bowling",
+      "component": "BallBowlingIcon"
+    },
+    {
+      "name": "golf",
+      "category": "Sports",
+      "hue": "green",
+      "tags": [
+        "golf",
+        "flag",
+        "course",
+        "hole"
+      ],
+      "style": "fill",
+      "label": "Golf",
+      "component": "GolfIcon"
+    },
+    {
+      "name": "karate",
+      "category": "Sports",
+      "hue": "red",
+      "tags": [
+        "martial",
+        "arts",
+        "karate",
+        "fight"
+      ],
+      "style": "stroke",
+      "label": "Karate",
+      "component": "KarateIcon"
+    },
+    {
+      "name": "treadmill",
+      "category": "Sports",
+      "hue": "blue",
+      "tags": [
+        "treadmill",
+        "cardio",
+        "gym",
+        "running"
+      ],
+      "style": "stroke",
+      "label": "Treadmill",
+      "component": "TreadmillIcon"
+    },
+    {
+      "name": "skateboard",
+      "category": "Sports",
+      "hue": "fuchsia",
+      "tags": [
+        "skate",
+        "board",
+        "ride",
+        "street"
+      ],
+      "style": "stroke",
+      "label": "Skateboard",
+      "component": "SkateboardIcon"
+    },
+    {
+      "name": "ski-jumping",
+      "category": "Sports",
+      "hue": "sky",
+      "tags": [
+        "ski",
+        "snow",
+        "winter",
+        "jump"
+      ],
+      "style": "stroke",
+      "label": "Ski jumping",
+      "component": "SkiJumpingIcon"
+    },
+    {
+      "name": "kayak",
+      "category": "Sports",
+      "hue": "cyan",
+      "tags": [
+        "kayak",
+        "paddle",
+        "boat",
+        "river"
+      ],
+      "style": "stroke",
+      "label": "Kayak",
+      "component": "KayakIcon"
+    },
+    {
+      "name": "play-football",
+      "category": "Sports",
+      "hue": "green",
+      "tags": [
+        "kick",
+        "soccer",
+        "player",
+        "game"
+      ],
+      "style": "stroke",
+      "label": "Play football",
+      "component": "PlayFootballIcon"
+    },
+    {
+      "name": "medal",
+      "category": "Sports",
+      "hue": "amber",
+      "tags": [
+        "medal",
+        "winner",
+        "award",
+        "prize"
+      ],
+      "style": "stroke",
+      "label": "Medal",
+      "component": "MedalIcon"
+    },
+    {
+      "name": "medal-2",
+      "category": "Sports",
+      "hue": "yellow",
+      "tags": [
+        "medal",
+        "ribbon",
+        "champion",
+        "place"
+      ],
+      "style": "stroke",
+      "label": "Medal 2",
+      "component": "Medal2Icon"
+    },
+    {
+      "name": "podium",
+      "category": "Sports",
+      "hue": "amber",
+      "tags": [
+        "podium",
+        "ranking",
+        "winners",
+        "first"
+      ],
+      "style": "stroke",
+      "label": "Podium",
+      "component": "PodiumIcon"
+    },
+    {
+      "name": "tournament",
+      "category": "Sports",
+      "hue": "indigo",
+      "tags": [
+        "bracket",
+        "tournament",
+        "competition",
+        "knockout"
+      ],
+      "style": "stroke",
+      "label": "Tournament",
+      "component": "TournamentIcon"
+    },
+    {
+      "name": "scoreboard",
+      "category": "Sports",
+      "hue": "ink",
+      "tags": [
+        "score",
+        "scoreboard",
+        "match",
+        "points"
+      ],
+      "style": "stroke",
+      "label": "Scoreboard",
+      "component": "ScoreboardIcon"
+    },
+    {
+      "name": "ping-pong",
+      "category": "Sports",
+      "hue": "red",
+      "tags": [
+        "table",
+        "tennis",
+        "paddle",
+        "ping"
+      ],
+      "style": "stroke",
+      "label": "Ping pong",
+      "component": "PingPongIcon"
+    },
+    {
+      "name": "trekking",
+      "category": "Sports",
+      "hue": "green",
+      "tags": [
+        "hiking",
+        "trekking",
+        "walk",
+        "trail"
+      ],
+      "style": "stroke",
+      "label": "Trekking",
+      "component": "TrekkingIcon"
+    },
+    {
+      "name": "fish-hook",
+      "category": "Sports",
+      "hue": "teal",
+      "tags": [
+        "fishing",
+        "hook",
+        "angling",
+        "catch"
+      ],
+      "style": "stroke",
+      "label": "Fish hook",
+      "component": "FishHookIcon"
+    },
+    {
+      "name": "accessible",
+      "category": "Accessibility",
+      "hue": "blue",
+      "tags": [
+        "accessibility",
+        "inclusive",
+        "a11y",
+        "universal"
+      ],
+      "style": "fill",
+      "label": "Accessible",
+      "component": "AccessibleIcon"
+    },
+    {
+      "name": "braille",
+      "category": "Accessibility",
+      "hue": "ink",
+      "tags": [
+        "braille",
+        "blind",
+        "touch",
+        "reading"
+      ],
+      "style": "stroke",
+      "label": "Braille",
+      "component": "BrailleIcon"
+    },
+    {
+      "name": "ear-off",
+      "category": "Accessibility",
+      "hue": "ink",
+      "tags": [
+        "deaf",
+        "hearing",
+        "impaired",
+        "mute"
+      ],
+      "style": "stroke",
+      "label": "Ear off",
+      "component": "EarOffIcon"
+    },
+    {
+      "name": "sign-language",
+      "category": "Accessibility",
+      "hue": "violet",
+      "tags": [
+        "sign",
+        "language",
+        "hand",
+        "gesture"
+      ],
+      "style": "stroke",
+      "label": "Sign language",
+      "component": "SignLanguageIcon"
+    },
+    {
+      "name": "text-recognition",
+      "category": "Accessibility",
+      "hue": "teal",
+      "tags": [
+        "ocr",
+        "read",
+        "text",
+        "scan"
+      ],
+      "style": "stroke",
+      "label": "Text recognition",
+      "component": "TextRecognitionIcon"
+    },
+    {
+      "name": "contrast-2",
+      "category": "Accessibility",
+      "hue": "ink",
+      "tags": [
+        "high",
+        "contrast",
+        "display",
+        "mode"
+      ],
+      "style": "fill",
+      "label": "Contrast 2",
+      "component": "Contrast2Icon"
+    },
+    {
+      "name": "text-increase",
+      "category": "Accessibility",
+      "hue": "blue",
+      "tags": [
+        "larger",
+        "text",
+        "increase",
+        "size"
+      ],
+      "style": "stroke",
+      "label": "Text increase",
+      "component": "TextIncreaseIcon"
+    },
+    {
+      "name": "text-decrease",
+      "category": "Accessibility",
+      "hue": "sky",
+      "tags": [
+        "smaller",
+        "text",
+        "decrease",
+        "size"
+      ],
+      "style": "stroke",
+      "label": "Text decrease",
+      "component": "TextDecreaseIcon"
+    },
+    {
+      "name": "ear-scan",
+      "category": "Accessibility",
+      "hue": "amber",
+      "tags": [
+        "hearing",
+        "check",
+        "audio",
+        "test"
+      ],
+      "style": "stroke",
+      "label": "Ear scan",
+      "component": "EarScanIcon"
+    },
+    {
+      "name": "lifebuoy",
+      "category": "Accessibility",
+      "hue": "red",
+      "tags": [
+        "help",
+        "support",
+        "rescue",
+        "lifebuoy"
+      ],
+      "style": "fill",
+      "label": "Lifebuoy",
+      "component": "LifebuoyIcon"
+    },
+    {
+      "name": "school",
+      "category": "Education",
+      "hue": "indigo",
+      "tags": [
+        "school",
+        "graduation",
+        "cap",
+        "academic"
+      ],
+      "style": "stroke",
+      "label": "School",
+      "component": "SchoolIcon"
+    },
+    {
+      "name": "certificate",
+      "category": "Education",
+      "hue": "amber",
+      "tags": [
+        "certificate",
+        "diploma",
+        "award",
+        "credential"
+      ],
+      "style": "stroke",
+      "label": "Certificate",
+      "component": "CertificateIcon"
+    },
+    {
+      "name": "chalkboard",
+      "category": "Education",
+      "hue": "green",
+      "tags": [
+        "blackboard",
+        "class",
+        "teach",
+        "lesson"
+      ],
+      "style": "stroke",
+      "label": "Chalkboard",
+      "component": "ChalkboardIcon"
+    },
+    {
+      "name": "math",
+      "category": "Education",
+      "hue": "blue",
+      "tags": [
+        "math",
+        "formula",
+        "equation",
+        "numbers"
+      ],
+      "style": "stroke",
+      "label": "Math",
+      "component": "MathIcon"
+    },
+    {
+      "name": "abc",
+      "category": "Education",
+      "hue": "orange",
+      "tags": [
+        "alphabet",
+        "letters",
+        "spelling",
+        "learn"
+      ],
+      "style": "stroke",
+      "label": "Abc",
+      "component": "AbcIcon"
+    },
+    {
+      "name": "quiz",
+      "category": "Education",
+      "hue": "violet",
+      "tags": [
+        "quiz",
+        "question",
+        "test",
+        "exam"
+      ],
+      "style": "fill",
+      "label": "Quiz",
+      "component": "QuizIcon"
+    },
+    {
+      "name": "pencil-minus",
+      "category": "Education",
+      "hue": "amber",
+      "tags": [
+        "erase",
+        "edit",
+        "pencil",
+        "correct"
+      ],
+      "style": "stroke",
+      "label": "Pencil minus",
+      "component": "PencilMinusIcon"
+    },
+    {
+      "name": "school-bell",
+      "category": "Education",
+      "hue": "amber",
+      "tags": [
+        "bell",
+        "school",
+        "period",
+        "class"
+      ],
+      "style": "stroke",
+      "label": "School bell",
+      "component": "SchoolBellIcon"
+    },
+    {
+      "name": "ruler-measure",
+      "category": "Education",
+      "hue": "teal",
+      "tags": [
+        "geometry",
+        "measure",
+        "triangle",
+        "ruler"
+      ],
+      "style": "stroke",
+      "label": "Ruler measure",
+      "component": "RulerMeasureIcon"
+    },
+    {
+      "name": "triangle-square-circle",
+      "category": "Education",
+      "hue": "pink",
+      "tags": [
+        "shapes",
+        "geometry",
+        "kids",
+        "learning"
+      ],
+      "style": "fill",
+      "label": "Triangle square",
+      "component": "TriangleSquareCircleIcon"
+    },
+    {
+      "name": "math-function",
+      "category": "Education",
+      "hue": "indigo",
+      "tags": [
+        "function",
+        "graph",
+        "calculus",
+        "math"
+      ],
+      "style": "stroke",
+      "label": "Math function",
+      "component": "MathFunctionIcon"
+    },
+    {
+      "name": "math-symbols",
+      "category": "Education",
+      "hue": "blue",
+      "tags": [
+        "plus",
+        "minus",
+        "symbols",
+        "arithmetic"
+      ],
+      "style": "stroke",
+      "label": "Math symbols",
+      "component": "MathSymbolsIcon"
+    },
+    {
+      "name": "sum",
+      "category": "Education",
+      "hue": "violet",
+      "tags": [
+        "sum",
+        "sigma",
+        "total",
+        "add"
+      ],
+      "style": "stroke",
+      "label": "Sum",
+      "component": "SumIcon"
+    },
+    {
+      "name": "math-xy",
+      "category": "Education",
+      "hue": "cyan",
+      "tags": [
+        "algebra",
+        "variables",
+        "xy",
+        "math"
+      ],
+      "style": "stroke",
+      "label": "Math xy",
+      "component": "MathXyIcon"
+    },
+    {
+      "name": "writing",
+      "category": "Education",
+      "hue": "blue",
+      "tags": [
+        "essay",
+        "writing",
+        "composition",
+        "pen"
+      ],
+      "style": "stroke",
+      "label": "Writing",
+      "component": "WritingIcon"
+    },
+    {
+      "name": "alphabet-latin",
+      "category": "Education",
+      "hue": "indigo",
+      "tags": [
+        "alphabet",
+        "latin",
+        "letters",
+        "language"
+      ],
+      "style": "stroke",
+      "label": "Alphabet latin",
+      "component": "AlphabetLatinIcon"
+    },
+    {
+      "name": "language-hiragana",
+      "category": "Education",
+      "hue": "rose",
+      "tags": [
+        "japanese",
+        "language",
+        "hiragana",
+        "learn"
+      ],
+      "style": "stroke",
+      "label": "Language hiragana",
+      "component": "LanguageHiraganaIcon"
+    },
+    {
+      "name": "bookmarks",
+      "category": "Education",
+      "hue": "orange",
+      "tags": [
+        "bookmarks",
+        "saved",
+        "chapters",
+        "pages"
+      ],
+      "style": "fill",
+      "label": "Bookmarks",
+      "component": "BookmarksIcon"
+    },
+    {
+      "name": "book-upload",
+      "category": "Education",
+      "hue": "green",
+      "tags": [
+        "publish",
+        "book",
+        "upload",
+        "ebook"
+      ],
+      "style": "stroke",
+      "label": "Book upload",
+      "component": "BookUploadIcon"
+    },
+    {
+      "name": "presentation-analytics",
+      "category": "Education",
+      "hue": "blue",
+      "tags": [
+        "lecture",
+        "slides",
+        "chart",
+        "teaching"
+      ],
+      "style": "fill",
+      "label": "Presentation analytics",
+      "component": "PresentationAnalyticsIcon"
+    },
+    {
+      "name": "gavel",
+      "category": "Education",
+      "hue": "ink",
+      "tags": [
+        "law",
+        "court",
+        "judge",
+        "legal"
+      ],
+      "style": "stroke",
+      "label": "Gavel",
+      "component": "GavelIcon"
+    },
+    {
+      "name": "cloud-storm",
+      "category": "Weather",
+      "hue": "indigo",
+      "tags": [
+        "thunderstorm",
+        "lightning",
+        "storm",
+        "rain"
+      ],
+      "style": "stroke",
+      "label": "Cloud storm",
+      "component": "CloudStormIcon"
+    },
+    {
+      "name": "cloud-snow",
+      "category": "Weather",
+      "hue": "sky",
+      "tags": [
+        "snow",
+        "winter",
+        "cloud",
+        "cold"
+      ],
+      "style": "stroke",
+      "label": "Cloud snow",
+      "component": "CloudSnowIcon"
+    },
+    {
+      "name": "cloud-fog",
+      "category": "Weather",
+      "hue": "ink",
+      "tags": [
+        "fog",
+        "mist",
+        "haze",
+        "cloud"
+      ],
+      "style": "stroke",
+      "label": "Cloud fog",
+      "component": "CloudFogIcon"
+    },
+    {
+      "name": "sun-low",
+      "category": "Weather",
+      "hue": "amber",
+      "tags": [
+        "low",
+        "sun",
+        "dusk",
+        "evening"
+      ],
+      "style": "fill",
+      "label": "Sun low",
+      "component": "SunLowIcon"
+    },
+    {
+      "name": "temperature",
+      "category": "Weather",
+      "hue": "orange",
+      "tags": [
+        "celsius",
+        "degrees",
+        "temperature",
+        "reading"
+      ],
+      "style": "stroke",
+      "label": "Temperature",
+      "component": "TemperatureIcon"
+    },
+    {
+      "name": "temperature-sun",
+      "category": "Weather",
+      "hue": "red",
+      "tags": [
+        "hot",
+        "heat",
+        "temperature",
+        "summer"
+      ],
+      "style": "stroke",
+      "label": "Temperature sun",
+      "component": "TemperatureSunIcon"
+    },
+    {
+      "name": "temperature-snow",
+      "category": "Weather",
+      "hue": "sky",
+      "tags": [
+        "cold",
+        "freezing",
+        "temperature",
+        "winter"
+      ],
+      "style": "stroke",
+      "label": "Temperature snow",
+      "component": "TemperatureSnowIcon"
+    },
+    {
+      "name": "temperature-fahrenheit",
+      "category": "Weather",
+      "hue": "orange",
+      "tags": [
+        "fahrenheit",
+        "degrees",
+        "temperature",
+        "reading"
+      ],
+      "style": "stroke",
+      "label": "Temperature fahrenheit",
+      "component": "TemperatureFahrenheitIcon"
+    },
+    {
+      "name": "sunrise",
+      "category": "Weather",
+      "hue": "amber",
+      "tags": [
+        "sunrise",
+        "morning",
+        "dawn",
+        "day"
+      ],
+      "style": "fill",
+      "label": "Sunrise",
+      "component": "SunriseIcon"
+    },
+    {
+      "name": "sunset",
+      "category": "Weather",
+      "hue": "orange",
+      "tags": [
+        "sunset",
+        "evening",
+        "dusk",
+        "day"
+      ],
+      "style": "fill",
+      "label": "Sunset",
+      "component": "SunsetIcon"
+    },
+    {
+      "name": "haze",
+      "category": "Weather",
+      "hue": "yellow",
+      "tags": [
+        "haze",
+        "smog",
+        "hazy",
+        "dust"
+      ],
+      "style": "stroke",
+      "label": "Haze",
+      "component": "HazeIcon"
+    },
+    {
+      "name": "tornado",
+      "category": "Weather",
+      "hue": "ink",
+      "tags": [
+        "tornado",
+        "twister",
+        "storm",
+        "cyclone"
+      ],
+      "style": "stroke",
+      "label": "Tornado",
+      "component": "TornadoIcon"
+    },
+    {
+      "name": "cloud-bolt",
+      "category": "Weather",
+      "hue": "violet",
+      "tags": [
+        "lightning",
+        "thunder",
+        "storm",
+        "cloud"
+      ],
+      "style": "stroke",
+      "label": "Cloud bolt",
+      "component": "CloudBoltIcon"
+    },
+    {
+      "name": "umbrella-closed",
+      "category": "Weather",
+      "hue": "ink",
+      "tags": [
+        "closed",
+        "umbrella",
+        "dry",
+        "carry"
+      ],
+      "style": "stroke",
+      "label": "Umbrella closed",
+      "component": "UmbrellaClosedIcon"
+    },
+    {
+      "name": "windsock",
+      "category": "Weather",
+      "hue": "orange",
+      "tags": [
+        "windsock",
+        "wind",
+        "direction",
+        "airport"
+      ],
+      "style": "fill",
+      "label": "Windsock",
+      "component": "WindsockIcon"
+    },
+    {
+      "name": "uv-index",
+      "category": "Weather",
+      "hue": "violet",
+      "tags": [
+        "uv",
+        "index",
+        "sun",
+        "exposure"
+      ],
+      "style": "stroke",
+      "label": "Uv index",
+      "component": "UvIndexIcon"
+    },
+    {
+      "name": "droplet-half",
+      "category": "Weather",
+      "hue": "cyan",
+      "tags": [
+        "humidity",
+        "moisture",
+        "water",
+        "level"
+      ],
+      "style": "fill",
+      "label": "Droplet half",
+      "component": "DropletHalfIcon"
+    },
+    {
+      "name": "storm",
+      "category": "Weather",
+      "hue": "indigo",
+      "tags": [
+        "hurricane",
+        "typhoon",
+        "storm",
+        "cyclone"
+      ],
+      "style": "stroke",
+      "label": "Storm",
+      "component": "StormIcon"
+    },
+    {
+      "name": "snowman",
+      "category": "Weather",
+      "hue": "sky",
+      "tags": [
+        "snowman",
+        "winter",
+        "holiday",
+        "snow"
+      ],
+      "style": "stroke",
+      "label": "Snowman",
+      "component": "SnowmanIcon"
+    },
+    {
+      "name": "sun-wind",
+      "category": "Weather",
+      "hue": "amber",
+      "tags": [
+        "breezy",
+        "sunny",
+        "wind",
+        "day"
+      ],
+      "style": "stroke",
+      "label": "Sun wind",
+      "component": "SunWindIcon"
+    },
+    {
+      "name": "moon-2",
+      "category": "Weather",
+      "hue": "indigo",
+      "tags": [
+        "crescent",
+        "moon",
+        "night",
+        "lunar"
+      ],
+      "style": "stroke",
+      "label": "Moon 2",
+      "component": "Moon2Icon"
+    },
+    {
+      "name": "burger",
+      "category": "Food",
+      "hue": "amber",
+      "tags": [
+        "burger",
+        "hamburger",
+        "fast",
+        "food"
+      ],
+      "style": "stroke",
+      "label": "Burger",
+      "component": "BurgerIcon"
+    },
+    {
+      "name": "salad",
+      "category": "Food",
+      "hue": "green",
+      "tags": [
+        "salad",
+        "healthy",
+        "greens",
+        "bowl"
+      ],
+      "style": "fill",
+      "label": "Salad",
+      "component": "SaladIcon"
+    },
+    {
+      "name": "soup",
+      "category": "Food",
+      "hue": "orange",
+      "tags": [
+        "soup",
+        "bowl",
+        "hot",
+        "broth"
+      ],
+      "style": "fill",
+      "label": "Soup",
+      "component": "SoupIcon"
+    },
+    {
+      "name": "bread",
+      "category": "Food",
+      "hue": "amber",
+      "tags": [
+        "bread",
+        "loaf",
+        "bakery",
+        "toast"
+      ],
+      "style": "fill",
+      "label": "Bread",
+      "component": "BreadIcon"
+    },
+    {
+      "name": "cheese",
+      "category": "Food",
+      "hue": "yellow",
+      "tags": [
+        "cheese",
+        "dairy",
+        "wedge",
+        "snack"
+      ],
+      "style": "stroke",
+      "label": "Cheese",
+      "component": "CheeseIcon"
+    },
+    {
+      "name": "egg",
+      "category": "Food",
+      "hue": "cream",
+      "tags": [
+        "egg",
+        "breakfast",
+        "protein",
+        "cooking"
+      ],
+      "style": "fill",
+      "label": "Egg",
+      "component": "EggIcon"
+    },
+    {
+      "name": "fish",
+      "category": "Food",
+      "hue": "sky",
+      "tags": [
+        "fish",
+        "seafood",
+        "ocean",
+        "catch"
+      ],
+      "style": "stroke",
+      "label": "Fish",
+      "component": "FishIcon"
+    },
+    {
+      "name": "meat",
+      "category": "Food",
+      "hue": "rose",
+      "tags": [
+        "meat",
+        "steak",
+        "grill",
+        "protein"
+      ],
+      "style": "stroke",
+      "label": "Meat",
+      "component": "MeatIcon"
+    },
+    {
+      "name": "carrot",
+      "category": "Food",
+      "hue": "orange",
+      "tags": [
+        "carrot",
+        "vegetable",
+        "veggie",
+        "healthy"
+      ],
+      "style": "stroke",
+      "label": "Carrot",
+      "component": "CarrotIcon"
+    },
+    {
+      "name": "lemon",
+      "category": "Food",
+      "hue": "yellow",
+      "tags": [
+        "lemon",
+        "citrus",
+        "sour",
+        "fruit"
+      ],
+      "style": "stroke",
+      "label": "Lemon",
+      "component": "LemonIcon"
+    },
+    {
+      "name": "cherry",
+      "category": "Food",
+      "hue": "red",
+      "tags": [
+        "cherry",
+        "fruit",
+        "berry",
+        "sweet"
+      ],
+      "style": "fill",
+      "label": "Cherry",
+      "component": "CherryIcon"
+    },
+    {
+      "name": "ice-cream",
+      "category": "Food",
+      "hue": "pink",
+      "tags": [
+        "ice",
+        "cream",
+        "dessert",
+        "sweet",
+        "cone"
+      ],
+      "style": "stroke",
+      "label": "Ice cream",
+      "component": "IceCreamIcon"
+    },
+    {
+      "name": "cake",
+      "category": "Food",
+      "hue": "fuchsia",
+      "tags": [
+        "cake",
+        "birthday",
+        "dessert",
+        "celebrate"
+      ],
+      "style": "stroke",
+      "label": "Cake",
+      "component": "CakeIcon"
+    },
+    {
+      "name": "cup",
+      "category": "Food",
+      "hue": "amber",
+      "tags": [
+        "cup",
+        "tea",
+        "drink",
+        "mug"
+      ],
+      "style": "stroke",
+      "label": "Cup",
+      "component": "CupIcon"
+    },
+    {
+      "name": "beer",
+      "category": "Food",
+      "hue": "amber",
+      "tags": [
+        "beer",
+        "pint",
+        "pub",
+        "drink"
+      ],
+      "style": "fill",
+      "label": "Beer",
+      "component": "BeerIcon"
+    },
+    {
+      "name": "glass-full",
+      "category": "Food",
+      "hue": "rose",
+      "tags": [
+        "wine",
+        "glass",
+        "drink",
+        "bar"
+      ],
+      "style": "fill",
+      "label": "Glass full",
+      "component": "GlassFullIcon"
+    },
+    {
+      "name": "bottle",
+      "category": "Food",
+      "hue": "teal",
+      "tags": [
+        "bottle",
+        "water",
+        "drink",
+        "beverage"
+      ],
+      "style": "fill",
+      "label": "Bottle",
+      "component": "BottleIcon"
+    },
+    {
+      "name": "chef-hat",
+      "category": "Food",
+      "hue": "ink",
+      "tags": [
+        "chef",
+        "cooking",
+        "kitchen",
+        "cook"
+      ],
+      "style": "fill",
+      "label": "Chef hat",
+      "component": "ChefHatIcon"
+    },
+    {
+      "name": "tools-kitchen",
+      "category": "Food",
+      "hue": "ink",
+      "tags": [
+        "cutlery",
+        "fork",
+        "knife",
+        "restaurant"
+      ],
+      "style": "stroke",
+      "label": "Tools kitchen",
+      "component": "ToolsKitchenIcon"
+    },
+    {
+      "name": "pepper",
+      "category": "Food",
+      "hue": "red",
+      "tags": [
+        "pepper",
+        "chili",
+        "spicy",
+        "hot"
+      ],
+      "style": "stroke",
+      "label": "Pepper",
+      "component": "PepperIcon"
+    },
+    {
+      "name": "milk",
+      "category": "Food",
+      "hue": "sky",
+      "tags": [
+        "milk",
+        "dairy",
+        "carton",
+        "drink"
+      ],
+      "style": "fill",
+      "label": "Milk",
+      "component": "MilkIcon"
+    },
+    {
+      "name": "candy",
+      "category": "Food",
+      "hue": "pink",
+      "tags": [
+        "candy",
+        "sweets",
+        "treat",
+        "sugar"
+      ],
+      "style": "stroke",
+      "label": "Candy",
+      "component": "CandyIcon"
+    },
+    {
+      "name": "cookie-man",
+      "category": "Food",
+      "hue": "amber",
+      "tags": [
+        "gingerbread",
+        "cookie",
+        "holiday",
+        "treat"
+      ],
+      "style": "fill",
+      "label": "Cookie man",
+      "component": "CookieManIcon"
+    },
+    {
+      "name": "cake-roll",
+      "category": "Food",
+      "hue": "pink",
+      "tags": [
+        "cupcake",
+        "muffin",
+        "dessert",
+        "bakery"
+      ],
+      "style": "stroke",
+      "label": "Cake roll",
+      "component": "CakeRollIcon"
+    },
+    {
+      "name": "avocado",
+      "category": "Food",
+      "hue": "lime",
+      "tags": [
+        "avocado",
+        "fruit",
+        "healthy",
+        "green"
+      ],
+      "style": "stroke",
+      "label": "Avocado",
+      "component": "AvocadoIcon"
+    },
+    {
+      "name": "mushroom",
+      "category": "Food",
+      "hue": "cream",
+      "tags": [
+        "mushroom",
+        "fungi",
+        "vegetable",
+        "forest"
+      ],
+      "style": "fill",
+      "label": "Mushroom",
+      "component": "MushroomIcon"
+    },
+    {
+      "name": "grill",
+      "category": "Food",
+      "hue": "ink",
+      "tags": [
+        "barbecue",
+        "grill",
+        "bbq",
+        "cook"
+      ],
+      "style": "stroke",
+      "label": "Grill",
+      "component": "GrillIcon"
+    },
+    {
+      "name": "cooker",
+      "category": "Food",
+      "hue": "orange",
+      "tags": [
+        "pot",
+        "cooking",
+        "stew",
+        "kitchen"
+      ],
+      "style": "stroke",
+      "label": "Cooker",
+      "component": "CookerIcon"
+    },
+    {
+      "name": "sausage",
+      "category": "Food",
+      "hue": "rose",
+      "tags": [
+        "sausage",
+        "hotdog",
+        "meat",
+        "grill"
+      ],
+      "style": "stroke",
+      "label": "Sausage",
+      "component": "SausageIcon"
+    },
+    {
+      "name": "baguette",
+      "category": "Food",
+      "hue": "amber",
+      "tags": [
+        "baguette",
+        "bread",
+        "french",
+        "bakery"
+      ],
+      "style": "stroke",
+      "label": "Baguette",
+      "component": "BaguetteIcon"
+    },
+    {
+      "name": "lollipop",
+      "category": "Food",
+      "hue": "fuchsia",
+      "tags": [
+        "lollipop",
+        "candy",
+        "sweet",
+        "kids"
+      ],
+      "style": "stroke",
+      "label": "Lollipop",
+      "component": "LollipopIcon"
+    },
+    {
+      "name": "glass-cocktail",
+      "category": "Food",
+      "hue": "cyan",
+      "tags": [
+        "cocktail",
+        "drink",
+        "bar",
+        "party"
+      ],
+      "style": "stroke",
+      "label": "Glass cocktail",
+      "component": "GlassCocktailIcon"
+    },
+    {
+      "name": "cup-off",
+      "category": "Food",
+      "hue": "ink",
+      "tags": [
+        "no",
+        "drinks",
+        "cup",
+        "off"
+      ],
+      "style": "stroke",
+      "label": "Cup off",
+      "component": "CupOffIcon"
+    },
+    {
+      "name": "ice-skating",
+      "category": "Sports",
+      "hue": "sky",
+      "tags": [
+        "skating",
+        "ice",
+        "rink",
+        "winter"
+      ],
+      "style": "stroke",
+      "label": "Ice skating",
+      "component": "IceSkatingIcon"
+    },
+    {
+      "name": "building-stadium",
+      "category": "Sports",
+      "hue": "green",
+      "tags": [
+        "stadium",
+        "arena",
+        "match",
+        "venue"
+      ],
+      "style": "stroke",
+      "label": "Building stadium",
+      "component": "BuildingStadiumIcon"
+    },
+    {
+      "name": "ice-cream-2",
+      "category": "Food",
+      "hue": "rose",
+      "tags": [
+        "popsicle",
+        "ice",
+        "lolly",
+        "frozen"
+      ],
+      "style": "stroke",
+      "label": "Ice cream 2",
+      "component": "IceCream2Icon"
+    },
+    {
+      "name": "building-cottage",
+      "category": "Travel",
+      "hue": "amber",
+      "tags": [
+        "cottage",
+        "cabin",
+        "holiday",
+        "home"
+      ],
+      "style": "stroke",
+      "label": "Building cottage",
+      "component": "BuildingCottageIcon"
+    },
+    {
+      "name": "checklist",
+      "category": "Interface",
+      "hue": "green",
+      "tags": [
+        "checklist",
+        "tasks",
+        "setup",
+        "steps"
+      ],
+      "style": "stroke",
+      "label": "Checklist",
+      "component": "ChecklistIcon"
+    },
+    {
+      "name": "circle-number-1",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "step",
+        "one",
+        "first",
+        "number"
+      ],
+      "style": "fill",
+      "label": "Number 1",
+      "component": "CircleNumber1Icon"
+    },
+    {
+      "name": "circle-number-2",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "step",
+        "two",
+        "second",
+        "number"
+      ],
+      "style": "fill",
+      "label": "Number 2",
+      "component": "CircleNumber2Icon"
+    },
+    {
+      "name": "circle-number-3",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "step",
+        "three",
+        "third",
+        "number"
+      ],
+      "style": "fill",
+      "label": "Number 3",
+      "component": "CircleNumber3Icon"
+    },
+    {
+      "name": "circle-number-4",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "step",
+        "four",
+        "fourth",
+        "number"
+      ],
+      "style": "fill",
+      "label": "Number 4",
+      "component": "CircleNumber4Icon"
+    },
+    {
+      "name": "step-forward",
+      "category": "Interface",
+      "hue": "indigo",
+      "tags": [
+        "next",
+        "step",
+        "continue",
+        "forward"
+      ],
+      "style": "fill",
+      "label": "Step forward",
+      "component": "StepForwardIcon"
+    },
+    {
+      "name": "invite",
+      "category": "Interface",
+      "hue": "violet",
+      "tags": [
+        "invite",
+        "share",
+        "send",
+        "email"
+      ],
+      "style": "stroke",
+      "label": "Invite",
+      "component": "InviteIcon"
+    },
+    {
+      "name": "play-card",
+      "category": "Interface",
+      "hue": "fuchsia",
+      "tags": [
+        "cards",
+        "tour",
+        "walkthrough",
+        "deck"
+      ],
+      "style": "fill",
+      "label": "Play card",
+      "component": "PlayCardIcon"
+    },
+    {
+      "name": "weather",
+      "category": "Weather",
+      "hue": "sky",
+      "tags": [
+        "weather",
+        "forecast",
+        "sunny",
+        "today"
+      ],
+      "style": "fill",
+      "label": "Weather",
+      "component": "WeatherIcon"
+    },
+    {
+      "name": "browser",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "browser",
+        "web",
+        "window",
+        "tab"
+      ],
+      "style": "stroke",
+      "label": "Browser",
+      "component": "BrowserIcon"
+    },
+    {
+      "name": "layout-cards",
+      "category": "Interface",
+      "hue": "indigo",
+      "tags": [
+        "cards",
+        "layout",
+        "tiles",
+        "grid"
+      ],
+      "style": "fill",
+      "label": "Layout cards",
+      "component": "LayoutCardsIcon"
+    },
+    {
+      "name": "layout-list",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "list",
+        "layout",
+        "rows",
+        "view"
+      ],
+      "style": "fill",
+      "label": "Layout list",
+      "component": "LayoutListIcon"
+    },
+    {
+      "name": "layout-grid-add",
+      "category": "Interface",
+      "hue": "green",
+      "tags": [
+        "add",
+        "widget",
+        "grid",
+        "app"
+      ],
+      "style": "stroke",
+      "label": "Layout grid add",
+      "component": "LayoutGridAddIcon"
+    },
+    {
+      "name": "app-window",
+      "category": "Interface",
+      "hue": "sky",
+      "tags": [
+        "window",
+        "app",
+        "desktop",
+        "frame"
+      ],
+      "style": "fill",
+      "label": "App window",
+      "component": "AppWindowIcon"
+    },
+    {
+      "name": "category",
+      "category": "Interface",
+      "hue": "violet",
+      "tags": [
+        "categories",
+        "group",
+        "sections",
+        "tiles"
+      ],
+      "style": "fill",
+      "label": "Category",
+      "component": "CategoryIcon"
+    },
+    {
+      "name": "category-plus",
+      "category": "Interface",
+      "hue": "green",
+      "tags": [
+        "add",
+        "category",
+        "group",
+        "new"
+      ],
+      "style": "stroke",
+      "label": "Category plus",
+      "component": "CategoryPlusIcon"
+    },
+    {
+      "name": "sort-ascending",
+      "category": "Interface",
+      "hue": "indigo",
+      "tags": [
+        "sort",
+        "ascending",
+        "order",
+        "list"
+      ],
+      "style": "stroke",
+      "label": "Sort ascending",
+      "component": "SortAscendingIcon"
+    },
+    {
+      "name": "arrows-sort",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "sort",
+        "reorder",
+        "order",
+        "arrows"
+      ],
+      "style": "stroke",
+      "label": "Arrows sort",
+      "component": "ArrowsSortIcon"
+    },
+    {
+      "name": "selector",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "select",
+        "dropdown",
+        "chooser",
+        "up",
+        "down"
+      ],
+      "style": "stroke",
+      "label": "Selector",
+      "component": "SelectorIcon"
+    },
+    {
+      "name": "chevron-down",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "expand",
+        "dropdown",
+        "down",
+        "caret"
+      ],
+      "style": "stroke",
+      "label": "Chevron down",
+      "component": "ChevronDownIcon"
+    },
+    {
+      "name": "chevron-right",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "next",
+        "forward",
+        "caret",
+        "open"
+      ],
+      "style": "stroke",
+      "label": "Chevron right",
+      "component": "ChevronRightIcon"
+    },
+    {
+      "name": "arrow-left",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "back",
+        "previous",
+        "left",
+        "arrow"
+      ],
+      "style": "stroke",
+      "label": "Arrow left",
+      "component": "ArrowLeftIcon"
+    },
+    {
+      "name": "arrow-right",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "forward",
+        "next",
+        "right",
+        "arrow"
+      ],
+      "style": "stroke",
+      "label": "Arrow right",
+      "component": "ArrowRightIcon"
+    },
+    {
+      "name": "arrow-up",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "up",
+        "top",
+        "raise",
+        "arrow"
+      ],
+      "style": "stroke",
+      "label": "Arrow up",
+      "component": "ArrowUpIcon"
+    },
+    {
+      "name": "arrow-down",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "down",
+        "bottom",
+        "lower",
+        "arrow"
+      ],
+      "style": "stroke",
+      "label": "Arrow down",
+      "component": "ArrowDownIcon"
+    },
+    {
+      "name": "arrows-maximize",
+      "category": "Navigation",
+      "hue": "ink",
+      "tags": [
+        "expand",
+        "enlarge",
+        "grow",
+        "corners"
+      ],
+      "style": "stroke",
+      "label": "Arrows maximize",
+      "component": "ArrowsMaximizeIcon"
+    },
+    {
+      "name": "arrows-minimize",
+      "category": "Navigation",
+      "hue": "ink",
+      "tags": [
+        "shrink",
+        "collapse",
+        "reduce",
+        "corners"
+      ],
+      "style": "stroke",
+      "label": "Arrows minimize",
+      "component": "ArrowsMinimizeIcon"
+    },
+    {
+      "name": "refresh-dot",
+      "category": "Interface",
+      "hue": "green",
+      "tags": [
+        "update",
+        "available",
+        "refresh",
+        "new"
+      ],
+      "style": "stroke",
+      "label": "Refresh dot",
+      "component": "RefreshDotIcon"
+    },
+    {
+      "name": "drag-drop",
+      "category": "Interface",
+      "hue": "cyan",
+      "tags": [
+        "drag",
+        "drop",
+        "move",
+        "reorder"
+      ],
+      "style": "stroke",
+      "label": "Drag drop",
+      "component": "DragDropIcon"
+    },
+    {
+      "name": "grip-vertical",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "drag",
+        "handle",
+        "reorder",
+        "grip"
+      ],
+      "style": "stroke",
+      "label": "Grip vertical",
+      "component": "GripVerticalIcon"
+    },
+    {
+      "name": "pinned-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "unpin",
+        "remove",
+        "pin",
+        "release"
+      ],
+      "style": "stroke",
+      "label": "Pinned off",
+      "component": "PinnedOffIcon"
+    },
+    {
+      "name": "bookmark-plus",
+      "category": "Interface",
+      "hue": "amber",
+      "tags": [
+        "save",
+        "bookmark",
+        "add",
+        "later"
+      ],
+      "style": "stroke",
+      "label": "Bookmark plus",
+      "component": "BookmarkPlusIcon"
+    },
+    {
+      "name": "device-watch-heart",
+      "category": "Devices",
+      "hue": "rose",
+      "tags": [
+        "smartwatch",
+        "fitness",
+        "stats",
+        "wearable"
+      ],
+      "style": "stroke",
+      "label": "Watch heart",
+      "component": "DeviceWatchHeartIcon"
+    },
+    {
+      "name": "device-airpods",
+      "category": "Devices",
+      "hue": "ink",
+      "tags": [
+        "earbuds",
+        "wireless",
+        "audio",
+        "earphones"
+      ],
+      "style": "stroke",
+      "label": "Airpods",
+      "component": "DeviceAirpodsIcon"
+    },
+    {
+      "name": "device-gamepad-2",
+      "category": "Devices",
+      "hue": "violet",
+      "tags": [
+        "controller",
+        "console",
+        "games",
+        "play"
+      ],
+      "style": "stroke",
+      "label": "Gamepad 2",
+      "component": "DeviceGamepad2Icon"
+    },
+    {
+      "name": "device-camera-phone",
+      "category": "Devices",
+      "hue": "sky",
+      "tags": [
+        "phone",
+        "camera",
+        "selfie",
+        "mobile"
+      ],
+      "style": "stroke",
+      "label": "Camera phone",
+      "component": "DeviceCameraPhoneIcon"
+    },
+    {
+      "name": "device-imac",
+      "category": "Devices",
+      "hue": "ink",
+      "tags": [
+        "desktop",
+        "imac",
+        "computer",
+        "screen"
+      ],
+      "style": "fill",
+      "label": "Imac",
+      "component": "DeviceImacIcon"
+    },
+    {
+      "name": "device-ipad",
+      "category": "Devices",
+      "hue": "blue",
+      "tags": [
+        "tablet",
+        "ipad",
+        "screen",
+        "touch"
+      ],
+      "style": "fill",
+      "label": "Ipad",
+      "component": "DeviceIpadIcon"
+    },
+    {
+      "name": "router",
+      "category": "Devices",
+      "hue": "teal",
+      "tags": [
+        "router",
+        "network",
+        "wifi",
+        "internet"
+      ],
+      "style": "stroke",
+      "label": "Router",
+      "component": "RouterIcon"
+    },
+    {
+      "name": "usb",
+      "category": "Devices",
+      "hue": "ink",
+      "tags": [
+        "usb",
+        "port",
+        "cable",
+        "connect"
+      ],
+      "style": "stroke",
+      "label": "Usb",
+      "component": "UsbIcon"
+    },
+    {
+      "name": "battery-charging",
+      "category": "Devices",
+      "hue": "green",
+      "tags": [
+        "charging",
+        "battery",
+        "power",
+        "plug"
+      ],
+      "style": "stroke",
+      "label": "Battery charging",
+      "component": "BatteryChargingIcon"
+    },
+    {
+      "name": "battery-1",
+      "category": "Devices",
+      "hue": "red",
+      "tags": [
+        "low",
+        "battery",
+        "empty",
+        "power"
+      ],
+      "style": "fill",
+      "label": "Battery 1",
+      "component": "Battery1Icon"
+    },
+    {
+      "name": "cpu-2",
+      "category": "Devices",
+      "hue": "emerald",
+      "tags": [
+        "processor",
+        "chip",
+        "silicon",
+        "hardware"
+      ],
+      "style": "stroke",
+      "label": "Cpu 2",
+      "component": "Cpu2Icon"
+    },
+    {
+      "name": "server-bolt",
+      "category": "Devices",
+      "hue": "amber",
+      "tags": [
+        "power",
+        "server",
+        "fast",
+        "backend"
+      ],
+      "style": "stroke",
+      "label": "Server bolt",
+      "component": "ServerBoltIcon"
+    },
+    {
+      "name": "satellite",
+      "category": "Devices",
+      "hue": "indigo",
+      "tags": [
+        "satellite",
+        "orbit",
+        "signal",
+        "space"
+      ],
+      "style": "stroke",
+      "label": "Satellite",
+      "component": "SatelliteIcon"
+    },
+    {
+      "name": "lamp",
+      "category": "Everyday",
+      "hue": "amber",
+      "tags": [
+        "lamp",
+        "light",
+        "desk",
+        "home"
+      ],
+      "style": "stroke",
+      "label": "Lamp",
+      "component": "LampIcon"
+    },
+    {
+      "name": "home-2",
+      "category": "Everyday",
+      "hue": "orange",
+      "tags": [
+        "house",
+        "home",
+        "residence",
+        "building"
+      ],
+      "style": "stroke",
+      "label": "Home 2",
+      "component": "Home2Icon"
+    },
+    {
+      "name": "armchair",
+      "category": "Everyday",
+      "hue": "rose",
+      "tags": [
+        "chair",
+        "seat",
+        "furniture",
+        "living"
+      ],
+      "style": "stroke",
+      "label": "Armchair",
+      "component": "ArmchairIcon"
+    },
+    {
+      "name": "bath",
+      "category": "Everyday",
+      "hue": "sky",
+      "tags": [
+        "bath",
+        "bathroom",
+        "tub",
+        "wash"
+      ],
+      "style": "fill",
+      "label": "Bath",
+      "component": "BathIcon"
+    },
+    {
+      "name": "wash-machine",
+      "category": "Everyday",
+      "hue": "cyan",
+      "tags": [
+        "laundry",
+        "washer",
+        "clothes",
+        "clean"
+      ],
+      "style": "stroke",
+      "label": "Wash machine",
+      "component": "WashMachineIcon"
+    },
+    {
+      "name": "fridge",
+      "category": "Everyday",
+      "hue": "sky",
+      "tags": [
+        "refrigerator",
+        "kitchen",
+        "cold",
+        "appliance"
+      ],
+      "style": "stroke",
+      "label": "Fridge",
+      "component": "FridgeIcon"
+    },
+    {
+      "name": "hanger",
+      "category": "Everyday",
+      "hue": "ink",
+      "tags": [
+        "clothes",
+        "wardrobe",
+        "closet",
+        "fashion"
+      ],
+      "style": "stroke",
+      "label": "Hanger",
+      "component": "HangerIcon"
+    },
+    {
+      "name": "shoe",
+      "category": "Everyday",
+      "hue": "orange",
+      "tags": [
+        "shoe",
+        "sneaker",
+        "footwear",
+        "fashion"
+      ],
+      "style": "stroke",
+      "label": "Shoe",
+      "component": "ShoeIcon"
+    },
+    {
+      "name": "sunglasses",
+      "category": "Everyday",
+      "hue": "indigo",
+      "tags": [
+        "sunglasses",
+        "glasses",
+        "eyewear",
+        "fashion"
+      ],
+      "style": "fill",
+      "label": "Sunglasses",
+      "component": "SunglassesIcon"
+    },
+    {
+      "name": "hammer",
+      "category": "Everyday",
+      "hue": "amber",
+      "tags": [
+        "hammer",
+        "build",
+        "tool",
+        "diy"
+      ],
+      "style": "stroke",
+      "label": "Hammer",
+      "component": "HammerIcon"
+    },
+    {
+      "name": "needle-thread",
+      "category": "Everyday",
+      "hue": "pink",
+      "tags": [
+        "sewing",
+        "needle",
+        "thread",
+        "craft"
+      ],
+      "style": "stroke",
+      "label": "Needle thread",
+      "component": "NeedleThreadIcon"
+    },
+    {
+      "name": "dog",
+      "category": "Nature",
+      "hue": "amber",
+      "tags": [
+        "dog",
+        "pet",
+        "puppy",
+        "animal"
+      ],
+      "style": "stroke",
+      "label": "Dog",
+      "component": "DogIcon"
+    },
+    {
+      "name": "cat",
+      "category": "Nature",
+      "hue": "orange",
+      "tags": [
+        "cat",
+        "pet",
+        "kitten",
+        "animal"
+      ],
+      "style": "stroke",
+      "label": "Cat",
+      "component": "CatIcon"
+    },
+    {
+      "name": "fish-bone",
+      "category": "Nature",
+      "hue": "ink",
+      "tags": [
+        "fishbone",
+        "skeleton",
+        "leftovers",
+        "waste"
+      ],
+      "style": "fill",
+      "label": "Fish bone",
+      "component": "FishBoneIcon"
+    },
+    {
+      "name": "tree",
+      "category": "Nature",
+      "hue": "green",
+      "tags": [
+        "tree",
+        "forest",
+        "nature",
+        "wood"
+      ],
+      "style": "stroke",
+      "label": "Tree",
+      "component": "TreeIcon"
+    },
+    {
+      "name": "trees",
+      "category": "Nature",
+      "hue": "emerald",
+      "tags": [
+        "forest",
+        "woods",
+        "trees",
+        "park"
+      ],
+      "style": "stroke",
+      "label": "Trees",
+      "component": "TreesIcon"
+    },
+    {
+      "name": "cactus",
+      "category": "Nature",
+      "hue": "lime",
+      "tags": [
+        "cactus",
+        "desert",
+        "plant",
+        "succulent"
+      ],
+      "style": "fill",
+      "label": "Cactus",
+      "component": "CactusIcon"
+    },
+    {
+      "name": "feather",
+      "category": "Nature",
+      "hue": "cream",
+      "tags": [
+        "feather",
+        "light",
+        "bird",
+        "quill"
+      ],
+      "style": "fill",
+      "label": "Feather",
+      "component": "FeatherIcon"
+    },
+    {
+      "name": "recycle",
+      "category": "Nature",
+      "hue": "green",
+      "tags": [
+        "recycle",
+        "reuse",
+        "eco",
+        "environment"
+      ],
+      "style": "stroke",
+      "label": "Recycle",
+      "component": "RecycleIcon"
+    },
+    {
+      "name": "spider",
+      "category": "Nature",
+      "hue": "ink",
+      "tags": [
+        "spider",
+        "insect",
+        "web",
+        "creepy"
+      ],
+      "style": "fill",
+      "label": "Spider",
+      "component": "SpiderIcon"
+    },
+    {
+      "name": "wave-sine",
+      "category": "Nature",
+      "hue": "cyan",
+      "tags": [
+        "wave",
+        "sea",
+        "ocean",
+        "signal"
+      ],
+      "style": "stroke",
+      "label": "Wave sine",
+      "component": "WaveSineIcon"
+    },
+    {
+      "name": "volcano",
+      "category": "Nature",
+      "hue": "red",
+      "tags": [
+        "volcano",
+        "eruption",
+        "lava",
+        "mountain"
+      ],
+      "style": "stroke",
+      "label": "Volcano",
+      "component": "VolcanoIcon"
+    },
+    {
       "name": "fan",
       "category": "Abstract",
       "hue": "orange",

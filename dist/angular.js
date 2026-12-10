@@ -1323,6 +1323,4002 @@ export class PillIcon extends GlazeIconComponent {
   static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PillIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
   static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PillIcon, isStandalone: true, selector: "glaze-pill-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
 }
+/** <glaze-user-cog-icon /> */
+export class UserCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('user-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UserCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UserCogIcon, isStandalone: true, selector: "glaze-user-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-adjustments-horizontal-icon /> */
+export class AdjustmentsHorizontalIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('adjustments-horizontal'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AdjustmentsHorizontalIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AdjustmentsHorizontalIcon, isStandalone: true, selector: "glaze-adjustments-horizontal-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-toggle-left-icon /> */
+export class ToggleLeftIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('toggle-left'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ToggleLeftIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ToggleLeftIcon, isStandalone: true, selector: "glaze-toggle-left-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sun-moon-icon /> */
+export class SunMoonIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sun-moon'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SunMoonIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SunMoonIcon, isStandalone: true, selector: "glaze-sun-moon-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-language-icon /> */
+export class LanguageIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('language'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LanguageIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LanguageIcon, isStandalone: true, selector: "glaze-language-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bell-cog-icon /> */
+export class BellCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bell-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BellCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BellCogIcon, isStandalone: true, selector: "glaze-bell-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bell-off-icon /> */
+export class BellOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bell-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BellOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BellOffIcon, isStandalone: true, selector: "glaze-bell-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-lock-cog-icon /> */
+export class LockCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('lock-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LockCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LockCogIcon, isStandalone: true, selector: "glaze-lock-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-shield-cog-icon /> */
+export class ShieldCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('shield-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShieldCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShieldCogIcon, isStandalone: true, selector: "glaze-shield-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-shield-half-icon /> */
+export class ShieldHalfIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('shield-half'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShieldHalfIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShieldHalfIcon, isStandalone: true, selector: "glaze-shield-half-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-database-cog-icon /> */
+export class DatabaseCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('database-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DatabaseCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DatabaseCogIcon, isStandalone: true, selector: "glaze-database-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-device-desktop-cog-icon /> */
+export class DeviceDesktopCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('device-desktop-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DeviceDesktopCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DeviceDesktopCogIcon, isStandalone: true, selector: "glaze-device-desktop-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-brightness-icon /> */
+export class BrightnessIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('brightness'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BrightnessIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BrightnessIcon, isStandalone: true, selector: "glaze-brightness-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-brightness-up-icon /> */
+export class BrightnessUpIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('brightness-up'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BrightnessUpIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BrightnessUpIcon, isStandalone: true, selector: "glaze-brightness-up-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-brightness-down-icon /> */
+export class BrightnessDownIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('brightness-down'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BrightnessDownIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BrightnessDownIcon, isStandalone: true, selector: "glaze-brightness-down-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-plug-connected-icon /> */
+export class PlugConnectedIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('plug-connected'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlugConnectedIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlugConnectedIcon, isStandalone: true, selector: "glaze-plug-connected-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-building-icon /> */
+export class BuildingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('building'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BuildingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BuildingIcon, isStandalone: true, selector: "glaze-building-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-world-cog-icon /> */
+export class WorldCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('world-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: WorldCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: WorldCogIcon, isStandalone: true, selector: "glaze-world-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-clock-cog-icon /> */
+export class ClockCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('clock-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ClockCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ClockCogIcon, isStandalone: true, selector: "glaze-clock-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-calendar-cog-icon /> */
+export class CalendarCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('calendar-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CalendarCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CalendarCogIcon, isStandalone: true, selector: "glaze-calendar-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mail-cog-icon /> */
+export class MailCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mail-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MailCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MailCogIcon, isStandalone: true, selector: "glaze-mail-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-message-cog-icon /> */
+export class MessageCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('message-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MessageCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MessageCogIcon, isStandalone: true, selector: "glaze-message-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-settings-icon /> */
+export class FileSettingsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-settings'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileSettingsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileSettingsIcon, isStandalone: true, selector: "glaze-file-settings-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cloud-cog-icon /> */
+export class CloudCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cloud-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CloudCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CloudCogIcon, isStandalone: true, selector: "glaze-cloud-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-server-cog-icon /> */
+export class ServerCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('server-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ServerCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ServerCogIcon, isStandalone: true, selector: "glaze-server-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-tool-icon /> */
+export class ToolIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('tool'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ToolIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ToolIcon, isStandalone: true, selector: "glaze-tool-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-tools-icon /> */
+export class ToolsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('tools'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ToolsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ToolsIcon, isStandalone: true, selector: "glaze-tools-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-history-icon /> */
+export class HistoryIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('history'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HistoryIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HistoryIcon, isStandalone: true, selector: "glaze-history-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-database-export-icon /> */
+export class DatabaseExportIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('database-export'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DatabaseExportIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DatabaseExportIcon, isStandalone: true, selector: "glaze-database-export-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-database-import-icon /> */
+export class DatabaseImportIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('database-import'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DatabaseImportIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DatabaseImportIcon, isStandalone: true, selector: "glaze-database-import-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-restore-icon /> */
+export class RestoreIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('restore'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RestoreIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RestoreIcon, isStandalone: true, selector: "glaze-restore-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-power-icon /> */
+export class PowerIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('power'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PowerIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PowerIcon, isStandalone: true, selector: "glaze-power-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-eye-cog-icon /> */
+export class EyeCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('eye-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: EyeCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: EyeCogIcon, isStandalone: true, selector: "glaze-eye-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-incognito-icon /> */
+export class IncognitoIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('incognito'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: IncognitoIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: IncognitoIcon, isStandalone: true, selector: "glaze-incognito-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-filter-cog-icon /> */
+export class FilterCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('filter-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FilterCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FilterCogIcon, isStandalone: true, selector: "glaze-filter-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-notification-icon /> */
+export class NotificationIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('notification'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: NotificationIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: NotificationIcon, isStandalone: true, selector: "glaze-notification-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-device-mobile-vibration-icon /> */
+export class DeviceMobileVibrationIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('device-mobile-vibration'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DeviceMobileVibrationIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DeviceMobileVibrationIcon, isStandalone: true, selector: "glaze-device-mobile-vibration-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-command-icon /> */
+export class CommandIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('command'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CommandIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CommandIcon, isStandalone: true, selector: "glaze-command-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-wifi-off-icon /> */
+export class WifiOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('wifi-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: WifiOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: WifiOffIcon, isStandalone: true, selector: "glaze-wifi-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bluetooth-off-icon /> */
+export class BluetoothOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bluetooth-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BluetoothOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BluetoothOffIcon, isStandalone: true, selector: "glaze-bluetooth-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-map-pin-off-icon /> */
+export class MapPinOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('map-pin-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MapPinOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MapPinOffIcon, isStandalone: true, selector: "glaze-map-pin-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-users-group-icon /> */
+export class UsersGroupIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('users-group'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UsersGroupIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UsersGroupIcon, isStandalone: true, selector: "glaze-users-group-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-api-app-icon /> */
+export class ApiAppIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('api-app'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ApiAppIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ApiAppIcon, isStandalone: true, selector: "glaze-api-app-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-receipt-tax-icon /> */
+export class ReceiptTaxIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('receipt-tax'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ReceiptTaxIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ReceiptTaxIcon, isStandalone: true, selector: "glaze-receipt-tax-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sign-in-icon /> */
+export class SignInIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sign-in'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SignInIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SignInIcon, isStandalone: true, selector: "glaze-sign-in-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sign-out-icon /> */
+export class SignOutIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sign-out'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SignOutIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SignOutIcon, isStandalone: true, selector: "glaze-sign-out-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-user-check-icon /> */
+export class UserCheckIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('user-check'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UserCheckIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UserCheckIcon, isStandalone: true, selector: "glaze-user-check-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-user-x-icon /> */
+export class UserXIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('user-x'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UserXIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UserXIcon, isStandalone: true, selector: "glaze-user-x-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-user-minus-icon /> */
+export class UserMinusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('user-minus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UserMinusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UserMinusIcon, isStandalone: true, selector: "glaze-user-minus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-user-edit-icon /> */
+export class UserEditIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('user-edit'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UserEditIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UserEditIcon, isStandalone: true, selector: "glaze-user-edit-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-user-question-icon /> */
+export class UserQuestionIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('user-question'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UserQuestionIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UserQuestionIcon, isStandalone: true, selector: "glaze-user-question-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-users-plus-icon /> */
+export class UsersPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('users-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UsersPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UsersPlusIcon, isStandalone: true, selector: "glaze-users-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-id-icon /> */
+export class IdIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('id'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: IdIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: IdIcon, isStandalone: true, selector: "glaze-id-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-id-badge-icon /> */
+export class IdBadgeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('id-badge'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: IdBadgeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: IdBadgeIcon, isStandalone: true, selector: "glaze-id-badge-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-lock-open-icon /> */
+export class LockOpenIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('lock-open'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LockOpenIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LockOpenIcon, isStandalone: true, selector: "glaze-lock-open-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-lock-password-icon /> */
+export class LockPasswordIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('lock-password'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LockPasswordIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LockPasswordIcon, isStandalone: true, selector: "glaze-lock-password-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-lock-access-icon /> */
+export class LockAccessIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('lock-access'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LockAccessIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LockAccessIcon, isStandalone: true, selector: "glaze-lock-access-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-forgot-password-icon /> */
+export class ForgotPasswordIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('forgot-password'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ForgotPasswordIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ForgotPasswordIcon, isStandalone: true, selector: "glaze-forgot-password-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-password-icon /> */
+export class PasswordIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('password'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PasswordIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PasswordIcon, isStandalone: true, selector: "glaze-password-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-two-factor-icon /> */
+export class TwoFactorIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('two-factor'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TwoFactorIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TwoFactorIcon, isStandalone: true, selector: "glaze-two-factor-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sms-code-icon /> */
+export class SmsCodeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sms-code'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SmsCodeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SmsCodeIcon, isStandalone: true, selector: "glaze-sms-code-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mail-check-icon /> */
+export class MailCheckIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mail-check'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MailCheckIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MailCheckIcon, isStandalone: true, selector: "glaze-mail-check-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-magic-link-icon /> */
+export class MagicLinkIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('magic-link'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MagicLinkIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MagicLinkIcon, isStandalone: true, selector: "glaze-magic-link-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-qrcode-icon /> */
+export class QrcodeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('qrcode'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: QrcodeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: QrcodeIcon, isStandalone: true, selector: "glaze-qrcode-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-scan-icon /> */
+export class ScanIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('scan'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ScanIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ScanIcon, isStandalone: true, selector: "glaze-scan-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-user-scan-icon /> */
+export class UserScanIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('user-scan'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UserScanIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UserScanIcon, isStandalone: true, selector: "glaze-user-scan-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-fingerprint-scan-icon /> */
+export class FingerprintScanIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('fingerprint-scan'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FingerprintScanIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FingerprintScanIcon, isStandalone: true, selector: "glaze-fingerprint-scan-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-verified-badge-icon /> */
+export class VerifiedBadgeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('verified-badge'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: VerifiedBadgeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: VerifiedBadgeIcon, isStandalone: true, selector: "glaze-verified-badge-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-shield-x-icon /> */
+export class ShieldXIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('shield-x'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShieldXIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShieldXIcon, isStandalone: true, selector: "glaze-shield-x-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-devices-icon /> */
+export class DevicesIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('devices'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DevicesIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DevicesIcon, isStandalone: true, selector: "glaze-devices-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ban-icon /> */
+export class BanIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ban'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BanIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BanIcon, isStandalone: true, selector: "glaze-ban-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-door-icon /> */
+export class DoorIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('door'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DoorIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DoorIcon, isStandalone: true, selector: "glaze-door-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-door-exit-icon /> */
+export class DoorExitIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('door-exit'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DoorExitIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DoorExitIcon, isStandalone: true, selector: "glaze-door-exit-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-key-off-icon /> */
+export class KeyOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('key-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: KeyOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: KeyOffIcon, isStandalone: true, selector: "glaze-key-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-shopping-bag-icon /> */
+export class ShoppingBagIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('shopping-bag'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShoppingBagIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShoppingBagIcon, isStandalone: true, selector: "glaze-shopping-bag-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-shopping-cart-plus-icon /> */
+export class ShoppingCartPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('shopping-cart-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShoppingCartPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShoppingCartPlusIcon, isStandalone: true, selector: "glaze-shopping-cart-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-shopping-cart-check-icon /> */
+export class ShoppingCartCheckIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('shopping-cart-check'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShoppingCartCheckIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShoppingCartCheckIcon, isStandalone: true, selector: "glaze-shopping-cart-check-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-shopping-cart-x-icon /> */
+export class ShoppingCartXIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('shopping-cart-x'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShoppingCartXIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShoppingCartXIcon, isStandalone: true, selector: "glaze-shopping-cart-x-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-shopping-cart-off-icon /> */
+export class ShoppingCartOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('shopping-cart-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShoppingCartOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShoppingCartOffIcon, isStandalone: true, selector: "glaze-shopping-cart-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-tags-icon /> */
+export class TagsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('tags'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TagsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TagsIcon, isStandalone: true, selector: "glaze-tags-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-receipt-refund-icon /> */
+export class ReceiptRefundIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('receipt-refund'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ReceiptRefundIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ReceiptRefundIcon, isStandalone: true, selector: "glaze-receipt-refund-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-gift-card-icon /> */
+export class GiftCardIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('gift-card'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GiftCardIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GiftCardIcon, isStandalone: true, selector: "glaze-gift-card-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-truck-delivery-icon /> */
+export class TruckDeliveryIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('truck-delivery'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TruckDeliveryIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TruckDeliveryIcon, isStandalone: true, selector: "glaze-truck-delivery-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-truck-return-icon /> */
+export class TruckReturnIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('truck-return'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TruckReturnIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TruckReturnIcon, isStandalone: true, selector: "glaze-truck-return-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-package-export-icon /> */
+export class PackageExportIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('package-export'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PackageExportIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PackageExportIcon, isStandalone: true, selector: "glaze-package-export-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-package-import-icon /> */
+export class PackageImportIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('package-import'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PackageImportIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PackageImportIcon, isStandalone: true, selector: "glaze-package-import-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-barcode-icon /> */
+export class BarcodeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('barcode'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BarcodeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BarcodeIcon, isStandalone: true, selector: "glaze-barcode-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sort-descending-icon /> */
+export class SortDescendingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sort-descending'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SortDescendingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SortDescendingIcon, isStandalone: true, selector: "glaze-sort-descending-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-rosette-icon /> */
+export class RosetteIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('rosette'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RosetteIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RosetteIcon, isStandalone: true, selector: "glaze-rosette-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-box-icon /> */
+export class BoxIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('box'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BoxIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BoxIcon, isStandalone: true, selector: "glaze-box-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-building-warehouse-icon /> */
+export class BuildingWarehouseIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('building-warehouse'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BuildingWarehouseIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BuildingWarehouseIcon, isStandalone: true, selector: "glaze-building-warehouse-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-percentage-icon /> */
+export class PercentageIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('percentage'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PercentageIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PercentageIcon, isStandalone: true, selector: "glaze-percentage-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-currency-dollar-icon /> */
+export class CurrencyDollarIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('currency-dollar'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CurrencyDollarIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CurrencyDollarIcon, isStandalone: true, selector: "glaze-currency-dollar-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-currency-euro-icon /> */
+export class CurrencyEuroIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('currency-euro'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CurrencyEuroIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CurrencyEuroIcon, isStandalone: true, selector: "glaze-currency-euro-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-currency-pound-icon /> */
+export class CurrencyPoundIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('currency-pound'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CurrencyPoundIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CurrencyPoundIcon, isStandalone: true, selector: "glaze-currency-pound-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-currency-yen-icon /> */
+export class CurrencyYenIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('currency-yen'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CurrencyYenIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CurrencyYenIcon, isStandalone: true, selector: "glaze-currency-yen-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-currency-rupee-icon /> */
+export class CurrencyRupeeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('currency-rupee'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CurrencyRupeeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CurrencyRupeeIcon, isStandalone: true, selector: "glaze-currency-rupee-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-shopping-bag-check-icon /> */
+export class ShoppingBagCheckIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('shopping-bag-check'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShoppingBagCheckIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShoppingBagCheckIcon, isStandalone: true, selector: "glaze-shopping-bag-check-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ticket-off-icon /> */
+export class TicketOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ticket-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TicketOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TicketOffIcon, isStandalone: true, selector: "glaze-ticket-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cart-arrow-down-icon /> */
+export class CartArrowDownIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cart-arrow-down'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CartArrowDownIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CartArrowDownIcon, isStandalone: true, selector: "glaze-cart-arrow-down-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-clipboard-list-icon /> */
+export class ClipboardListIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('clipboard-list'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ClipboardListIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ClipboardListIcon, isStandalone: true, selector: "glaze-clipboard-list-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-scale-outline-icon /> */
+export class ScaleOutlineIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('scale-outline'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ScaleOutlineIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ScaleOutlineIcon, isStandalone: true, selector: "glaze-scale-outline-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-coupon-icon /> */
+export class CouponIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('coupon'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CouponIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CouponIcon, isStandalone: true, selector: "glaze-coupon-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-paper-bag-icon /> */
+export class PaperBagIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('paper-bag'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PaperBagIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PaperBagIcon, isStandalone: true, selector: "glaze-paper-bag-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bike-delivery-icon /> */
+export class BikeDeliveryIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bike-delivery'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BikeDeliveryIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BikeDeliveryIcon, isStandalone: true, selector: "glaze-bike-delivery-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-star-half-icon /> */
+export class StarHalfIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('star-half'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: StarHalfIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: StarHalfIcon, isStandalone: true, selector: "glaze-star-half-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-stars-icon /> */
+export class StarsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('stars'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: StarsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: StarsIcon, isStandalone: true, selector: "glaze-stars-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-thumb-down-icon /> */
+export class ThumbDownIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('thumb-down'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ThumbDownIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ThumbDownIcon, isStandalone: true, selector: "glaze-thumb-down-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-heart-plus-icon /> */
+export class HeartPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('heart-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HeartPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HeartPlusIcon, isStandalone: true, selector: "glaze-heart-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-basket-check-icon /> */
+export class BasketCheckIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('basket-check'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BasketCheckIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BasketCheckIcon, isStandalone: true, selector: "glaze-basket-check-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-scan-eye-icon /> */
+export class ScanEyeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('scan-eye'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ScanEyeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ScanEyeIcon, isStandalone: true, selector: "glaze-scan-eye-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cube-send-icon /> */
+export class CubeSendIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cube-send'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CubeSendIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CubeSendIcon, isStandalone: true, selector: "glaze-cube-send-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-calendar-dollar-icon /> */
+export class CalendarDollarIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('calendar-dollar'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CalendarDollarIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CalendarDollarIcon, isStandalone: true, selector: "glaze-calendar-dollar-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-crown-icon /> */
+export class CrownIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('crown'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CrownIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CrownIcon, isStandalone: true, selector: "glaze-crown-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-diamond-icon /> */
+export class DiamondIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('diamond'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DiamondIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DiamondIcon, isStandalone: true, selector: "glaze-diamond-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-building-bank-icon /> */
+export class BuildingBankIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('building-bank'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BuildingBankIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BuildingBankIcon, isStandalone: true, selector: "glaze-building-bank-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-pig-money-icon /> */
+export class PigMoneyIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('pig-money'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PigMoneyIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PigMoneyIcon, isStandalone: true, selector: "glaze-pig-money-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-report-money-icon /> */
+export class ReportMoneyIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('report-money'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ReportMoneyIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ReportMoneyIcon, isStandalone: true, selector: "glaze-report-money-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-moneybag-icon /> */
+export class MoneybagIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('moneybag'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MoneybagIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MoneybagIcon, isStandalone: true, selector: "glaze-moneybag-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cash-banknote-icon /> */
+export class CashBanknoteIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cash-banknote'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CashBanknoteIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CashBanknoteIcon, isStandalone: true, selector: "glaze-cash-banknote-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-coins-icon /> */
+export class CoinsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('coins'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CoinsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CoinsIcon, isStandalone: true, selector: "glaze-coins-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-transfer-icon /> */
+export class TransferIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('transfer'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TransferIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TransferIcon, isStandalone: true, selector: "glaze-transfer-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-arrows-exchange-icon /> */
+export class ArrowsExchangeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('arrows-exchange'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArrowsExchangeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArrowsExchangeIcon, isStandalone: true, selector: "glaze-arrows-exchange-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-businessplan-icon /> */
+export class BusinessplanIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('businessplan'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BusinessplanIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BusinessplanIcon, isStandalone: true, selector: "glaze-businessplan-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-chart-arrows-icon /> */
+export class ChartArrowsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('chart-arrows'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChartArrowsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChartArrowsIcon, isStandalone: true, selector: "glaze-chart-arrows-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-safe-icon /> */
+export class SafeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('safe'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SafeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SafeIcon, isStandalone: true, selector: "glaze-safe-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-currency-bitcoin-icon /> */
+export class CurrencyBitcoinIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('currency-bitcoin'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CurrencyBitcoinIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CurrencyBitcoinIcon, isStandalone: true, selector: "glaze-currency-bitcoin-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-currency-ethereum-icon /> */
+export class CurrencyEthereumIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('currency-ethereum'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CurrencyEthereumIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CurrencyEthereumIcon, isStandalone: true, selector: "glaze-currency-ethereum-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cash-register-icon /> */
+export class CashRegisterIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cash-register'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CashRegisterIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CashRegisterIcon, isStandalone: true, selector: "glaze-cash-register-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-credit-card-pay-icon /> */
+export class CreditCardPayIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('credit-card-pay'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CreditCardPayIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CreditCardPayIcon, isStandalone: true, selector: "glaze-credit-card-pay-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-credit-card-refund-icon /> */
+export class CreditCardRefundIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('credit-card-refund'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CreditCardRefundIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CreditCardRefundIcon, isStandalone: true, selector: "glaze-credit-card-refund-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-receipt-2-icon /> */
+export class Receipt2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('receipt-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Receipt2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Receipt2Icon, isStandalone: true, selector: "glaze-receipt-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-invoice-dollar-icon /> */
+export class InvoiceDollarIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('invoice-dollar'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: InvoiceDollarIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: InvoiceDollarIcon, isStandalone: true, selector: "glaze-invoice-dollar-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-wallet-off-icon /> */
+export class WalletOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('wallet-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: WalletOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: WalletOffIcon, isStandalone: true, selector: "glaze-wallet-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-chart-pie-2-icon /> */
+export class ChartPie2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('chart-pie-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChartPie2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChartPie2Icon, isStandalone: true, selector: "glaze-chart-pie-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-scale-icon /> */
+export class ScaleIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('scale'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ScaleIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ScaleIcon, isStandalone: true, selector: "glaze-scale-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cash-off-icon /> */
+export class CashOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cash-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CashOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CashOffIcon, isStandalone: true, selector: "glaze-cash-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mobile-pay-icon /> */
+export class MobilePayIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mobile-pay'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MobilePayIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MobilePayIcon, isStandalone: true, selector: "glaze-mobile-pay-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-contract-icon /> */
+export class ContractIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('contract'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ContractIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ContractIcon, isStandalone: true, selector: "glaze-contract-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-pennant-icon /> */
+export class PennantIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('pennant'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PennantIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PennantIcon, isStandalone: true, selector: "glaze-pennant-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-audit-icon /> */
+export class AuditIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('audit'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AuditIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AuditIcon, isStandalone: true, selector: "glaze-audit-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cash-move-icon /> */
+export class CashMoveIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cash-move'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CashMoveIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CashMoveIcon, isStandalone: true, selector: "glaze-cash-move-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cash-plus-icon /> */
+export class CashPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cash-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CashPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CashPlusIcon, isStandalone: true, selector: "glaze-cash-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cash-minus-icon /> */
+export class CashMinusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cash-minus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CashMinusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CashMinusIcon, isStandalone: true, selector: "glaze-cash-minus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bitcoin-icon /> */
+export class BitcoinIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bitcoin'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BitcoinIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BitcoinIcon, isStandalone: true, selector: "glaze-bitcoin-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-coin-euro-icon /> */
+export class CoinEuroIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('coin-euro'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CoinEuroIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CoinEuroIcon, isStandalone: true, selector: "glaze-coin-euro-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-coin-pound-icon /> */
+export class CoinPoundIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('coin-pound'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CoinPoundIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CoinPoundIcon, isStandalone: true, selector: "glaze-coin-pound-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-coin-yen-icon /> */
+export class CoinYenIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('coin-yen'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CoinYenIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CoinYenIcon, isStandalone: true, selector: "glaze-coin-yen-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-coin-rupee-icon /> */
+export class CoinRupeeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('coin-rupee'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CoinRupeeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CoinRupeeIcon, isStandalone: true, selector: "glaze-coin-rupee-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-contactless-icon /> */
+export class ContactlessIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('contactless'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ContactlessIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ContactlessIcon, isStandalone: true, selector: "glaze-contactless-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-packages-icon /> */
+export class PackagesIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('packages'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PackagesIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PackagesIcon, isStandalone: true, selector: "glaze-packages-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-hash-icon /> */
+export class HashIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('hash'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HashIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HashIcon, isStandalone: true, selector: "glaze-hash-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-checks-icon /> */
+export class ChecksIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('checks'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChecksIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChecksIcon, isStandalone: true, selector: "glaze-checks-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-message-reply-icon /> */
+export class MessageReplyIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('message-reply'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MessageReplyIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MessageReplyIcon, isStandalone: true, selector: "glaze-message-reply-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-message-forward-icon /> */
+export class MessageForwardIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('message-forward'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MessageForwardIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MessageForwardIcon, isStandalone: true, selector: "glaze-message-forward-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-message-plus-icon /> */
+export class MessagePlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('message-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MessagePlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MessagePlusIcon, isStandalone: true, selector: "glaze-message-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-message-off-icon /> */
+export class MessageOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('message-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MessageOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MessageOffIcon, isStandalone: true, selector: "glaze-message-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-message-dots-icon /> */
+export class MessageDotsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('message-dots'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MessageDotsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MessageDotsIcon, isStandalone: true, selector: "glaze-message-dots-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-message-question-icon /> */
+export class MessageQuestionIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('message-question'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MessageQuestionIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MessageQuestionIcon, isStandalone: true, selector: "glaze-message-question-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-message-heart-icon /> */
+export class MessageHeartIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('message-heart'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MessageHeartIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MessageHeartIcon, isStandalone: true, selector: "glaze-message-heart-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-message-report-icon /> */
+export class MessageReportIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('message-report'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MessageReportIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MessageReportIcon, isStandalone: true, selector: "glaze-message-report-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mood-plus-icon /> */
+export class MoodPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mood-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MoodPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MoodPlusIcon, isStandalone: true, selector: "glaze-mood-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mood-heart-icon /> */
+export class MoodHeartIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mood-heart'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MoodHeartIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MoodHeartIcon, isStandalone: true, selector: "glaze-mood-heart-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sticker-icon /> */
+export class StickerIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sticker'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: StickerIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: StickerIcon, isStandalone: true, selector: "glaze-sticker-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-gif-icon /> */
+export class GifIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('gif'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GifIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GifIcon, isStandalone: true, selector: "glaze-gif-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-headset-icon /> */
+export class HeadsetIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('headset'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HeadsetIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HeadsetIcon, isStandalone: true, selector: "glaze-headset-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-repeat-icon /> */
+export class RepeatIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('repeat'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RepeatIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RepeatIcon, isStandalone: true, selector: "glaze-repeat-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-live-icon /> */
+export class LiveIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('live'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LiveIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LiveIcon, isStandalone: true, selector: "glaze-live-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-broadcast-icon /> */
+export class BroadcastIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('broadcast'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BroadcastIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BroadcastIcon, isStandalone: true, selector: "glaze-broadcast-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-rss-icon /> */
+export class RssIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('rss'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RssIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RssIcon, isStandalone: true, selector: "glaze-rss-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-news-icon /> */
+export class NewsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('news'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: NewsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: NewsIcon, isStandalone: true, selector: "glaze-news-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-speakerphone-icon /> */
+export class SpeakerphoneIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('speakerphone'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SpeakerphoneIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SpeakerphoneIcon, isStandalone: true, selector: "glaze-speakerphone-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mail-forward-icon /> */
+export class MailForwardIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mail-forward'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MailForwardIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MailForwardIcon, isStandalone: true, selector: "glaze-mail-forward-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mail-plus-icon /> */
+export class MailPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mail-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MailPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MailPlusIcon, isStandalone: true, selector: "glaze-mail-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-phone-call-icon /> */
+export class PhoneCallIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('phone-call'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PhoneCallIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PhoneCallIcon, isStandalone: true, selector: "glaze-phone-call-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-phone-off-icon /> */
+export class PhoneOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('phone-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PhoneOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PhoneOffIcon, isStandalone: true, selector: "glaze-phone-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-phone-incoming-icon /> */
+export class PhoneIncomingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('phone-incoming'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PhoneIncomingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PhoneIncomingIcon, isStandalone: true, selector: "glaze-phone-incoming-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-phone-outgoing-icon /> */
+export class PhoneOutgoingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('phone-outgoing'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PhoneOutgoingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PhoneOutgoingIcon, isStandalone: true, selector: "glaze-phone-outgoing-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-video-off-icon /> */
+export class VideoOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('video-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: VideoOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: VideoOffIcon, isStandalone: true, selector: "glaze-video-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-microphone-off-icon /> */
+export class MicrophoneOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('microphone-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MicrophoneOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MicrophoneOffIcon, isStandalone: true, selector: "glaze-microphone-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-address-book-icon /> */
+export class AddressBookIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('address-book'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AddressBookIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AddressBookIcon, isStandalone: true, selector: "glaze-address-book-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-contacts-icon /> */
+export class ContactsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('contacts'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ContactsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ContactsIcon, isStandalone: true, selector: "glaze-contacts-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-user-heart-icon /> */
+export class UserHeartIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('user-heart'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UserHeartIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UserHeartIcon, isStandalone: true, selector: "glaze-user-heart-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-user-star-icon /> */
+export class UserStarIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('user-star'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UserStarIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UserStarIcon, isStandalone: true, selector: "glaze-user-star-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-users-minus-icon /> */
+export class UsersMinusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('users-minus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UsersMinusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UsersMinusIcon, isStandalone: true, selector: "glaze-users-minus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mood-sad-icon /> */
+export class MoodSadIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mood-sad'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MoodSadIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MoodSadIcon, isStandalone: true, selector: "glaze-mood-sad-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mood-cry-icon /> */
+export class MoodCryIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mood-cry'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MoodCryIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MoodCryIcon, isStandalone: true, selector: "glaze-mood-cry-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mood-angry-icon /> */
+export class MoodAngryIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mood-angry'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MoodAngryIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MoodAngryIcon, isStandalone: true, selector: "glaze-mood-angry-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mood-wink-icon /> */
+export class MoodWinkIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mood-wink'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MoodWinkIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MoodWinkIcon, isStandalone: true, selector: "glaze-mood-wink-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mood-surprised-icon /> */
+export class MoodSurprisedIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mood-surprised'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MoodSurprisedIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MoodSurprisedIcon, isStandalone: true, selector: "glaze-mood-surprised-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mood-empty-icon /> */
+export class MoodEmptyIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mood-empty'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MoodEmptyIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MoodEmptyIcon, isStandalone: true, selector: "glaze-mood-empty-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mood-neutral-icon /> */
+export class MoodNeutralIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mood-neutral'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MoodNeutralIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MoodNeutralIcon, isStandalone: true, selector: "glaze-mood-neutral-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-hand-wave-icon /> */
+export class HandWaveIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('hand-wave'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HandWaveIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HandWaveIcon, isStandalone: true, selector: "glaze-hand-wave-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-hand-stop-icon /> */
+export class HandStopIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('hand-stop'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HandStopIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HandStopIcon, isStandalone: true, selector: "glaze-hand-stop-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-hand-click-icon /> */
+export class HandClickIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('hand-click'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HandClickIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HandClickIcon, isStandalone: true, selector: "glaze-hand-click-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-alert-octagon-icon /> */
+export class AlertOctagonIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('alert-octagon'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AlertOctagonIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AlertOctagonIcon, isStandalone: true, selector: "glaze-alert-octagon-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-error-404-icon /> */
+export class Error404Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('error-404'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Error404Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Error404Icon, isStandalone: true, selector: "glaze-error-404-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-server-off-icon /> */
+export class ServerOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('server-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ServerOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ServerOffIcon, isStandalone: true, selector: "glaze-server-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-plug-off-icon /> */
+export class PlugOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('plug-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlugOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlugOffIcon, isStandalone: true, selector: "glaze-plug-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-refresh-alert-icon /> */
+export class RefreshAlertIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('refresh-alert'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RefreshAlertIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RefreshAlertIcon, isStandalone: true, selector: "glaze-refresh-alert-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-loader-icon /> */
+export class LoaderIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('loader'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LoaderIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LoaderIcon, isStandalone: true, selector: "glaze-loader-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-loader-2-icon /> */
+export class Loader2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('loader-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Loader2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Loader2Icon, isStandalone: true, selector: "glaze-loader-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-clock-pause-icon /> */
+export class ClockPauseIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('clock-pause'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ClockPauseIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ClockPauseIcon, isStandalone: true, selector: "glaze-clock-pause-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-circle-dashed-check-icon /> */
+export class CircleDashedCheckIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('circle-dashed-check'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CircleDashedCheckIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CircleDashedCheckIcon, isStandalone: true, selector: "glaze-circle-dashed-check-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-square-check-icon /> */
+export class SquareCheckIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('square-check'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SquareCheckIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SquareCheckIcon, isStandalone: true, selector: "glaze-square-check-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-square-x-icon /> */
+export class SquareXIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('square-x'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SquareXIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SquareXIcon, isStandalone: true, selector: "glaze-square-x-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-exclamation-circle-icon /> */
+export class ExclamationCircleIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('exclamation-circle'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ExclamationCircleIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ExclamationCircleIcon, isStandalone: true, selector: "glaze-exclamation-circle-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-info-square-icon /> */
+export class InfoSquareIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('info-square'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: InfoSquareIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: InfoSquareIcon, isStandalone: true, selector: "glaze-info-square-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-circle-minus-icon /> */
+export class CircleMinusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('circle-minus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CircleMinusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CircleMinusIcon, isStandalone: true, selector: "glaze-circle-minus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bell-plus-icon /> */
+export class BellPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bell-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BellPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BellPlusIcon, isStandalone: true, selector: "glaze-bell-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bell-check-icon /> */
+export class BellCheckIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bell-check'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BellCheckIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BellCheckIcon, isStandalone: true, selector: "glaze-bell-check-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bell-x-icon /> */
+export class BellXIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bell-x'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BellXIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BellXIcon, isStandalone: true, selector: "glaze-bell-x-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-alarm-snooze-icon /> */
+export class AlarmSnoozeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('alarm-snooze'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AlarmSnoozeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AlarmSnoozeIcon, isStandalone: true, selector: "glaze-alarm-snooze-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-stopwatch-icon /> */
+export class StopwatchIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('stopwatch'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: StopwatchIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: StopwatchIcon, isStandalone: true, selector: "glaze-stopwatch-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-progress-icon /> */
+export class ProgressIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('progress'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ProgressIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ProgressIcon, isStandalone: true, selector: "glaze-progress-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-inbox-off-icon /> */
+export class InboxOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('inbox-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: InboxOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: InboxOffIcon, isStandalone: true, selector: "glaze-inbox-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-search-off-icon /> */
+export class SearchOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('search-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SearchOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SearchOffIcon, isStandalone: true, selector: "glaze-search-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-folder-off-icon /> */
+export class FolderOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('folder-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FolderOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FolderOffIcon, isStandalone: true, selector: "glaze-folder-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-off-icon /> */
+export class FileOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileOffIcon, isStandalone: true, selector: "glaze-file-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-photo-off-icon /> */
+export class PhotoOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('photo-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PhotoOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PhotoOffIcon, isStandalone: true, selector: "glaze-photo-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cloud-off-icon /> */
+export class CloudOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cloud-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CloudOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CloudOffIcon, isStandalone: true, selector: "glaze-cloud-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-database-off-icon /> */
+export class DatabaseOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('database-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DatabaseOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DatabaseOffIcon, isStandalone: true, selector: "glaze-database-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-box-off-icon /> */
+export class BoxOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('box-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BoxOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BoxOffIcon, isStandalone: true, selector: "glaze-box-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-calendar-off-icon /> */
+export class CalendarOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('calendar-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CalendarOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CalendarOffIcon, isStandalone: true, selector: "glaze-calendar-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-list-search-icon /> */
+export class ListSearchIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('list-search'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ListSearchIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ListSearchIcon, isStandalone: true, selector: "glaze-list-search-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ghost-icon /> */
+export class GhostIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ghost'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GhostIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GhostIcon, isStandalone: true, selector: "glaze-ghost-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-telescope-icon /> */
+export class TelescopeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('telescope'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TelescopeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TelescopeIcon, isStandalone: true, selector: "glaze-telescope-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-plant-icon /> */
+export class PlantIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('plant'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlantIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlantIcon, isStandalone: true, selector: "glaze-plant-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-moon-stars-icon /> */
+export class MoonStarsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('moon-stars'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MoonStarsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MoonStarsIcon, isStandalone: true, selector: "glaze-moon-stars-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-player-stop-icon /> */
+export class PlayerStopIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('player-stop'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlayerStopIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlayerStopIcon, isStandalone: true, selector: "glaze-player-stop-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-player-skip-back-icon /> */
+export class PlayerSkipBackIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('player-skip-back'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlayerSkipBackIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlayerSkipBackIcon, isStandalone: true, selector: "glaze-player-skip-back-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-player-track-next-icon /> */
+export class PlayerTrackNextIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('player-track-next'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlayerTrackNextIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlayerTrackNextIcon, isStandalone: true, selector: "glaze-player-track-next-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-player-track-prev-icon /> */
+export class PlayerTrackPrevIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('player-track-prev'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlayerTrackPrevIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlayerTrackPrevIcon, isStandalone: true, selector: "glaze-player-track-prev-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-player-record-icon /> */
+export class PlayerRecordIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('player-record'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlayerRecordIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlayerRecordIcon, isStandalone: true, selector: "glaze-player-record-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-player-eject-icon /> */
+export class PlayerEjectIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('player-eject'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlayerEjectIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlayerEjectIcon, isStandalone: true, selector: "glaze-player-eject-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-shuffle-icon /> */
+export class ShuffleIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('shuffle'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShuffleIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShuffleIcon, isStandalone: true, selector: "glaze-shuffle-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-volume-off-icon /> */
+export class VolumeOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('volume-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: VolumeOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: VolumeOffIcon, isStandalone: true, selector: "glaze-volume-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-volume-2-icon /> */
+export class Volume2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('volume-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Volume2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Volume2Icon, isStandalone: true, selector: "glaze-volume-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-volume-3-icon /> */
+export class Volume3Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('volume-3'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Volume3Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Volume3Icon, isStandalone: true, selector: "glaze-volume-3-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-playlist-icon /> */
+export class PlaylistIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('playlist'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlaylistIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlaylistIcon, isStandalone: true, selector: "glaze-playlist-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-playlist-add-icon /> */
+export class PlaylistAddIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('playlist-add'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlaylistAddIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlaylistAddIcon, isStandalone: true, selector: "glaze-playlist-add-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-podcast-icon /> */
+export class PodcastIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('podcast'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PodcastIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PodcastIcon, isStandalone: true, selector: "glaze-podcast-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-radio-icon /> */
+export class RadioIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('radio'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RadioIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RadioIcon, isStandalone: true, selector: "glaze-radio-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-slideshow-icon /> */
+export class SlideshowIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('slideshow'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SlideshowIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SlideshowIcon, isStandalone: true, selector: "glaze-slideshow-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-closed-caption-icon /> */
+export class ClosedCaptionIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('closed-caption'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ClosedCaptionIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ClosedCaptionIcon, isStandalone: true, selector: "glaze-closed-caption-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-picture-in-picture-icon /> */
+export class PictureInPictureIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('picture-in-picture'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PictureInPictureIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PictureInPictureIcon, isStandalone: true, selector: "glaze-picture-in-picture-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cast-icon /> */
+export class CastIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cast'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CastIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CastIcon, isStandalone: true, selector: "glaze-cast-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-minimize-icon /> */
+export class MinimizeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('minimize'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MinimizeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MinimizeIcon, isStandalone: true, selector: "glaze-minimize-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-device-tv-icon /> */
+export class DeviceTvIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('device-tv'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DeviceTvIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DeviceTvIcon, isStandalone: true, selector: "glaze-device-tv-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-device-speaker-icon /> */
+export class DeviceSpeakerIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('device-speaker'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DeviceSpeakerIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DeviceSpeakerIcon, isStandalone: true, selector: "glaze-device-speaker-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-vinyl-icon /> */
+export class VinylIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('vinyl'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: VinylIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: VinylIcon, isStandalone: true, selector: "glaze-vinyl-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-photo-plus-icon /> */
+export class PhotoPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('photo-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PhotoPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PhotoPlusIcon, isStandalone: true, selector: "glaze-photo-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-photo-edit-icon /> */
+export class PhotoEditIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('photo-edit'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PhotoEditIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PhotoEditIcon, isStandalone: true, selector: "glaze-photo-edit-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-photo-heart-icon /> */
+export class PhotoHeartIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('photo-heart'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PhotoHeartIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PhotoHeartIcon, isStandalone: true, selector: "glaze-photo-heart-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-photo-search-icon /> */
+export class PhotoSearchIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('photo-search'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PhotoSearchIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PhotoSearchIcon, isStandalone: true, selector: "glaze-photo-search-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-album-icon /> */
+export class AlbumIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('album'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AlbumIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AlbumIcon, isStandalone: true, selector: "glaze-album-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-camera-rotate-icon /> */
+export class CameraRotateIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('camera-rotate'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CameraRotateIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CameraRotateIcon, isStandalone: true, selector: "glaze-camera-rotate-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-camera-plus-icon /> */
+export class CameraPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('camera-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CameraPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CameraPlusIcon, isStandalone: true, selector: "glaze-camera-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-aperture-icon /> */
+export class ApertureIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('aperture'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ApertureIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ApertureIcon, isStandalone: true, selector: "glaze-aperture-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-video-plus-icon /> */
+export class VideoPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('video-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: VideoPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: VideoPlusIcon, isStandalone: true, selector: "glaze-video-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-screen-share-icon /> */
+export class ScreenShareIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('screen-share'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ScreenShareIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ScreenShareIcon, isStandalone: true, selector: "glaze-screen-share-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-rewind-backward-10-icon /> */
+export class RewindBackward10Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('rewind-backward-10'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RewindBackward10Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RewindBackward10Icon, isStandalone: true, selector: "glaze-rewind-backward-10-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-rewind-forward-10-icon /> */
+export class RewindForward10Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('rewind-forward-10'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RewindForward10Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RewindForward10Icon, isStandalone: true, selector: "glaze-rewind-forward-10-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-equalizer-icon /> */
+export class EqualizerIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('equalizer'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: EqualizerIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: EqualizerIcon, isStandalone: true, selector: "glaze-equalizer-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-zip-icon /> */
+export class FileZipIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-zip'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileZipIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileZipIcon, isStandalone: true, selector: "glaze-file-zip-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-music-icon /> */
+export class FileMusicIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-music'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileMusicIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileMusicIcon, isStandalone: true, selector: "glaze-file-music-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-type-ppt-icon /> */
+export class FileTypePptIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-type-ppt'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileTypePptIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileTypePptIcon, isStandalone: true, selector: "glaze-file-type-ppt-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-spreadsheet-icon /> */
+export class FileSpreadsheetIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-spreadsheet'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileSpreadsheetIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileSpreadsheetIcon, isStandalone: true, selector: "glaze-file-spreadsheet-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-type-pdf-icon /> */
+export class FileTypePdfIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-type-pdf'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileTypePdfIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileTypePdfIcon, isStandalone: true, selector: "glaze-file-type-pdf-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-type-doc-icon /> */
+export class FileTypeDocIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-type-doc'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileTypeDocIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileTypeDocIcon, isStandalone: true, selector: "glaze-file-type-doc-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-type-csv-icon /> */
+export class FileTypeCsvIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-type-csv'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileTypeCsvIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileTypeCsvIcon, isStandalone: true, selector: "glaze-file-type-csv-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-type-jpg-icon /> */
+export class FileTypeJpgIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-type-jpg'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileTypeJpgIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileTypeJpgIcon, isStandalone: true, selector: "glaze-file-type-jpg-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-type-svg-icon /> */
+export class FileTypeSvgIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-type-svg'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileTypeSvgIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileTypeSvgIcon, isStandalone: true, selector: "glaze-file-type-svg-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-type-js-icon /> */
+export class FileTypeJsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-type-js'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileTypeJsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileTypeJsIcon, isStandalone: true, selector: "glaze-file-type-js-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-plus-icon /> */
+export class FilePlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FilePlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FilePlusIcon, isStandalone: true, selector: "glaze-file-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-upload-icon /> */
+export class FileUploadIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-upload'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileUploadIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileUploadIcon, isStandalone: true, selector: "glaze-file-upload-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-download-icon /> */
+export class FileDownloadIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-download'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileDownloadIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileDownloadIcon, isStandalone: true, selector: "glaze-file-download-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-search-icon /> */
+export class FileSearchIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-search'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileSearchIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileSearchIcon, isStandalone: true, selector: "glaze-file-search-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-x-icon /> */
+export class FileXIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-x'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileXIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileXIcon, isStandalone: true, selector: "glaze-file-x-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-shield-icon /> */
+export class FileShieldIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-shield'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileShieldIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileShieldIcon, isStandalone: true, selector: "glaze-file-shield-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-star-icon /> */
+export class FileStarIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-star'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileStarIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileStarIcon, isStandalone: true, selector: "glaze-file-star-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-pencil-icon /> */
+export class FilePencilIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-pencil'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FilePencilIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FilePencilIcon, isStandalone: true, selector: "glaze-file-pencil-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-diff-icon /> */
+export class FileDiffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-diff'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileDiffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileDiffIcon, isStandalone: true, selector: "glaze-file-diff-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-certificate-icon /> */
+export class FileCertificateIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-certificate'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileCertificateIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileCertificateIcon, isStandalone: true, selector: "glaze-file-certificate-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-report-icon /> */
+export class FileReportIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-report'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileReportIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileReportIcon, isStandalone: true, selector: "glaze-file-report-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-files-icon /> */
+export class FilesIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('files'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FilesIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FilesIcon, isStandalone: true, selector: "glaze-files-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-folder-open-icon /> */
+export class FolderOpenIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('folder-open'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FolderOpenIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FolderOpenIcon, isStandalone: true, selector: "glaze-folder-open-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-folder-plus-icon /> */
+export class FolderPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('folder-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FolderPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FolderPlusIcon, isStandalone: true, selector: "glaze-folder-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-folder-share-icon /> */
+export class FolderShareIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('folder-share'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FolderShareIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FolderShareIcon, isStandalone: true, selector: "glaze-folder-share-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-folder-cog-icon /> */
+export class FolderCogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('folder-cog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FolderCogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FolderCogIcon, isStandalone: true, selector: "glaze-folder-cog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-folder-star-icon /> */
+export class FolderStarIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('folder-star'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FolderStarIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FolderStarIcon, isStandalone: true, selector: "glaze-folder-star-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-folder-up-icon /> */
+export class FolderUpIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('folder-up'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FolderUpIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FolderUpIcon, isStandalone: true, selector: "glaze-folder-up-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-folder-x-icon /> */
+export class FolderXIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('folder-x'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FolderXIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FolderXIcon, isStandalone: true, selector: "glaze-folder-x-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-clipboard-icon /> */
+export class ClipboardIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('clipboard'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ClipboardIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ClipboardIcon, isStandalone: true, selector: "glaze-clipboard-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-clipboard-copy-icon /> */
+export class ClipboardCopyIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('clipboard-copy'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ClipboardCopyIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ClipboardCopyIcon, isStandalone: true, selector: "glaze-clipboard-copy-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-clipboard-text-icon /> */
+export class ClipboardTextIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('clipboard-text'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ClipboardTextIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ClipboardTextIcon, isStandalone: true, selector: "glaze-clipboard-text-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-notes-icon /> */
+export class NotesIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('notes'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: NotesIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: NotesIcon, isStandalone: true, selector: "glaze-notes-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-notebook-icon /> */
+export class NotebookIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('notebook'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: NotebookIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: NotebookIcon, isStandalone: true, selector: "glaze-notebook-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-book-2-icon /> */
+export class Book2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('book-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Book2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Book2Icon, isStandalone: true, selector: "glaze-book-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-books-icon /> */
+export class BooksIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('books'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BooksIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BooksIcon, isStandalone: true, selector: "glaze-books-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cloud-lock-icon /> */
+export class CloudLockIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cloud-lock'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CloudLockIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CloudLockIcon, isStandalone: true, selector: "glaze-cloud-lock-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-hard-drive-icon /> */
+export class HardDriveIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('hard-drive'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HardDriveIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HardDriveIcon, isStandalone: true, selector: "glaze-hard-drive-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-antenna-icon /> */
+export class AntennaIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('antenna'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AntennaIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AntennaIcon, isStandalone: true, selector: "glaze-antenna-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-folder-search-icon /> */
+export class FolderSearchIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('folder-search'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FolderSearchIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FolderSearchIcon, isStandalone: true, selector: "glaze-folder-search-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-type-png-icon /> */
+export class FileTypePngIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-type-png'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileTypePngIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileTypePngIcon, isStandalone: true, selector: "glaze-file-type-png-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-file-unknown-icon /> */
+export class FileUnknownIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('file-unknown'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FileUnknownIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FileUnknownIcon, isStandalone: true, selector: "glaze-file-unknown-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-git-merge-icon /> */
+export class GitMergeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('git-merge'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GitMergeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GitMergeIcon, isStandalone: true, selector: "glaze-git-merge-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-git-fork-icon /> */
+export class GitForkIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('git-fork'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GitForkIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GitForkIcon, isStandalone: true, selector: "glaze-git-fork-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-git-compare-icon /> */
+export class GitCompareIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('git-compare'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GitCompareIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GitCompareIcon, isStandalone: true, selector: "glaze-git-compare-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-git-cherry-pick-icon /> */
+export class GitCherryPickIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('git-cherry-pick'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GitCherryPickIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GitCherryPickIcon, isStandalone: true, selector: "glaze-git-cherry-pick-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-brackets-icon /> */
+export class BracketsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('brackets'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BracketsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BracketsIcon, isStandalone: true, selector: "glaze-brackets-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-binary-icon /> */
+export class BinaryIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('binary'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BinaryIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BinaryIcon, isStandalone: true, selector: "glaze-binary-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-regex-icon /> */
+export class RegexIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('regex'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RegexIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RegexIcon, isStandalone: true, selector: "glaze-regex-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-variable-icon /> */
+export class VariableIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('variable'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: VariableIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: VariableIcon, isStandalone: true, selector: "glaze-variable-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-test-pipe-icon /> */
+export class TestPipeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('test-pipe'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TestPipeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TestPipeIcon, isStandalone: true, selector: "glaze-test-pipe-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bug-off-icon /> */
+export class BugOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bug-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BugOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BugOffIcon, isStandalone: true, selector: "glaze-bug-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-list-tree-icon /> */
+export class ListTreeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('list-tree'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ListTreeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ListTreeIcon, isStandalone: true, selector: "glaze-list-tree-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-terminal-2-icon /> */
+export class Terminal2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('terminal-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Terminal2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Terminal2Icon, isStandalone: true, selector: "glaze-terminal-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-source-code-icon /> */
+export class SourceCodeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('source-code'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SourceCodeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SourceCodeIcon, isStandalone: true, selector: "glaze-source-code-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-code-dots-icon /> */
+export class CodeDotsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('code-dots'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CodeDotsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CodeDotsIcon, isStandalone: true, selector: "glaze-code-dots-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-code-plus-icon /> */
+export class CodePlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('code-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CodePlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CodePlusIcon, isStandalone: true, selector: "glaze-code-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-git-branch-deleted-icon /> */
+export class GitBranchDeletedIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('git-branch-deleted'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GitBranchDeletedIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GitBranchDeletedIcon, isStandalone: true, selector: "glaze-git-branch-deleted-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-device-desktop-code-icon /> */
+export class DeviceDesktopCodeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('device-desktop-code'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DeviceDesktopCodeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DeviceDesktopCodeIcon, isStandalone: true, selector: "glaze-device-desktop-code-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-keyboard-show-icon /> */
+export class KeyboardShowIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('keyboard-show'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: KeyboardShowIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: KeyboardShowIcon, isStandalone: true, selector: "glaze-keyboard-show-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-http-get-icon /> */
+export class HttpGetIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('http-get'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HttpGetIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HttpGetIcon, isStandalone: true, selector: "glaze-http-get-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-http-post-icon /> */
+export class HttpPostIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('http-post'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HttpPostIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HttpPostIcon, isStandalone: true, selector: "glaze-http-post-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-schema-icon /> */
+export class SchemaIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('schema'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SchemaIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SchemaIcon, isStandalone: true, selector: "glaze-schema-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-hierarchy-icon /> */
+export class HierarchyIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('hierarchy'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HierarchyIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HierarchyIcon, isStandalone: true, selector: "glaze-hierarchy-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-topology-star-icon /> */
+export class TopologyStarIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('topology-star'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TopologyStarIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TopologyStarIcon, isStandalone: true, selector: "glaze-topology-star-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-route-2-icon /> */
+export class Route2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('route-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Route2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Route2Icon, isStandalone: true, selector: "glaze-route-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bolt-off-icon /> */
+export class BoltOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bolt-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BoltOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BoltOffIcon, isStandalone: true, selector: "glaze-bolt-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-logs-icon /> */
+export class LogsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('logs'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LogsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LogsIcon, isStandalone: true, selector: "glaze-logs-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-versions-icon /> */
+export class VersionsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('versions'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: VersionsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: VersionsIcon, isStandalone: true, selector: "glaze-versions-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cloud-code-icon /> */
+export class CloudCodeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cloud-code'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CloudCodeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CloudCodeIcon, isStandalone: true, selector: "glaze-cloud-code-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-server-2-icon /> */
+export class Server2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('server-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Server2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Server2Icon, isStandalone: true, selector: "glaze-server-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-database-search-icon /> */
+export class DatabaseSearchIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('database-search'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DatabaseSearchIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DatabaseSearchIcon, isStandalone: true, selector: "glaze-database-search-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-table-icon /> */
+export class TableIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('table'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TableIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TableIcon, isStandalone: true, selector: "glaze-table-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-table-plus-icon /> */
+export class TablePlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('table-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TablePlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TablePlusIcon, isStandalone: true, selector: "glaze-table-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-infinity-icon /> */
+export class InfinityIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('infinity'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: InfinityIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: InfinityIcon, isStandalone: true, selector: "glaze-infinity-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bold-icon /> */
+export class BoldIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bold'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BoldIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BoldIcon, isStandalone: true, selector: "glaze-bold-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-italic-icon /> */
+export class ItalicIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('italic'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ItalicIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ItalicIcon, isStandalone: true, selector: "glaze-italic-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-underline-icon /> */
+export class UnderlineIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('underline'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UnderlineIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UnderlineIcon, isStandalone: true, selector: "glaze-underline-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-strikethrough-icon /> */
+export class StrikethroughIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('strikethrough'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: StrikethroughIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: StrikethroughIcon, isStandalone: true, selector: "glaze-strikethrough-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-heading-icon /> */
+export class HeadingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('heading'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HeadingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HeadingIcon, isStandalone: true, selector: "glaze-heading-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-list-icon /> */
+export class ListIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('list'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ListIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ListIcon, isStandalone: true, selector: "glaze-list-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-list-numbers-icon /> */
+export class ListNumbersIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('list-numbers'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ListNumbersIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ListNumbersIcon, isStandalone: true, selector: "glaze-list-numbers-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-list-check-icon /> */
+export class ListCheckIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('list-check'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ListCheckIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ListCheckIcon, isStandalone: true, selector: "glaze-list-check-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-list-details-icon /> */
+export class ListDetailsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('list-details'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ListDetailsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ListDetailsIcon, isStandalone: true, selector: "glaze-list-details-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-quote-icon /> */
+export class QuoteIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('quote'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: QuoteIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: QuoteIcon, isStandalone: true, selector: "glaze-quote-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-align-left-icon /> */
+export class AlignLeftIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('align-left'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AlignLeftIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AlignLeftIcon, isStandalone: true, selector: "glaze-align-left-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-align-center-icon /> */
+export class AlignCenterIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('align-center'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AlignCenterIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AlignCenterIcon, isStandalone: true, selector: "glaze-align-center-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-align-right-icon /> */
+export class AlignRightIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('align-right'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AlignRightIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AlignRightIcon, isStandalone: true, selector: "glaze-align-right-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-align-justified-icon /> */
+export class AlignJustifiedIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('align-justified'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AlignJustifiedIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AlignJustifiedIcon, isStandalone: true, selector: "glaze-align-justified-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-indent-increase-icon /> */
+export class IndentIncreaseIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('indent-increase'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: IndentIncreaseIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: IndentIncreaseIcon, isStandalone: true, selector: "glaze-indent-increase-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-indent-decrease-icon /> */
+export class IndentDecreaseIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('indent-decrease'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: IndentDecreaseIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: IndentDecreaseIcon, isStandalone: true, selector: "glaze-indent-decrease-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-text-size-icon /> */
+export class TextSizeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('text-size'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TextSizeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TextSizeIcon, isStandalone: true, selector: "glaze-text-size-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-highlight-icon /> */
+export class HighlightIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('highlight'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HighlightIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HighlightIcon, isStandalone: true, selector: "glaze-highlight-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-color-picker-icon /> */
+export class ColorPickerIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('color-picker'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ColorPickerIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ColorPickerIcon, isStandalone: true, selector: "glaze-color-picker-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-eraser-icon /> */
+export class EraserIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('eraser'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: EraserIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: EraserIcon, isStandalone: true, selector: "glaze-eraser-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-arrow-back-up-icon /> */
+export class ArrowBackUpIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('arrow-back-up'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArrowBackUpIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArrowBackUpIcon, isStandalone: true, selector: "glaze-arrow-back-up-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-arrow-forward-up-icon /> */
+export class ArrowForwardUpIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('arrow-forward-up'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArrowForwardUpIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArrowForwardUpIcon, isStandalone: true, selector: "glaze-arrow-forward-up-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-layers-icon /> */
+export class LayersIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('layers'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LayersIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LayersIcon, isStandalone: true, selector: "glaze-layers-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-shapes-icon /> */
+export class ShapesIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('shapes'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShapesIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShapesIcon, isStandalone: true, selector: "glaze-shapes-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-letter-case-icon /> */
+export class LetterCaseIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('letter-case'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LetterCaseIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LetterCaseIcon, isStandalone: true, selector: "glaze-letter-case-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-separator-horizontal-icon /> */
+export class SeparatorHorizontalIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('separator-horizontal'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SeparatorHorizontalIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SeparatorHorizontalIcon, isStandalone: true, selector: "glaze-separator-horizontal-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-clear-formatting-icon /> */
+export class ClearFormattingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('clear-formatting'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ClearFormattingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ClearFormattingIcon, isStandalone: true, selector: "glaze-clear-formatting-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-zoom-in-icon /> */
+export class ZoomInIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('zoom-in'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ZoomInIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ZoomInIcon, isStandalone: true, selector: "glaze-zoom-in-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-zoom-out-icon /> */
+export class ZoomOutIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('zoom-out'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ZoomOutIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ZoomOutIcon, isStandalone: true, selector: "glaze-zoom-out-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-grid-dots-icon /> */
+export class GridDotsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('grid-dots'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GridDotsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GridDotsIcon, isStandalone: true, selector: "glaze-grid-dots-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ruler-icon /> */
+export class RulerIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ruler'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RulerIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RulerIcon, isStandalone: true, selector: "glaze-ruler-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-pencil-plus-icon /> */
+export class PencilPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('pencil-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PencilPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PencilPlusIcon, isStandalone: true, selector: "glaze-pencil-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-paint-icon /> */
+export class PaintIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('paint'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PaintIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PaintIcon, isStandalone: true, selector: "glaze-paint-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bucket-icon /> */
+export class BucketIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bucket'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BucketIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BucketIcon, isStandalone: true, selector: "glaze-bucket-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-pen-tool-icon /> */
+export class PenToolIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('pen-tool'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PenToolIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PenToolIcon, isStandalone: true, selector: "glaze-pen-tool-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-lasso-icon /> */
+export class LassoIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('lasso'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LassoIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LassoIcon, isStandalone: true, selector: "glaze-lasso-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-marquee-icon /> */
+export class MarqueeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('marquee'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MarqueeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MarqueeIcon, isStandalone: true, selector: "glaze-marquee-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-frame-icon /> */
+export class FrameIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('frame'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FrameIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FrameIcon, isStandalone: true, selector: "glaze-frame-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-blur-icon /> */
+export class BlurIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('blur'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BlurIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BlurIcon, isStandalone: true, selector: "glaze-blur-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-contrast-icon /> */
+export class ContrastIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('contrast'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ContrastIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ContrastIcon, isStandalone: true, selector: "glaze-contrast-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-flip-horizontal-icon /> */
+export class FlipHorizontalIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('flip-horizontal'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FlipHorizontalIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FlipHorizontalIcon, isStandalone: true, selector: "glaze-flip-horizontal-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-rotate-icon /> */
+export class RotateIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('rotate'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RotateIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RotateIcon, isStandalone: true, selector: "glaze-rotate-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-link-off-icon /> */
+export class LinkOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('link-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LinkOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LinkOffIcon, isStandalone: true, selector: "glaze-link-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-chart-dots-icon /> */
+export class ChartDotsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('chart-dots'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChartDotsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChartDotsIcon, isStandalone: true, selector: "glaze-chart-dots-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-chart-histogram-icon /> */
+export class ChartHistogramIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('chart-histogram'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChartHistogramIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChartHistogramIcon, isStandalone: true, selector: "glaze-chart-histogram-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-chart-funnel-icon /> */
+export class ChartFunnelIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('chart-funnel'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChartFunnelIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChartFunnelIcon, isStandalone: true, selector: "glaze-chart-funnel-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-chart-radar-icon /> */
+export class ChartRadarIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('chart-radar'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChartRadarIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChartRadarIcon, isStandalone: true, selector: "glaze-chart-radar-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-chart-bubble-icon /> */
+export class ChartBubbleIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('chart-bubble'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChartBubbleIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChartBubbleIcon, isStandalone: true, selector: "glaze-chart-bubble-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-activity-icon /> */
+export class ActivityIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('activity'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ActivityIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ActivityIcon, isStandalone: true, selector: "glaze-activity-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-report-icon /> */
+export class ReportIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('report'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ReportIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ReportIcon, isStandalone: true, selector: "glaze-report-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-report-analytics-icon /> */
+export class ReportAnalyticsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('report-analytics'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ReportAnalyticsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ReportAnalyticsIcon, isStandalone: true, selector: "glaze-report-analytics-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-timeline-icon /> */
+export class TimelineIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('timeline'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TimelineIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TimelineIcon, isStandalone: true, selector: "glaze-timeline-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-chart-grid-dots-icon /> */
+export class ChartGridDotsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('chart-grid-dots'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChartGridDotsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChartGridDotsIcon, isStandalone: true, selector: "glaze-chart-grid-dots-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-map-2-icon /> */
+export class Map2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('map-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Map2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Map2Icon, isStandalone: true, selector: "glaze-map-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-map-pins-icon /> */
+export class MapPinsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('map-pins'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MapPinsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MapPinsIcon, isStandalone: true, selector: "glaze-map-pins-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-route-icon /> */
+export class RouteIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('route'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RouteIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RouteIcon, isStandalone: true, selector: "glaze-route-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-location-icon /> */
+export class LocationIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('location'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LocationIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LocationIcon, isStandalone: true, selector: "glaze-location-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-current-location-icon /> */
+export class CurrentLocationIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('current-location'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CurrentLocationIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CurrentLocationIcon, isStandalone: true, selector: "glaze-current-location-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-gps-icon /> */
+export class GpsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('gps'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GpsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GpsIcon, isStandalone: true, selector: "glaze-gps-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-directions-icon /> */
+export class DirectionsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('directions'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DirectionsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DirectionsIcon, isStandalone: true, selector: "glaze-directions-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-road-icon /> */
+export class RoadIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('road'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RoadIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RoadIcon, isStandalone: true, selector: "glaze-road-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-traffic-lights-icon /> */
+export class TrafficLightsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('traffic-lights'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TrafficLightsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TrafficLightsIcon, isStandalone: true, selector: "glaze-traffic-lights-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-parking-icon /> */
+export class ParkingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('parking'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ParkingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ParkingIcon, isStandalone: true, selector: "glaze-parking-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-map-search-icon /> */
+export class MapSearchIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('map-search'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MapSearchIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MapSearchIcon, isStandalone: true, selector: "glaze-map-search-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-map-pin-plus-icon /> */
+export class MapPinPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('map-pin-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MapPinPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MapPinPlusIcon, isStandalone: true, selector: "glaze-map-pin-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-map-pin-check-icon /> */
+export class MapPinCheckIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('map-pin-check'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MapPinCheckIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MapPinCheckIcon, isStandalone: true, selector: "glaze-map-pin-check-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-map-pin-heart-icon /> */
+export class MapPinHeartIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('map-pin-heart'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MapPinHeartIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MapPinHeartIcon, isStandalone: true, selector: "glaze-map-pin-heart-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-arrow-guide-icon /> */
+export class ArrowGuideIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('arrow-guide'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArrowGuideIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArrowGuideIcon, isStandalone: true, selector: "glaze-arrow-guide-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-arrows-split-icon /> */
+export class ArrowsSplitIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('arrows-split'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArrowsSplitIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArrowsSplitIcon, isStandalone: true, selector: "glaze-arrows-split-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-building-community-icon /> */
+export class BuildingCommunityIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('building-community'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BuildingCommunityIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BuildingCommunityIcon, isStandalone: true, selector: "glaze-building-community-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-building-skyscraper-icon /> */
+export class BuildingSkyscraperIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('building-skyscraper'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BuildingSkyscraperIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BuildingSkyscraperIcon, isStandalone: true, selector: "glaze-building-skyscraper-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bus-icon /> */
+export class BusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BusIcon, isStandalone: true, selector: "glaze-bus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-walk-icon /> */
+export class WalkIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('walk'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: WalkIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: WalkIcon, isStandalone: true, selector: "glaze-walk-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-gas-station-icon /> */
+export class GasStationIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('gas-station'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GasStationIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GasStationIcon, isStandalone: true, selector: "glaze-gas-station-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-charging-pile-icon /> */
+export class ChargingPileIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('charging-pile'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChargingPileIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChargingPileIcon, isStandalone: true, selector: "glaze-charging-pile-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-motorbike-icon /> */
+export class MotorbikeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('motorbike'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MotorbikeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MotorbikeIcon, isStandalone: true, selector: "glaze-motorbike-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-scooter-icon /> */
+export class ScooterIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('scooter'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ScooterIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ScooterIcon, isStandalone: true, selector: "glaze-scooter-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-steering-wheel-icon /> */
+export class SteeringWheelIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('steering-wheel'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SteeringWheelIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SteeringWheelIcon, isStandalone: true, selector: "glaze-steering-wheel-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-plane-departure-icon /> */
+export class PlaneDepartureIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('plane-departure'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlaneDepartureIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlaneDepartureIcon, isStandalone: true, selector: "glaze-plane-departure-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-plane-arrival-icon /> */
+export class PlaneArrivalIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('plane-arrival'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlaneArrivalIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlaneArrivalIcon, isStandalone: true, selector: "glaze-plane-arrival-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-plane-tilt-icon /> */
+export class PlaneTiltIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('plane-tilt'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlaneTiltIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlaneTiltIcon, isStandalone: true, selector: "glaze-plane-tilt-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-luggage-icon /> */
+export class LuggageIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('luggage'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LuggageIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LuggageIcon, isStandalone: true, selector: "glaze-luggage-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-passport-icon /> */
+export class PassportIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('passport'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PassportIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PassportIcon, isStandalone: true, selector: "glaze-passport-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-beach-icon /> */
+export class BeachIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('beach'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BeachIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BeachIcon, isStandalone: true, selector: "glaze-beach-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-tent-icon /> */
+export class TentIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('tent'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TentIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TentIcon, isStandalone: true, selector: "glaze-tent-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sailboat-icon /> */
+export class SailboatIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sailboat'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SailboatIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SailboatIcon, isStandalone: true, selector: "glaze-sailboat-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ship-icon /> */
+export class ShipIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ship'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShipIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShipIcon, isStandalone: true, selector: "glaze-ship-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-train-icon /> */
+export class TrainIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('train'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TrainIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TrainIcon, isStandalone: true, selector: "glaze-train-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-taxi-icon /> */
+export class TaxiIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('taxi'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TaxiIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TaxiIcon, isStandalone: true, selector: "glaze-taxi-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-globe-icon /> */
+export class GlobeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('globe'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GlobeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GlobeIcon, isStandalone: true, selector: "glaze-globe-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sightseeing-icon /> */
+export class SightseeingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sightseeing'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SightseeingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SightseeingIcon, isStandalone: true, selector: "glaze-sightseeing-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-swimming-icon /> */
+export class SwimmingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('swimming'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SwimmingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SwimmingIcon, isStandalone: true, selector: "glaze-swimming-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-air-conditioning-icon /> */
+export class AirConditioningIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('air-conditioning'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AirConditioningIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AirConditioningIcon, isStandalone: true, selector: "glaze-air-conditioning-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-building-castle-icon /> */
+export class BuildingCastleIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('building-castle'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BuildingCastleIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BuildingCastleIcon, isStandalone: true, selector: "glaze-building-castle-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-building-bridge-icon /> */
+export class BuildingBridgeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('building-bridge'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BuildingBridgeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BuildingBridgeIcon, isStandalone: true, selector: "glaze-building-bridge-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-building-lighthouse-icon /> */
+export class BuildingLighthouseIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('building-lighthouse'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BuildingLighthouseIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BuildingLighthouseIcon, isStandalone: true, selector: "glaze-building-lighthouse-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-building-carousel-icon /> */
+export class BuildingCarouselIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('building-carousel'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BuildingCarouselIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BuildingCarouselIcon, isStandalone: true, selector: "glaze-building-carousel-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-building-circus-icon /> */
+export class BuildingCircusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('building-circus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BuildingCircusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BuildingCircusIcon, isStandalone: true, selector: "glaze-building-circus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-pool-icon /> */
+export class PoolIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('pool'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PoolIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PoolIcon, isStandalone: true, selector: "glaze-pool-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bed-flat-icon /> */
+export class BedFlatIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bed-flat'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BedFlatIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BedFlatIcon, isStandalone: true, selector: "glaze-bed-flat-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-calendar-time-icon /> */
+export class CalendarTimeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('calendar-time'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CalendarTimeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CalendarTimeIcon, isStandalone: true, selector: "glaze-calendar-time-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-world-pin-icon /> */
+export class WorldPinIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('world-pin'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: WorldPinIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: WorldPinIcon, isStandalone: true, selector: "glaze-world-pin-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-backpack-icon /> */
+export class BackpackIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('backpack'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BackpackIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BackpackIcon, isStandalone: true, selector: "glaze-backpack-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-binoculars-icon /> */
+export class BinocularsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('binoculars'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BinocularsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BinocularsIcon, isStandalone: true, selector: "glaze-binoculars-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-camper-icon /> */
+export class CamperIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('camper'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CamperIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CamperIcon, isStandalone: true, selector: "glaze-camper-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-helicopter-icon /> */
+export class HelicopterIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('helicopter'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HelicopterIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HelicopterIcon, isStandalone: true, selector: "glaze-helicopter-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-planet-icon /> */
+export class PlanetIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('planet'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlanetIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlanetIcon, isStandalone: true, selector: "glaze-planet-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-anchor-icon /> */
+export class AnchorIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('anchor'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AnchorIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AnchorIcon, isStandalone: true, selector: "glaze-anchor-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bus-stop-icon /> */
+export class BusStopIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bus-stop'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BusStopIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BusStopIcon, isStandalone: true, selector: "glaze-bus-stop-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-map-route-icon /> */
+export class MapRouteIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('map-route'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MapRouteIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MapRouteIcon, isStandalone: true, selector: "glaze-map-route-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-hotel-service-icon /> */
+export class HotelServiceIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('hotel-service'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HotelServiceIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HotelServiceIcon, isStandalone: true, selector: "glaze-hotel-service-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-car-garage-icon /> */
+export class CarGarageIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('car-garage'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CarGarageIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CarGarageIcon, isStandalone: true, selector: "glaze-car-garage-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-license-icon /> */
+export class LicenseIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('license'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LicenseIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LicenseIcon, isStandalone: true, selector: "glaze-license-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-heart-rate-monitor-icon /> */
+export class HeartRateMonitorIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('heart-rate-monitor'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HeartRateMonitorIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HeartRateMonitorIcon, isStandalone: true, selector: "glaze-heart-rate-monitor-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-heartbeat-icon /> */
+export class HeartbeatIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('heartbeat'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HeartbeatIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HeartbeatIcon, isStandalone: true, selector: "glaze-heartbeat-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-stethoscope-icon /> */
+export class StethoscopeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('stethoscope'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: StethoscopeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: StethoscopeIcon, isStandalone: true, selector: "glaze-stethoscope-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-vaccine-icon /> */
+export class VaccineIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('vaccine'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: VaccineIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: VaccineIcon, isStandalone: true, selector: "glaze-vaccine-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-first-aid-kit-icon /> */
+export class FirstAidKitIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('first-aid-kit'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FirstAidKitIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FirstAidKitIcon, isStandalone: true, selector: "glaze-first-aid-kit-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-medical-cross-icon /> */
+export class MedicalCrossIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('medical-cross'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MedicalCrossIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MedicalCrossIcon, isStandalone: true, selector: "glaze-medical-cross-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-thermometer-icon /> */
+export class ThermometerIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('thermometer'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ThermometerIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ThermometerIcon, isStandalone: true, selector: "glaze-thermometer-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ambulance-icon /> */
+export class AmbulanceIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ambulance'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AmbulanceIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AmbulanceIcon, isStandalone: true, selector: "glaze-ambulance-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-hospital-icon /> */
+export class HospitalIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('hospital'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HospitalIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HospitalIcon, isStandalone: true, selector: "glaze-hospital-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-dental-icon /> */
+export class DentalIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('dental'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DentalIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DentalIcon, isStandalone: true, selector: "glaze-dental-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-eyeglass-icon /> */
+export class EyeglassIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('eyeglass'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: EyeglassIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: EyeglassIcon, isStandalone: true, selector: "glaze-eyeglass-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-report-medical-icon /> */
+export class ReportMedicalIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('report-medical'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ReportMedicalIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ReportMedicalIcon, isStandalone: true, selector: "glaze-report-medical-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-lungs-icon /> */
+export class LungsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('lungs'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LungsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LungsIcon, isStandalone: true, selector: "glaze-lungs-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-virus-icon /> */
+export class VirusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('virus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: VirusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: VirusIcon, isStandalone: true, selector: "glaze-virus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-pills-icon /> */
+export class PillsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('pills'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PillsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PillsIcon, isStandalone: true, selector: "glaze-pills-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-prescription-icon /> */
+export class PrescriptionIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('prescription'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PrescriptionIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PrescriptionIcon, isStandalone: true, selector: "glaze-prescription-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bandage-icon /> */
+export class BandageIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bandage'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BandageIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BandageIcon, isStandalone: true, selector: "glaze-bandage-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-emergency-bed-icon /> */
+export class EmergencyBedIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('emergency-bed'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: EmergencyBedIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: EmergencyBedIcon, isStandalone: true, selector: "glaze-emergency-bed-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-nurse-icon /> */
+export class NurseIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('nurse'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: NurseIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: NurseIcon, isStandalone: true, selector: "glaze-nurse-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-massage-icon /> */
+export class MassageIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('massage'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MassageIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MassageIcon, isStandalone: true, selector: "glaze-massage-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-microscope-icon /> */
+export class MicroscopeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('microscope'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MicroscopeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MicroscopeIcon, isStandalone: true, selector: "glaze-microscope-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-dna-icon /> */
+export class DnaIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('dna'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DnaIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DnaIcon, isStandalone: true, selector: "glaze-dna-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-blood-drop-icon /> */
+export class BloodDropIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('blood-drop'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BloodDropIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BloodDropIcon, isStandalone: true, selector: "glaze-blood-drop-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-weight-icon /> */
+export class WeightIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('weight'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: WeightIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: WeightIcon, isStandalone: true, selector: "glaze-weight-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-yoga-icon /> */
+export class YogaIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('yoga'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: YogaIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: YogaIcon, isStandalone: true, selector: "glaze-yoga-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sleep-icon /> */
+export class SleepIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sleep'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SleepIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SleepIcon, isStandalone: true, selector: "glaze-sleep-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-heart-handshake-icon /> */
+export class HeartHandshakeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('heart-handshake'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HeartHandshakeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HeartHandshakeIcon, isStandalone: true, selector: "glaze-heart-handshake-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-wheelchair-icon /> */
+export class WheelchairIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('wheelchair'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: WheelchairIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: WheelchairIcon, isStandalone: true, selector: "glaze-wheelchair-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ear-icon /> */
+export class EarIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ear'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: EarIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: EarIcon, isStandalone: true, selector: "glaze-ear-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bone-icon /> */
+export class BoneIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bone'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BoneIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BoneIcon, isStandalone: true, selector: "glaze-bone-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-baby-carriage-icon /> */
+export class BabyCarriageIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('baby-carriage'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BabyCarriageIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BabyCarriageIcon, isStandalone: true, selector: "glaze-baby-carriage-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-baby-bottle-icon /> */
+export class BabyBottleIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('baby-bottle'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BabyBottleIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BabyBottleIcon, isStandalone: true, selector: "glaze-baby-bottle-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-calendar-heart-icon /> */
+export class CalendarHeartIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('calendar-heart'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CalendarHeartIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CalendarHeartIcon, isStandalone: true, selector: "glaze-calendar-heart-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-run-icon /> */
+export class RunIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('run'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RunIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RunIcon, isStandalone: true, selector: "glaze-run-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-barbell-icon /> */
+export class BarbellIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('barbell'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BarbellIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BarbellIcon, isStandalone: true, selector: "glaze-barbell-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-stretching-icon /> */
+export class StretchingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('stretching'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: StretchingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: StretchingIcon, isStandalone: true, selector: "glaze-stretching-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ball-football-icon /> */
+export class BallFootballIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ball-football'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BallFootballIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BallFootballIcon, isStandalone: true, selector: "glaze-ball-football-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ball-basketball-icon /> */
+export class BallBasketballIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ball-basketball'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BallBasketballIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BallBasketballIcon, isStandalone: true, selector: "glaze-ball-basketball-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ball-tennis-icon /> */
+export class BallTennisIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ball-tennis'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BallTennisIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BallTennisIcon, isStandalone: true, selector: "glaze-ball-tennis-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ball-baseball-icon /> */
+export class BallBaseballIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ball-baseball'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BallBaseballIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BallBaseballIcon, isStandalone: true, selector: "glaze-ball-baseball-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ball-volleyball-icon /> */
+export class BallVolleyballIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ball-volleyball'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BallVolleyballIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BallVolleyballIcon, isStandalone: true, selector: "glaze-ball-volleyball-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ball-american-football-icon /> */
+export class BallAmericanFootballIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ball-american-football'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BallAmericanFootballIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BallAmericanFootballIcon, isStandalone: true, selector: "glaze-ball-american-football-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ball-bowling-icon /> */
+export class BallBowlingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ball-bowling'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BallBowlingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BallBowlingIcon, isStandalone: true, selector: "glaze-ball-bowling-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-golf-icon /> */
+export class GolfIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('golf'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GolfIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GolfIcon, isStandalone: true, selector: "glaze-golf-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-karate-icon /> */
+export class KarateIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('karate'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: KarateIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: KarateIcon, isStandalone: true, selector: "glaze-karate-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-treadmill-icon /> */
+export class TreadmillIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('treadmill'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TreadmillIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TreadmillIcon, isStandalone: true, selector: "glaze-treadmill-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-skateboard-icon /> */
+export class SkateboardIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('skateboard'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SkateboardIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SkateboardIcon, isStandalone: true, selector: "glaze-skateboard-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ski-jumping-icon /> */
+export class SkiJumpingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ski-jumping'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SkiJumpingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SkiJumpingIcon, isStandalone: true, selector: "glaze-ski-jumping-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-kayak-icon /> */
+export class KayakIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('kayak'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: KayakIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: KayakIcon, isStandalone: true, selector: "glaze-kayak-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-play-football-icon /> */
+export class PlayFootballIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('play-football'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlayFootballIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlayFootballIcon, isStandalone: true, selector: "glaze-play-football-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-medal-icon /> */
+export class MedalIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('medal'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MedalIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MedalIcon, isStandalone: true, selector: "glaze-medal-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-medal-2-icon /> */
+export class Medal2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('medal-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Medal2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Medal2Icon, isStandalone: true, selector: "glaze-medal-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-podium-icon /> */
+export class PodiumIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('podium'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PodiumIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PodiumIcon, isStandalone: true, selector: "glaze-podium-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-tournament-icon /> */
+export class TournamentIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('tournament'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TournamentIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TournamentIcon, isStandalone: true, selector: "glaze-tournament-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-scoreboard-icon /> */
+export class ScoreboardIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('scoreboard'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ScoreboardIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ScoreboardIcon, isStandalone: true, selector: "glaze-scoreboard-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ping-pong-icon /> */
+export class PingPongIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ping-pong'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PingPongIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PingPongIcon, isStandalone: true, selector: "glaze-ping-pong-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-trekking-icon /> */
+export class TrekkingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('trekking'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TrekkingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TrekkingIcon, isStandalone: true, selector: "glaze-trekking-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-fish-hook-icon /> */
+export class FishHookIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('fish-hook'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FishHookIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FishHookIcon, isStandalone: true, selector: "glaze-fish-hook-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-accessible-icon /> */
+export class AccessibleIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('accessible'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AccessibleIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AccessibleIcon, isStandalone: true, selector: "glaze-accessible-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-braille-icon /> */
+export class BrailleIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('braille'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BrailleIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BrailleIcon, isStandalone: true, selector: "glaze-braille-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ear-off-icon /> */
+export class EarOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ear-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: EarOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: EarOffIcon, isStandalone: true, selector: "glaze-ear-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sign-language-icon /> */
+export class SignLanguageIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sign-language'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SignLanguageIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SignLanguageIcon, isStandalone: true, selector: "glaze-sign-language-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-text-recognition-icon /> */
+export class TextRecognitionIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('text-recognition'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TextRecognitionIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TextRecognitionIcon, isStandalone: true, selector: "glaze-text-recognition-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-contrast-2-icon /> */
+export class Contrast2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('contrast-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Contrast2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Contrast2Icon, isStandalone: true, selector: "glaze-contrast-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-text-increase-icon /> */
+export class TextIncreaseIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('text-increase'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TextIncreaseIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TextIncreaseIcon, isStandalone: true, selector: "glaze-text-increase-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-text-decrease-icon /> */
+export class TextDecreaseIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('text-decrease'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TextDecreaseIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TextDecreaseIcon, isStandalone: true, selector: "glaze-text-decrease-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ear-scan-icon /> */
+export class EarScanIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ear-scan'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: EarScanIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: EarScanIcon, isStandalone: true, selector: "glaze-ear-scan-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-lifebuoy-icon /> */
+export class LifebuoyIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('lifebuoy'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LifebuoyIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LifebuoyIcon, isStandalone: true, selector: "glaze-lifebuoy-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-school-icon /> */
+export class SchoolIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('school'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SchoolIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SchoolIcon, isStandalone: true, selector: "glaze-school-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-certificate-icon /> */
+export class CertificateIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('certificate'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CertificateIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CertificateIcon, isStandalone: true, selector: "glaze-certificate-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-chalkboard-icon /> */
+export class ChalkboardIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('chalkboard'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChalkboardIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChalkboardIcon, isStandalone: true, selector: "glaze-chalkboard-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-math-icon /> */
+export class MathIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('math'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MathIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MathIcon, isStandalone: true, selector: "glaze-math-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-abc-icon /> */
+export class AbcIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('abc'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AbcIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AbcIcon, isStandalone: true, selector: "glaze-abc-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-quiz-icon /> */
+export class QuizIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('quiz'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: QuizIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: QuizIcon, isStandalone: true, selector: "glaze-quiz-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-pencil-minus-icon /> */
+export class PencilMinusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('pencil-minus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PencilMinusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PencilMinusIcon, isStandalone: true, selector: "glaze-pencil-minus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-school-bell-icon /> */
+export class SchoolBellIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('school-bell'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SchoolBellIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SchoolBellIcon, isStandalone: true, selector: "glaze-school-bell-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ruler-measure-icon /> */
+export class RulerMeasureIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ruler-measure'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RulerMeasureIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RulerMeasureIcon, isStandalone: true, selector: "glaze-ruler-measure-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-triangle-square-circle-icon /> */
+export class TriangleSquareCircleIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('triangle-square-circle'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TriangleSquareCircleIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TriangleSquareCircleIcon, isStandalone: true, selector: "glaze-triangle-square-circle-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-math-function-icon /> */
+export class MathFunctionIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('math-function'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MathFunctionIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MathFunctionIcon, isStandalone: true, selector: "glaze-math-function-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-math-symbols-icon /> */
+export class MathSymbolsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('math-symbols'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MathSymbolsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MathSymbolsIcon, isStandalone: true, selector: "glaze-math-symbols-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sum-icon /> */
+export class SumIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sum'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SumIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SumIcon, isStandalone: true, selector: "glaze-sum-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-math-xy-icon /> */
+export class MathXyIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('math-xy'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MathXyIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MathXyIcon, isStandalone: true, selector: "glaze-math-xy-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-writing-icon /> */
+export class WritingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('writing'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: WritingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: WritingIcon, isStandalone: true, selector: "glaze-writing-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-alphabet-latin-icon /> */
+export class AlphabetLatinIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('alphabet-latin'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AlphabetLatinIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AlphabetLatinIcon, isStandalone: true, selector: "glaze-alphabet-latin-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-language-hiragana-icon /> */
+export class LanguageHiraganaIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('language-hiragana'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LanguageHiraganaIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LanguageHiraganaIcon, isStandalone: true, selector: "glaze-language-hiragana-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bookmarks-icon /> */
+export class BookmarksIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bookmarks'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BookmarksIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BookmarksIcon, isStandalone: true, selector: "glaze-bookmarks-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-book-upload-icon /> */
+export class BookUploadIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('book-upload'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BookUploadIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BookUploadIcon, isStandalone: true, selector: "glaze-book-upload-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-presentation-analytics-icon /> */
+export class PresentationAnalyticsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('presentation-analytics'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PresentationAnalyticsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PresentationAnalyticsIcon, isStandalone: true, selector: "glaze-presentation-analytics-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-gavel-icon /> */
+export class GavelIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('gavel'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GavelIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GavelIcon, isStandalone: true, selector: "glaze-gavel-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cloud-storm-icon /> */
+export class CloudStormIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cloud-storm'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CloudStormIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CloudStormIcon, isStandalone: true, selector: "glaze-cloud-storm-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cloud-snow-icon /> */
+export class CloudSnowIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cloud-snow'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CloudSnowIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CloudSnowIcon, isStandalone: true, selector: "glaze-cloud-snow-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cloud-fog-icon /> */
+export class CloudFogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cloud-fog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CloudFogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CloudFogIcon, isStandalone: true, selector: "glaze-cloud-fog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sun-low-icon /> */
+export class SunLowIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sun-low'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SunLowIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SunLowIcon, isStandalone: true, selector: "glaze-sun-low-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-temperature-icon /> */
+export class TemperatureIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('temperature'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TemperatureIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TemperatureIcon, isStandalone: true, selector: "glaze-temperature-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-temperature-sun-icon /> */
+export class TemperatureSunIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('temperature-sun'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TemperatureSunIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TemperatureSunIcon, isStandalone: true, selector: "glaze-temperature-sun-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-temperature-snow-icon /> */
+export class TemperatureSnowIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('temperature-snow'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TemperatureSnowIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TemperatureSnowIcon, isStandalone: true, selector: "glaze-temperature-snow-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-temperature-fahrenheit-icon /> */
+export class TemperatureFahrenheitIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('temperature-fahrenheit'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TemperatureFahrenheitIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TemperatureFahrenheitIcon, isStandalone: true, selector: "glaze-temperature-fahrenheit-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sunrise-icon /> */
+export class SunriseIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sunrise'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SunriseIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SunriseIcon, isStandalone: true, selector: "glaze-sunrise-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sunset-icon /> */
+export class SunsetIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sunset'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SunsetIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SunsetIcon, isStandalone: true, selector: "glaze-sunset-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-haze-icon /> */
+export class HazeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('haze'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HazeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HazeIcon, isStandalone: true, selector: "glaze-haze-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-tornado-icon /> */
+export class TornadoIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('tornado'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TornadoIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TornadoIcon, isStandalone: true, selector: "glaze-tornado-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cloud-bolt-icon /> */
+export class CloudBoltIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cloud-bolt'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CloudBoltIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CloudBoltIcon, isStandalone: true, selector: "glaze-cloud-bolt-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-umbrella-closed-icon /> */
+export class UmbrellaClosedIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('umbrella-closed'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UmbrellaClosedIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UmbrellaClosedIcon, isStandalone: true, selector: "glaze-umbrella-closed-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-windsock-icon /> */
+export class WindsockIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('windsock'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: WindsockIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: WindsockIcon, isStandalone: true, selector: "glaze-windsock-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-uv-index-icon /> */
+export class UvIndexIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('uv-index'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UvIndexIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UvIndexIcon, isStandalone: true, selector: "glaze-uv-index-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-droplet-half-icon /> */
+export class DropletHalfIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('droplet-half'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DropletHalfIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DropletHalfIcon, isStandalone: true, selector: "glaze-droplet-half-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-storm-icon /> */
+export class StormIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('storm'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: StormIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: StormIcon, isStandalone: true, selector: "glaze-storm-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-snowman-icon /> */
+export class SnowmanIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('snowman'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SnowmanIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SnowmanIcon, isStandalone: true, selector: "glaze-snowman-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sun-wind-icon /> */
+export class SunWindIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sun-wind'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SunWindIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SunWindIcon, isStandalone: true, selector: "glaze-sun-wind-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-moon-2-icon /> */
+export class Moon2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('moon-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Moon2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Moon2Icon, isStandalone: true, selector: "glaze-moon-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-burger-icon /> */
+export class BurgerIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('burger'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BurgerIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BurgerIcon, isStandalone: true, selector: "glaze-burger-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-salad-icon /> */
+export class SaladIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('salad'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SaladIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SaladIcon, isStandalone: true, selector: "glaze-salad-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-soup-icon /> */
+export class SoupIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('soup'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SoupIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SoupIcon, isStandalone: true, selector: "glaze-soup-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bread-icon /> */
+export class BreadIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bread'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BreadIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BreadIcon, isStandalone: true, selector: "glaze-bread-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cheese-icon /> */
+export class CheeseIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cheese'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CheeseIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CheeseIcon, isStandalone: true, selector: "glaze-cheese-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-egg-icon /> */
+export class EggIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('egg'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: EggIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: EggIcon, isStandalone: true, selector: "glaze-egg-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-fish-icon /> */
+export class FishIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('fish'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FishIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FishIcon, isStandalone: true, selector: "glaze-fish-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-meat-icon /> */
+export class MeatIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('meat'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MeatIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MeatIcon, isStandalone: true, selector: "glaze-meat-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-carrot-icon /> */
+export class CarrotIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('carrot'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CarrotIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CarrotIcon, isStandalone: true, selector: "glaze-carrot-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-lemon-icon /> */
+export class LemonIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('lemon'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LemonIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LemonIcon, isStandalone: true, selector: "glaze-lemon-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cherry-icon /> */
+export class CherryIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cherry'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CherryIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CherryIcon, isStandalone: true, selector: "glaze-cherry-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ice-cream-icon /> */
+export class IceCreamIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ice-cream'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: IceCreamIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: IceCreamIcon, isStandalone: true, selector: "glaze-ice-cream-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cake-icon /> */
+export class CakeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cake'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CakeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CakeIcon, isStandalone: true, selector: "glaze-cake-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cup-icon /> */
+export class CupIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cup'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CupIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CupIcon, isStandalone: true, selector: "glaze-cup-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-beer-icon /> */
+export class BeerIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('beer'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BeerIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BeerIcon, isStandalone: true, selector: "glaze-beer-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-glass-full-icon /> */
+export class GlassFullIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('glass-full'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GlassFullIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GlassFullIcon, isStandalone: true, selector: "glaze-glass-full-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bottle-icon /> */
+export class BottleIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bottle'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BottleIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BottleIcon, isStandalone: true, selector: "glaze-bottle-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-chef-hat-icon /> */
+export class ChefHatIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('chef-hat'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChefHatIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChefHatIcon, isStandalone: true, selector: "glaze-chef-hat-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-tools-kitchen-icon /> */
+export class ToolsKitchenIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('tools-kitchen'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ToolsKitchenIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ToolsKitchenIcon, isStandalone: true, selector: "glaze-tools-kitchen-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-pepper-icon /> */
+export class PepperIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('pepper'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PepperIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PepperIcon, isStandalone: true, selector: "glaze-pepper-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-milk-icon /> */
+export class MilkIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('milk'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MilkIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MilkIcon, isStandalone: true, selector: "glaze-milk-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-candy-icon /> */
+export class CandyIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('candy'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CandyIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CandyIcon, isStandalone: true, selector: "glaze-candy-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cookie-man-icon /> */
+export class CookieManIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cookie-man'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CookieManIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CookieManIcon, isStandalone: true, selector: "glaze-cookie-man-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cake-roll-icon /> */
+export class CakeRollIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cake-roll'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CakeRollIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CakeRollIcon, isStandalone: true, selector: "glaze-cake-roll-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-avocado-icon /> */
+export class AvocadoIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('avocado'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AvocadoIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AvocadoIcon, isStandalone: true, selector: "glaze-avocado-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-mushroom-icon /> */
+export class MushroomIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('mushroom'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: MushroomIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: MushroomIcon, isStandalone: true, selector: "glaze-mushroom-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-grill-icon /> */
+export class GrillIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('grill'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GrillIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GrillIcon, isStandalone: true, selector: "glaze-grill-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cooker-icon /> */
+export class CookerIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cooker'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CookerIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CookerIcon, isStandalone: true, selector: "glaze-cooker-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sausage-icon /> */
+export class SausageIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sausage'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SausageIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SausageIcon, isStandalone: true, selector: "glaze-sausage-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-baguette-icon /> */
+export class BaguetteIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('baguette'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BaguetteIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BaguetteIcon, isStandalone: true, selector: "glaze-baguette-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-lollipop-icon /> */
+export class LollipopIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('lollipop'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LollipopIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LollipopIcon, isStandalone: true, selector: "glaze-lollipop-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-glass-cocktail-icon /> */
+export class GlassCocktailIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('glass-cocktail'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GlassCocktailIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GlassCocktailIcon, isStandalone: true, selector: "glaze-glass-cocktail-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cup-off-icon /> */
+export class CupOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cup-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CupOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CupOffIcon, isStandalone: true, selector: "glaze-cup-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ice-skating-icon /> */
+export class IceSkatingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ice-skating'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: IceSkatingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: IceSkatingIcon, isStandalone: true, selector: "glaze-ice-skating-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-building-stadium-icon /> */
+export class BuildingStadiumIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('building-stadium'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BuildingStadiumIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BuildingStadiumIcon, isStandalone: true, selector: "glaze-building-stadium-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-ice-cream-2-icon /> */
+export class IceCream2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('ice-cream-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: IceCream2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: IceCream2Icon, isStandalone: true, selector: "glaze-ice-cream-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-building-cottage-icon /> */
+export class BuildingCottageIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('building-cottage'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BuildingCottageIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BuildingCottageIcon, isStandalone: true, selector: "glaze-building-cottage-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-checklist-icon /> */
+export class ChecklistIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('checklist'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChecklistIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChecklistIcon, isStandalone: true, selector: "glaze-checklist-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-circle-number-1-icon /> */
+export class CircleNumber1Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('circle-number-1'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CircleNumber1Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CircleNumber1Icon, isStandalone: true, selector: "glaze-circle-number-1-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-circle-number-2-icon /> */
+export class CircleNumber2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('circle-number-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CircleNumber2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CircleNumber2Icon, isStandalone: true, selector: "glaze-circle-number-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-circle-number-3-icon /> */
+export class CircleNumber3Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('circle-number-3'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CircleNumber3Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CircleNumber3Icon, isStandalone: true, selector: "glaze-circle-number-3-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-circle-number-4-icon /> */
+export class CircleNumber4Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('circle-number-4'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CircleNumber4Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CircleNumber4Icon, isStandalone: true, selector: "glaze-circle-number-4-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-step-forward-icon /> */
+export class StepForwardIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('step-forward'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: StepForwardIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: StepForwardIcon, isStandalone: true, selector: "glaze-step-forward-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-invite-icon /> */
+export class InviteIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('invite'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: InviteIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: InviteIcon, isStandalone: true, selector: "glaze-invite-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-play-card-icon /> */
+export class PlayCardIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('play-card'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PlayCardIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PlayCardIcon, isStandalone: true, selector: "glaze-play-card-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-weather-icon /> */
+export class WeatherIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('weather'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: WeatherIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: WeatherIcon, isStandalone: true, selector: "glaze-weather-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-browser-icon /> */
+export class BrowserIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('browser'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BrowserIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BrowserIcon, isStandalone: true, selector: "glaze-browser-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-layout-cards-icon /> */
+export class LayoutCardsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('layout-cards'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LayoutCardsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LayoutCardsIcon, isStandalone: true, selector: "glaze-layout-cards-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-layout-list-icon /> */
+export class LayoutListIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('layout-list'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LayoutListIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LayoutListIcon, isStandalone: true, selector: "glaze-layout-list-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-layout-grid-add-icon /> */
+export class LayoutGridAddIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('layout-grid-add'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LayoutGridAddIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LayoutGridAddIcon, isStandalone: true, selector: "glaze-layout-grid-add-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-app-window-icon /> */
+export class AppWindowIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('app-window'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: AppWindowIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: AppWindowIcon, isStandalone: true, selector: "glaze-app-window-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-category-icon /> */
+export class CategoryIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('category'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CategoryIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CategoryIcon, isStandalone: true, selector: "glaze-category-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-category-plus-icon /> */
+export class CategoryPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('category-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CategoryPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CategoryPlusIcon, isStandalone: true, selector: "glaze-category-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sort-ascending-icon /> */
+export class SortAscendingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sort-ascending'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SortAscendingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SortAscendingIcon, isStandalone: true, selector: "glaze-sort-ascending-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-arrows-sort-icon /> */
+export class ArrowsSortIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('arrows-sort'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArrowsSortIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArrowsSortIcon, isStandalone: true, selector: "glaze-arrows-sort-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-selector-icon /> */
+export class SelectorIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('selector'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SelectorIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SelectorIcon, isStandalone: true, selector: "glaze-selector-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-chevron-down-icon /> */
+export class ChevronDownIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('chevron-down'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChevronDownIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChevronDownIcon, isStandalone: true, selector: "glaze-chevron-down-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-chevron-right-icon /> */
+export class ChevronRightIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('chevron-right'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ChevronRightIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ChevronRightIcon, isStandalone: true, selector: "glaze-chevron-right-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-arrow-left-icon /> */
+export class ArrowLeftIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('arrow-left'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArrowLeftIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArrowLeftIcon, isStandalone: true, selector: "glaze-arrow-left-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-arrow-right-icon /> */
+export class ArrowRightIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('arrow-right'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArrowRightIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArrowRightIcon, isStandalone: true, selector: "glaze-arrow-right-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-arrow-up-icon /> */
+export class ArrowUpIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('arrow-up'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArrowUpIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArrowUpIcon, isStandalone: true, selector: "glaze-arrow-up-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-arrow-down-icon /> */
+export class ArrowDownIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('arrow-down'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArrowDownIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArrowDownIcon, isStandalone: true, selector: "glaze-arrow-down-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-arrows-maximize-icon /> */
+export class ArrowsMaximizeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('arrows-maximize'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArrowsMaximizeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArrowsMaximizeIcon, isStandalone: true, selector: "glaze-arrows-maximize-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-arrows-minimize-icon /> */
+export class ArrowsMinimizeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('arrows-minimize'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArrowsMinimizeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArrowsMinimizeIcon, isStandalone: true, selector: "glaze-arrows-minimize-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-refresh-dot-icon /> */
+export class RefreshDotIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('refresh-dot'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RefreshDotIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RefreshDotIcon, isStandalone: true, selector: "glaze-refresh-dot-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-drag-drop-icon /> */
+export class DragDropIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('drag-drop'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DragDropIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DragDropIcon, isStandalone: true, selector: "glaze-drag-drop-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-grip-vertical-icon /> */
+export class GripVerticalIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('grip-vertical'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: GripVerticalIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: GripVerticalIcon, isStandalone: true, selector: "glaze-grip-vertical-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-pinned-off-icon /> */
+export class PinnedOffIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('pinned-off'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: PinnedOffIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: PinnedOffIcon, isStandalone: true, selector: "glaze-pinned-off-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bookmark-plus-icon /> */
+export class BookmarkPlusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bookmark-plus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BookmarkPlusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BookmarkPlusIcon, isStandalone: true, selector: "glaze-bookmark-plus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-device-watch-heart-icon /> */
+export class DeviceWatchHeartIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('device-watch-heart'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DeviceWatchHeartIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DeviceWatchHeartIcon, isStandalone: true, selector: "glaze-device-watch-heart-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-device-airpods-icon /> */
+export class DeviceAirpodsIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('device-airpods'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DeviceAirpodsIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DeviceAirpodsIcon, isStandalone: true, selector: "glaze-device-airpods-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-device-gamepad-2-icon /> */
+export class DeviceGamepad2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('device-gamepad-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DeviceGamepad2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DeviceGamepad2Icon, isStandalone: true, selector: "glaze-device-gamepad-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-device-camera-phone-icon /> */
+export class DeviceCameraPhoneIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('device-camera-phone'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DeviceCameraPhoneIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DeviceCameraPhoneIcon, isStandalone: true, selector: "glaze-device-camera-phone-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-device-imac-icon /> */
+export class DeviceImacIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('device-imac'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DeviceImacIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DeviceImacIcon, isStandalone: true, selector: "glaze-device-imac-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-device-ipad-icon /> */
+export class DeviceIpadIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('device-ipad'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DeviceIpadIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DeviceIpadIcon, isStandalone: true, selector: "glaze-device-ipad-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-router-icon /> */
+export class RouterIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('router'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RouterIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RouterIcon, isStandalone: true, selector: "glaze-router-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-usb-icon /> */
+export class UsbIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('usb'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: UsbIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: UsbIcon, isStandalone: true, selector: "glaze-usb-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-battery-charging-icon /> */
+export class BatteryChargingIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('battery-charging'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BatteryChargingIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BatteryChargingIcon, isStandalone: true, selector: "glaze-battery-charging-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-battery-1-icon /> */
+export class Battery1Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('battery-1'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Battery1Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Battery1Icon, isStandalone: true, selector: "glaze-battery-1-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cpu-2-icon /> */
+export class Cpu2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cpu-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Cpu2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Cpu2Icon, isStandalone: true, selector: "glaze-cpu-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-server-bolt-icon /> */
+export class ServerBoltIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('server-bolt'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ServerBoltIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ServerBoltIcon, isStandalone: true, selector: "glaze-server-bolt-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-satellite-icon /> */
+export class SatelliteIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('satellite'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SatelliteIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SatelliteIcon, isStandalone: true, selector: "glaze-satellite-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-lamp-icon /> */
+export class LampIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('lamp'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: LampIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: LampIcon, isStandalone: true, selector: "glaze-lamp-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-home-2-icon /> */
+export class Home2Icon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('home-2'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: Home2Icon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: Home2Icon, isStandalone: true, selector: "glaze-home-2-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-armchair-icon /> */
+export class ArmchairIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('armchair'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ArmchairIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ArmchairIcon, isStandalone: true, selector: "glaze-armchair-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-bath-icon /> */
+export class BathIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('bath'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: BathIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: BathIcon, isStandalone: true, selector: "glaze-bath-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-wash-machine-icon /> */
+export class WashMachineIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('wash-machine'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: WashMachineIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: WashMachineIcon, isStandalone: true, selector: "glaze-wash-machine-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-fridge-icon /> */
+export class FridgeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('fridge'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FridgeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FridgeIcon, isStandalone: true, selector: "glaze-fridge-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-hanger-icon /> */
+export class HangerIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('hanger'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HangerIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HangerIcon, isStandalone: true, selector: "glaze-hanger-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-shoe-icon /> */
+export class ShoeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('shoe'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: ShoeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: ShoeIcon, isStandalone: true, selector: "glaze-shoe-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-sunglasses-icon /> */
+export class SunglassesIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('sunglasses'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SunglassesIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SunglassesIcon, isStandalone: true, selector: "glaze-sunglasses-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-hammer-icon /> */
+export class HammerIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('hammer'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: HammerIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: HammerIcon, isStandalone: true, selector: "glaze-hammer-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-needle-thread-icon /> */
+export class NeedleThreadIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('needle-thread'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: NeedleThreadIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: NeedleThreadIcon, isStandalone: true, selector: "glaze-needle-thread-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-dog-icon /> */
+export class DogIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('dog'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: DogIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: DogIcon, isStandalone: true, selector: "glaze-dog-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cat-icon /> */
+export class CatIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cat'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CatIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CatIcon, isStandalone: true, selector: "glaze-cat-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-fish-bone-icon /> */
+export class FishBoneIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('fish-bone'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FishBoneIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FishBoneIcon, isStandalone: true, selector: "glaze-fish-bone-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-tree-icon /> */
+export class TreeIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('tree'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TreeIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TreeIcon, isStandalone: true, selector: "glaze-tree-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-trees-icon /> */
+export class TreesIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('trees'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: TreesIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: TreesIcon, isStandalone: true, selector: "glaze-trees-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-cactus-icon /> */
+export class CactusIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('cactus'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: CactusIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: CactusIcon, isStandalone: true, selector: "glaze-cactus-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-feather-icon /> */
+export class FeatherIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('feather'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: FeatherIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: FeatherIcon, isStandalone: true, selector: "glaze-feather-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-recycle-icon /> */
+export class RecycleIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('recycle'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: RecycleIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: RecycleIcon, isStandalone: true, selector: "glaze-recycle-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-spider-icon /> */
+export class SpiderIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('spider'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: SpiderIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: SpiderIcon, isStandalone: true, selector: "glaze-spider-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-wave-sine-icon /> */
+export class WaveSineIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('wave-sine'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: WaveSineIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: WaveSineIcon, isStandalone: true, selector: "glaze-wave-sine-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
+/** <glaze-volcano-icon /> */
+export class VolcanoIcon extends GlazeIconComponent {
+  constructor() { super(); this.name = input('volcano'); }
+  static { this.ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "22.3.3", ngImport: i0, type: VolcanoIcon, deps: null, target: i0.ɵɵFactoryTarget.Component }); }
+  static { this.ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "17.1.0", version: "22.3.3", type: VolcanoIcon, isStandalone: true, selector: "glaze-volcano-icon", inputs: { name: { classPropertyName: "name", publicName: "name", isSignal: true, isRequired: false, transformFunction: null } }, usesInheritance: true, ngImport: i0, template: '', isInline: true, changeDetection: i0.ChangeDetectionStrategy.OnPush }); }
+}
 /** <glaze-fan-icon /> */
 export class FanIcon extends GlazeIconComponent {
   constructor() { super(); this.name = input('fan'); }
