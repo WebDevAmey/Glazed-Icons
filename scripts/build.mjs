@@ -187,6 +187,8 @@ export interface GlazeTheme {
   colorFor(name: GlazeIconName | string): string;
   harmony: string[];
   css: string;
+  /** Tailwind v4 @theme block: --color-glaze-brand, --color-glaze-ink, --color-glaze-1 … 5. */
+  tailwind: string;
   tokens: Record<string, unknown>;
 }
 /** A brand theme from one colour. */
