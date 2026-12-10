@@ -58,7 +58,8 @@
     "icons:extract": "python3 scripts/extract.py",
     "build": "node scripts/build.mjs",
     "test": "npm run build && node --test test/*.test.mjs",
-    "search:audit": "node scripts/search-audit.mjs"
+    "search:audit": "node scripts/search-audit.mjs",
+    "drop": "node scripts/drop.mjs"
   },
   "devDependencies": {
     "@tabler/icons": "3.34.1"
