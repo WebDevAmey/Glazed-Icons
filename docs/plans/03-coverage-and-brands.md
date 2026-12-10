@@ -13,22 +13,25 @@ each brand's rules.
 **Owns:** `src/catalog.py`, `src/glyphs/**`, `src/brands/**`, `scripts/extract.py`,
 `scripts/coverage.mjs`.
 
-## Phase 1 · Coverage map
+## Phase 1 · Coverage map ✅
 
-- [ ] `research/surfaces.md`: list the icons each surface needs. Surfaces: settings, auth,
+- [x] `research/surfaces.md`: list the icons each surface needs. Surfaces: settings, auth,
   onboarding, empty states, success and error, feature grid (SaaS), app launcher, docs sidebar,
   e-commerce, dashboards, editors, chat, maps, health, finance, education, travel.
-- [ ] `scripts/coverage.mjs`: reads the surface lists and the catalog, prints % covered per
+- [x] `scripts/coverage.mjs`: reads the surface lists and the catalog, prints % covered per
   surface. Target per drop: one surface to 100%.
 
-## Phase 2 · General icons to 1,000
+## Phase 2 · General icons to 1,000 ✅
 
-- [ ] Add Tabler glyphs to `src/catalog.py` surface by surface, 60 to 100 per drop, with tags and
+- [x] Add Tabler glyphs to `src/catalog.py` surface by surface, 60 to 100 per drop, with tags and
   a hue that follows the existing colour logic (actions blue, danger red, money green, time amber).
-- [ ] Every new line gets at least 4 tags and, where useful, intent words in `src/synonyms.json`
+- [x] Every new line gets at least 4 tags and, where useful, intent words in `src/synonyms.json`
   (coordinate with plan 01; only add, never rename).
-- [ ] New categories: Settings, Auth, Commerce+, Travel, Health, Education, Weather, Food,
-  Sports, Accessibility.
+- [x] New categories: Settings, Auth, Commerce+, Travel, Health, Education, Weather, Food,
+  Sports, Accessibility. (Commerce+ grew the existing Commerce category; Finance was added as
+  its own category.)
+
+Status: 1,008 icons in 29 categories; all 23 surfaces in `research/surfaces.md` at 100%.
 
 ## Phase 3 · Brand and tech tiles
 
