@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import { CATEGORIES, HUE_NAMES, ICONS, icon, label, SITE } from '@/lib/icons';
-import { Marquee } from '@/components/Marquee';
+import { HUE_NAMES, ICONS, icon, label, SITE, type Hue } from '@/lib/icons';
+import { KitHero } from '@/components/KitHero';
 import { InstallButton } from '@/components/InstallButton';
 import { Playground } from '@/components/Playground';
 import { Anatomy } from '@/components/Anatomy';
@@ -17,14 +17,18 @@ const COMPARE: [string, string, string][] = [
   ['Range', `${SITE.count} icons`, 'Thousands of glyphs'],
 ];
 
+const GLAZE_DEMO: [string, Hue][] = [['bike', 'sky'], ['coffee', 'amber'], ['paperclip', 'violet']];
+
 const FAQ = [
-  ['Is it free for commercial work?', 'Yes. Glazed Icons is MIT licensed, the same as the Tabler glyphs it draws on. Use it in products you sell, no attribution needed.'],
+  ['Is it free for commercial work?', 'Yes. Free for commercial use, with no sign-up, no watermark and no paywall. Glazed Icons is MIT licensed, the same as the Tabler glyphs it draws on. Use it in products you sell, no attribution needed.'],
   ['How is this different from Lucide or Heroicons?', 'Those are excellent line icon sets with far more glyphs. Glazed is the finished, full-colour tile around a glyph, for the places a plain line icon looks flat. Many projects use both.'],
   ['Does it work without React?', 'Yes. The core package returns an SVG string from glaze(name, options), and every icon also ships as an .svg file. Vue, Svelte, plain HTML and servers all work.'],
   ['Can I change the colours?', `Every icon takes any of ${HUE_NAMES.length} hues, each a 400, 500 and 600 shade from the Tailwind palette, plus a neutral ink. Pass hue="pink" in React or { hue: 'pink' } in JS.`],
   ['Will it bloat my bundle?', 'No. Each React icon is its own named export and the package is marked side-effect free, so your bundler keeps only the icons you import.'],
   ['Can I request an icon?', 'Open an issue on GitHub with the name and what it is for, or add a line to src/catalog.py and send a pull request.'],
 ];
+
+const LICENCE = 'Free for commercial use. No sign-up, no watermark, no paywall. MIT.';
 
 const Arrow = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
@@ -48,22 +52,20 @@ export default function Home() {
 
       <section className="hero" aria-labelledby="hero-title">
         <div className="container hero-copy">
-          <Link href="/icons/?category=Blossom" className="badge" data-enter="1">
-            <span className="badge-dot" aria-hidden="true" />
-            New: Abstract and Blossom collections
-            <Arrow />
-          </Link>
-          <h1 id="hero-title" className="display hero-title" data-enter="2">
-            Glossy <Tile icon={icon('sparkles')} size={96} className="inline-tile t1" /> icons,{' '}
-            ready <Tile icon={icon('kamal')} size={96} className="inline-tile t2" /> to ship <Tile icon={icon('rocket')} size={96} className="inline-tile t3" />
-          </h1>
-          <p className="lede" data-enter="3">{SITE.count} colour-coded app icons for your product. Copy any of them as SVG, React or Tailwind. Free and open source.</p>
-          <div className="hero-actions" data-enter="4">
-            <Link className="btn btn-primary btn-lg" href="/icons/">Browse icons<Arrow /></Link>
+          <h1 id="hero-title" className="display hero-title" data-enter="1">Glossy app&#8209;tile icons for the places people look</h1>
+          <p className="lede" data-enter="2">
+            <strong>{SITE.count} icons</strong> for feature grids, launchers, onboarding, settings and empty states.
+            Copy any of them as SVG, React or Tailwind, in {HUE_NAMES.length} colours or your own.
+          </p>
+          <div className="hero-actions" data-enter="3">
             <InstallButton />
+            <Link className="btn btn-quiet btn-lg" href="/icons/">Browse icons<Arrow /></Link>
           </div>
+          <p className="licence-line" data-enter="3">{LICENCE}</p>
         </div>
-        <Marquee />
+        <div className="container">
+          <KitHero />
+        </div>
       </section>
 
       <section className="section" aria-label="Highlights" style={{ paddingTop: 72 }}>
@@ -107,9 +109,8 @@ export default function Home() {
         <div className="container">
           <div className="abstract">
             <div className="abstract-copy">
-              <p className="abstract-kicker">New collection, {ICONS.filter((i) => i.category === 'Abstract').length} icons</p>
               <h2 id="abs-title" className="h2">Abstract</h2>
-              <p className="lede">A new collection exploring abstract geometry, spatial forms, organic patterns, movement and unconventional silhouettes.</p>
+              <p className="lede">{ICONS.filter((i) => i.category === 'Abstract').length} icons exploring abstract geometry, spatial forms, organic patterns, movement and unconventional silhouettes.</p>
               <div className="hero-actions" style={{ justifyContent: 'flex-start', marginTop: 4 }}>
                 <Link className="btn btn-white" href="/icons/?category=Abstract">Explore the collection<Arrow /></Link>
               </div>
@@ -136,9 +137,8 @@ export default function Home() {
               ))}
             </div>
             <div className="abstract-copy">
-              <p className="abstract-kicker">New collection, {ICONS.filter((i) => i.category === 'Blossom').length} icons</p>
               <h2 id="bl-title" className="h2">Blossom</h2>
-              <p className="lede">Flowers drawn in layers: cream outlines, bright petals and warm centres. Lotuses, marigolds, dahlias, rangoli and kolam, in full colour.</p>
+              <p className="lede">{ICONS.filter((i) => i.category === 'Blossom').length} flowers drawn in layers: cream outlines, bright petals and warm centres. Lotuses, marigolds, dahlias, rangoli and kolam, in full colour.</p>
               <div className="hero-actions" style={{ justifyContent: 'flex-start', marginTop: 4 }}>
                 <Link className="btn btn-white" href="/icons/?category=Blossom">Explore the collection<Arrow /></Link>
               </div>
@@ -165,6 +165,28 @@ export default function Home() {
             <p className="body">Four layers, the same at 16 pixels and at 512, and each one has a slider. Point at a layer to see where it sits.</p>
           </div>
           <Anatomy />
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="glaze-title" style={{ paddingTop: 0 }}>
+        <div className="container split">
+          <div className="section-head" style={{ marginBottom: 0 }}>
+            <h2 id="glaze-title" className="h2">Glaze anything.</h2>
+            <p className="body">Missing an icon? Paste any SVG, from Lucide, your own drawings or a logo, and get it back as a tile with the same gloss, rim and shadow as the rest of the set. One function in the package, one page on the site.</p>
+            <pre className="glaze-snippet"><code>{`import { glazeSvg } from '${SITE.pkg}';\n\nglazeSvg(mySvg, { hue: 'sky', size: 48 });`}</code></pre>
+            <p className="body"><Link className="link" href="/glaze/">Open the glaze tool</Link></p>
+          </div>
+          <div className="glaze-demo" aria-hidden="true">
+            {GLAZE_DEMO.map(([n, hue]) => (
+              <div key={n} className="glaze-pair">
+                <span className="glaze-raw">
+                  <svg viewBox="0 0 24 24" fill={icon(n).style === 'fill' ? 'currentColor' : 'none'} stroke={icon(n).style === 'fill' ? undefined : 'currentColor'} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" dangerouslySetInnerHTML={{ __html: icon(n).body }} />
+                </span>
+                <Arrow />
+                <Tile icon={icon(n)} hue={hue} size={64} />
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
