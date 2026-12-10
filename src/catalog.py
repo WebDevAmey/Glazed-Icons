@@ -217,6 +217,80 @@ campfire|f:campfire|Everyday|orange|camping fire outdoor warm
 apple|f:apple|Everyday|red|fruit food health snack
 shirt|f:shirt|Everyday|cyan|clothes fashion wear apparel
 pill|f:pill|Everyday|fuchsia|medicine health pharmacy dose
+user-cog|o:user-cog|Settings|indigo|account profile preferences manage personal
+adjustments-horizontal|o:adjustments-horizontal|Settings|blue|sliders controls tune preferences options
+toggle-left|f:toggle-left|Settings|ink|switch off disabled setting
+sun-moon|o:sun-moon|Settings|amber|appearance theme dark light mode
+language|o:language|Settings|sky|translate locale international i18n
+bell-cog|o:bell-cog|Settings|amber|notifications preferences alerts manage
+bell-off|o:bell-off|Settings|ink|mute silence notifications disabled quiet
+lock-cog|o:lock-cog|Settings|indigo|security preferences privacy manage
+shield-cog|o:shield-cog|Settings|blue|security preferences protection manage
+shield-half|f:shield-half|Settings|violet|privacy protection partial security
+database-cog|o:database-cog|Settings|orange|storage preferences data manage
+device-desktop-cog|o:device-desktop-cog|Settings|sky|display system preferences computer
+brightness|f:brightness|Settings|yellow|display contrast screen light
+brightness-up|f:brightness-up|Settings|amber|brighter display screen increase
+brightness-down|f:brightness-down|Settings|ink|dimmer display screen decrease
+plug-connected|o:plug-connected|Settings|teal|integrations connected linked apps
+building|o:building|Settings|blue|organization workspace company office
+world-cog|o:world-cog|Settings|cyan|region locale international preferences
+clock-cog|o:clock-cog|Settings|amber|timezone schedule time preferences
+calendar-cog|o:calendar-cog|Settings|orange|calendar preferences schedule manage
+mail-cog|o:mail-cog|Settings|pink|email preferences inbox manage
+message-cog|o:message-cog|Settings|indigo|chat preferences messaging manage
+file-settings|o:file-settings|Settings|blue|document preferences config properties
+cloud-cog|o:cloud-cog|Settings|sky|cloud preferences sync storage
+server-cog|o:server-cog|Settings|violet|server config backend admin
+tool|o:tool|Settings|amber|wrench repair maintenance fix
+tools|o:tools|Settings|orange|repair toolkit maintenance build
+history|o:history|Settings|amber|recent activity past timeline
+database-export|o:database-export|Settings|green|export backup data download
+database-import|o:database-import|Settings|blue|import restore data upload
+restore|o:restore|Settings|teal|restore revert backup recover
+power|o:power|Settings|red|shutdown off on button
+eye-cog|o:eye-cog|Settings|blue|visibility preferences display view
+incognito|o:spy|Settings|ink|private browsing anonymous hidden
+filter-cog|o:filter-cog|Settings|cyan|filter preferences rules manage
+notification|o:notification|Settings|rose|badge unread alert dot
+device-mobile-vibration|o:device-mobile-vibration|Settings|violet|vibrate haptics phone buzz
+command|o:command|Settings|ink|shortcut keyboard hotkey mac
+wifi-off|o:wifi-off|Settings|ink|offline disconnected network airplane
+bluetooth-off|o:bluetooth-off|Settings|ink|disconnected wireless disabled pairing
+map-pin-off|o:map-pin-off|Settings|ink|location off privacy tracking
+users-group|o:users-group|Settings|indigo|team members workspace organization
+api-app|o:api-app|Settings|teal|developer app tokens integration
+receipt-tax|o:receipt-tax|Settings|green|tax billing vat invoice
+sign-in|o:login-2|Auth|blue|enter account session access door
+sign-out|o:logout-2|Auth|rose|leave exit session account quit
+user-check|o:user-check|Auth|green|verified account approved member
+user-x|o:user-x|Auth|red|remove blocked account denied
+user-minus|o:user-minus|Auth|rose|remove unfollow member account
+user-edit|o:user-edit|Auth|blue|edit profile account update
+user-question|o:user-question|Auth|amber|forgot account unknown recover
+users-plus|o:users-plus|Auth|indigo|invite team members join
+id|o:id|Auth|indigo|identity card badge license
+id-badge|o:id-badge-2|Auth|blue|employee badge pass identity
+lock-open|o:lock-open|Auth|green|unlocked open access unlock
+lock-password|o:lock-password|Auth|violet|pin code secret passcode
+lock-access|o:lock-access|Auth|indigo|restricted secure area access
+forgot-password|o:lock-question|Auth|amber|reset recover password help
+password|o:password|Auth|indigo|asterisk secret field masked
+two-factor|o:auth-2fa|Auth|teal|otp code verification second
+sms-code|o:message-2-code|Auth|cyan|otp text verification phone
+mail-check|o:mail-check|Auth|green|verify email confirmed address
+magic-link|o:mail-bolt|Auth|violet|passwordless email link instant
+qrcode|o:qrcode|Auth|ink|scan code link pair
+scan|o:scan|Auth|cyan|scanner camera read capture
+user-scan|o:user-scan|Auth|teal|face recognition identity biometric
+fingerprint-scan|o:fingerprint-scan|Auth|violet|biometric touch identity unlock
+verified-badge|f:rosette-discount-check|Auth|blue|verified official trusted check
+shield-x|o:shield-x|Auth|red|blocked threat denied insecure
+devices|o:devices|Auth|sky|sessions signed devices multiple
+ban|o:ban|Auth|red|block forbidden prohibited denied
+door|o:door|Auth|amber|entrance doorway enter room
+door-exit|o:door-exit|Auth|rose|leave exit doorway out
+key-off|o:key-off|Auth|ink|revoked expired access disabled
 fan|a:fan|Abstract|orange|arcs radar signal spread quarter
 strata|a:strata|Abstract|blue|layers discs stack levels sparkle
 pinch|a:pinch|Abstract|pink|hourglass waist time curve
