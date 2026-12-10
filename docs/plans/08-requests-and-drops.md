@@ -20,28 +20,33 @@ The site is a static export, so the board lives on GitHub: each request is an is
 board page reads issues at build time and through the public API on the client for fresh counts
 (unauthenticated, 60 requests an hour per visitor is enough; cache in `sessionStorage`).
 
-## Phase 1 · Requests on GitHub
+## Phase 1 · Requests on GitHub ✅
 
-- [ ] Issue form `icon-request.yml`: name, what it is for (one line), link to an example. Label
+- [x] Issue form `icon-request.yml`: name, what it is for (one line), link to an example. Label
   `icon-request`.
-- [ ] README and site footer: "Missing an icon? Ask for it" linking to the form.
-- [ ] ⌘K empty state links to the form with `title=` prefilled from the query.
+- [x] README and site footer: "Missing an icon? Ask for it" linking to the form.
+- [x] ⌘K empty state links to the form with `title=` (and the `name` field) prefilled from the query.
 
-## Phase 2 · The board page
+## Phase 2 · The board page ✅
 
-- [ ] `/requests`: list sorted by 👍, each row a glazed preview (closest Lucide glyph via
-  `glazeSvg`), the request, votes, status (open, drawing, shipped in drop N).
-- [ ] "Vote" opens the issue on GitHub (we cannot vote for the user).
-- [ ] Search box first; typing an existing icon's name shows it instead of a request.
-- [ ] Operate mode: a dense list, no hero.
+- [x] `/requests`: list sorted by 👍, each row a glazed preview, the request, votes, status.
+  Built: the preview is the closest existing Glazed tile by meaning search (typo-only matches
+  are skipped for a neutral placeholder); status shows open and a `drawing` label. Lucide via
+  `glazeSvg` and "shipped in drop N" wait for plan 02's Lucide set and the first drop.
+- [x] "Vote" opens the issue on GitHub (we cannot vote for the user).
+- [x] Search box first; typing an existing icon's name shows it instead of a request.
+- [x] Operate mode: a dense list, no hero.
 
-## Phase 3 · Weekly drops
+## Phase 3 · Weekly drops ✅
 
-- [ ] `scripts/drop.mjs`: reads the top 10 open requests, writes `drops/YYYY-WW.md` as a checklist
-  for the drawer, and after release closes the shipped issues with a comment naming the version.
-- [ ] `CHANGELOG.md` in Keep a Changelog style; every release lists the icons added with their
-  names, and the site gets `/changelog` rendering it with each new tile.
-- [ ] Minor version per drop (`0.3.0`, `0.4.0`…); never remove or rename an icon without a
+- [x] `scripts/drop.mjs`: reads the top 10 open requests (or `--from file.json`), writes
+  `drops/YYYY-WW.md` as a checklist for the drawer. Tested in `test/drop.test.mjs`.
+- [ ] After release, close the shipped issues with a comment naming the version (needs a token;
+  for now a checklist step in each drop file).
+- [x] `CHANGELOG.md` in Keep a Changelog style; every release lists the icons added with their
+  names.
+- [ ] The site gets `/changelog` rendering it with each new tile.
+- [x] Minor version per drop (`0.3.0`, `0.4.0`…); never remove or rename an icon without a
   deprecation alias for one major.
 
 ## Phase 4 · Recognition game (shares with plan 05)
