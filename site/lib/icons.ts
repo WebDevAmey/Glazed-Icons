@@ -76,7 +76,7 @@ export function shades(ic: Icon, opts: TileOptions = {}): [string, string, strin
 /** The glyph body with any recoloured palette slots applied. */
 export const bodyOf = (ic: Icon, opts: TileOptions = {}) => coreRepaint(ic, opts.colors) as string;
 
-export function toSvg(ic: Icon, opts: TileOptions & { size?: number } = {}): string {
+export function toSvg(ic: Icon, opts: TileOptions & { size?: number; finish?: 'glass' | 'flat' | 'outline' | 'duotone' | 'bare'; scheme?: 'light' | 'dark' } = {}): string {
   return coreToSvg(ic, HUES, opts);
 }
 

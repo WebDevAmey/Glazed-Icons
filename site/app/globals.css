@@ -714,3 +714,18 @@ button { font: inherit; color: inherit; }
   .req-meta { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .req-skel { animation: none; } }
+/* ---------- finishes (plan 10): tiles drawn by the package, the picker and the docs table ---------- */
+.tile.tile-finish { background: none; box-shadow: none; border-radius: 0; }
+.tile.tile-finish::before, .tile.tile-finish::after { display: none; }
+.tile.tile-finish svg { display: block; width: 100%; height: 100%; filter: none; }
+.finishes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.finish-opt { display: grid; place-items: center; height: 42px; padding: 0; border: 1px solid transparent; border-radius: 12px; background: transparent; cursor: pointer; transition: background-color 150ms ease, border-color 150ms ease, transform 140ms var(--ease-out); }
+.finish-opt:hover { background: var(--sunken); }
+.finish-opt:active { transform: scale(0.97); }
+.finish-opt[aria-checked='true'] { border-color: var(--line-2); background: var(--surface); box-shadow: var(--ring); }
+.finish-opt:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.control-value { margin-left: 4px; color: var(--ink); font-weight: 500; }
+.finish-table td { vertical-align: middle; }
+.finish-sizes { display: flex; align-items: center; gap: 18px; }
+.finish-name { font-weight: 500; color: var(--ink); }
+.finish-use { display: block; font-size: 0.8125rem; color: var(--muted); }

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { HUE_NAMES, SITE } from '@/lib/icons';
+import { HUE_NAMES, SITE, icon } from '@/lib/icons';
+import { FINISHES, FINISH_LABELS, FINISH_USE, FinishTile } from '@/components/Finish';
 
 export const metadata: Metadata = {
   title: 'Docs',
@@ -15,9 +16,12 @@ const SECTIONS = [
   ['svg', 'SVG files'],
   ['tailwind', 'Tailwind'],
   ['colours', 'Colours and corners'],
+  ['finishes', 'Finishes'],
   ['accessibility', 'Accessibility'],
   ['contributing', 'Contributing'],
 ] as const;
+
+const SAMPLES = ['rocket', 'bell'];
 
 export default function Docs() {
   return (
@@ -61,6 +65,7 @@ export function Launch() {
               <tr><td><code>rimStyle</code></td><td>the kind of rim: <code>glass</code>, <code>hairline</code>, <code>double</code>, <code>bevel</code>, <code>pressed</code>, <code>chrome</code>, <code>gold</code>, <code>tint</code> or <code>none</code></td><td>glass</td></tr>
               <tr><td><code>shadow</code></td><td>glyph shadow, 0 to 1</td><td>0.6</td></tr>
               <tr><td><code>stroke</code></td><td>line weight for outline glyphs, 1 to 3</td><td>2</td></tr>
+              <tr><td><code>finish</code></td><td>the material: <code>glass</code>, <code>flat</code>, <code>outline</code>, <code>duotone</code> or <code>bare</code></td><td>glass</td></tr>
               <tr><td><code>title</code></td><td>string, the accessible name</td><td>none, so the icon is decorative</td></tr>
             </tbody>
           </table>
@@ -89,6 +94,28 @@ console.log(icons.length); // ${SITE.count}`}</code></pre>
 
           <h2 id="colours">Colours and corners</h2>
           <p>Hues: {HUE_NAMES.join(', ')}. Each uses its Tailwind 400, 500 and 600 shades; <code>ink</code> is a neutral near-black. Corners are 4, 8, 11 or 16 on a 32-unit tile, or any number in between. Pass <code>color</code> with any hex to go beyond the palette.</p>
+
+          <h2 id="finishes">Finishes</h2>
+          <p>One name, five materials. <code>finish</code> swaps the tile and keeps the drawing, so a feature grid can use the glossy tile while a dense toolbar uses a quieter version of the same icon. Small sizes still get the optical adjustments.</p>
+          <pre><code>{`<RocketIcon size={24} finish="outline" />
+glaze('rocket', { size: 16, finish: 'duotone' })`}</code></pre>
+          <table className="finish-table">
+            <thead><tr><th>Finish</th><th>16 px</th><th>24 px</th><th>40 px</th></tr></thead>
+            <tbody>
+              {FINISHES.map((f) => (
+                <tr key={f}>
+                  <td><span className="finish-name">{FINISH_LABELS[f]}</span><span className="finish-use">{FINISH_USE[f]}</span></td>
+                  {[16, 24, 40].map((px) => (
+                    <td key={px}>
+                      <span className="finish-sizes">
+                        {SAMPLES.map((n) => <FinishTile key={n} icon={icon(n)} finish={f} size={px} />)}
+                      </span>
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
 
           <h2 id="accessibility">Accessibility</h2>
           <p>Without a <code>title</code>, an icon is hidden from screen readers, which is right when a text label sits next to it. Give a <code>title</code> when the icon stands alone, and give icon-only buttons an <code>aria-label</code>.</p>

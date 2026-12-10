@@ -8,6 +8,7 @@ import { downloadBlob, toast } from '@/lib/client';
 import { Tile } from './Tile';
 import { HuePicker, RadiusPicker } from './Controls';
 import { Slider } from './Slider';
+import { FINISHES, FINISH_LABELS, FinishPicker, FinishTile, type Finish } from './Finish';
 
 const ALL = 'All icons';
 
@@ -54,6 +55,7 @@ export function Browser() {
   const [hue, setHue] = useState<Hue | null>(null);
   const [radius, setRadius] = useState<Radius>('soft');
   const [size, setSize] = useState(48);
+  const [finish, setFinish] = useState<Finish>('glass');
   const [open, setOpen] = useState(true);
   const input = useRef<HTMLInputElement>(null);
 
@@ -64,13 +66,14 @@ export function Browser() {
       if (s.hue !== undefined) setHue(s.hue);
       if (s.radius) setRadius(s.radius);
       if (s.size) setSize(s.size);
+      if (FINISHES.includes(s.finish)) setFinish(s.finish);
       if (s.open === false && innerWidth >= 1024) setOpen(false);
       if (innerWidth < 1024) setOpen(false);
     } catch {}
   }, []);
   useEffect(() => {
-    try { localStorage.setItem('glazed-browser', JSON.stringify({ hue, radius, size, open })); } catch {}
-  }, [hue, radius, size, open]);
+    try { localStorage.setItem('glazed-browser', JSON.stringify({ hue, radius, size, open, finish })); } catch {}
+  }, [hue, radius, size, open, finish]);
 
   // Keep the URL shareable without adding history entries.
   useEffect(() => {
@@ -98,7 +101,7 @@ export function Browser() {
   const zip = async () => {
     const { default: JSZip } = await import('jszip');
     const z = new JSZip();
-    list.forEach((ic) => z.file(`${ic.name}.svg`, toSvg(ic, { size: 64, hue: hue ?? ic.hue, radius })));
+    list.forEach((ic) => z.file(`${ic.name}.svg`, toSvg(ic, { size: 64, hue: hue ?? ic.hue, radius, finish })));
     z.file('LICENSE.txt', 'Glazed Icons, MIT License. Glyphs from Tabler Icons (MIT), Copyright (c) 2020-2024 Pawel Kuna.\n');
     downloadBlob('glazed-icons.zip', await z.generateAsync({ type: 'blob' }));
     toast(`Downloaded ${list.length} SVGs`, 'download');
@@ -127,6 +130,10 @@ export function Browser() {
                 <HuePicker value={hue} onChange={setHue} />
               </div>
               <div>
+                <span className="control-label">Finish <span className="control-value">{FINISH_LABELS[finish]}</span></span>
+                <FinishPicker value={finish} onChange={setFinish} />
+              </div>
+              <div>
                 <span className="control-label">Corners</span>
                 <RadiusPicker value={radius} onChange={setRadius} />
               </div>
@@ -152,7 +159,9 @@ export function Browser() {
         <div key={`${cat}|${q}`} className="icon-grid grid-in" style={{ ['--ts' as string]: `${size}px`, ['--cell' as string]: `${Math.max(104, size + 56)}px` }}>
           {list.map((ic, i) => (
             <Link key={ic.name} href={`/icons/${ic.name}/`} className="cell" aria-label={`${label(ic.name)} icon`} style={{ ['--i' as string]: Math.min(i, 24) }}>
-              <Tile icon={ic} hue={hue ?? undefined} radius={RADII[radius]} size={size} />
+              {finish === 'glass'
+                ? <Tile icon={ic} hue={hue ?? undefined} radius={RADII[radius]} size={size} />
+                : <FinishTile icon={ic} hue={hue ?? undefined} radius={RADII[radius]} size={size} finish={finish} />}
               <span aria-hidden="true">{ic.name}</span>
             </Link>
           ))}
