@@ -83,6 +83,56 @@ export function exportText(kind: ExportKind, input: ThemeInput, t: Theme) {
   return themeJson(input, t);
 }
 
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+
+/**
+ * One SVG sheet for Figma: drop it on a canvas and every tile arrives as its own group named
+ * Glazed/<category>/<name> (Figma names layers from ids), ready for "Create multiple components".
+ * The theme colours sit at the top as named swatches, glaze/brand, glaze/ink, glaze/harmony-1 …
+ */
+export function figmaSheet(input: ThemeInput, t: Theme) {
+  const PAD = 48, COLS = 12, CELL = 96, TILE = 64, FONT = 'Inter, Helvetica, Arial, sans-serif';
+  const W = PAD * 2 + COLS * CELL;
+  const out: string[] = [];
+  let y = PAD;
+  out.push(`<text x="${PAD}" y="${y + 22}" font-family="${FONT}" font-size="24" font-weight="600" fill="#131316">Glazed Icons · ${input.color} · ${input.mode}</text>`);
+  y += 56;
+
+  const swatches = [['brand', t.options.color], ['ink', t.options.ink], ...t.harmony.map((c, i) => [`harmony-${i + 1}`, c])];
+  out.push('<g id="Glazed/Colours">');
+  swatches.forEach(([name, hex], i) => {
+    const x = PAD + i * 152;
+    out.push(`<rect id="glaze/${name}" x="${x}" y="${y}" width="136" height="72" rx="14" fill="${hex}" stroke="#000" stroke-opacity="0.1"/>`);
+    out.push(`<text x="${x}" y="${y + 92}" font-family="${FONT}" font-size="12" font-weight="600" fill="#131316">glaze/${name}</text>`);
+    out.push(`<text x="${x}" y="${y + 108}" font-family="${FONT}" font-size="12" fill="#74747f">${hex}</text>`);
+  });
+  out.push('</g>');
+  y += 148;
+
+  for (const cat of CATEGORIES) {
+    const list = ICONS.filter((i) => i.category === cat);
+    out.push(`<text x="${PAD}" y="${y + 16}" font-family="${FONT}" font-size="15" font-weight="600" fill="#131316">${esc(cat)}</text>`);
+    y += 32;
+    out.push(`<g id="${esc(`Glazed/${cat}`)}">`);
+    list.forEach((ic, i) => {
+      const x = PAD + (i % COLS) * CELL + (CELL - TILE) / 2;
+      const top = y + Math.floor(i / COLS) * CELL;
+      const inner = svgFor(t, ic, 32).replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '');
+      out.push(`<g id="${esc(`Glazed/${cat}/${ic.name}`)}" transform="translate(${x} ${top}) scale(${TILE / 32})">${inner}</g>`);
+    });
+    out.push('</g>');
+    list.forEach((ic, i) => {
+      const cx = PAD + (i % COLS) * CELL + CELL / 2;
+      const top = y + Math.floor(i / COLS) * CELL;
+      out.push(`<text x="${cx}" y="${top + TILE + 16}" text-anchor="middle" font-family="${FONT}" font-size="10" fill="#74747f">${esc(ic.name)}</text>`);
+    });
+    y += Math.ceil(list.length / COLS) * CELL + 24;
+  }
+  const H = y + PAD;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none">`
+    + `<rect id="Background" width="${W}" height="${H}" fill="#ffffff"/>${out.join('')}</svg>\n`;
+}
+
 export const LICENSE = 'Glazed Icons, MIT License. Glyphs from Tabler Icons (MIT), Copyright (c) 2020-2024 Pawel Kuna.\n';
 
 export const projectCommand = (color: string, name = 'rocket') => `npx ${SITE.pkg} add --theme '${color}' ${name}`;

@@ -8,7 +8,7 @@ import { copyText, downloadBlob, toast } from '@/lib/client';
 import { label } from '@/lib/icons';
 import {
   CATEGORIES, DEFAULT_INPUT, EXPORTS, ICONS, LICENSE, MODES, SPREADS, STARTERS,
-  build, exportText, normalHex, projectCommand, svgFor, themeJson, tileOpts,
+  build, exportText, figmaSheet, normalHex, projectCommand, svgFor, themeJson, tileOpts,
   type ExportKind, type Mode, type Theme, type ThemeInput,
 } from './lib';
 
@@ -118,6 +118,11 @@ export function ThemeStudio() {
     toast(`Downloaded ${ICONS.length} themed SVGs`, 'download');
   };
 
+  const figma = () => {
+    downloadBlob(`glazed-figma-${input.color.slice(1)}.svg`, new Blob([figmaSheet(input, t)], { type: 'image/svg+xml' }));
+    toast('Figma sheet downloaded', 'download');
+  };
+
   return (
     <div className="th">
       <aside className="th-panel panel" aria-label="Theme settings">
@@ -217,8 +222,12 @@ export function ThemeStudio() {
             <div className="code-out"><span>{EXPORTS[tab].file}</span></div>
           </div>
 
-          <div className="actions">
-            <button type="button" className="btn btn-primary" onClick={zip}>Download {ICONS.length} SVGs</button>
+          <div className="th-downloads">
+            <div className="actions">
+              <button type="button" className="btn btn-primary" onClick={zip}>Download {ICONS.length} SVGs</button>
+              <button type="button" className="btn btn-quiet" onClick={figma}>Download Figma sheet</button>
+            </div>
+            <p className="th-note">Drop the sheet onto a Figma canvas. Each tile arrives as its own layer named <code>Glazed/&lt;category&gt;/&lt;name&gt;</code>, with your colours as named swatches at the top. Select the tiles and choose Create multiple components.</p>
           </div>
 
           <div className="th-use">

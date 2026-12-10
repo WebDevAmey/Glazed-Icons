@@ -64,6 +64,9 @@
 .th-tiles li span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* exports */
+.th-downloads { display: flex; flex-direction: column; gap: 4px; }
+.th-downloads .th-note { max-width: 60ch; }
+.th-note code { font-size: 0.75rem; color: var(--ink-2); }
 .th-export { display: flex; flex-direction: column; gap: 20px; }
 .th-export-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 4px; }
 .th-code-actions { display: flex; gap: 6px; }
