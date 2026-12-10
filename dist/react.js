@@ -368,3 +368,20 @@ export const KadambaIcon = /*#__PURE__*/ make('kadamba', 'KadambaIcon');
 export const ButtercupIcon = /*#__PURE__*/ make('buttercup', 'ButtercupIcon');
 export const BorageIcon = /*#__PURE__*/ make('borage', 'BorageIcon');
 export const ThistleIcon = /*#__PURE__*/ make('thistle', 'ThistleIcon');
+
+import { labelFor } from './index.js';
+const HIDDEN = { position: 'absolute', width: 1, height: 1, margin: -1, padding: 0, overflow: 'hidden', clip: 'rect(0 0 0 0)', whiteSpace: 'nowrap', border: 0 };
+/** <GlazeLabel icon="trash" /> -> tile + "Delete". The tile is decorative; the text is the accessible name. */
+export const GlazeLabel = /*#__PURE__*/ forwardRef(function GlazeLabel({ icon, label, layout = 'row', hideLabel = false, gap = 8, size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, className, style, ...rest }, ref) {
+  const text = label ?? labelFor(icon);
+  return createElement('span', {
+    ref, className, ...rest,
+    style: { display: 'inline-flex', position: 'relative', alignItems: 'center', flexDirection: layout === 'column' ? 'column' : 'row', gap, ...style },
+  },
+    createElement('span', {
+      'aria-hidden': true,
+      style: { display: 'inline-flex', flex: 'none', width: size, height: size, lineHeight: 0 },
+      dangerouslySetInnerHTML: { __html: glaze(icon, { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical }) },
+    }),
+    createElement('span', { style: hideLabel ? HIDDEN : undefined }, text));
+});

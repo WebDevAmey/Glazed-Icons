@@ -348,3 +348,18 @@ export declare const KadambaIcon: C;
 export declare const ButtercupIcon: C;
 export declare const BorageIcon: C;
 export declare const ThistleIcon: C;
+
+import type { GlazeIconName } from './index';
+export interface GlazeLabelProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'color'>, Omit<GlazeOptions, 'title'> {
+  /** The icon to show. */
+  icon: GlazeIconName;
+  /** Visible text. Default: labelFor(icon), e.g. trash -> "Delete". */
+  label?: string;
+  /** Tile beside the text (row, default) or above it (column). */
+  layout?: 'row' | 'column';
+  /** Hide the text visually; it stays the accessible name. Default false. */
+  hideLabel?: boolean;
+  /** Space between tile and text in px. Default 8. */
+  gap?: number;
+}
+export declare const GlazeLabel: ForwardRefExoticComponent<GlazeLabelProps & RefAttributes<HTMLSpanElement>>;

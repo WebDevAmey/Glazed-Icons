@@ -42,11 +42,13 @@ export declare const RIM_STYLES: GlazeRimStyle[];
 export declare const FINISHES: NonNullable<GlazeOptions['finish']>[];
 export declare function shadesFrom(hex: string): [string, string, string];
 export declare const hues: Record<GlazeHue, [string, string, string]>;
-export declare const icons: { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; label: string; ink?: string; multi?: boolean; palette?: string[] }[];
+export declare const icons: { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; label: string; ink?: string; multi?: boolean; palette?: string[]; small?: string }[];
 export declare function repaint(icon: { body: string; palette?: string[] }, colors?: GlazeOptions['colors']): string;
 export declare function isDarkInk(hex: string): boolean;
 export declare function glaze(name: GlazeIconName, opts?: GlazeOptions): string;
 export declare const version: string;
+/** Tiles below this size use an icon's simplified 16-grid glyph when it has one. */
+export declare const SMALL_BELOW: number;
 export declare const OPTICAL: [number, number, number, number, GlazeRimStyle | null, number, number | null][];
 export declare function optical(size: number): { glyph: number; gloss: number; rim: number; rimStyle: GlazeRimStyle | null; shadow: number; stroke: number | null } | null;
 export interface SearchHit { name: GlazeIconName; score: number; why: 'name' | 'intent' | 'tag' | 'label' | 'category' | 'mood' | 'fuzzy'; via?: string }
