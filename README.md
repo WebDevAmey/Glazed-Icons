@@ -10,7 +10,13 @@ into buttons, feature lists, docs and landing pages.
 - Plain SVG, framework-free JS, and tree-shakable React components
 - Recolour any icon to any hue, four corner radii, any size
 - Typed names and options
-- MIT licensed, free for commercial use
+- Search by meaning: `search('delete')` finds the bin
+- Glaze any SVG: your own icons, a Figma export or a Lucide glyph become Glazed tiles
+- A brand theme from one colour
+- Optical sizes: tiles redraw themselves to stay crisp at 16 and 20 px
+- A visible label for every icon, because almost no icon is understood without one
+- A `<glaze-icon>` web component for any framework, and a CLI that copies single icons into your project
+- **MIT. Free for commercial use. No sign-up, no watermark, no paywall.**
 
 ## Install
 
@@ -54,6 +60,80 @@ Hues: red, orange, amber, yellow, lime, green, emerald, teal, cyan, sky, blue, i
 import { glaze } from 'glaze-icons';
 el.innerHTML = glaze('database', { size: 48, hue: 'orange' });
 ```
+
+## Search by meaning
+
+People look for what an icon *does*, not what it shows. `search()` matches the name, the tags,
+150+ intent words and moods, and says why each result matched.
+
+```js
+import { search } from 'glaze-icons';
+search('delete');  // [{ name: 'trash', why: 'intent', via: 'delete' }, { name: 'x', ... }, ...]
+search('money');   // wallet, cash, coin, credit-card
+search('calm');    // tiles in sky, teal, cyan, emerald and blue
+```
+
+## Labels
+
+Pair icons with a visible label. Every icon carries a recommended one.
+
+```js
+import { labelFor } from 'glaze-icons';
+labelFor('trash');     // 'Delete'
+labelFor('circle-x');  // 'Cancel'
+```
+
+## Optical sizes
+
+Below 28 px a tile redraws itself, the way type has optical sizes: less gloss, a lighter rim,
+no glyph shadow, a bigger glyph and a firmer line. At 16 px the rim becomes a hairline. Options
+you set yourself are never changed, and `optical: false` turns it off. At 28 px and up the output
+is exactly what it always was.
+
+## Glaze any icon
+
+Give `glazeSvg()` any SVG string and get a Glazed tile back, with every option above. Stroke icons
+stay stroked, any viewBox is scaled to fit, colours become the ink (or keep them with
+`keepColors: true`), and scripts, event handlers and outside links are removed.
+
+```js
+import { glazeSvg } from 'glaze-icons';
+glazeSvg(mySvgString, { hue: 'teal', size: 48 });
+```
+
+## A brand theme from one colour
+
+```js
+import { theme, glaze } from 'glaze-icons';
+const t = theme('#0ea5e9');                 // mode: 'brand' (default), 'harmony' or 'mono'
+glaze('settings', { ...t.options });        // the brand colour, a readable ink
+glaze('rocket', { ...t.options, color: t.colorFor('rocket') }); // a harmony colour
+t.css;    // :root { --glaze-brand: ...; --glaze-ink: ...; --glaze-1 ... --glaze-5 }
+t.tokens; // W3C design tokens
+```
+
+Primary actions take the brand colour; everything else gets five neighbours at the same
+lightness, so the set stays colourful but reads as yours. Light brands get dark ink.
+
+## Web component
+
+Works in plain HTML, Vue, Svelte, Angular, Solid and React 19.
+
+```html
+<script type="module">import 'glaze-icons/element';</script>
+<glaze-icon name="rocket" size="40" hue="pink" rim-style="gold" title="Launch"></glaze-icon>
+```
+
+## Copy single icons into your project
+
+```bash
+npx glaze-icons add rocket sparkles --react --out src/icons
+npx glaze-icons add trash --vue --hue rose
+npx glaze-icons list delete
+```
+
+Each file stands alone: no import from `glaze-icons`, nothing to keep in sync, edit it freely.
+Formats: `--svg` (default), `--react`, `--vue`, `--svelte`, `--html`.
 
 ## SVG files
 
@@ -162,7 +242,10 @@ python3 scripts/abstract.py   # draws the Abstract glyphs into src/glyphs/abstra
 python3 scripts/blossom.py    # draws the Blossom flowers into src/glyphs/blossom
 npm run icons:extract   # catalog -> src/data.json
 npm run build           # data -> svg/, dist/, icons.json
+npm test                # build, then run the tests
 ```
+
+The roadmap and the plans for each workstream are in [`docs/plans`](docs/plans/00-roadmap.md).
 
 Add a line, run both steps, open a pull request. `src/core.mjs` holds the tile recipe.
 
