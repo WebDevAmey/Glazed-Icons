@@ -9,7 +9,7 @@ variables, design tokens and a Figma library.
 hue for primary actions, its analogous neighbours for the rest, ink chosen by contrast, and a rim
 that suits the brand's lightness. The whole set stays colourful but unmistakably yours.
 
-**Status:** Phase 1 built (`src/theme.mjs`, `theme()` export, tests).
+**Status:** Phases 1 to 4 built: `theme()` (with a `tailwind` block), the `/theme` page with exports, a Figma SVG sheet and theme-from-a-logo.
 
 **Owns:** `src/theme.mjs`, `test/theme.test.mjs`, `site/app/theme/*`.
 
@@ -43,23 +43,24 @@ export declare function theme(color: string, opts?: { mode?: 'brand' | 'harmony'
 - [x] Tests: `theme('#ffe14d').options.ink === '#141414'`; 5 distinct harmony colours; `mono`
   returns the brand for every name.
 
-## Phase 2 · Theme page
+## Phase 2 · Theme page ✅
 
-- [ ] `/theme`: one colour input (hex, plus an eyedropper where supported), three modes, the whole
+- [x] `/theme`: one colour input (hex, plus an eyedropper where supported), three modes, the whole
   catalog re-rendering live (virtualised grid, render on idle, no animation per tile).
-- [ ] Export: `glaze.theme.json`, CSS, Tailwind v4 `@theme` block, a zip of SVGs.
-- [ ] "Use in my project": shows `npx glaze-icons add --theme '#0ea5e9' rocket` (plan 04 reads
+- [x] Export: `glaze.theme.json`, CSS, Tailwind v4 `@theme` block (`theme().tailwind`), DTCG tokens, a zip of SVGs.
+- [x] "Use in my project": shows `npx glaze-icons add --theme '#0ea5e9' rocket` (plan 04 reads
   the theme into `glaze.config.json`).
 
-## Phase 3 · Figma
+## Phase 3 · Figma ✅
 
-- [ ] Export a `.fig`-importable SVG sheet with component names `Glazed/<category>/<name>` and a
-  variables collection for the 5 harmony colours.
+- [x] Export a Figma-importable SVG sheet with layer names `Glazed/<category>/<name>` and the theme
+  colours as named swatches (`glaze/brand`, `glaze/ink`, `glaze/harmony-1` … 5). An SVG cannot carry
+  a Figma variables collection; the DTCG tokens export covers that via a tokens plugin.
 - [ ] Later, the Figma plugin from plan 02 phase 4 reads `glaze.theme.json`.
 
-## Phase 4 · Theme from a logo (frontier)
+## Phase 4 · Theme from a logo (frontier) ✅
 
-- [ ] Drop a logo image on `/theme`; quantise colours in a worker (median cut, 5 colours), pick the
+- [x] Drop a logo image on `/theme`; quantise colours in a worker (median cut, 5 colours), pick the
   most saturated as the brand colour, show the others as alternatives.
 
 ## Skills to use
