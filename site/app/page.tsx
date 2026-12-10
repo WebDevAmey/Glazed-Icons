@@ -52,7 +52,10 @@ export default function Home() {
 
       <section className="hero" aria-labelledby="hero-title">
         <div className="container hero-copy">
-          <h1 id="hero-title" className="display hero-title" data-enter="1">Glossy app&#8209;tile icons for the places people look</h1>
+          <h1 id="hero-title" className="display hero-title" data-enter="1">
+            Glossy <Tile icon={icon('sparkles')} size={96} className="inline-tile t1" /> app&#8209;tile icons{' '}
+            for the <Tile icon={icon('kamal')} size={96} className="inline-tile t2" /> places people look <Tile icon={icon('rocket')} size={96} className="inline-tile t3" />
+          </h1>
           <p className="lede" data-enter="2">
             <strong>{SITE.count} icons</strong> for feature grids, launchers, onboarding, settings and empty states.
             Copy any of them as SVG, React or Tailwind, in {HUE_NAMES.length} colours or your own.
