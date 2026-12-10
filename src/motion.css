@@ -5,6 +5,7 @@
  *   [data-pressable]    the tile presses in and its gloss dips while held
  *   glaze-icon[loading] a highlight orbits the rim until the attribute goes away
  *   glaze-icon[success] one sheen pass, then the glyph morphs to a check
+ *   (setLoading / setSuccess from glaze-icons/motion do the same on any tile host)
  *
  * Only transform, opacity and clip-path animate. Under prefers-reduced-motion (or inside any
  * [data-reduce-motion] ancestor, for an in-app setting) the sheen becomes a 150ms gloss
@@ -21,20 +22,21 @@
 
 .glaze-live,
 [data-pressable],
+[data-glaze-sheen],
 glaze-icon[loading],
-glaze-icon[success] {
+:has(> .glaze-orbit) {
   position: relative;
 }
 
 /* The sheen: a soft band of light, parked off the tile and clipped to its corners. */
 .glaze-live,
-glaze-icon[success] {
+[data-glaze-sheen] {
   overflow: hidden;
   border-radius: var(--glaze-radius, 25%);
 }
 
 .glaze-live::after,
-glaze-icon[success]::after {
+[data-glaze-sheen]::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -55,7 +57,7 @@ glaze-icon[success]::after {
   }
 }
 
-glaze-icon[data-glaze-sheen]::after {
+[data-glaze-sheen="run"]::after {
   transform: translateX(100%);
   opacity: 1;
   transition: transform 600ms ease, opacity 0s;
@@ -119,9 +121,9 @@ glaze-icon[data-glaze-sheen]::after {
 /* Reduced motion: fewer and gentler, not none. */
 @media (prefers-reduced-motion: reduce) {
   .glaze-live::after,
-  glaze-icon[success]::after,
+  [data-glaze-sheen]::after,
   .glaze-live:hover::after,
-  glaze-icon[data-glaze-sheen]::after {
+  [data-glaze-sheen="run"]::after {
     transform: none;
     background: linear-gradient(rgb(255 255 255 / 0.24), transparent 60%);
     transition: opacity 150ms ease;
@@ -137,9 +139,9 @@ glaze-icon[data-glaze-sheen]::after {
 }
 
 [data-reduce-motion] .glaze-live::after,
-[data-reduce-motion] glaze-icon[success]::after,
+[data-reduce-motion] [data-glaze-sheen]::after,
 [data-reduce-motion] .glaze-live:hover::after,
-[data-reduce-motion] glaze-icon[data-glaze-sheen]::after {
+[data-reduce-motion] [data-glaze-sheen="run"]::after {
   transform: none;
   background: linear-gradient(rgb(255 255 255 / 0.24), transparent 60%);
   transition: opacity 150ms ease;

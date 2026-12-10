@@ -313,7 +313,7 @@ declare module '*&react' {
 // 6. Motion (plan 07): glaze-icons/motion and glaze-icons/motion.css.
 fs.writeFileSync(path.join(out, 'dist', 'motion.js'), fs.readFileSync(path.join(here, 'motion.mjs'), 'utf8'));
 fs.copyFileSync(path.join(here, 'motion.css'), path.join(out, 'dist', 'motion.css'));
-fs.writeFileSync(path.join(out, 'dist', 'motion.d.ts'), `import type { GlazeRadius } from './index';
+fs.writeFileSync(path.join(out, 'dist', 'motion.d.ts'), `import type { GlazeRadius, GlazeOptions, GlazeIconName } from './index';
 export declare const EASE_OUT: string;
 /** A glaze() radius as a CSS percentage for --glaze-radius: radiusPercent('soft') === '25%'. */
 export declare function radiusPercent(radius?: GlazeRadius): string;
@@ -342,7 +342,18 @@ export declare function glyphMarkup(name: MorphName, opts?: GlazeOptions): { gro
 export declare function glyphStyles(opts?: { reduce?: boolean; blur?: boolean; size?: number }): { shown: Record<string, string>; hidden: Record<string, string> };
 export declare function glyphTransition(duration: number): string;
 export declare function prefersReducedMotion(el?: Element | null): boolean;
-`.replace("import type { GlazeRadius } from './index';", "import type { GlazeRadius, GlazeOptions, GlazeIconName } from './index';"));
+/** The loading layer markup. */
+export declare const ORBIT: string;
+/** The glyph a success state shows: successGlyph('send') === 'circle-check', otherwise 'check'. */
+export declare function successGlyph(name?: string | null, value?: string | null): MorphName;
+/** Starts or stops the rim orbit on a tile host (what <glaze-icon loading> does). */
+export declare function setLoading(el: Element, on: boolean): void;
+/** One sheen pass and a morph to a check that holds (what <glaze-icon success> does). */
+export declare function setSuccess(el: Element, on: boolean, opts?: { to?: MorphName; from?: MorphName; instant?: boolean }): SVGGElement | null;
+`);
+fs.appendFileSync(path.join(out, 'dist', 'element.d.ts'), `/** Motion attributes: live (hover sheen), loading (rim orbit), success (sheen + morph to a check, or to the glyph it names). */
+export declare const STATES: ['live', 'loading', 'success'];
+`);
 fs.appendFileSync(path.join(out, 'dist', 'react.js'), `
 // Motion: <MorphIcon from="copy" to="check" active={copied} />
 import { useRef, useEffect, useLayoutEffect } from 'react';

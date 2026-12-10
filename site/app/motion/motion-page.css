@@ -13,5 +13,7 @@
 .ml-press { display: inline-flex; padding: 0; border: 0; background: none; cursor: pointer; line-height: 0; border-radius: var(--glaze-radius); }
 .ml-press:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
 .ml-toolbar { display: flex; gap: 6px; padding: 8px; border-radius: 16px; background: var(--surface); box-shadow: var(--ring); }
+.ml-row { display: flex; gap: 18px; width: 100%; justify-content: center; }
+.ml-btn:disabled { opacity: 0.6; cursor: default; }
 .ml-btn { min-height: 40px; padding: 0 16px; font-size: 0.875rem; }
 @media (max-width: 860px) { .ml-grid { grid-template-columns: minmax(0, 1fr); } }

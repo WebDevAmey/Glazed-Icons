@@ -128,3 +128,49 @@ test('react: MorphIcon renders the from tile and passes through props', async ()
   assert.equal(el.props['data-x'], 1);
   assert.equal(el.props.from, undefined);
 });
+
+// ---------- phase 3: loading and success ----------
+
+test('successGlyph: attribute value, else the icon pair, else check', () => {
+  assert.equal(motion.successGlyph('copy'), 'check');
+  assert.equal(motion.successGlyph('send'), 'circle-check');
+  assert.equal(motion.successGlyph('circle-plus', ''), 'circle-check');
+  assert.equal(motion.successGlyph('rocket', 'true'), 'check');
+  assert.equal(motion.successGlyph('rocket', 'heart'), 'heart');
+  assert.equal(motion.successGlyph(null), 'check');
+});
+
+// a host element just big enough for setLoading
+function fakeHost() {
+  const attrs = new Map();
+  const host = { children: [], setAttribute: (k, v) => attrs.set(k, v), removeAttribute: (k) => attrs.delete(k), getAttribute: (k) => attrs.get(k) ?? null, attrs };
+  host.insertAdjacentHTML = (where, html) => {
+    assert.equal(where, 'beforeend');
+    assert.equal(html, motion.ORBIT);
+    const a = new Map();
+    host.children.push({ classList: { contains: (c) => c === 'glaze-orbit' }, setAttribute: (k, v) => a.set(k, v), removeAttribute: (k) => a.delete(k), getAttribute: (k) => a.get(k) ?? null, remove() { host.children.splice(host.children.indexOf(this), 1); } });
+  };
+  return host;
+}
+
+test('setLoading adds one orbit, marks busy, then fades and removes it', async () => {
+  const host = fakeHost();
+  motion.setLoading(host, true);
+  motion.setLoading(host, true);
+  assert.equal(host.children.length, 1, 'idempotent');
+  assert.equal(host.getAttribute('aria-busy'), 'true');
+  motion.setLoading(host, false);
+  assert.equal(host.children[0].getAttribute('data-state'), 'done');
+  assert.equal(host.getAttribute('aria-busy'), null);
+  await new Promise((r) => setTimeout(r, 230));
+  assert.equal(host.children.length, 0);
+});
+
+test('orbit markup and css: rotate via transform only, linear 1.2s, static under reduced motion', () => {
+  assert.match(motion.ORBIT, /class="glaze-orbit" aria-hidden="true"/);
+  assert.match(css, /animation: glaze-orbit 1\.2s linear infinite/);
+  assert.match(css, /@keyframes glaze-orbit \{\s*to \{ transform: rotate\(1turn\); \}/);
+  assert.match(css, /\.glaze-orbit\[data-state="done"\] \{\s*opacity: 0/);
+  assert.match(css, /\.glaze-orbit > span \{\s*animation: none/);
+  assert.ok(STATES.includes('loading') && STATES.includes('success'));
+});

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 import { Seg } from '@/components/Seg';
 // The package's own modules, copied by scripts/sync.mjs, so the demo runs what ships.
 import { glaze } from '@/lib/generated/index.js';
-import { radiusPercent, morph, renderTile, MORPHS } from '@/lib/generated/motion.mjs';
+import { radiusPercent, morph, renderTile, MORPHS, setLoading, setSuccess } from '@/lib/generated/motion.mjs';
 import '@/lib/generated/motion.css';
 
 type Mode = 'full' | 'reduced';
@@ -39,6 +39,45 @@ function MorphTile({ from, to }: { from: string; to: string }) {
     <button type="button" className="ml-press" data-pressable="" style={radius()} aria-pressed={on} aria-label={`${from} to ${to}`} onClick={() => setOn((v) => !v)}>
       <span ref={tile} className="ml-tile" dangerouslySetInnerHTML={html} />
     </button>
+  );
+}
+
+type Phase = 'idle' | 'loading' | 'done';
+
+/** Loading then success, with the same helpers <glaze-icon loading> and <glaze-icon success> use. */
+function SendDemo() {
+  const [phase, setPhase] = useState<Phase>('idle');
+  const tiles = useRef<(HTMLSpanElement | null)[]>([]);
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
+  const names = ['send', 'cloud-upload', 'copy'];
+  const [html] = useState(() => names.map((n) => svg(n)));
+  useEffect(() => () => clearTimeout(timer.current), []);
+  const each = (fn: (el: HTMLSpanElement, name: string) => void) => tiles.current.forEach((el, i) => el && fn(el, names[i]));
+  const run = () => {
+    clearTimeout(timer.current);
+    if (phase === 'done') {
+      each((el, n) => setSuccess(el, false, { from: n }));
+      setPhase('idle');
+      return;
+    }
+    each((el) => setLoading(el, true));
+    setPhase('loading');
+    timer.current = setTimeout(() => {
+      each((el, n) => { setLoading(el, false); setSuccess(el, true, { from: n }); });
+      setPhase('done');
+    }, 1800);
+  };
+  return (
+    <>
+      <div className="ml-row">
+        {names.map((n, i) => (
+          <span key={n} ref={(el) => { tiles.current[i] = el; }} className="ml-tile" style={radius()} dangerouslySetInnerHTML={html[i]} />
+        ))}
+      </div>
+      <button type="button" className="btn btn-quiet ml-btn" onClick={run} disabled={phase === 'loading'}>
+        {phase === 'idle' ? 'Send' : phase === 'loading' ? 'Sending…' : 'Reset'}
+      </button>
+    </>
   );
 }
 
@@ -86,6 +125,14 @@ export function MotionLab() {
           code={`import { MorphIcon } from 'glaze-icons/react';\n\n<MorphIcon from="copy" to="check" active={copied} />\n\n// or anywhere: morph(el, 'check') from 'glaze-icons/motion'`}
         >
           {(MORPHS as [string, string][]).map(([a, b]) => <MorphTile key={a} from={a} to={b} />)}
+        </Card>
+
+        <Card
+          title="Loading and success"
+          note="While waiting, a highlight orbits the rim, linear, 1.2s a turn. When it is done the light fades, one sheen crosses the tile and the glyph becomes a check, then holds."
+          code={`<glaze-icon name="send" loading></glaze-icon>\n\n// done:\nel.removeAttribute('loading');\nel.setAttribute('success', '');   // or success="circle-check"`}
+        >
+          <SendDemo />
         </Card>
 
         <Card

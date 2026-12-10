@@ -164,3 +164,54 @@ export function morph(el, toName, opts = {}) {
   }
   return target;
 }
+
+// ---------- loading and success ----------
+
+/** The loading layer: a ring-shaped mask (still) holding a conic highlight (turning). */
+export const ORBIT = '<span class="glaze-orbit" aria-hidden="true"><span></span></span>';
+
+/**
+ * Which glyph a success state shows: the attribute's value when it names one, else the
+ * icon's own pair when it ends in a check (send -> circle-check), else 'check'.
+ */
+export function successGlyph(name, value) {
+  if (value && value !== 'true') return value;
+  const pair = MORPHS.find(([a]) => a === name);
+  if (pair && pair[1].includes('check')) return pair[1];
+  return String(name ?? '').startsWith('circle') ? 'circle-check' : 'check';
+}
+
+/** Starts or stops the rim orbit on a tile host. Stopping fades the highlight out over 200ms. */
+export function setLoading(el, on) {
+  const orbit = [...el.children].find((c) => c.classList?.contains('glaze-orbit'));
+  if (on) {
+    el.setAttribute('aria-busy', 'true');
+    if (orbit) orbit.removeAttribute('data-state');
+    else el.insertAdjacentHTML('beforeend', ORBIT);
+    return;
+  }
+  el.removeAttribute('aria-busy');
+  if (!orbit || orbit.getAttribute('data-state') === 'done') return;
+  orbit.setAttribute('data-state', 'done');
+  setTimeout(() => { if (orbit.getAttribute('data-state') === 'done') orbit.remove(); }, 200);
+}
+
+/**
+ * Success: one sheen pass, then the glyph morphs to a check (300ms) and holds. Turning it off
+ * morphs back. opts: to (glyph), from (the resting glyph), instant (no motion, e.g. first paint).
+ */
+export function setSuccess(el, on, opts = {}) {
+  const from = opts.from ?? el.getAttribute?.('name') ?? '';
+  const duration = opts.instant ? 0 : prefersReducedMotion(el) ? 150 : 300;
+  if (on) {
+    // park the sheen first and let styles settle, so "run" transitions instead of appearing done
+    if (!opts.instant && el.getAttribute('data-glaze-sheen') !== '') {
+      el.setAttribute('data-glaze-sheen', '');
+      if (typeof getComputedStyle === 'function') getComputedStyle(el, '::after').transform;
+    }
+    el.setAttribute('data-glaze-sheen', 'run');
+    return morph(el, opts.to ?? successGlyph(from), { from, duration });
+  }
+  if (el.hasAttribute?.('data-glaze-sheen')) el.setAttribute('data-glaze-sheen', '');
+  return morph(el, from, { from, duration });
+}
