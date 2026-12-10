@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Glazed icon recognition results",
+  "description": "One entry per icon per test round, appended. See protocol.md. Only real, reviewed results belong here.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["name", "score", "n", "date"],
+    "additionalProperties": false,
+    "properties": {
+      "name": { "type": "string", "description": "Icon name, as in icons.json." },
+      "score": { "type": "integer", "minimum": 0, "maximum": 100, "description": "% of valid participants whose free-text answer was coded correct." },
+      "n": { "type": "integer", "minimum": 1, "description": "Valid participants after exclusions. The site needs 20 or more." },
+      "picked": { "type": "integer", "minimum": 0, "maximum": 100, "description": "% who chose the recommended label from four." },
+      "size": { "type": "integer", "description": "Tile size in CSS px shown to participants. Default 32." },
+      "date": { "type": "string", "format": "date", "description": "Last day of the round, YYYY-MM-DD." },
+      "panel": { "type": "string", "description": "Where participants came from, e.g. prolific or site." },
+      "confusions": { "type": "array", "items": { "type": "string" }, "maxItems": 3, "description": "Most common wrong meanings." }
+    }
+  }
+}
