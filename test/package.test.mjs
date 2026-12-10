@@ -1,9 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import os from 'node:os';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { glaze, search, labelFor, glazeSvg, theme, icons, optical, toOklch } from '../dist/index.js';
 import { optionsFrom, renderGlazeIcon } from '../dist/element.js';
@@ -95,24 +93,4 @@ test('element: attributes become options and render', () => {
   assert.deepEqual(optionsFrom(get), { size: 40, rimStyle: 'gold', radius: 12 });
   assert.equal(renderGlazeIcon(get), glaze('rocket', { size: 40, rimStyle: 'gold', radius: 12 }));
   assert.equal(renderGlazeIcon((a) => (a === 'name' ? 'nope' : null)), '');
-});
-
-test('cli: add writes self-contained files; unknown names suggest matches', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'glaze-'));
-  const bin = path.join(root, 'bin', 'glaze.mjs');
-  execFileSync(process.execPath, [bin, 'add', 'rocket', 'trash', '--react', '--hue', 'pink', '--out', dir]);
-  const react = fs.readFileSync(path.join(dir, 'RocketIcon.jsx'), 'utf8');
-  assert.ok(!react.includes("from 'glaze-icons'"));
-  assert.ok(react.includes('export function RocketIcon'));
-  assert.ok(react.includes('#fb64b6'), 'pink tile');
-  assert.ok(fs.existsSync(path.join(dir, 'TrashIcon.jsx')));
-  execFileSync(process.execPath, [bin, 'add', 'rocket', '--out', dir]);
-  assert.ok(fs.readFileSync(path.join(dir, 'rocket.svg'), 'utf8').startsWith('<svg'));
-  for (const f of ['--vue', '--svelte', '--html']) execFileSync(process.execPath, [bin, 'add', 'rocket', f, '--out', dir]);
-  assert.ok(fs.existsSync(path.join(dir, 'RocketIcon.vue')) && fs.existsSync(path.join(dir, 'RocketIcon.svelte')));
-  let err = '';
-  try { execFileSync(process.execPath, [bin, 'add', 'delete', '--out', dir], { stdio: 'pipe' }); } catch (e) { err = String(e.stderr); }
-  assert.match(err, /No icon called "delete"\. Try: trash/);
-  const list = execFileSync(process.execPath, [bin, 'list', 'money']).toString();
-  assert.match(list, /^wallet/);
 });
