@@ -368,6 +368,84 @@ coin-yen|f:coin-yen|Finance|rose|yen coin japan change
 coin-rupee|f:coin-rupee|Finance|orange|rupee coin india change
 contactless|o:nfc|Finance|sky|tap pay nfc wireless card
 packages|o:packages|Commerce|orange|parcels boxes bulk shipment
+hash|o:hash|Communication|indigo|hashtag channel topic number
+checks|o:checks|Communication|sky|read delivered seen double
+message-reply|o:message-reply|Communication|blue|reply respond answer thread
+message-forward|o:message-forward|Communication|violet|forward share pass message
+message-plus|o:message-plus|Communication|green|new message compose start
+message-off|o:message-off|Communication|ink|no messages muted empty
+message-dots|o:message-dots|Communication|sky|typing chatting bubble ellipsis
+message-question|o:message-question|Communication|amber|ask question support help
+message-heart|o:message-heart|Communication|pink|love reaction kind message
+message-report|f:message-report|Communication|red|report flag abuse message
+mood-plus|o:mood-plus|Communication|amber|react emoji add reaction
+mood-heart|o:mood-heart|Communication|pink|love emoji adore reaction
+sticker|o:sticker|Communication|lime|sticker emoji fun decal
+gif|o:gif|Communication|fuchsia|animation gif reaction meme
+headset|o:headset|Communication|indigo|support agent help desk
+repeat|o:repeat|Communication|green|repost loop again retweet
+live|f:live-view|Communication|red|livestream broadcast camera live
+broadcast|o:broadcast|Communication|rose|stream on air signal
+rss|o:rss|Communication|orange|feed subscribe news syndication
+news|o:news|Communication|blue|newspaper articles headlines press
+speakerphone|o:speakerphone|Communication|orange|announce megaphone marketing shout
+mail-forward|o:mail-forward|Communication|violet|forward email pass along
+mail-plus|o:mail-plus|Communication|green|compose new email write
+phone-call|o:phone-call|Communication|green|calling ringing call active
+phone-off|o:phone-off|Communication|red|hang up end call decline
+phone-incoming|o:phone-incoming|Communication|emerald|incoming call receive ring
+phone-outgoing|o:phone-outgoing|Communication|sky|outgoing call dial ring
+video-off|o:video-off|Communication|ink|camera off video disabled
+microphone-off|o:microphone-off|Communication|ink|mute mic silent audio
+address-book|o:address-book|Communication|amber|contacts directory people book
+contacts|o:user-square-rounded|People|blue|contacts people address list
+user-heart|o:user-heart|People|pink|friend favorite person follow
+user-star|o:user-star|People|amber|vip featured person star
+users-minus|o:users-minus|People|rose|remove members team group
+mood-sad|f:mood-sad|People|blue|sad unhappy emoji down
+mood-cry|o:mood-cry|People|sky|crying upset emoji tears
+mood-angry|f:mood-angry|People|red|angry mad emoji furious
+mood-wink|o:mood-wink|People|amber|wink playful emoji cheeky
+mood-surprised|o:mood-surprised|People|orange|surprised shocked emoji wow
+mood-empty|f:mood-empty|People|ink|neutral blank emoji meh
+mood-neutral|f:mood-neutral|People|cream|neutral okay emoji flat
+hand-wave|o:hand-finger|People|amber|wave hello greeting hand
+hand-stop|o:hand-stop|People|red|stop halt raise hand
+hand-click|o:hand-click|People|blue|tap click press touch
+alert-octagon|f:alert-octagon|Time & Alerts|red|stop critical error danger
+error-404|o:error-404|Time & Alerts|rose|not found missing page broken
+server-off|o:server-off|Time & Alerts|ink|down outage offline server
+plug-off|o:plug-off|Time & Alerts|ink|disconnected unplugged offline power
+refresh-alert|o:refresh-alert|Time & Alerts|amber|sync failed retry refresh
+loader|o:loader|Time & Alerts|sky|loading spinner busy wait
+loader-2|o:loader-2|Time & Alerts|indigo|loading spinner progress circle
+clock-pause|o:clock-pause|Time & Alerts|amber|paused waiting hold time
+circle-dashed-check|o:circle-dashed-check|Time & Alerts|green|partial done check progress
+square-check|f:square-check|Time & Alerts|green|checkbox done checked complete
+square-x|f:square-x|Time & Alerts|red|close remove box cancel
+exclamation-circle|f:exclamation-circle|Time & Alerts|orange|attention important notice warning
+info-square|f:info-square|Time & Alerts|blue|information details note about
+circle-minus|o:circle-minus|Time & Alerts|rose|remove minus subtract less
+bell-plus|f:bell-plus|Time & Alerts|amber|subscribe notify alert add
+bell-check|o:bell-check|Time & Alerts|green|subscribed notified alert done
+bell-x|f:bell-x|Time & Alerts|red|unsubscribe stop alerts remove
+alarm-snooze|f:alarm-snooze|Time & Alerts|violet|snooze later delay alarm
+stopwatch|o:stopwatch|Time & Alerts|orange|timer lap race time
+progress|o:progress|Time & Alerts|blue|progress loading partial status
+inbox-off|o:inbox-off|Interface|ink|empty inbox nothing cleared
+search-off|o:search-off|Interface|ink|no results nothing found empty
+folder-off|o:folder-off|Interface|ink|empty folder missing nothing
+file-off|o:file-off|Interface|ink|no file missing empty document
+photo-off|o:photo-off|Interface|ink|no image missing picture empty
+cloud-off|o:cloud-off|Interface|ink|offline no cloud disconnected sync
+database-off|o:database-off|Interface|ink|no data empty database missing
+box-off|o:box-off|Interface|ink|empty box nothing out stock
+calendar-off|o:calendar-off|Interface|ink|no events free empty calendar
+list-search|o:list-search|Interface|blue|search list results lookup
+ghost|f:ghost|Interface|violet|empty spooky nothing here
+telescope|o:telescope|Interface|indigo|explore discover look far
+plant|o:plant|Interface|green|grow start fresh empty
+moon-stars|o:moon-stars|Interface|indigo|night quiet sleep calm
 fan|a:fan|Abstract|orange|arcs radar signal spread quarter
 strata|a:strata|Abstract|blue|layers discs stack levels sparkle
 pinch|a:pinch|Abstract|pink|hourglass waist time curve
