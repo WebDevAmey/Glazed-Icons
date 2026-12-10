@@ -48,7 +48,7 @@ const PRIMARY = new Set(['Interface', 'Navigation']);
 const slot = (name, n) => { let h = 0; for (let i = 0; i < name.length; i++) h = (h * 31 + name.charCodeAt(i)) >>> 0; return h % n; };
 
 /**
- * theme('#0ea5e9') -> { options, colorFor, css, tokens, harmony }
+ * theme('#0ea5e9') -> { options, colorFor, css, tailwind, tokens, harmony }
  * mode: 'brand' (default) brand colour on primary actions, harmony elsewhere;
  *       'harmony' every icon on a harmony colour; 'mono' every icon the brand colour.
  * spread: how far, in hue degrees, the harmony reaches either side of the brand (default 40).
@@ -73,6 +73,8 @@ export function makeTheme(icons, color, { mode = 'brand', spread = 40 } = {}) {
     colorFor,
     harmony,
     css: `:root {\n${Object.entries(vars).map(([k, v]) => `  ${k}: ${v};`).join('\n')}\n}\n`,
+    // Tailwind v4: bg-glaze-brand, text-glaze-ink, bg-glaze-1 ... bg-glaze-5
+    tailwind: `@theme {\n${Object.entries(vars).map(([k, v]) => `  --color-${k.slice(2)}: ${v};`).join('\n')}\n}\n`,
     tokens: {
       glaze: {
         brand: { $type: 'color', $value: brand },
