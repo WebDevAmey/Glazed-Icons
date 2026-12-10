@@ -122,7 +122,8 @@
     "build": "node scripts/build.mjs",
     "test": "npm run build && node --test test/*.test.mjs test/ssr/*.test.mjs",
     "search:audit": "node scripts/search-audit.mjs",
-    "drop": "node scripts/drop.mjs"
+    "drop": "node scripts/drop.mjs",
+    "coverage": "node scripts/coverage.mjs"
   },
   "devDependencies": {
     "@angular/common": "^22.3.3",
