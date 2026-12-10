@@ -10,7 +10,7 @@ gets the right tile first, in the package, on the site and in the CLI.
 (tags), the job (intents like *remove*, *pay*, *celebrate*) and the mood (*calm*, *urgent*,
 *playful*, from hue and collection). Every result says *why* it matched, so search teaches the set.
 
-**Status:** Phase 1 built (`src/meaning.mjs`, `src/synonyms.json`, `search()` export, tests). Phase 2 built except the `/requests` link, which waits for plan 08.
+**Status:** Phase 1 built (`src/meaning.mjs`, `src/synonyms.json`, `search()` export, tests). Phase 2 built except the `/requests` link, which waits for plan 08. Phase 3 built (coverage audit, 4.8% misses). Phases 4 and 5 not started.
 
 **Owns:** `src/meaning.mjs`, `src/synonyms.json`, `test/search.test.mjs`,
 `site/lib/icons.ts` (`search` only), `site/components/SearchPalette.tsx`.
@@ -53,14 +53,18 @@ scores of each word; an icon must match every word to rank above single-word mat
 
 **Accept:** typing "remove" in ⌘K lists Trash first with "matches remove"; build passes.
 
-## Phase 3 · Coverage audit
+## Phase 3 · Coverage audit ✅
 
-- [ ] Script `scripts/search-audit.mjs`: for each of the top 500 English UI verbs and nouns
-  (list kept in `research/ui-words.txt`), run `search` and print the words with no hit.
-- [ ] Each miss becomes either an intent entry or a request on the board (plan 08).
-- [ ] Target: under 5% of the list returns nothing.
+- [x] Script `scripts/search-audit.mjs` (`npm run search:audit`): for each of 771 common English UI
+  verbs and nouns (list kept in `research/search-words.txt`), run `search` and print the words
+  with no hit; exits 1 over 5%. `--top` prints the first hit for every word.
+- [x] Each miss became either an intent entry in `src/synonyms.json` or an icon request in
+  `research/search-gaps.md` (for plans 08 and 03). Top hits for key words checked by eye;
+  `stem` no longer reads "news" as "new".
+- [x] Target: under 5% of the list returns nothing (now 37 of 771, 4.8%), guarded by
+  `test/search.test.mjs`.
 
-## Phase 4 · Embeddings, offline (stretch)
+## Phase 4 · Embeddings, offline (stretch) · not started
 
 - [ ] At build time, embed every icon's `name + tags + label + intents` with a small open model
   (e.g. `all-MiniLM-L6-v2` via `@xenova/transformers` as a dev dependency) and ship the vectors
@@ -69,7 +73,7 @@ scores of each word; an icon must match every word to rank above single-word mat
 - [ ] `semanticSearch(query)` embeds the query in the browser with the same model, lazily.
 - [ ] Keep the plain `search()` as the default: zero downloads, instant.
 
-## Phase 5 · Sketch search (frontier)
+## Phase 5 · Sketch search (frontier) · not started
 
 - [ ] On the site, a small canvas in ⌘K: draw a shape, get tiles. Rasterise every glyph at 28 px
   once at build time, compare by a 7×7 Hu-moment or downsampled-bitmap distance; no server.
