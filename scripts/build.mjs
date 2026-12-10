@@ -285,5 +285,24 @@ export declare const kits: GlazeKit[];
 export declare function kit(id: GlazeKitId | string): GlazeKit | undefined;
 `);
 // --- end kits ---
+// --- glaze-icons/vite (plan 02): `import logo from './logo.svg?glaze&hue=blue'`
+fs.writeFileSync(path.join(out, 'dist', 'vite.js'), fs.readFileSync(path.join(here, 'vite.mjs'), 'utf8').replace(/from '\.\/(\w[\w-]*)\.mjs'/g, "from './$1.js'"));
+fs.writeFileSync(path.join(out, 'dist', 'vite.d.ts'), `import type { GlazeOptions } from './index';
+export type GlazeViteOptions = Omit<GlazeOptions, 'title'> & { keepColors?: boolean };
+export interface GlazeVitePlugin { name: 'glaze-icons'; enforce: 'pre'; load(id: string): Promise<string | null> }
+/** Vite plugin: \`import logo from './logo.svg?glaze&hue=blue'\` gives the tile SVG string; add \`&react\` for a component. */
+export default function glazeIcons(defaults?: GlazeViteOptions): GlazeVitePlugin;
+export declare function optionsFromQuery(query: string): GlazeViteOptions;
+`);
+fs.writeFileSync(path.join(out, 'dist', 'vite-client.d.ts'), `// Add "glaze-icons/vite-client" to compilerOptions.types to type ?glaze imports.
+declare module '*?glaze' { const svg: string; export default svg; }
+declare module '*&glaze' { const svg: string; export default svg; }
+declare module '*&react' {
+  import type { ForwardRefExoticComponent, HTMLAttributes, RefAttributes } from 'react';
+  const Icon: ForwardRefExoticComponent<HTMLAttributes<HTMLSpanElement> & { size?: number; title?: string } & RefAttributes<HTMLSpanElement>>;
+  export const svg: string;
+  export default Icon;
+}
+`);
 
 console.log('built', icons.length, 'icons');
