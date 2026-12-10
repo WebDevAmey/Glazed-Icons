@@ -5,7 +5,8 @@ import { DEFAULTS, INK, RADII, RIM_LABELS, RIM_STYLES, WHITE, component, glyphOf
 import { copyText, downloadBlob, svgToPng, toast } from '@/lib/client';
 import { Tile } from './Tile';
 import { Disclosure, HuePicker, PresetPicker } from './Controls';
-import { PRESETS, presetById, presetOpts, usePreset, type PresetId } from '@/lib/presets';
+import { PRESETS, presetById, presetOpts, type PresetId } from '@/lib/presets';
+import { usePreset } from '@/lib/usePreset';
 import { CodeTabs } from './CodeTabs';
 import { Seg } from './Seg';
 import { Slider } from './Slider';

@@ -22,4 +22,9 @@ for (const f of ['core.mjs', 'meaning.mjs', 'synonyms.json']) fs.copyFileSync(pa
 // plan 05: recommended labels for the size strip and label preview
 fs.copyFileSync(path.join(src, 'labels.json'), path.join(lib, 'labels.json'));
 fs.copyFileSync(path.join(site, '..', 'research', 'recognition', 'results.json'), path.join(lib, 'recognition.json'));
+// Kits (plan 09): every src/kits/*.json in one file, plus the reviewed labels they show.
+const kitDir = path.join(src, 'kits');
+const kits = fs.existsSync(kitDir) ? fs.readdirSync(kitDir).filter((f) => f.endsWith('.json')).sort().map((f) => JSON.parse(fs.readFileSync(path.join(kitDir, f), 'utf8'))) : [];
+fs.writeFileSync(path.join(lib, 'kits.json'), JSON.stringify(kits));
+fs.copyFileSync(path.join(src, 'labels.json'), path.join(lib, 'labels.json'));
 console.log(`synced ${data.icons.length} icons`);
