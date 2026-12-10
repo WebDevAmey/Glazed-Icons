@@ -1,10 +1,10 @@
 # Glaze Icons
 
-342 glossy app-tile icons. Every icon is a coloured tile with a soft gradient,
+1,008 glossy app-tile icons. Every icon is a coloured tile with a soft gradient,
 an inset highlight ring and a white glyph, the look of a polished app dock, ready to drop
 into buttons, feature lists, docs and landing pages.
 
-- 342 icons in 19 categories, 19 hues
+- 1,008 icons in 29 categories, 19 hues
 - The Abstract collection: 60 original geometric glyphs in dark ink
 - The Blossom collection: 68 original multi-colour flowers
 - Plain SVG, framework-free JS, and tree-shakable React components
@@ -296,23 +296,33 @@ glaze('rocket', { rimStyle: 'bevel', rim: 1 })
 
 ## Categories
 
-- Development: 16
-- Cloud & Data: 11
+- Development: 44
+- Cloud & Data: 14
 - AI & Magic: 10
 - Security: 9
-- Communication: 12
-- Time & Alerts: 13
-- Analytics: 12
-- Media: 12
-- Files: 13
-- Design: 13
-- Navigation: 14
-- Interface: 16
-- Commerce: 13
-- Nature: 12
-- People: 7
-- Devices: 11
-- Everyday: 20
+- Communication: 42
+- Time & Alerts: 33
+- Analytics: 24
+- Media: 48
+- Files: 54
+- Design: 56
+- Navigation: 45
+- Interface: 55
+- Commerce: 55
+- Nature: 23
+- People: 21
+- Devices: 24
+- Everyday: 31
+- Settings: 44
+- Auth: 30
+- Finance: 35
+- Travel: 36
+- Health: 31
+- Education: 22
+- Accessibility: 11
+- Sports: 27
+- Weather: 22
+- Food: 34
 - Abstract: 60
 - Blossom: 68
 
@@ -334,7 +344,11 @@ python3 scripts/blossom.py    # draws the Blossom flowers into src/glyphs/blosso
 npm run icons:extract   # catalog -> src/data.json
 npm run build           # data -> svg/, dist/, icons.json
 npm test                # build, then run the tests
+npm run coverage        # how much of each product surface the set covers
 ```
+
+The catalog grows by product surface (settings, auth, checkout, chat, maps and so on). The
+icons each surface needs are listed in [`research/surfaces.md`](research/surfaces.md).
 
 The roadmap and the plans for each workstream are in [`docs/plans`](docs/plans/00-roadmap.md).
 

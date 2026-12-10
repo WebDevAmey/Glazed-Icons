@@ -1,7 +1,7 @@
 {
   "name": "glaze-icons",
   "version": "0.2.0",
-  "description": "342 glossy app-tile icons that you can search by meaning, theme from one colour, and apply to any SVG. SVG, React, web component and a CLI.",
+  "description": "1,008 glossy app-tile icons that you can search by meaning, theme from one colour, and apply to any SVG. SVG, React, web component and a CLI.",
   "license": "MIT",
   "type": "module",
   "sideEffects": [
