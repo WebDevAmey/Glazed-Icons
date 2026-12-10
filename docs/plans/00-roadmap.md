@@ -18,7 +18,7 @@ never of their site, API or look.
 
 | Area | Today |
 | --- | --- |
-| Icons | 342 in 19 categories (Tabler glyphs, 60 own Abstract, 68 own Blossom) |
+| Icons | 1,008 in 29 categories (Tabler glyphs, 60 own Abstract, 68 own Blossom) |
 | Package | `glaze-icons`: plain JS `glaze()`, React components, SVG files, `icons.json` |
 | Tile options | size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, title |
 | Site | Next.js 16 static export in `site/`, icon pages, studio, ⌘K search |
