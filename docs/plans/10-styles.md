@@ -36,9 +36,9 @@ switch on the site.
 - [x] A finish switch in the browser toolbar, next to the hue picker; the grid re-renders.
 - [x] Docs page "Finishes" with all five side by side at 16, 24, 40 px.
 
-## Phase 3 · Dark mode pairs
+## Phase 3 · Dark mode pairs ✅
 
-- [ ] `duotone` and `outline` pick lighter shades (hue 300/400) when `scheme: 'dark'` is passed,
+- [x] `duotone` and `outline` pick lighter shades (hue 300/400) when `scheme: 'dark'` is passed,
   and the React components read `prefers-color-scheme` when `scheme="auto"`.
 
 ## Skills to use
