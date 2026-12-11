@@ -209,7 +209,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section" aria-labelledby="cmp-title" style={{ paddingTop: 0 }}>
+      <section id="compare" className="section" aria-labelledby="cmp-title" style={{ paddingTop: 0 }}>
         <div className="container">
           <div className="section-head">
             <h2 id="cmp-title" className="h2">Glazed, or a line icon set?</h2>

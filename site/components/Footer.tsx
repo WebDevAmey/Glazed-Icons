@@ -37,9 +37,11 @@ export function Footer() {
             <h2 id="f-library">Library</h2>
             <ul>
               <li><Link href="/icons/">All icons</Link></li>
+              <li><Link href="/kits/">Kits</Link></li>
+              <li><Link href="/glaze/">Glaze any icon</Link></li>
+              <li><Link href="/theme/">Theme builder</Link></li>
+              <li><Link href="/motion/">Motion</Link></li>
               <li><Link href="/docs/">Docs</Link></li>
-              <li><Link href="/docs/#react">React</Link></li>
-              <li><Link href="/docs/#tailwind">Tailwind</Link></li>
             </ul>
           </nav>
           <nav aria-labelledby="f-browse">
