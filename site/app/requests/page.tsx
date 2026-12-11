@@ -9,12 +9,14 @@ export const metadata: Metadata = {
 
 export default function RequestsPage() {
   return (
-    <div className="container req-page">
-      <header className="req-head">
-        <h1 className="req-title-page">Requests</h1>
-        <p className="body">Search first. If Glazed does not have it, ask on GitHub, and vote on what others asked for.</p>
+    <div className="container">
+      <header className="page-head">
+        <h1 className="display">Requests</h1>
+        <p className="lede">Search first. If Glazed does not have it, ask on GitHub, and vote on what others asked for.</p>
       </header>
-      <RequestBoard />
+      <div className="req-page">
+        <RequestBoard />
+      </div>
     </div>
   );
 }
