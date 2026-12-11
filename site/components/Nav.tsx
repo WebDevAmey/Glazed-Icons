@@ -9,7 +9,7 @@ import { SearchPalette } from './SearchPalette';
 
 const LINKS = [
   { href: '/icons/', label: 'Icons', match: '/icons' },
-  { href: '/kits/', label: 'Kits', match: '/kits' },
+  { href: '/kits/', label: 'Kits', match: '/kits', narrow: true },
   { href: '/docs/', label: 'Docs', match: '/docs' },
   { href: '/glaze/', label: 'Glaze', match: '/glaze', wide: true },
   { href: '/theme/', label: 'Theme', match: '/theme', wide: true },
@@ -48,7 +48,7 @@ export function Nav() {
           <div className="nav-group" ref={group} onPointerLeave={() => setHover(null)}>
             <span className="nav-glide" aria-hidden="true" data-on={pill.on} style={{ transform: `translateX(${pill.x}px)`, width: pill.w }} />
             {LINKS.map((l, i) => {
-              const cls = `nav-link${l.wide ? ' wide' : ''}`;
+              const cls = `nav-link${l.wide ? ' wide' : ''}${'narrow' in l && l.narrow ? ' narrow' : ''}`;
               const props = { 'data-link': true, className: cls, onPointerEnter: () => setHover(i), onFocus: () => setHover(i), onBlur: () => setHover(null) };
               return l.external ? (
                 <a key={l.label} href={l.href} target="_blank" rel="noopener" {...props}>{l.label}</a>
