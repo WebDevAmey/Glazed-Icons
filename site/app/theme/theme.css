@@ -2,7 +2,7 @@
    Built from the site's own tokens: frames 28, cards 22, controls 12, pills 999. */
 
 .th { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 20px; align-items: start; margin-top: 8px; padding-bottom: 96px; }
-.th-panel { position: sticky; top: 76px; display: flex; flex-direction: column; gap: 22px; padding: 22px; max-height: calc(100svh - 92px); overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; }
+.th-panel { display: flex; flex-direction: column; gap: 22px; padding: 22px; }
 .th-group { display: flex; flex-direction: column; }
 .th-note { margin: 10px 0 0; font-size: 0.8125rem; line-height: 1.5; color: var(--muted); text-wrap: pretty; }
 
@@ -94,7 +94,6 @@
 
 @media (max-width: 960px) {
   .th { grid-template-columns: 1fr; }
-  .th-panel { position: static; max-height: none; overflow: visible; }
   .th-scroll { max-height: 70svh; }
 }
 @media (max-width: 520px) {

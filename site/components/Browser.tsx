@@ -109,9 +109,15 @@ export function Browser() {
     toast(`Downloaded ${list.length} SVGs`, 'download');
   };
 
+  const main = useRef<HTMLDivElement>(null);
   const pick = (c: string) => {
     setCat(c);
     if (innerWidth < 1024) setOpen(false);
+    // The filters scroll with the page, so bring the results back into view.
+    requestAnimationFrame(() => {
+      const el = main.current;
+      if (el && el.getBoundingClientRect().top < 0) el.scrollIntoView({ block: 'start' });
+    });
   };
 
   return (
@@ -145,7 +151,7 @@ export function Browser() {
         </div>
       </aside>
 
-      <div className="explorer-main">
+      <div className="explorer-main" ref={main}>
         <div className="explorer-bar">
           <label className="search">
             <span className="visually-hidden">Search icons</span>
