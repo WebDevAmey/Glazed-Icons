@@ -13,12 +13,12 @@ refreshes the table below when `latest` passes.
 | Framework | Tested with | Server render |
 | --- | --- | --- |
 | React | `react@19.3.1`, `react-dom@19.3.1` | react-dom/server renderToStaticMarkup |
-| Vue | `vue@3.5.47` | vue/server-renderer renderToString |
-| Svelte | `svelte@5.60.2` | svelte/compiler (server) + svelte/server render |
-| Solid | `solid-js@2.0.5`, `@solidjs/web@2.0.5` | @solidjs/web renderToString |
-| Angular | `@angular/core@22.3.3`, `@angular/common@22.3.3`, `@angular/compiler@22.3.3`, `@angular/compiler-cli@22.3.3`, `@angular/platform-browser@22.3.3`, `@angular/platform-server@22.3.3` | Angular linker + @angular/platform-server renderApplication |
+| Vue | `vue@3.5.48` | vue/server-renderer renderToString |
+| Svelte | `svelte@5.63.0` | svelte/compiler (server) + svelte/server render |
+| Solid | `solid-js@2.0.6`, `@solidjs/web@2.0.6` | @solidjs/web renderToString |
+| Angular | `@angular/core@22.3.4`, `@angular/common@22.3.4`, `@angular/compiler@22.3.4`, `@angular/compiler-cli@22.3.4`, `@angular/platform-browser@22.3.4`, `@angular/platform-server@22.3.4` | Angular linker + @angular/platform-server renderApplication |
 
-Node 22.23.1, 2026-12-10.
+Node 22.24.0, 2026-12-21.
 <!-- canary:end -->
 
 Also passed on the `next` channel (2026-12-10): `@angular/*@22.4.0-next.1`. The other
