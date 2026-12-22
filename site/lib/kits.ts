@@ -1,6 +1,7 @@
 import kitData from './generated/kits.json';
 import labels from './generated/labels.json';
-import { DEFAULTS, RADII, component, icon, toSvg, SITE, type Icon } from './icons';
+import { DEFAULTS, RADII, component, toSvg, SITE, type Icon } from './tile';
+import { icon } from './featured';
 import { presetOpts, type Preset } from './presets';
 
 export interface Kit { id: string; name: string; description: string; icons: string[] }
@@ -84,7 +85,7 @@ export function kitSnippets(k: Kit, p: Preset) {
     + names.map((c, i) => `<${c} size={${size}}${fin.length ? ' {...finish}' : ''} title="${copyFor(k.id, k.icons[i])[0]}" />`).join('\n');
   const js = `import { glaze } from '${SITE.pkg}';\nimport { kit } from '${SITE.pkg}/kits';\n\n`
     + `const tiles = kit('${k.id}').icons.map((name) =>\n  glaze(name, { size: ${size}${fin.length ? ', ' + fin.map(([a, b]) => `${a}: ${val(b)}`).join(', ') : ''} })\n);`;
-  const cli = `npx ${SITE.pkg} add ${k.icons.join(' ')}`;
+  const cli = `${SITE.npx} add ${k.icons.join(' ')}`;
   return { react, js, cli };
 }
 export type KitSnippetKind = keyof ReturnType<typeof kitSnippets>;

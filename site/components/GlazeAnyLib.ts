@@ -2,7 +2,7 @@
 // Every SVG string that reaches the screen or a download comes out of glazeSvg, which sanitises
 // its input. Raw user SVG is never injected anywhere.
 import { glazeSource, sanitize, parseSvg } from '@/lib/generated/glaze-any.mjs';
-import { DEFAULTS, HUES, SITE, pascal, type Hue, type RimStyle } from '@/lib/icons';
+import { DEFAULTS, HUES, SITE, pascal, type Hue, type RimStyle } from '@/lib/tile';
 
 export { sanitize };
 

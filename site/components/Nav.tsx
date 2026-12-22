@@ -3,7 +3,8 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { icon, SITE } from '@/lib/icons';
+import { SITE } from '@/lib/tile';
+import { icon } from '@/lib/featured';
 import { Tile } from './Tile';
 import { SearchPalette } from './SearchPalette';
 
@@ -13,7 +14,7 @@ const LINKS = [
   { href: '/docs/', label: 'Docs', match: '/docs' },
   { href: '/glaze/', label: 'Glaze', match: '/glaze', wide: true },
   { href: '/theme/', label: 'Theme', match: '/theme', wide: true },
-  { href: '/#compare', label: 'Compare', wide: true },
+  { href: '/app-icon/', label: 'App icon', match: '/app-icon', wide: true },
   { href: SITE.repo, label: 'GitHub', external: true, wide: true },
 ];
 

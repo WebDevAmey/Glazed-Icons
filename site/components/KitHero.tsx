@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { icon } from '@/lib/icons';
+import { icon } from '@/lib/featured';
 import { presetById, presetOpts } from '@/lib/presets';
 import { usePreset } from '@/lib/usePreset';
 import { KITS, copyFor } from '@/lib/kits';

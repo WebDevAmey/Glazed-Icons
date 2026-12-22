@@ -2,7 +2,8 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { RADII, icon, type Hue, type Radius } from '@/lib/icons';
+import { RADII, type Hue, type Radius } from '@/lib/tile';
+import { icon } from '@/lib/featured';
 import { presetById, presetOpts } from '@/lib/presets';
 import { usePreset } from '@/lib/usePreset';
 import { Tile } from './Tile';

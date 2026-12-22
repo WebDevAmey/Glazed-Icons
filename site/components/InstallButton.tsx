@@ -1,10 +1,10 @@
 'use client';
 
 import { copyText } from '@/lib/client';
-import { SITE } from '@/lib/icons';
+import { SITE } from '@/lib/tile';
 
 export function InstallButton() {
-  const cmd = `npm i ${SITE.pkg}`;
+  const cmd = SITE.install;
   return (
     <button type="button" className="install" onClick={() => copyText(cmd, 'Install command copied', 'package')} aria-label={`Copy install command: ${cmd}`}>
       <span><span className="prompt">$ </span>{cmd}</span>

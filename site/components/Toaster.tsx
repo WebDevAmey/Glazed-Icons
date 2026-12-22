@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { getIcon, type Hue } from '@/lib/icons';
+import type { Hue } from '@/lib/tile';
+import { featured } from '@/lib/featured';
 import type { ToastDetail } from '@/lib/client';
 import { Tile } from './Tile';
 
@@ -21,7 +22,7 @@ export function Toaster() {
     return () => window.removeEventListener('glazed:toast', onToast);
   }, []);
 
-  const ic = t?.icon ? getIcon(t.icon) : undefined;
+  const ic = typeof t?.icon === 'string' ? featured(t.icon) : t?.icon;
   return (
     <div className="toast" data-on={on} role="status" aria-live="polite">
       {ic && <Tile icon={ic} hue={(t?.hue as Hue) || undefined} size={26} />}

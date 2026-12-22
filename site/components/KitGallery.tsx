@@ -1,7 +1,8 @@
 'use client';
 
 import { useState } from 'react';
-import { icon, type Hue } from '@/lib/icons';
+import { icon } from '@/lib/featured';
+import type { Hue } from '@/lib/tile';
 import { presetById, presetOpts, type Preset } from '@/lib/presets';
 import { usePreset } from '@/lib/usePreset';
 import { KITS, KIT_SNIPPET_LABELS, copyFor, kitSnippets, kitSvgs, layoutOf, type Kit, type KitSnippetKind } from '@/lib/kits';

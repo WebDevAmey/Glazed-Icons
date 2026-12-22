@@ -71,7 +71,7 @@ export default function Docs() {
         </nav>
         <article className="prose">
           <h2 id="get-started">Get started</h2>
-          <pre><code>npm i {P}</code></pre>
+          <pre><code>{SITE.install}</code></pre>
           <p>pnpm, yarn and bun work the same way. React is an optional peer dependency, so the core package works without it.</p>
           <Example caption="glaze() returns an SVG string" code={`import { glaze } from '${P}';
 
@@ -210,9 +210,9 @@ glazeSvg(mySvg, { hue: 'teal', size: 48 });`}>
 
           <h2 id="cli">CLI</h2>
           <p>Copy single icons into your project as files you own: no import from {P}, nothing to keep in sync, edit them freely. Formats: <code>--svg</code> (default), <code>--react</code>, <code>--vue</code>, <code>--svelte</code>, <code>--html</code>.</p>
-          <Example caption="What add rocket --hue pink writes" code={`npx ${P} add rocket sparkles --react --out src/icons
-npx ${P} add rocket --hue pink
-npx ${P} list delete`}>
+          <Example caption="What add rocket --hue pink writes" code={`${SITE.npx} add rocket sparkles --react --out src/icons
+${SITE.npx} add rocket --hue pink
+${SITE.npx} list delete`}>
             <Svg svg={toSvg(icon('rocket'), { size: 40, hue: 'pink' })} label="rocket.svg" />
           </Example>
 

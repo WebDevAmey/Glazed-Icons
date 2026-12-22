@@ -1,5 +1,6 @@
 import type { KeyboardEvent } from 'react';
-import { toSvg, icon, type Icon, type TileOptions } from '@/lib/icons';
+import { toSvg, type Icon, type TileOptions } from '@/lib/tile';
+import { icon } from '@/lib/featured';
 
 /** The materials from the package's `finish` option, in the order the site shows them. */
 export type Finish = 'glass' | 'flat' | 'outline' | 'duotone' | 'bare';

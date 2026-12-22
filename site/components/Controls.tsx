@@ -1,7 +1,7 @@
 'use client';
 
 import { useId, useState, type ReactNode } from 'react';
-import { HUES, HUE_NAMES, RADIUS_NAMES, type Hue, type Icon, type Radius, type TileOptions } from '@/lib/icons';
+import { HUES, HUE_NAMES, RADIUS_NAMES, type Hue, type Icon, type Radius, type TileOptions } from '@/lib/tile';
 import { PRESETS, presetOpts, type PresetId } from '@/lib/presets';
 import { Seg } from './Seg';
 import { Tile } from './Tile';

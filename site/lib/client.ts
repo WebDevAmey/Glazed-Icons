@@ -1,12 +1,14 @@
 'use client';
 
-export type ToastDetail = { message: string; icon?: string; hue?: string };
+import type { Icon } from './tile';
 
-export function toast(message: string, icon?: string, hue?: string) {
+export type ToastDetail = { message: string; icon?: string | Icon; hue?: string };
+
+export function toast(message: string, icon?: string | Icon, hue?: string) {
   window.dispatchEvent(new CustomEvent<ToastDetail>('glazed:toast', { detail: { message, icon, hue } }));
 }
 
-export async function copyText(text: string, message = 'Copied', icon?: string, hue?: string) {
+export async function copyText(text: string, message = 'Copied', icon?: string | Icon, hue?: string) {
   try {
     await navigator.clipboard.writeText(text);
   } catch {

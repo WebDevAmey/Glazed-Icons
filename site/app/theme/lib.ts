@@ -135,6 +135,6 @@ export function figmaSheet(input: ThemeInput, t: Theme) {
 
 export const LICENSE = 'Glazed Icons, MIT License. Glyphs from Tabler Icons (MIT), Copyright (c) 2020-2024 Pawel Kuna.\n';
 
-export const projectCommand = (color: string, name = 'rocket') => `npx ${SITE.pkg} add --theme '${color}' ${name}`;
+export const projectCommand = (color: string, name = 'rocket') => `${SITE.npx} add --theme '${color}' ${name}`;
 
 export { CATEGORIES, ICONS };

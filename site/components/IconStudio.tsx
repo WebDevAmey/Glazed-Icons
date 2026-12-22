@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { DEFAULTS, INK, RADII, RIM_LABELS, RIM_STYLES, WHITE, component, glyphOf, shades, shadowOf, toSvg, type Hue, type Icon, type RimStyle } from '@/lib/icons';
+import { DEFAULTS, INK, RADII, RIM_LABELS, RIM_STYLES, WHITE, component, glyphOf, shades, shadowOf, toSvg, type Hue, type Icon, type RimStyle } from '@/lib/tile';
 import { copyText, downloadBlob, svgToPng, toast } from '@/lib/client';
 import { Tile } from './Tile';
 import { Disclosure, HuePicker, PresetPicker } from './Controls';
@@ -183,9 +183,9 @@ export function IconStudio({ icon }: { icon: Icon }) {
         <CodeTabs icon={icon} opts={opts} size={s.size} showOutput={false} />
 
         <div className="actions">
-          <button type="button" className="btn btn-primary" onClick={() => { downloadBlob(`${icon.name}.svg`, new Blob([svg(s.size)], { type: 'image/svg+xml' })); toast('SVG downloaded', icon.name, s.hue); }}>Download SVG</button>
-          <button type="button" className="btn btn-quiet" onClick={async () => { downloadBlob(`${icon.name}-${Math.max(512, s.size)}.png`, await svgToPng(svg(32), Math.max(512, s.size))); toast('PNG downloaded', icon.name, s.hue); }}>Download PNG</button>
-          <button type="button" className="btn btn-quiet" onClick={() => copyText(svg(s.size), 'SVG copied', icon.name, s.hue)}>Copy SVG</button>
+          <button type="button" className="btn btn-primary" onClick={() => { downloadBlob(`${icon.name}.svg`, new Blob([svg(s.size)], { type: 'image/svg+xml' })); toast('SVG downloaded', icon, s.hue); }}>Download SVG</button>
+          <button type="button" className="btn btn-quiet" onClick={async () => { downloadBlob(`${icon.name}-${Math.max(512, s.size)}.png`, await svgToPng(svg(32), Math.max(512, s.size))); toast('PNG downloaded', icon, s.hue); }}>Download PNG</button>
+          <button type="button" className="btn btn-quiet" onClick={() => copyText(svg(s.size), 'SVG copied', icon, s.hue)}>Copy SVG</button>
         </div>
       </div>
     </div>

@@ -1,7 +1,7 @@
 'use client';
 
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
-import { DEFAULTS, INK, RIM_LABELS, RIM_STYLES, WHITE, type Hue, type RimStyle } from '@/lib/icons';
+import { DEFAULTS, INK, RIM_LABELS, RIM_STYLES, WHITE, type Hue, type RimStyle } from '@/lib/tile';
 import { copyText, downloadBlob, svgToPng, toast } from '@/lib/client';
 import { HuePicker } from './Controls';
 import { Seg } from './Seg';

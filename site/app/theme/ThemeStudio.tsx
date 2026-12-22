@@ -5,7 +5,7 @@ import { Tile } from '@/components/Tile';
 import { Seg } from '@/components/Seg';
 import { Slider } from '@/components/Slider';
 import { copyText, downloadBlob, toast } from '@/lib/client';
-import { label } from '@/lib/icons';
+import { label } from '@/lib/tile';
 import { LogoDrop } from './LogoDrop';
 import {
   CATEGORIES, DEFAULT_INPUT, EXPORTS, ICONS, LICENSE, MODES, SPREADS, STARTERS,

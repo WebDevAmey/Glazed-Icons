@@ -2,8 +2,13 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { ICONS, search, matchReason } from '@/lib/icons';
+import { SITE } from '@/lib/tile';
 import { Tile } from './Tile';
+
+type Lib = typeof import('@/lib/icons');
+/** The icon set is large, so it loads the first time someone reaches for search, not with every page. */
+let loading: Promise<Lib> | undefined;
+const load = () => (loading ??= import('@/lib/icons').catch((e) => { loading = undefined; throw e; }));
 
 /** ⌘K / Ctrl K quick search. Arrow keys move, Enter opens the icon's page. */
 export function SearchPalette() {
@@ -13,11 +18,14 @@ export function SearchPalette() {
   const [q, setQ] = useState('');
   const [sel, setSel] = useState(0);
   const [mac, setMac] = useState(true);
+  const [lib, setLib] = useState<Lib | null>(null);
+  const [failed, setFailed] = useState(false);
 
-  const results = useMemo(() => search(ICONS, q).slice(0, 8), [q]);
+  const results = useMemo(() => (lib ? lib.search(lib.ICONS, q).slice(0, 8) : []), [lib, q]);
 
   const open = () => {
-    setQ(''); setSel(0);
+    setQ(''); setSel(0); setFailed(false);
+    load().then(setLib, () => setFailed(true));
     dlg.current?.showModal();
     requestAnimationFrame(() => input.current?.focus());
   };
@@ -45,7 +53,7 @@ export function SearchPalette() {
 
   return (
     <>
-      <button type="button" className="nav-search" onClick={open} aria-label="Search icons" aria-keyshortcuts={mac ? 'Meta+K' : 'Control+K'}>
+      <button type="button" className="nav-search" onClick={open} onPointerEnter={() => load().catch(() => {})} aria-label="Search icons" aria-keyshortcuts={mac ? 'Meta+K' : 'Control+K'}>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
         <span className="nav-search-text">Search</span>
         <kbd aria-hidden="true">{mac ? '⌘K' : 'Ctrl K'}</kbd>
@@ -83,18 +91,20 @@ export function SearchPalette() {
                 >
                   <Tile icon={ic} size={32} />
                   <strong>{ic.name}</strong>
-                  <small>{matchReason(ic.name, q) ?? ic.category}</small>
+                  <small>{lib!.matchReason(ic.name, q) ?? ic.category}</small>
                 </a>
               </li>
             ))}
           </ul>
+        ) : !lib ? (
+          <p className="none" role="status">{failed ? 'Search could not load. Check your connection, then close and open it again.' : 'Loading icons…'}</p>
         ) : (
           <p className="none">
             No tile for “{q}” yet.{' '}
             <a href={`https://github.com/WebDevAmey/Glazed-Icons/issues/new?template=icon-request.yml&title=${encodeURIComponent('Icon request: ' + q)}&name=${encodeURIComponent(q)}`} target="_blank" rel="noreferrer">Ask for it</a>
           </p>
         )}
-        <div className="palette-foot"><span>↑ ↓ to move, Enter to open</span><span>{ICONS.length} icons</span></div>
+        <div className="palette-foot"><span>↑ ↓ to move, Enter to open</span><span>{SITE.count} icons</span></div>
       </dialog>
     </>
   );

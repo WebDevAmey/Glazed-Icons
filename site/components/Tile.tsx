@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react';
-import { RADII, bodyOf, glyphOf, shadowOf, inkOf, shades, type Icon, type TileOptions } from '@/lib/icons';
+import { RADII, bodyOf, glyphOf, shadowOf, inkOf, shades, type Icon, type TileOptions } from '@/lib/tile';
 
 /**
  * The CSS twin of the package's SVG tile: gradient fill, top gloss, a rim of any type,

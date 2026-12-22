@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { icon } from '@/lib/icons';
+import { icon } from '@/lib/featured';
 
 const LAYERS = [
   { id: 'glyph', name: 'Glyph', text: 'White, a little over half the tile, lifted by a short soft shadow.', code: 'glyph · shadow', sw: 'linear-gradient(180deg,#fff,#e8e8ee)' },

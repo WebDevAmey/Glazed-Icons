@@ -1,4 +1,4 @@
-import { shadowOf, type Icon, type RimStyle } from './icons';
+import { shadowOf, type Icon, type RimStyle } from './tile';
 
 /** A finish: a bundle of the existing tile options. Colour stays with the icon (or the picker). */
 export interface Preset {
