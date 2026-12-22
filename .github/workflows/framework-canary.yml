@@ -22,8 +22,8 @@ jobs:
       matrix:
         channel: [latest, next]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
       - run: npm ci
@@ -50,7 +50,8 @@ jobs:
           git add COMPATIBILITY.md
           git commit -m "updated compatibility table"
           git push -u origin "$branch"
-          gh pr create --title "updated compatibility table" --body "Framework canary passed on the latest releases."
+          gh pr create --title "updated compatibility table" --body "Framework canary passed on the latest releases." \
+            || echo "::warning::The table is on branch $branch. To open pull requests from here, turn on Settings > Actions > Allow GitHub Actions to create pull requests."
 
       - name: Open an issue on failure
         if: failure()
