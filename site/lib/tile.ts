@@ -2,6 +2,7 @@
 // here, so a page only downloads the full set (lib/icons.ts) when it really searches or lists it.
 import HUE_DATA from './generated/hues.json';
 import meta from './generated/meta.json';
+import source from './generated/install.json';
 // Plain ESM copied from the library by scripts/sync.mjs
 import { toSvg as coreToSvg, shadesFrom, isDarkInk, repaint as coreRepaint, DEFAULTS as CORE_DEFAULTS, RIM_STYLES as CORE_RIM_STYLES } from './generated/core.mjs';
 
@@ -61,10 +62,10 @@ export const SITE = {
   repo: 'https://github.com/WebDevAmey/Glazed-Icons',
   /** Ready to print: "2,083". */
   count: meta.count.toLocaleString('en'),
-  // The package is not on npm yet, so these install from GitHub. Once it is published,
-  // change them to 'npm i glaze-icons' and 'npx glaze-icons'; every page reads them from here.
-  install: 'npm i github:WebDevAmey/Glazed-Icons',
-  npx: 'npx github:WebDevAmey/Glazed-Icons',
+  // Switched between GitHub and npm by scripts/install-from.mjs.
+  install: source.install,
+  npx: source.npx,
+  onNpm: source.from === 'npm',
   cdn: 'https://cdn.jsdelivr.net/gh/WebDevAmey/Glazed-Icons@main/svg',
 };
 
@@ -80,7 +81,7 @@ export function shades(ic: Icon, opts: TileOptions = {}): [string, string, strin
 /** The glyph body with any recoloured palette slots applied. */
 export const bodyOf = (ic: Icon, opts: TileOptions = {}) => coreRepaint(ic, opts.colors) as string;
 
-export function toSvg(ic: Icon, opts: TileOptions & { size?: number; finish?: 'glass' | 'flat' | 'outline' | 'duotone' | 'bare'; scheme?: 'light' | 'dark' } = {}): string {
+export function toSvg(ic: Icon, opts: TileOptions & { size?: number; finish?: 'glass' | 'flat' | 'outline' | 'duotone' | 'bare'; scheme?: 'light' | 'dark'; cssVars?: boolean } = {}): string {
   return coreToSvg(ic, HUES, opts);
 }
 

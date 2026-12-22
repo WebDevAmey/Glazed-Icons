@@ -884,6 +884,9 @@ button.cell { width: 100%; border: 0; background: transparent; font: inherit; fo
 @media (max-width: 560px) { .kit-stage { padding: 16px; } .kit { padding-top: 48px; } .kit + .kit { margin-top: 48px; } }
 
 /* ---------- docs examples: a snippet and what it draws ---------- */
+.css-vars-demo { display: inline-flex; }
+@media (hover: hover) { .css-vars-demo:hover { --glaze-from: #f472b6; --glaze-to: #db2777; } }
+.css-vars-demo:active { --glaze-from: #f472b6; --glaze-to: #db2777; }
 .doc-example { margin: 18px 0 24px; overflow: hidden; border-radius: 18px; box-shadow: var(--ring); background: var(--surface); }
 .prose .doc-example pre { margin: 0; border-radius: 0; }
 .doc-out { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 18px 20px; }

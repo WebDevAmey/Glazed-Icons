@@ -22,7 +22,7 @@ const write = (f, v) => fs.writeFileSync(path.join(lib, f), JSON.stringify(v));
 write('data.json', data.icons);
 write('hues.json', data.hues);
 write('meta.json', { count: data.icons.length, categories: [...new Set(data.icons.map((i) => i.category))] });
-for (const f of ['core.mjs', 'meaning.mjs', 'synonyms.json', 'aliases.json']) fs.copyFileSync(path.join(src, f), path.join(lib, f));
+for (const f of ['core.mjs', 'meaning.mjs', 'synonyms.json', 'aliases.json', 'install.json']) fs.copyFileSync(path.join(src, f), path.join(lib, f));
 // plan 05: recommended labels for the size strip and label preview
 fs.copyFileSync(path.join(src, 'labels.json'), path.join(lib, 'labels.json'));
 fs.copyFileSync(path.join(site, '..', 'research', 'recognition', 'results.json'), path.join(lib, 'recognition.json'));
@@ -79,6 +79,7 @@ const pub = path.join(site, 'public');
 const URL_ = (process.env.NEXT_PUBLIC_SITE_URL || 'https://glazed-icons.vercel.app').replace(/\/$/, '');
 const REPO = 'https://github.com/WebDevAmey/Glazed-Icons';
 const pascal = (n) => n.split('-').map((p) => p[0].toUpperCase() + p.slice(1)).join('');
+const source = JSON.parse(fs.readFileSync(path.join(src, 'install.json'), 'utf8'));
 const labels = JSON.parse(fs.readFileSync(path.join(src, 'labels.json'), 'utf8'));
 const words = (n) => n.replace(/-/g, ' ');
 
@@ -132,7 +133,7 @@ fs.writeFileSync(path.join(pub, 'llms.txt'), `# Glazed Icons
 
 > ${data.icons.length} glossy app-tile icons (MIT). Each one is a finished, full-colour tile: gradient, gloss, rim and glyph. Use them for feature grids, launchers, onboarding, settings and empty states. Use a line icon set for dense toolbars and tables.
 
-Install: \`npm i github:WebDevAmey/Glazed-Icons\`. The package name is \`glaze-icons\`.
+Install: \`${source.install}\`. The package name is \`glaze-icons\`.
 
 - React: \`import { RocketIcon } from 'glaze-icons/react'\`, then \`<RocketIcon size={40} />\`. The component name is the icon name in PascalCase plus \`Icon\`. Tiles render in server components.
 - Any other JavaScript: \`import rocket from 'glaze-icons/icons/rocket'; import { tile } from 'glaze-icons/tile'; tile(rocket, { size: 40 })\` returns an SVG string.
@@ -140,6 +141,9 @@ Install: \`npm i github:WebDevAmey/Glazed-Icons\`. The package name is \`glaze-i
 - No install: \`https://cdn.jsdelivr.net/gh/WebDevAmey/Glazed-Icons@main/svg/rocket.svg\`
 - shadcn: \`npx shadcn@latest add ${URL_}/r/rocket.json\`
 - Options: size, hue (${Object.keys(data.hues).join(', ')}), color (any hex), radius (sharp, soft, round, circle), finish (glass, flat, outline, duotone, bare), scheme (light, dark, auto), title.
+- One look for the app: \`configure({ radius: 'round', hues: { brand: '#0ea5e9' } })\` from \`glaze-icons\`, once, before the first render.
+- Restyle from CSS: pass \`cssVars\`, then set --glaze-from, --glaze-to, --glaze-base, --glaze-ink, --glaze-gloss or --glaze-rim.
+- Your own SVG as a component: \`createIcon(defineIcon('acme', svg, { hue: 'teal' }))\`, with \`createIcon\` from \`glaze-icons/react\` and \`defineIcon\` from \`glaze-icons/tile\`.
 - Check that a name exists in the icon list before using it. \`resolveName('magnifying-glass')\` turns Material Symbols, Heroicons and Lucide names into names from this set.
 - Brand logos are not included. Use Simple Icons for the glyph and \`glazeSvg(svg)\` for the tile.
 

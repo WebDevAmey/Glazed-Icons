@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
-import { HUES, HUE_NAMES, ICONS, SITE, aliases, icon, search, toSvg, type RimStyle } from '@/lib/icons';
+import { HUES, HUE_NAMES, ICONS, SITE, aliases, icon, search, toSvg, type Icon, type RimStyle } from '@/lib/icons';
 import { FINISHES, FINISH_LABELS, FINISH_USE, FinishTile } from '@/components/Finish';
 import { KITS, labelFor } from '@/lib/kits';
 // The real library modules, copied in by scripts/sync.mjs, so every example below is rendered by the code it shows.
 import { makeTheme } from '@/lib/generated/theme.mjs';
-import { glazeSource } from '@/lib/generated/glaze-any.mjs';
+import { defineIcon, glazeSource } from '@/lib/generated/glaze-any.mjs';
 
 export const metadata: Metadata = {
   title: 'Docs',
@@ -18,6 +18,7 @@ const SECTIONS = [
   ['get-started', 'Get started'],
   ['search', 'Search'],
   ['options', 'Options'],
+  ['customise', 'Make it yours'],
   ['optical', 'Optical sizes and labels'],
   ['finishes', 'Finishes'],
   ['themes', 'Themes'],
@@ -57,6 +58,7 @@ const money = search(ICONS, 'money').slice(0, 3);
 const brand = makeTheme(ICONS, '#0ea5e9');
 const themed = ['settings', 'rocket', 'chart-pie', 'bell'];
 const OWN_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>';
+const ACME = defineIcon('acme', '<svg viewBox="0 0 24 24"><path d="M12 3 21.5 20h-6L12 13.5 8.5 20h-6z"/></svg>', { hue: 'teal' }) as unknown as Icon;
 const settingsKit = KITS.find((k) => k.id === 'settings')!;
 
 export default function Docs() {
@@ -73,7 +75,7 @@ export default function Docs() {
         <article className="prose">
           <h2 id="get-started">Get started</h2>
           <pre><code>{SITE.install}</code></pre>
-          <p>This installs from GitHub while the package waits for its first npm release. You import it as <code>{P}</code>. pnpm, yarn and bun work the same way. React is an optional peer dependency, so the core package works without it.</p>
+          <p>{SITE.onNpm ? '' : <>This installs from GitHub while the package waits for its first npm release. You import it as <code>{P}</code>. </>}pnpm, yarn and bun work the same way. React is an optional peer dependency, so the core package works without it.</p>
           <Example caption="glaze() returns an SVG string" code={`import { glaze } from '${P}';
 
 el.innerHTML = glaze('rocket', { size: 48 });`}>
@@ -127,12 +129,46 @@ glaze('sparkles', { size: 48, hue: 'pink', radius: 'round', rimStyle: 'gold', ri
                 <tr><td><code>stroke</code></td><td>line weight for outline glyphs, 1 to 3</td><td>2</td></tr>
                 <tr><td><code>finish</code></td><td>the material: <code>glass</code>, <code>flat</code>, <code>outline</code>, <code>duotone</code> or <code>bare</code></td><td>glass</td></tr>
                 <tr><td><code>scheme</code></td><td><code>light</code>, <code>dark</code> or <code>auto</code>; dark lifts outline, duotone and bare to lighter shades</td><td>light</td></tr>
+                <tr><td><code>cssVars</code></td><td>read colours from CSS custom properties, see <a className="link" href="#customise">Make it yours</a></td><td>off</td></tr>
                 <tr><td><code>optical</code></td><td>redraw small tiles to stay crisp</td><td>true</td></tr>
                 <tr><td><code>title</code></td><td>the accessible name</td><td>none, so the icon is decorative</td></tr>
               </tbody>
             </table>
           </div>
           <p>Hues: {HUE_NAMES.join(', ')}. All but cream come from the Tailwind palette. Any other React prop, such as <code>className</code> or <code>onClick</code>, passes to the wrapping <code>span</code>.</p>
+
+          <h2 id="customise">Make it yours</h2>
+          <p><strong>One look for the whole app.</strong> Call <code>configure()</code> once, before the first render. An option on a single tile still wins.</p>
+          <Example caption="Every tile round with a gold rim, plus a hue of your own" code={`import { configure } from '${P}';
+
+configure({ radius: 'round', rimStyle: 'gold', hues: { brand: '#0f766e' } });
+
+<RocketIcon size={48} />
+<BellIcon size={48} />
+<HeartIcon size={48} hue="brand" />`}>
+            <Svg svg={toSvg(icon('rocket'), { size: 48, radius: 'round', rimStyle: 'gold' })} />
+            <Svg svg={toSvg(icon('bell'), { size: 48, radius: 'round', rimStyle: 'gold' })} />
+            <Svg svg={toSvg(icon('heart'), { size: 48, radius: 'round', rimStyle: 'gold', color: '#0f766e' })} />
+          </Example>
+          <p>In Next.js, call it from a module that both the root layout and your client components import. A server shares the look between requests, so use it for your brand, not for a user&apos;s choice.</p>
+          <p><strong>Restyle from CSS.</strong> With <code>cssVars</code>, a tile reads <code>--glaze-from</code>, <code>--glaze-to</code>, <code>--glaze-base</code>, <code>--glaze-ink</code>, <code>--glaze-gloss</code> and <code>--glaze-rim</code>. A hover, a dark theme or a Tailwind class can repaint it with no JavaScript.</p>
+          <Example caption="Hover the tile" code={`<RocketIcon size={48} cssVars className="tile" />
+
+.tile:hover { --glaze-from: #f472b6; --glaze-to: #db2777; }`}>
+            <span className="css-vars-demo"><Svg svg={toSvg(icon('rocket'), { size: 48, cssVars: true })} /></span>
+          </Example>
+          <p><strong>Your own glyphs as components.</strong> <code>defineIcon()</code> turns any SVG into an icon that takes every option.</p>
+          <Example caption="A custom mark, in glass and flat" code={`import { defineIcon } from '${P}/tile';
+import { createIcon } from '${P}/react';
+
+const AcmeIcon = createIcon(defineIcon('acme', logoSvg, { hue: 'teal' }));
+
+<AcmeIcon size={48} />
+<AcmeIcon size={48} finish="flat" hue="ink" />`}>
+            <Svg svg={toSvg(ACME, { size: 48 })} />
+            <Svg svg={toSvg(ACME, { size: 48, finish: 'flat', hue: 'ink' })} />
+          </Example>
+          <p>Vue and Solid export <code>createIcon</code> too. Svelte has <code>{'<GlazeTile {icon} />'}</code>, Angular has <code>glaze-custom-icon-ng</code>.</p>
 
           <h2 id="optical">Optical sizes and labels</h2>
           <p>Below 28 px a tile redraws itself, the way type has optical sizes: less gloss, a lighter rim, no glyph shadow, a bigger glyph and a firmer line. Options you set yourself are never changed, and <code>optical: false</code> turns it off.</p>
