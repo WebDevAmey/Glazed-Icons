@@ -1,10 +1,10 @@
 # Glaze Icons
 
-1,008 glossy app-tile icons. Every icon is a coloured tile with a soft gradient,
+2,083 glossy app-tile icons. Every icon is a coloured tile with a soft gradient,
 an inset highlight ring and a white glyph, the look of a polished app dock, ready to drop
 into buttons, feature lists, docs and landing pages.
 
-- 1,008 icons in 29 categories, 19 hues
+- 2,083 icons in 29 categories, 19 hues
 - The Abstract collection: 60 original geometric glyphs in dark ink
 - The Blossom collection: 68 original multi-colour flowers
 - Plain SVG, framework-free JS, and tree-shakable React components
@@ -21,8 +21,23 @@ into buttons, feature lists, docs and landing pages.
 ## Install
 
 ```bash
-npm i glaze-icons
+npm i github:WebDevAmey/Glazed-Icons
 ```
+
+This installs from GitHub until the first npm release. Import it as `glaze-icons`.
+
+Nothing to install? Link to a hosted file, or copy a tile into a shadcn project:
+
+```html
+<img src="https://cdn.jsdelivr.net/gh/WebDevAmey/Glazed-Icons@main/svg/rocket.svg" width="40" height="40" alt="">
+```
+
+```bash
+npx shadcn@latest add https://glazed-icons.vercel.app/r/rocket.json
+```
+
+Working with an AI agent? Point it at [llms.txt](https://glazed-icons.vercel.app/llms.txt), which
+has the import rules and links to every icon name.
 
 ## React
 
@@ -63,6 +78,36 @@ import { glaze } from 'glaze-icons';
 el.innerHTML = glaze('database', { size: 48, hue: 'orange' });
 ```
 
+### Ship only what you use
+
+`glaze('database')` accepts any name at run time, so it has to bring the whole set with it. That is
+fine on a server. In the browser, import the icon:
+
+```js
+import database from 'glaze-icons/icons/database';
+import { tile } from 'glaze-icons/tile';
+el.innerHTML = tile(database, { size: 48, hue: 'orange' });
+```
+
+| What you import | Minified and gzipped |
+| --- | --- |
+| one icon from `glaze-icons/react` | 4.1 KB |
+| one icon from `glaze-icons/vue` or `/solid` | 3.9 KB |
+| one icon from `glaze-icons/icons/*` with `tile()` | 3.5 KB |
+
+React tiles have no client code, so they render in server components as they are. `MorphIcon`,
+`GlazeLabel` and `DynamicIcon` run in the browser.
+
+When the name comes from a database or a CMS, `DynamicIcon` loads just that icon:
+
+```jsx
+import { DynamicIcon } from 'glaze-icons/react';
+<DynamicIcon name={item.icon} size={40} fallback={<span />} />
+```
+
+React gives every tile its own SVG ids. When you build strings yourself and show the same icon
+twice, pass a different `idPrefix` to each.
+
 ## Search by meaning
 
 People look for what an icon *does*, not what it shows. `search()` matches the name, the tags,
@@ -73,6 +118,14 @@ import { search } from 'glaze-icons';
 search('delete');  // [{ name: 'trash', why: 'intent', via: 'delete' }, { name: 'x', ... }, ...]
 search('money');   // wallet, cash, coin, credit-card
 search('calm');    // tiles in sky, teal, cyan, emerald and blue
+```
+
+Coming from another set? Search, the CLI and `resolveName()` know over 1,500 names from Material
+Symbols, Heroicons and Lucide.
+
+```js
+import { resolveName } from 'glaze-icons';
+resolveName('magnifying-glass'); // 'search'
 ```
 
 ## Pair icons with labels
@@ -172,7 +225,7 @@ import { morph, toAnimatedSvg } from 'glaze-icons/motion';
 <button data-pressable><HeartIcon /></button>          // press: scale(0.97), the gloss dips
 <MorphIcon from="copy" to="check" active={copied} />   // the glyph changes, the tile stays
 morph(el, 'check');                                    // the same on any rendered tile
-toAnimatedSvg('rocket', { animate: 'sheen' });         // SMIL, for email and slides
+toAnimatedSvg('rocket', { animate: 'sheen' });         // SMIL, for slides and web pages
 ```
 
 ```html
@@ -180,9 +233,21 @@ toAnimatedSvg('rocket', { animate: 'sheen' });         // SMIL, for email and sl
 <glaze-icon name="send" success></glaze-icon>          <!-- one sheen, then a check that holds -->
 ```
 
+Gmail and Outlook drop inline SVG, so use a PNG in email. Every icon page on the site has a PNG
+download.
+
 Keep `live` off in toolbars and navigation: an icon seen a hundred times a day should not move.
 
+## App icons
+
+The [app icon maker](https://glazed-icons.vercel.app/app-icon/) turns any tile, or your own logo,
+into a favicon, an Apple touch icon, maskable web app icons, an App Store icon and Android adaptive
+icons. One zip, made in your browser.
+
 ## Copy single icons into your project
+
+Once the package is installed, `npx glaze-icons` runs its CLI. To use the CLI on its own, write
+`npx github:WebDevAmey/Glazed-Icons` instead.
 
 ```bash
 npx glaze-icons add rocket sparkles --react --out src/icons
@@ -296,33 +361,33 @@ glaze('rocket', { rimStyle: 'bevel', rim: 1 })
 
 ## Categories
 
-- Development: 44
-- Cloud & Data: 14
-- AI & Magic: 10
-- Security: 9
-- Communication: 42
-- Time & Alerts: 33
-- Analytics: 24
-- Media: 48
-- Files: 54
-- Design: 56
-- Navigation: 45
-- Interface: 55
-- Commerce: 55
-- Nature: 23
-- People: 21
-- Devices: 24
-- Everyday: 31
-- Settings: 44
+- Development: 85
+- Cloud & Data: 34
+- AI & Magic: 22
+- Security: 56
+- Communication: 84
+- Time & Alerts: 85
+- Analytics: 50
+- Media: 92
+- Files: 123
+- Design: 136
+- Navigation: 134
+- Interface: 175
+- Commerce: 91
+- Nature: 55
+- People: 61
+- Devices: 82
+- Everyday: 78
+- Settings: 69
 - Auth: 30
-- Finance: 35
-- Travel: 36
-- Health: 31
-- Education: 22
+- Finance: 72
+- Travel: 70
+- Health: 62
+- Education: 46
 - Accessibility: 11
-- Sports: 27
-- Weather: 22
-- Food: 34
+- Sports: 67
+- Weather: 29
+- Food: 56
 - Abstract: 60
 - Blossom: 68
 

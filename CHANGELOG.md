@@ -17,17 +17,39 @@ Every notable change to `glaze-icons`. The format follows
   it says so under "Changed" and bumps at least the minor version.
 - Patch versions are for fixes only.
 
-## [Unreleased]
+## Unreleased
 
 ### Added
 
+- 1,741 icons since 0.2.0, for 2,083 in 29 categories. Every name is in
+  [`icons.json`](icons.json).
+- `glaze-icons/icons/<name>` and `glaze-icons/tile`: one icon and the function that draws it, so
+  plain JavaScript no longer has to ship the set.
+- `DynamicIcon` and `glaze-icons/dynamic`: load one icon by name at run time.
+- Search, the CLI and `resolveName()` understand over 1,500 names from Material Symbols, Heroicons
+  and Lucide.
+- `idPrefix`, for showing the same tile twice on one page. React does it by itself.
+- App icon maker on the site: favicon, Apple, maskable, App Store and Android files in one zip.
+- A shadcn registry (`/r/<name>.json`), `llms.txt` and a plain list of every icon name.
+- Select several icons on the site, then download them or copy one import.
 - Icon request form on GitHub (label `icon-request`), linked from the README, the site footer
   and the ⌘K "no result" state.
 - `/requests` on the site: search first, then the open requests sorted by 👍, each with the
   closest tile Glazed already has.
 - `scripts/drop.mjs` for weekly drops, and this changelog.
 
-## [0.2.0] - 2026-12-10
+### Changed
+
+- One React icon now adds about 4 KB gzipped, down from about 129 KB: the set is split into one
+  constant per icon.
+- React tiles render in server components.
+- Some searches rank better. `save` finds the disk, `log in` finds `sign-in`.
+
+### Fixed
+
+- `minus`, `separator` and other straight-line glyphs came out as empty tiles.
+
+## 0.2.0 - 2026-12-10
 
 ### Added
 
@@ -55,7 +77,7 @@ Every notable change to `glaze-icons`. The format follows
   0.1.0 output. Tiles at 28 px and up are unchanged.
 - The site's ⌘K search and icon browser rank by meaning and show why a result matched.
 
-## [0.1.0] - 2026-12-09
+## 0.1.0 - 2026-12-09
 
 ### Added
 
@@ -68,7 +90,3 @@ Every notable change to `glaze-icons`. The format follows
   `gloss`, `rim`, `rimStyle` (`glass`, `hairline`, `double`, `bevel`, `pressed`, `chrome`,
   `gold`, `tint`, `none`), `shadow`, `stroke` and `title`.
 - Typed names and options.
-
-[Unreleased]: https://github.com/WebDevAmey/Glazed-Icons/compare/v0.2.0...HEAD
-[0.2.0]: https://github.com/WebDevAmey/Glazed-Icons/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/WebDevAmey/Glazed-Icons/releases/tag/v0.1.0
