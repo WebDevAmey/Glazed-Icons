@@ -104,3 +104,10 @@ test('idPrefix: two copies of one tile share no ids, and the default output is u
   for (const [, ref] of a.matchAll(/url\(#([^)]+)\)/g)) assert.ok(ids(a).includes(ref), ref);
   assert.equal(a.replaceAll('a-glz-', 'glz-'), glaze('rocket'));
 });
+
+test('straight-line glyphs keep a full-tile shadow area, so the filter cannot hide them', () => {
+  const area = /<filter[^>]*filterUnits="userSpaceOnUse"/;
+  for (const n of ['exclamation-mark', 'separator', 'antenna-bars-1']) assert.match(glaze(n), area, n);
+  assert.match(glazeSvg('<svg viewBox="0 0 24 24" fill="none" stroke="#000"><path d="M12 4v16"/></svg>'), area);
+  assert.doesNotMatch(glaze('rocket'), area);
+});

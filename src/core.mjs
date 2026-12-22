@@ -223,8 +223,10 @@ export function toSvg(icon, hues, opts = {}) {
     : `fill="none" stroke="${o.ink}" stroke-width="${line}" stroke-linecap="round" stroke-linejoin="round"`;
   const title = opts.title ? `<title>${String(opts.title).replace(/</g, '&lt;')}</title>` : '';
   const a11y = opts.title ? 'role="img"' : 'aria-hidden="true"';
+  // A straight line has a zero-width box, and a filter sized from that box hides it. Give those the whole tile.
+  const area = icon.thin ? 'filterUnits="userSpaceOnUse" x="0" y="0" width="32" height="32"' : 'x="-50%" y="-50%" width="200%" height="200%"';
   const shadow = o.shadow > 0
-    ? `<filter id="${id}-s" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="${(0.4 + 0.6 * o.shadow).toFixed(2)}" stdDeviation="${(0.35 + 0.55 * o.shadow).toFixed(2)}" flood-color="#000" flood-opacity="${(0.32 * o.shadow).toFixed(3)}"/></filter>`
+    ? `<filter id="${id}-s" ${area} color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="${(0.4 + 0.6 * o.shadow).toFixed(2)}" stdDeviation="${(0.35 + 0.55 * o.shadow).toFixed(2)}" flood-color="#000" flood-opacity="${(0.32 * o.shadow).toFixed(3)}"/></filter>`
     : '';
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${o.size}" height="${o.size}" viewBox="0 0 32 32" fill="none" ${a11y}>${title}<defs>`
     + `<linearGradient id="${id}-f" x1="16" y1="0" x2="16" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="${c4}"/><stop offset="1" stop-color="${c6}"/></linearGradient>`
