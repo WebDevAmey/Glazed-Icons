@@ -10,20 +10,20 @@ const CRC = (() => {
   }
   return t;
 })();
-const crc32 = (b: Uint8Array) => {
+export const crc32 = (b: Uint8Array) => {
   let c = 0xffffffff;
   for (let i = 0; i < b.length; i++) c = CRC[(c ^ b[i]) & 0xff] ^ (c >>> 8);
   return (c ^ 0xffffffff) >>> 0;
 };
 
-export function zip(files: { name: string; text: string }[]): Blob {
+export function zip(files: { name: string; text?: string; data?: Uint8Array }[]): Blob {
   const enc = new TextEncoder();
   const parts: Uint8Array[] = [];
   const central: Uint8Array[] = [];
   let offset = 0;
   for (const f of files) {
     const name = enc.encode(f.name);
-    const data = enc.encode(f.text);
+    const data = f.data ?? enc.encode(f.text ?? '');
     const crc = crc32(data);
     const local = new DataView(new ArrayBuffer(30));
     local.setUint32(0, 0x04034b50, true);

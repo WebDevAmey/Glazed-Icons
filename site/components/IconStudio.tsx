@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Link from 'next/link';
 import { DEFAULTS, INK, RADII, RIM_LABELS, RIM_STYLES, WHITE, component, glyphOf, shades, shadowOf, toSvg, type Hue, type Icon, type RimStyle } from '@/lib/tile';
 import { copyText, downloadBlob, svgToPng, toast } from '@/lib/client';
 import { Tile } from './Tile';
@@ -55,6 +56,7 @@ export function IconStudio({ icon }: { icon: Icon }) {
 
   return (
     <div className="studio">
+      <div className="studio-main">
       <div className="studio-stage" data-ground={ground} style={{ ['--glow' as string]: shades(icon, opts)[1] }}>
         <div className="studio-ground" aria-hidden="true" />
         <Seg label="Preview background" className="stage-seg" value={ground} onChange={setGround} options={[{ value: 'light', label: 'Light' }, { value: 'dark', label: 'Dark' }]} />
@@ -62,6 +64,14 @@ export function IconStudio({ icon }: { icon: Icon }) {
           <Tile icon={icon} {...opts} size={176} />
         </div>
         <p className="studio-size" aria-live="polite">{s.size} × {s.size} px</p>
+      </div>
+
+        <div className="actions">
+          <button type="button" className="btn btn-primary" onClick={() => { downloadBlob(`${icon.name}.svg`, new Blob([svg(s.size)], { type: 'image/svg+xml' })); toast('SVG downloaded', icon, s.hue); }}>Download SVG</button>
+          <button type="button" className="btn btn-quiet" onClick={async () => { downloadBlob(`${icon.name}-${Math.max(512, s.size)}.png`, await svgToPng(svg(32), Math.max(512, s.size))); toast('PNG downloaded', icon, s.hue); }}>Download PNG</button>
+          <button type="button" className="btn btn-quiet" onClick={() => copyText(svg(s.size), 'SVG copied', icon, s.hue)}>Copy SVG</button>
+          <Link className="btn btn-quiet" href={`/app-icon/?icon=${icon.name}`}>Make an app icon</Link>
+        </div>
       </div>
 
       <div className="studio-side">
@@ -181,12 +191,6 @@ export function IconStudio({ icon }: { icon: Icon }) {
         </section>
 
         <CodeTabs icon={icon} opts={opts} size={s.size} showOutput={false} />
-
-        <div className="actions">
-          <button type="button" className="btn btn-primary" onClick={() => { downloadBlob(`${icon.name}.svg`, new Blob([svg(s.size)], { type: 'image/svg+xml' })); toast('SVG downloaded', icon, s.hue); }}>Download SVG</button>
-          <button type="button" className="btn btn-quiet" onClick={async () => { downloadBlob(`${icon.name}-${Math.max(512, s.size)}.png`, await svgToPng(svg(32), Math.max(512, s.size))); toast('PNG downloaded', icon, s.hue); }}>Download PNG</button>
-          <button type="button" className="btn btn-quiet" onClick={() => copyText(svg(s.size), 'SVG copied', icon, s.hue)}>Copy SVG</button>
-        </div>
       </div>
     </div>
   );

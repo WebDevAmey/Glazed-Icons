@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
-import { HUES, HUE_NAMES, ICONS, SITE, icon, search, toSvg, type RimStyle } from '@/lib/icons';
+import { HUES, HUE_NAMES, ICONS, SITE, aliases, icon, search, toSvg, type RimStyle } from '@/lib/icons';
 import { FINISHES, FINISH_LABELS, FINISH_USE, FinishTile } from '@/components/Finish';
 import { KITS, labelFor } from '@/lib/kits';
 // The real library modules, copied in by scripts/sync.mjs, so every example below is rendered by the code it shows.
@@ -24,6 +24,7 @@ const SECTIONS = [
   ['glaze', 'Glaze any icon'],
   ['frameworks', 'Frameworks'],
   ['cli', 'CLI'],
+  ['app-icons', 'App icons'],
   ['kits', 'Kits'],
   ['licence', 'Licence'],
 ] as const;
@@ -72,13 +73,19 @@ export default function Docs() {
         <article className="prose">
           <h2 id="get-started">Get started</h2>
           <pre><code>{SITE.install}</code></pre>
-          <p>pnpm, yarn and bun work the same way. React is an optional peer dependency, so the core package works without it.</p>
+          <p>This installs from GitHub while the package waits for its first npm release. You import it as <code>{P}</code>. pnpm, yarn and bun work the same way. React is an optional peer dependency, so the core package works without it.</p>
           <Example caption="glaze() returns an SVG string" code={`import { glaze } from '${P}';
 
 el.innerHTML = glaze('rocket', { size: 48 });`}>
             <Svg svg={toSvg(icon('rocket'), { size: 48 })} />
           </Example>
           <p>There are {SITE.count} icons. Browse them all on the <Link className="link" href="/icons/">icons page</Link>; every icon page has sliders for each option and writes the code for you.</p>
+
+          <p><strong>Without installing.</strong> Link to a hosted file, or copy the tile into a shadcn project as a component you own.</p>
+          <pre><code>{`<img src="${SITE.cdn}/rocket.svg" width="40" height="40" alt="">
+
+npx shadcn@latest add ${SITE.url}/r/rocket.json`}</code></pre>
+          <p><strong>Coding with an AI agent?</strong> Point it at <a className="link" href="/llms.txt">llms.txt</a>. It has the import rules and links to <a className="link" href="/icons.txt">every icon name</a>, so the agent doesn&apos;t guess.</p>
 
           <h2 id="search">Search</h2>
           <p>People look for what an icon does, not what it shows. <code>search()</code> matches names, tags, intent words and moods, and says why each result matched.</p>
@@ -89,6 +96,11 @@ search('money');  // ${money.map((i) => i.name).join(', ')}, …`}>
             {found.map((i) => <Svg key={i.name} svg={toSvg(i, { size: 40 })} label={i.name} />)}
           </Example>
           <p>The ⌘K search on this site uses the same function.</p>
+
+          <p><strong>Coming from another set?</strong> Search, the CLI and <code>resolveName()</code> know {Object.keys(aliases).length.toLocaleString('en')} names from Material Symbols, Heroicons and Lucide.</p>
+          <pre><code>{`import { resolveName } from '${P}';
+
+resolveName('magnifying-glass'); // 'search'`}</code></pre>
 
           <h2 id="options">Options</h2>
           <p>Every option works as a React prop, a <code>glaze()</code> option and a web component attribute.</p>
@@ -198,6 +210,16 @@ glazeSvg(mySvg, { hue: 'teal', size: 48 });`}>
             <Svg svg={toSvg(icon('rocket'), { size: 40 })} />
             <Svg svg={toSvg(icon('sparkles'), { size: 40, hue: 'pink' })} />
           </Example>
+          <p><strong>Bundle size.</strong> One React icon adds about 4 KB gzipped, and tiles render in server components with no client JavaScript. <code>glaze(&apos;rocket&apos;)</code> takes any name at run time, so it has to ship the whole set. In the browser, import the icon instead:</p>
+          <pre><code>{`import rocket from '${P}/icons/rocket';
+import { tile } from '${P}/tile';
+
+el.innerHTML = tile(rocket, { size: 40 });`}</code></pre>
+          <p><strong>A name you only know at run time.</strong> <code>DynamicIcon</code> loads one icon when it is needed, for names that come from a database or a CMS.</p>
+          <pre><code>{`import { DynamicIcon } from '${P}/react';
+
+<DynamicIcon name={item.icon} size={40} fallback={<span />} />`}</code></pre>
+          <p><strong>Email.</strong> Gmail and Outlook drop inline SVG. Use a PNG: every icon page has a PNG download.</p>
           <p><strong>Web component.</strong> Works in plain HTML, Vue, Svelte, Angular, Solid and React 19.</p>
           <Example caption="<glaze-icon> with a gold rim" code={`<script type="module">import '${P}/element';</script>
 <glaze-icon name="rocket" size="40" hue="pink" rim-style="gold"></glaze-icon>`}>
@@ -215,6 +237,11 @@ ${SITE.npx} add rocket --hue pink
 ${SITE.npx} list delete`}>
             <Svg svg={toSvg(icon('rocket'), { size: 40, hue: 'pink' })} label="rocket.svg" />
           </Example>
+
+          <p>A name from another set works too: <code>add magnifying-glass</code> gives you <code>search</code>. To pick icons by eye, choose Select several on the <Link className="link" href="/icons/">icons page</Link> and copy the command.</p>
+
+          <h2 id="app-icons">App icons</h2>
+          <p>The <Link className="link" href="/app-icon/">app icon maker</Link> turns a tile or your own logo into a favicon, an Apple touch icon, maskable web app icons, an App Store icon and Android adaptive icons, in one zip.</p>
 
           <h2 id="kits">Kits</h2>
           <p>Kits are named sets of icons for one kind of screen: {KITS.map((k) => k.name.toLowerCase()).join(', ')}. See them in every finish on the <Link className="link" href="/kits/">kits page</Link>.</p>

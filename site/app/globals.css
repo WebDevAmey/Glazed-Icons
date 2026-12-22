@@ -143,6 +143,9 @@ button { font: inherit; color: inherit; }
 .seg button:active { transform: scale(0.97); }
 
 .swatches { display: flex; flex-wrap: wrap; gap: 8px; }
+/* Every picker in a panel has 20 swatches: two full rows of ten, so none is left over. */
+.play .swatches, .customise .swatches { display: grid; grid-template-columns: repeat(10, 26px); gap: 12px; }
+@media (max-width: 520px) { .play .swatches, .customise .swatches { grid-template-columns: repeat(7, 26px); justify-content: space-between; } }
 .swatch {
   position: relative; width: 26px; height: 26px; padding: 0; border: 0; border-radius: 999px; cursor: pointer;
   box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / 0.35);
@@ -532,6 +535,20 @@ button { font: inherit; color: inherit; }
 .text-btn:hover { text-decoration-color: var(--ink); }
 .icon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--cell, 112px), 1fr)); gap: 4px; padding: 12px; }
 .cell { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; min-height: calc(var(--ts, 48px) + 66px); padding: 16px 6px 12px; border-radius: 18px; color: var(--ink-2); text-decoration: none; font-size: 0.78rem; transition: background-color 150ms ease; }
+/* The full set is over 2,000 cells: the browser skips the ones off screen. */
+.explorer-main .cell { content-visibility: auto; contain-intrinsic-size: auto 104px auto calc(var(--ts, 48px) + 66px); }
+button.cell { width: 100%; border: 0; background: transparent; font: inherit; font-size: 0.75rem; cursor: pointer; }
+.cell[aria-pressed='true'] { background: var(--sunken); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.grid-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 18px; }
+.tray { display: flex; flex-direction: column; gap: 14px; margin: 6px 0 10px; padding: 16px; border-radius: 20px; background: var(--surface); box-shadow: var(--ring); }
+.tray-hint { margin: 0; font-size: 0.875rem; color: var(--ink-2); }
+.tray-list { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.tray-list button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 12px; background: transparent; cursor: pointer; transition: background-color 150ms ease, transform 140ms var(--ease-out); }
+.tray-list button:active { transform: scale(0.95); }
+@media (hover: hover) and (pointer: fine) { .tray-list button:hover { background: var(--sunken); } }
+.tray-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.tray-actions .text-btn { margin-left: 8px; }
+.brand-note { margin: 6px 0 10px; padding: 14px 16px; border-radius: 16px; background: var(--sunken); font-size: 0.9375rem; color: var(--ink-2); text-wrap: pretty; }
 .cell .tile { --s: var(--ts, 48px); transition: transform 240ms var(--ease-out); }
 .cell span:last-child { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 @media (hover: hover) and (pointer: fine) { .cell:hover { background: var(--sunken); color: var(--ink); } .cell:hover .tile { transform: translateY(-2px); } }
@@ -631,6 +648,7 @@ button { font: inherit; color: inherit; }
 .studio-ground { position: absolute; inset: 0; z-index: -1; transition: opacity 300ms ease, background-color 300ms ease; }
 .studio-stage[data-ground='light'] .studio-ground { background: radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--glow, #c7c9f2) 22%, transparent), transparent 52%), #fbfafc; }
 .studio-stage[data-ground='dark'] .studio-ground { background: radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--glow, #8b8fd8) 30%, transparent), transparent 52%), #12142a; }
+.studio-main { display: flex; flex-direction: column; gap: 20px; min-width: 0; }
 .studio-tile { display: grid; place-items: center; }
 .studio-tile .tile { transition: border-radius 120ms ease-out; }
 .stage-seg { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); background: rgb(255 255 255 / 0.72); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }

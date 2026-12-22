@@ -40,6 +40,7 @@ export function Footer() {
               <li><Link href="/kits/">Kits</Link></li>
               <li><Link href="/glaze/">Glaze any icon</Link></li>
               <li><Link href="/theme/">Theme builder</Link></li>
+              <li><Link href="/app-icon/">App icon maker</Link></li>
               <li><Link href="/motion/">Motion</Link></li>
               <li><Link href="/docs/">Docs</Link></li>
             </ul>

@@ -59,7 +59,8 @@ export const SITE = {
   pkg: 'glaze-icons',
   url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://glazed-icons.vercel.app').replace(/\/$/, ''),
   repo: 'https://github.com/WebDevAmey/Glazed-Icons',
-  count: meta.count,
+  /** Ready to print: "2,083". */
+  count: meta.count.toLocaleString('en'),
   // The package is not on npm yet, so these install from GitHub. Once it is published,
   // change them to 'npm i glaze-icons' and 'npx glaze-icons'; every page reads them from here.
   install: 'npm i github:WebDevAmey/Glazed-Icons',

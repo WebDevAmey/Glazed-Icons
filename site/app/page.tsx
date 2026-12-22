@@ -21,10 +21,12 @@ const GLAZE_DEMO: [string, Hue][] = [['bike', 'sky'], ['coffee', 'amber'], ['pap
 
 const FAQ = [
   ['Is it free for commercial work?', 'Yes. Free for commercial use, with no sign-up, no watermark and no paywall. Glazed Icons is MIT licensed, the same as the Tabler glyphs it draws on. Use it in products you sell, no attribution needed.'],
-  ['How is this different from Lucide or Heroicons?', 'Those are excellent line icon sets with far more glyphs. Glazed is the finished, full-colour tile around a glyph, for the places a plain line icon looks flat. Many projects use both.'],
+  ['How is this different from Lucide or Heroicons?', 'Those are excellent line icon sets. Glazed is the finished, full-colour tile around a glyph, for the places a plain line icon looks flat. Many projects use both.'],
   ['Does it work without React?', 'Yes. The core package returns an SVG string from glaze(name, options), and every icon also ships as an .svg file. Vue, Svelte, plain HTML and servers all work.'],
   ['Can I change the colours?', `Every icon takes any of ${HUE_NAMES.length} hues, each a 400, 500 and 600 shade from the Tailwind palette, plus a neutral ink. Pass hue="pink" in React or { hue: 'pink' } in JS.`],
-  ['Will it bloat my bundle?', 'No. Each React icon is its own named export and the package is marked side-effect free, so your bundler keeps only the icons you import.'],
+  ['Will it bloat my bundle?', 'No. One React icon adds about 4 KB gzipped, and your bundler keeps only the icons you import. Tiles render in server components too, with no client JavaScript.'],
+  ['Can I use a tile as my app icon?', 'Yes. The app icon maker turns any tile or your own logo into a favicon, Apple touch icon, maskable web icons, an App Store icon and Android adaptive icons, in one zip.'],
+  ['Do you have brand logos?', 'No. Logos belong to their owners. Get the glyph from Simple Icons and drop it on the glaze page to turn it into a tile.'],
   ['Can I request an icon?', 'Open an issue on GitHub with the name and what it is for, or add a line to src/catalog.py and send a pull request.'],
 ];
 
@@ -197,10 +199,10 @@ export default function Home() {
         <div className="container split">
           <div className="section-head" style={{ marginBottom: 0 }}>
             <h2 id="code-title" className="h2">One install. Use it anywhere.</h2>
-            <p className="body">React components for React. An SVG string for everything else. Plain files for Figma and slides. Or copy the tile as Tailwind classes and keep the glyphs you already use.</p>
+            <p className="body">React components for React. An SVG string for everything else. Plain files for Figma and slides, and a hosted link when you want no install at all. Or copy the tile as Tailwind classes and keep the glyphs you already use.</p>
             <ul className="body" style={{ paddingLeft: 18, margin: 0 }}>
               <li>Typed icon names and props</li>
-              <li>Tree-shaken: you ship only what you import</li>
+              <li>About 4 KB gzipped for one icon, and you ship only what you import</li>
               <li>Accessible: decorative by default, labelled with <code>title</code></li>
             </ul>
             <p className="body"><Link className="link" href="/docs/">Read the docs</Link></p>

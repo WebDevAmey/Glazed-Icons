@@ -57,9 +57,11 @@ export function ThemeStudio() {
   const [hexBad, setHexBad] = useState(false);
   const [dropper, setDropper] = useState(false);
   const [ground, setGround] = useState<Ground>('light');
+  const [drawn, setDrawn] = useState(false);
+  useEffect(() => setDrawn(true), []);
   const [tab, setTab] = useState<ExportKind>('css');
 
-  // The palette and code follow the input at once; the 300+ tile grid follows when the browser is free.
+  // The palette and code follow the input at once; the tile grid follows when the browser is free.
   const t = useMemo(() => build(input), [input]);
   const later = useDeferredValue(input);
   const gridTheme = useMemo(() => build(later), [later]);
@@ -203,7 +205,8 @@ export function ThemeStudio() {
             <Seg label="Preview background" value={ground} onChange={setGround} options={[{ value: 'light', label: 'Light' }, { value: 'dark', label: 'Dark' }]} />
           </div>
           <div className="th-scroll" tabIndex={0} aria-label="Every icon in your theme" data-stale={later !== input}>
-            <ThemeGrid t={gridTheme} />
+            {/* 2,000 tiles: drawn in the browser, not sent as HTML. The frame has a fixed height, so nothing moves. */}
+            {drawn ? <ThemeGrid t={gridTheme} /> : <p className="th-note" role="status">Drawing {ICONS.length} icons…</p>}
           </div>
         </div>
 

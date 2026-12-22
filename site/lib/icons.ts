@@ -7,6 +7,7 @@ import type { Icon } from './tile';
 
 export * from './tile';
 export const ICONS = data as Icon[];
+export { aliases };
 const byName = new Map(ICONS.map((i) => [i.name, i]));
 export const getIcon = (name: string) => byName.get(name);
 export const icon = (name: string) => byName.get(name)!;

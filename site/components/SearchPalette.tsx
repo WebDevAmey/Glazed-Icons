@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { SITE } from '@/lib/tile';
+import { brandIn } from '@/lib/brands';
 import { Tile } from './Tile';
 
 type Lib = typeof import('@/lib/icons');
@@ -21,7 +22,7 @@ export function SearchPalette() {
   const [lib, setLib] = useState<Lib | null>(null);
   const [failed, setFailed] = useState(false);
 
-  const results = useMemo(() => (lib ? lib.search(lib.ICONS, q).slice(0, 8) : []), [lib, q]);
+  const results = useMemo(() => (lib && !brandIn(q) ? lib.search(lib.ICONS, q).slice(0, 8) : []), [lib, q]);
 
   const open = () => {
     setQ(''); setSel(0); setFailed(false);
@@ -98,6 +99,10 @@ export function SearchPalette() {
           </ul>
         ) : !lib ? (
           <p className="none" role="status">{failed ? 'Search could not load. Check your connection, then close and open it again.' : 'Loading icons…'}</p>
+        ) : brandIn(q) ? (
+          <p className="none">
+            Brand logos aren’t in this set. Get it from <a href={`https://simpleicons.org/?q=${encodeURIComponent(brandIn(q)!.name)}`} target="_blank" rel="noreferrer">Simple Icons</a>, then <a href="/glaze/">glaze it</a>.
+          </p>
         ) : (
           <p className="none">
             No tile for “{q}” yet.{' '}
