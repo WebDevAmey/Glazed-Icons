@@ -93,7 +93,7 @@
 .th-use .install > span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 @media (max-width: 960px) {
-  .th { grid-template-columns: 1fr; }
+  .th { grid-template-columns: minmax(0, 1fr); }
   .th-scroll { max-height: 70svh; }
 }
 @media (max-width: 520px) {
@@ -105,3 +105,5 @@
   .th-well, .th-palette i, .th-preview, .th-scroll { transition: none; }
   .th-logo[data-state='working'] .th-logo-copy span { animation: none; }
 }
+
+.th-panel { min-width: 0; }

@@ -673,7 +673,11 @@ button.cell { width: 100%; border: 0; background: transparent; font: inherit; fo
   .studio { grid-template-columns: 1fr; }
   .studio-stage { aspect-ratio: 4 / 3; max-height: none; }
 }
-@media (max-width: 520px) { .sliders { grid-template-columns: 1fr; } }
+@media (max-width: 520px) {
+  .sliders { grid-template-columns: 1fr; }
+  /* leaves room for the ground switch above the tile and the size below it */
+  .studio-tile .tile { --s: 128px !important; }
+}
 
 /* glyph colour editor */
 .paint { display: flex; flex-direction: column; gap: 12px; }

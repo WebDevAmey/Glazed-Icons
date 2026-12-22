@@ -156,7 +156,7 @@ labelFor('bell');     // '${labelFor('bell')}'`}>
           <pre><code>{`<RocketIcon size={24} finish="outline" />
 glaze('rocket', { size: 16, finish: 'duotone', scheme: 'dark' })`}</code></pre>
           <p>On a dark ground pass <code>scheme: &apos;dark&apos;</code>: outline, duotone and bare step up to lighter shades so they keep their contrast. React components also take <code>scheme=&quot;auto&quot;</code>, which follows the system setting.</p>
-          <table className="finish-table">
+          <div className="table-scroll"><table className="finish-table">
             <thead><tr><th>Finish</th><th>16 px</th><th>24 px</th><th>40 px</th></tr></thead>
             <tbody>
               {FINISHES.map((f) => (
@@ -177,7 +177,7 @@ glaze('rocket', { size: 16, finish: 'duotone', scheme: 'dark' })`}</code></pre>
                 </tr>
               ))}
             </tbody>
-          </table>
+          </table></div>
 
           <h2 id="themes">Themes</h2>
           <p>Pick one colour and get the whole set. Primary actions take the brand colour; everything else gets neighbours at the same lightness, so the set stays colourful but reads as yours. Light brands get dark ink.</p>

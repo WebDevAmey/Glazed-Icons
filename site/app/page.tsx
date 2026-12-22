@@ -96,17 +96,17 @@ export default function Home() {
               <p>SVG files, a plain JS function, typed React components and Tailwind classes.</p>
             </div>
           </Link>
-          <a href={SITE.repo} className="feature" target="_blank" rel="noopener">
+          <Link href="/app-icon/" className="feature">
             <div className="feature-art" style={{ ['--tint' as string]: '#00bc7d' }} aria-hidden="true">
-              <Tile icon={icon('git-branch')} size={56} hue="ink" className="fa-a" />
-              <Tile icon={icon('code')} size={76} className="fa-b" />
-              <Tile icon={icon('git-pull-request')} size={56} className="fa-c" />
+              <Tile icon={icon('leaf')} radius="sharp" size={56} className="fa-a" />
+              <Tile icon={icon('leaf')} size={76} className="fa-b" />
+              <Tile icon={icon('leaf')} radius="circle" size={56} className="fa-c" />
             </div>
             <div className="feature-copy">
-              <h2 className="h3">Open source, for good</h2>
-              <p>MIT licensed. Fork it, extend it, ship it in products you sell.</p>
+              <h2 className="h3">Your app icon, too</h2>
+              <p>Turn a tile or your own logo into a favicon and icons for iOS, Android and the web.</p>
             </div>
-          </a>
+          </Link>
         </div>
       </section>
 
