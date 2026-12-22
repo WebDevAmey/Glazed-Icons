@@ -1,0 +1,1 @@
+export default {"name":"arrow-wave-right-up","hue":"green","style":"stroke","body":"<path d=\"M17 10h4v4\" /> <path d=\"M3 12c.887 -1.284 2.48 -2.033 4 -2c1.52 -.033 3.113 .716 4 2s2.48 2.033 4 2c1.52 .033 3 -1 4 -2l2 -2\" />","category":"Analytics","tags":["upload","increase","direction","north"],"label":"Arrow wave right up"};

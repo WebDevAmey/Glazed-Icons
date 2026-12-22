@@ -1,0 +1,1 @@
+export default {"name":"arrow-bar-to-left","hue":"blue","style":"stroke","body":"<path d=\"M10 12l10 0\" /> <path d=\"M10 12l4 4\" /> <path d=\"M10 12l4 -4\" /> <path d=\"M4 4l0 16\" />","category":"Navigation","tags":["drag","move","direction","go"],"label":"Arrow bar to left"};

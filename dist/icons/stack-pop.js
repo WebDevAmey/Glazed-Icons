@@ -1,0 +1,1 @@
+export default {"name":"stack-pop","hue":"purple","style":"stroke","body":"<path d=\"M7 9.5l-3 1.5l8 4l8 -4l-3 -1.5\" /> <path d=\"M4 15l8 4l8 -4\" /> <path d=\"M12 11v-7\" /> <path d=\"M9 7l3 -3l3 3\" />","category":"Cloud & Data","tags":["layers","pile","data","level","layout","arrow","out"],"label":"Stack pop"};

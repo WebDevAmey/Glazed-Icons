@@ -1,0 +1,1 @@
+export default {"name":"rectangle","hue":"blue","style":"fill","body":"<path d=\"M19 4h-14a3 3 0 0 0 -3 3v10a3 3 0 0 0 3 3h14a3 3 0 0 0 3 -3v-10a3 3 0 0 0 -3 -3z\" />","category":"Design","tags":["shape","geometric","math","design"],"label":"Rectangle"};

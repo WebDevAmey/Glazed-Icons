@@ -1,0 +1,1 @@
+export default {"name":"stairs-up","hue":"green","style":"stroke","body":"<path d=\"M22 6h-5v5h-5v5h-5v5h-5\" /> <path d=\"M6 10v-7\" /> <path d=\"M3 6l3 -3l3 3\" />","category":"Travel","tags":["upload","increase","steps","climb","arch","building","step","floor"],"label":"Stairs up"};

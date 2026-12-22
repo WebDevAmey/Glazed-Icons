@@ -4061,3 +4061,3903 @@ export declare class ThistleIcon extends GlazeTile {
   static ɵfac: i0.ɵɵFactoryDeclaration<ThistleIcon, never>;
   static ɵcmp: i0.ɵɵComponentDeclaration<ThistleIcon, "glaze-thistle-icon", never, {}, {}, never, never, true, never>;
 }
+export declare class ChevronLeftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChevronLeftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChevronLeftIcon, "glaze-chevron-left-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChevronUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChevronUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChevronUpIcon, "glaze-chevron-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChevronsLeftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChevronsLeftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChevronsLeftIcon, "glaze-chevrons-left-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChevronsRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChevronsRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChevronsRightIcon, "glaze-chevrons-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChevronsUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChevronsUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChevronsUpIcon, "glaze-chevrons-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChevronsDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChevronsDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChevronsDownIcon, "glaze-chevrons-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowDownLeftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowDownLeftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowDownLeftIcon, "glaze-arrow-down-left-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowDownRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowDownRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowDownRightIcon, "glaze-arrow-down-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowUpLeftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowUpLeftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowUpLeftIcon, "glaze-arrow-up-left-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowsLeftRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowsLeftRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowsLeftRightIcon, "glaze-arrows-left-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowsUpDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowsUpDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowsUpDownIcon, "glaze-arrows-up-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowsMoveIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowsMoveIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowsMoveIcon, "glaze-arrows-move-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleArrowLeftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleArrowLeftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleArrowLeftIcon, "glaze-circle-arrow-left-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleArrowRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleArrowRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleArrowRightIcon, "glaze-circle-arrow-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleArrowUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleArrowUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleArrowUpIcon, "glaze-circle-arrow-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleArrowDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleArrowDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleArrowDownIcon, "glaze-circle-arrow-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CornerDownLeftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CornerDownLeftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CornerDownLeftIcon, "glaze-corner-down-left-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CornerDownRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CornerDownRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CornerDownRightIcon, "glaze-corner-down-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CornerUpLeftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CornerUpLeftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CornerUpLeftIcon, "glaze-corner-up-left-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CornerUpRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CornerUpRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CornerUpRightIcon, "glaze-corner-up-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowBarToDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowBarToDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowBarToDownIcon, "glaze-arrow-bar-to-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowBarToUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowBarToUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowBarToUpIcon, "glaze-arrow-bar-to-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowBarToLeftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowBarToLeftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowBarToLeftIcon, "glaze-arrow-bar-to-left-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowBarToRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowBarToRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowBarToRightIcon, "glaze-arrow-bar-to-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MenuDeepIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MenuDeepIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MenuDeepIcon, "glaze-menu-deep-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DotsVerticalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DotsVerticalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DotsVerticalIcon, "glaze-dots-vertical-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleDotsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleDotsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleDotsIcon, "glaze-circle-dots-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GripHorizontalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GripHorizontalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GripHorizontalIcon, "glaze-grip-horizontal-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleChevronDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleChevronDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleChevronDownIcon, "glaze-circle-chevron-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleChevronUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleChevronUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleChevronUpIcon, "glaze-circle-chevron-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleChevronLeftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleChevronLeftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleChevronLeftIcon, "glaze-circle-chevron-left-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleChevronRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleChevronRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleChevronRightIcon, "glaze-circle-chevron-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SwitchHorizontalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SwitchHorizontalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SwitchHorizontalIcon, "glaze-switch-horizontal-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SwitchVerticalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SwitchVerticalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SwitchVerticalIcon, "glaze-switch-vertical-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HomeHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HomeHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HomeHeartIcon, "glaze-home-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HomeCogIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HomeCogIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HomeCogIcon, "glaze-home-cog-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HomePlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HomePlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HomePlusIcon, "glaze-home-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HomeSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HomeSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HomeSearchIcon, "glaze-home-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HomeDollarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HomeDollarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HomeDollarIcon, "glaze-home-dollar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HomeBoltIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HomeBoltIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HomeBoltIcon, "glaze-home-bolt-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HomeCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HomeCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HomeCheckIcon, "glaze-home-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HomeShieldIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HomeShieldIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HomeShieldIcon, "glaze-home-shield-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HomeEditIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HomeEditIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HomeEditIcon, "glaze-home-edit-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HomeLinkIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HomeLinkIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HomeLinkIcon, "glaze-home-link-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HomeEcoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HomeEcoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HomeEcoIcon, "glaze-home-eco-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HomeXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HomeXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HomeXIcon, "glaze-home-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowLoopRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowLoopRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowLoopRightIcon, "glaze-arrow-loop-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowMergeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowMergeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowMergeIcon, "glaze-arrow-merge-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowForkIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowForkIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowForkIcon, "glaze-arrow-fork-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowsJoinIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowsJoinIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowsJoinIcon, "glaze-arrows-join-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowRampRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowRampRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowRampRightIcon, "glaze-arrow-ramp-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DirectionSignIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DirectionSignIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DirectionSignIcon, "glaze-direction-sign-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RoadSignIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RoadSignIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RoadSignIcon, "glaze-road-sign-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MapPinMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MapPinMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MapPinMinusIcon, "glaze-map-pin-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MapPinXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MapPinXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MapPinXIcon, "glaze-map-pin-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MapPinSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MapPinSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MapPinSearchIcon, "glaze-map-pin-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MapPinStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MapPinStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MapPinStarIcon, "glaze-map-pin-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MapPinShareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MapPinShareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MapPinShareIcon, "glaze-map-pin-share-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MapPinQuestionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MapPinQuestionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MapPinQuestionIcon, "glaze-map-pin-question-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class NorthStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<NorthStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<NorthStarIcon, "glaze-north-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MapPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MapPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MapPlusIcon, "glaze-map-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RouteXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RouteXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RouteXIcon, "glaze-route-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WorldWwwIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WorldWwwIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WorldWwwIcon, "glaze-world-www-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WorldSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WorldSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WorldSearchIcon, "glaze-world-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WorldShareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WorldShareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WorldShareIcon, "glaze-world-share-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WorldOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WorldOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WorldOffIcon, "glaze-world-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WorldCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WorldCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WorldCheckIcon, "glaze-world-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WorldCodeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WorldCodeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WorldCodeIcon, "glaze-world-code-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WorldUploadIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WorldUploadIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WorldUploadIcon, "glaze-world-upload-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WorldDownloadIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WorldDownloadIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WorldDownloadIcon, "glaze-world-download-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WorldLatitudeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WorldLatitudeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WorldLatitudeIcon, "glaze-world-latitude-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EditIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EditIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EditIcon, "glaze-edit-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EditCircleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EditCircleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EditCircleIcon, "glaze-edit-circle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BackspaceIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BackspaceIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BackspaceIcon, "glaze-backspace-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CursorTextIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CursorTextIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CursorTextIcon, "glaze-cursor-text-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PointerIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PointerIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PointerIcon, "glaze-pointer-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HandGrabIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HandGrabIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HandGrabIcon, "glaze-hand-grab-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SquarePlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SquarePlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SquarePlusIcon, "glaze-square-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SquareMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SquareMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SquareMinusIcon, "glaze-square-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleIcon, "glaze-circle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SquareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SquareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SquareIcon, "glaze-square-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleDotIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleDotIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleDotIcon, "glaze-circle-dot-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ForbidIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ForbidIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ForbidIcon, "glaze-forbid-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Forbid2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Forbid2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Forbid2Icon, "glaze-forbid-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FilterOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FilterOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FilterOffIcon, "glaze-filter-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FilterPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FilterPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FilterPlusIcon, "glaze-filter-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FilterXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FilterXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FilterXIcon, "glaze-filter-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FilterHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FilterHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FilterHeartIcon, "glaze-filter-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FilterStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FilterStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FilterStarIcon, "glaze-filter-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SelectIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SelectIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SelectIcon, "glaze-select-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FormsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FormsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FormsIcon, "glaze-forms-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class InputSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<InputSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<InputSearchIcon, "glaze-input-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class InputCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<InputCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<InputCheckIcon, "glaze-input-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Columns2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Columns2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Columns2Icon, "glaze-columns-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Columns3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Columns3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Columns3Icon, "glaze-columns-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutIcon, "glaze-layout-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutSidebarRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutSidebarRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutSidebarRightIcon, "glaze-layout-sidebar-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutSidebarLeftCollapseIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutSidebarLeftCollapseIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutSidebarLeftCollapseIcon, "glaze-layout-sidebar-left-collapse-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutSidebarLeftExpandIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutSidebarLeftExpandIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutSidebarLeftExpandIcon, "glaze-layout-sidebar-left-expand-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutSidebarRightCollapseIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutSidebarRightCollapseIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutSidebarRightCollapseIcon, "glaze-layout-sidebar-right-collapse-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutSidebarRightExpandIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutSidebarRightExpandIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutSidebarRightExpandIcon, "glaze-layout-sidebar-right-expand-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutNavbarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutNavbarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutNavbarIcon, "glaze-layout-navbar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutBottombarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutBottombarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutBottombarIcon, "glaze-layout-bottombar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutColumnsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutColumnsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutColumnsIcon, "glaze-layout-columns-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutRowsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutRowsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutRowsIcon, "glaze-layout-rows-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutKanbanIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutKanbanIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutKanbanIcon, "glaze-layout-kanban-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SeparatorVerticalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SeparatorVerticalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SeparatorVerticalIcon, "glaze-separator-vertical-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SeparatorIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SeparatorIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SeparatorIcon, "glaze-separator-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PlaceholderIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PlaceholderIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PlaceholderIcon, "glaze-placeholder-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AsteriskIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AsteriskIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AsteriskIcon, "glaze-asterisk-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class QuestionMarkIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<QuestionMarkIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<QuestionMarkIcon, "glaze-question-mark-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ExclamationMarkIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ExclamationMarkIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ExclamationMarkIcon, "glaze-exclamation-mark-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EqualIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EqualIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EqualIcon, "glaze-equal-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DivideIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DivideIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DivideIcon, "glaze-divide-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PlusMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PlusMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PlusMinusIcon, "glaze-plus-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SlashIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SlashIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SlashIcon, "glaze-slash-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ReloadIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ReloadIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ReloadIcon, "glaze-reload-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Rotate2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Rotate2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Rotate2Icon, "glaze-rotate-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RotateClockwiseIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RotateClockwiseIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RotateClockwiseIcon, "glaze-rotate-clockwise-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HistoryToggleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HistoryToggleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HistoryToggleIcon, "glaze-history-toggle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FlipVerticalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FlipVerticalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FlipVerticalIcon, "glaze-flip-vertical-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ResizeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ResizeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ResizeIcon, "glaze-resize-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AspectRatioIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AspectRatioIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AspectRatioIcon, "glaze-aspect-ratio-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CrosshairIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CrosshairIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CrosshairIcon, "glaze-crosshair-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TargetArrowIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TargetArrowIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TargetArrowIcon, "glaze-target-arrow-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BulbOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BulbOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BulbOffIcon, "glaze-bulb-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Loader3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Loader3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Loader3Icon, "glaze-loader-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleDashedIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleDashedIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleDashedIcon, "glaze-circle-dashed-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZoomCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZoomCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZoomCheckIcon, "glaze-zoom-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZoomQuestionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZoomQuestionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZoomQuestionIcon, "glaze-zoom-question-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZoomCancelIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZoomCancelIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZoomCancelIcon, "glaze-zoom-cancel-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZoomCodeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZoomCodeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZoomCodeIcon, "glaze-zoom-code-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZoomScanIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZoomScanIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZoomScanIcon, "glaze-zoom-scan-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleNumber5Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleNumber5Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleNumber5Icon, "glaze-circle-number-5-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleNumber6Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleNumber6Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleNumber6Icon, "glaze-circle-number-6-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleNumber7Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleNumber7Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleNumber7Icon, "glaze-circle-number-7-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleNumber8Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleNumber8Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleNumber8Icon, "glaze-circle-number-8-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleNumber9Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleNumber9Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleNumber9Icon, "glaze-circle-number-9-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircleNumber0Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircleNumber0Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircleNumber0Icon, "glaze-circle-number-0-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SquareAsteriskIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SquareAsteriskIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SquareAsteriskIcon, "glaze-square-asterisk-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ExposurePlus1Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ExposurePlus1Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ExposurePlus1Icon, "glaze-exposure-plus-1-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class NewSectionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<NewSectionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<NewSectionIcon, "glaze-new-section-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClearAllIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClearAllIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClearAllIcon, "glaze-clear-all-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ReplaceIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ReplaceIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ReplaceIcon, "glaze-replace-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TrashXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TrashXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TrashXIcon, "glaze-trash-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TrashOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TrashOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TrashOffIcon, "glaze-trash-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class StarOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<StarOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<StarOffIcon, "glaze-star-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HeartOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HeartOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HeartOffIcon, "glaze-heart-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class InfinityOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<InfinityOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<InfinityOffIcon, "glaze-infinity-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TooltipIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TooltipIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TooltipIcon, "glaze-tooltip-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CarouselHorizontalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CarouselHorizontalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CarouselHorizontalIcon, "glaze-carousel-horizontal-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceFloppyIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceFloppyIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceFloppyIcon, "glaze-device-floppy-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileMinusIcon, "glaze-file-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileAlertIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileAlertIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileAlertIcon, "glaze-file-alert-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileInfoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileInfoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileInfoIcon, "glaze-file-info-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTimeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTimeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTimeIcon, "glaze-file-time-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileExportIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileExportIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileExportIcon, "glaze-file-export-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileImportIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileImportIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileImportIcon, "glaze-file-import-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileCode2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileCode2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileCode2Icon, "glaze-file-code-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileDatabaseIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileDatabaseIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileDatabaseIcon, "glaze-file-database-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileDigitIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileDigitIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileDigitIcon, "glaze-file-digit-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileLikeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileLikeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileLikeIcon, "glaze-file-like-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileSymlinkIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileSymlinkIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileSymlinkIcon, "glaze-file-symlink-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileWordIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileWordIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileWordIcon, "glaze-file-word-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileCvIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileCvIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileCvIcon, "glaze-file-cv-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileDescriptionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileDescriptionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileDescriptionIcon, "glaze-file-description-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileBrokenIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileBrokenIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileBrokenIcon, "glaze-file-broken-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FilePhoneIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FilePhoneIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FilePhoneIcon, "glaze-file-phone-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileRssIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileRssIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileRssIcon, "glaze-file-rss-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileSignalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileSignalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileSignalIcon, "glaze-file-signal-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileStackIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileStackIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileStackIcon, "glaze-file-stack-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTypeHtmlIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTypeHtmlIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTypeHtmlIcon, "glaze-file-type-html-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTypeCssIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTypeCssIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTypeCssIcon, "glaze-file-type-css-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTypeTsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTypeTsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTypeTsIcon, "glaze-file-type-ts-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTypeTsxIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTypeTsxIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTypeTsxIcon, "glaze-file-type-tsx-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTypeSqlIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTypeSqlIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTypeSqlIcon, "glaze-file-type-sql-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTypeTxtIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTypeTxtIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTypeTxtIcon, "glaze-file-type-txt-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTypeXmlIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTypeXmlIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTypeXmlIcon, "glaze-file-type-xml-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTypeZipIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTypeZipIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTypeZipIcon, "glaze-file-type-zip-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTypePhpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTypePhpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTypePhpIcon, "glaze-file-type-php-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTypeVueIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTypeVueIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTypeVueIcon, "glaze-file-type-vue-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTypeXlsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTypeXlsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTypeXlsIcon, "glaze-file-type-xls-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileTypeDocxIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileTypeDocxIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileTypeDocxIcon, "glaze-file-type-docx-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FolderMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FolderMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FolderMinusIcon, "glaze-folder-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FolderCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FolderCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FolderCheckIcon, "glaze-folder-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FolderHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FolderHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FolderHeartIcon, "glaze-folder-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FolderCodeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FolderCodeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FolderCodeIcon, "glaze-folder-code-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FolderBoltIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FolderBoltIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FolderBoltIcon, "glaze-folder-bolt-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FolderDollarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FolderDollarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FolderDollarIcon, "glaze-folder-dollar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FolderExclamationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FolderExclamationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FolderExclamationIcon, "glaze-folder-exclamation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FolderQuestionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FolderQuestionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FolderQuestionIcon, "glaze-folder-question-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FolderDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FolderDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FolderDownIcon, "glaze-folder-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FolderPinIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FolderPinIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FolderPinIcon, "glaze-folder-pin-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FolderRootIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FolderRootIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FolderRootIcon, "glaze-folder-root-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FolderSymlinkIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FolderSymlinkIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FolderSymlinkIcon, "glaze-folder-symlink-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClipboardPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClipboardPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClipboardPlusIcon, "glaze-clipboard-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClipboardXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClipboardXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClipboardXIcon, "glaze-clipboard-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClipboardDataIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClipboardDataIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClipboardDataIcon, "glaze-clipboard-data-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClipboardHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClipboardHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClipboardHeartIcon, "glaze-clipboard-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClipboardSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClipboardSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClipboardSearchIcon, "glaze-clipboard-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CopyCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CopyCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CopyCheckIcon, "glaze-copy-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CopyPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CopyPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CopyPlusIcon, "glaze-copy-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CopyXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CopyXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CopyXIcon, "glaze-copy-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class NoteIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<NoteIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<NoteIcon, "glaze-note-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BookmarkOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BookmarkOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BookmarkOffIcon, "glaze-bookmark-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BookmarkMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BookmarkMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BookmarkMinusIcon, "glaze-bookmark-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BookmarkEditIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BookmarkEditIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BookmarkEditIcon, "glaze-bookmark-edit-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BookmarkQuestionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BookmarkQuestionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BookmarkQuestionIcon, "glaze-bookmark-question-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LibraryIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LibraryIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LibraryIcon, "glaze-library-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LibraryPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LibraryPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LibraryPlusIcon, "glaze-library-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LibraryPhotoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LibraryPhotoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LibraryPhotoIcon, "glaze-library-photo-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BoxMultipleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BoxMultipleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BoxMultipleIcon, "glaze-box-multiple-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SignatureIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SignatureIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SignatureIcon, "glaze-signature-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WritingSignIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WritingSignIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WritingSignIcon, "glaze-writing-sign-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RubberStampIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RubberStampIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RubberStampIcon, "glaze-rubber-stamp-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZipIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZipIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZipIcon, "glaze-zip-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Message2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Message2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Message2Icon, "glaze-message-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageCheckIcon, "glaze-message-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageXIcon, "glaze-message-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageShareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageShareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageShareIcon, "glaze-message-share-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageStarIcon, "glaze-message-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageSearchIcon, "glaze-message-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageCodeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageCodeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageCodeIcon, "glaze-message-code-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageUserIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageUserIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageUserIcon, "glaze-message-user-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageBoltIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageBoltIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageBoltIcon, "glaze-message-bolt-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageDollarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageDollarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageDollarIcon, "glaze-message-dollar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessagePinIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessagePinIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessagePinIcon, "glaze-message-pin-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageMinusIcon, "glaze-message-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageLanguageIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageLanguageIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageLanguageIcon, "glaze-message-language-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageCircleQuestionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageCircleQuestionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageCircleQuestionIcon, "glaze-message-circle-question-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageCircleHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageCircleHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageCircleHeartIcon, "glaze-message-circle-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageCirclePlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageCirclePlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageCirclePlusIcon, "glaze-message-circle-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MessageCircleCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MessageCircleCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MessageCircleCheckIcon, "glaze-message-circle-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MailXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MailXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MailXIcon, "glaze-mail-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MailSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MailSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MailSearchIcon, "glaze-mail-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MailStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MailStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MailStarIcon, "glaze-mail-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MailHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MailHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MailHeartIcon, "glaze-mail-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MailOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MailOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MailOffIcon, "glaze-mail-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MailExclamationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MailExclamationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MailExclamationIcon, "glaze-mail-exclamation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MailDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MailDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MailDownIcon, "glaze-mail-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MailFastIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MailFastIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MailFastIcon, "glaze-mail-fast-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MailQuestionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MailQuestionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MailQuestionIcon, "glaze-mail-question-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MailPauseIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MailPauseIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MailPauseIcon, "glaze-mail-pause-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MailAiIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MailAiIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MailAiIcon, "glaze-mail-ai-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MailboxIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MailboxIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MailboxIcon, "glaze-mailbox-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhonePlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhonePlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhonePlusIcon, "glaze-phone-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhoneCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhoneCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhoneCheckIcon, "glaze-phone-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhoneXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhoneXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhoneXIcon, "glaze-phone-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhonePauseIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhonePauseIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhonePauseIcon, "glaze-phone-pause-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class VoicemailIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<VoicemailIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<VoicemailIcon, "glaze-voicemail-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Share2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Share2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Share2Icon, "glaze-share-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Share3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Share3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Share3Icon, "glaze-share-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BubbleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BubbleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BubbleIcon, "glaze-bubble-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BubbleTextIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BubbleTextIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BubbleTextIcon, "glaze-bubble-text-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SocialIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SocialIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SocialIcon, "glaze-social-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AffiliateIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AffiliateIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AffiliateIcon, "glaze-affiliate-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Send2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Send2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Send2Icon, "glaze-send-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PresentationOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PresentationOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PresentationOffIcon, "glaze-presentation-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserSearchIcon, "glaze-user-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserUpIcon, "glaze-user-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserDownIcon, "glaze-user-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserShareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserShareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserShareIcon, "glaze-user-share-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserBoltIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserBoltIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserBoltIcon, "glaze-user-bolt-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserCodeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserCodeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserCodeIcon, "glaze-user-code-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserDollarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserDollarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserDollarIcon, "glaze-user-dollar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserExclamationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserExclamationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserExclamationIcon, "glaze-user-exclamation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserOffIcon, "glaze-user-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserPinIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserPinIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserPinIcon, "glaze-user-pin-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserScreenIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserScreenIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserScreenIcon, "glaze-user-screen-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserSquareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserSquareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserSquareIcon, "glaze-user-square-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserPentagonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserPentagonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserPentagonIcon, "glaze-user-pentagon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FriendsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FriendsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FriendsIcon, "glaze-friends-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ManIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ManIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ManIcon, "glaze-man-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WomanIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WomanIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WomanIcon, "glaze-woman-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ElderlyIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ElderlyIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ElderlyIcon, "glaze-elderly-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoodKidIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoodKidIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoodKidIcon, "glaze-mood-kid-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoodNerdIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoodNerdIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoodNerdIcon, "glaze-mood-nerd-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoodTongueIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoodTongueIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoodTongueIcon, "glaze-mood-tongue-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoodCrazyHappyIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoodCrazyHappyIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoodCrazyHappyIcon, "glaze-mood-crazy-happy-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoodPuzzledIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoodPuzzledIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoodPuzzledIcon, "glaze-mood-puzzled-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoodSickIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoodSickIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoodSickIcon, "glaze-mood-sick-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoodSilenceIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoodSilenceIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoodSilenceIcon, "glaze-mood-silence-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoodUnamusedIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoodUnamusedIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoodUnamusedIcon, "glaze-mood-unamused-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoodSingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoodSingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoodSingIcon, "glaze-mood-sing-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoodSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoodSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoodSearchIcon, "glaze-mood-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoodCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoodCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoodCheckIcon, "glaze-mood-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoodXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoodXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoodXIcon, "glaze-mood-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HeartsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HeartsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HeartsIcon, "glaze-hearts-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoustacheIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoustacheIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoustacheIcon, "glaze-moustache-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GenderMaleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GenderMaleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GenderMaleIcon, "glaze-gender-male-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GenderFemaleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GenderFemaleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GenderFemaleIcon, "glaze-gender-female-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GenderTransgenderIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GenderTransgenderIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GenderTransgenderIcon, "glaze-gender-transgender-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HandLittleFingerIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HandLittleFingerIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HandLittleFingerIcon, "glaze-hand-little-finger-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HandTwoFingersIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HandTwoFingersIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HandTwoFingersIcon, "glaze-hand-two-fingers-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HandThreeFingersIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HandThreeFingersIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HandThreeFingersIcon, "glaze-hand-three-fingers-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HandRingFingerIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HandRingFingerIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HandRingFingerIcon, "glaze-hand-ring-finger-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PrayIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PrayIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PrayIcon, "glaze-pray-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EmpathizeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EmpathizeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EmpathizeIcon, "glaze-empathize-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarPlusIcon, "glaze-calendar-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarMinusIcon, "glaze-calendar-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarXIcon, "glaze-calendar-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarCheckIcon, "glaze-calendar-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarSearchIcon, "glaze-calendar-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarStarIcon, "glaze-calendar-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarUserIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarUserIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarUserIcon, "glaze-calendar-user-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarWeekIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarWeekIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarWeekIcon, "glaze-calendar-week-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarMonthIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarMonthIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarMonthIcon, "glaze-calendar-month-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarRepeatIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarRepeatIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarRepeatIcon, "glaze-calendar-repeat-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarShareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarShareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarShareIcon, "glaze-calendar-share-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarUpIcon, "glaze-calendar-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarDownIcon, "glaze-calendar-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarClockIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarClockIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarClockIcon, "glaze-calendar-clock-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarStatsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarStatsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarStatsIcon, "glaze-calendar-stats-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarExclamationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarExclamationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarExclamationIcon, "glaze-calendar-exclamation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CalendarQuestionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CalendarQuestionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CalendarQuestionIcon, "glaze-calendar-question-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClockPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClockPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClockPlusIcon, "glaze-clock-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClockCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClockCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClockCheckIcon, "glaze-clock-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClockXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClockXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClockXIcon, "glaze-clock-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClockEditIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClockEditIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClockEditIcon, "glaze-clock-edit-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClockPlayIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClockPlayIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClockPlayIcon, "glaze-clock-play-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClockStopIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClockStopIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClockStopIcon, "glaze-clock-stop-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClockDollarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClockDollarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClockDollarIcon, "glaze-clock-dollar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClockUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClockUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClockUpIcon, "glaze-clock-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClockDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClockDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClockDownIcon, "glaze-clock-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClockSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClockSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClockSearchIcon, "glaze-clock-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Clock24Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Clock24Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Clock24Icon, "glaze-clock-24-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClockExclamationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClockExclamationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClockExclamationIcon, "glaze-clock-exclamation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AlarmPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AlarmPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AlarmPlusIcon, "glaze-alarm-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AlarmMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AlarmMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AlarmMinusIcon, "glaze-alarm-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AlarmOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AlarmOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AlarmOffIcon, "glaze-alarm-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HourglassHighIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HourglassHighIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HourglassHighIcon, "glaze-hourglass-high-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HourglassLowIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HourglassLowIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HourglassLowIcon, "glaze-hourglass-low-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HourglassEmptyIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HourglassEmptyIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HourglassEmptyIcon, "glaze-hourglass-empty-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BellMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BellMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BellMinusIcon, "glaze-bell-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BellHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BellHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BellHeartIcon, "glaze-bell-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BellStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BellStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BellStarIcon, "glaze-bell-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BellQuestionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BellQuestionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BellQuestionIcon, "glaze-bell-question-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BellExclamationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BellExclamationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BellExclamationIcon, "glaze-bell-exclamation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BellPauseIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BellPauseIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BellPauseIcon, "glaze-bell-pause-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BellSnoozeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BellSnoozeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BellSnoozeIcon, "glaze-bell-snooze-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BellDollarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BellDollarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BellDollarIcon, "glaze-bell-dollar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AlertHexagonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AlertHexagonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AlertHexagonIcon, "glaze-alert-hexagon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AlertSquareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AlertSquareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AlertSquareIcon, "glaze-alert-square-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UrgentIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UrgentIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UrgentIcon, "glaze-urgent-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SosIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SosIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SosIcon, "glaze-sos-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ProgressCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ProgressCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ProgressCheckIcon, "glaze-progress-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ProgressXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ProgressXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ProgressXIcon, "glaze-progress-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ProgressDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ProgressDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ProgressDownIcon, "glaze-progress-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShoppingCartMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShoppingCartMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShoppingCartMinusIcon, "glaze-shopping-cart-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShoppingCartSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShoppingCartSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShoppingCartSearchIcon, "glaze-shopping-cart-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShoppingCartHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShoppingCartHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShoppingCartHeartIcon, "glaze-shopping-cart-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShoppingCartDollarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShoppingCartDollarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShoppingCartDollarIcon, "glaze-shopping-cart-dollar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShoppingCartShareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShoppingCartShareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShoppingCartShareIcon, "glaze-shopping-cart-share-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShoppingBagPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShoppingBagPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShoppingBagPlusIcon, "glaze-shopping-bag-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShoppingBagXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShoppingBagXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShoppingBagXIcon, "glaze-shopping-bag-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShoppingBagHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShoppingBagHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShoppingBagHeartIcon, "glaze-shopping-bag-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShoppingBagDiscountIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShoppingBagDiscountIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShoppingBagDiscountIcon, "glaze-shopping-bag-discount-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShoppingBagSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShoppingBagSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShoppingBagSearchIcon, "glaze-shopping-bag-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BasketPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BasketPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BasketPlusIcon, "glaze-basket-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BasketXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BasketXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BasketXIcon, "glaze-basket-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BasketHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BasketHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BasketHeartIcon, "glaze-basket-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BasketMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BasketMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BasketMinusIcon, "glaze-basket-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TruckLoadingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TruckLoadingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TruckLoadingIcon, "glaze-truck-loading-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TagPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TagPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TagPlusIcon, "glaze-tag-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TagMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TagMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TagMinusIcon, "glaze-tag-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TagOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TagOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TagOffIcon, "glaze-tag-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DiscountOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DiscountOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DiscountOffIcon, "glaze-discount-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BuildingFactoryIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BuildingFactoryIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BuildingFactoryIcon, "glaze-building-factory-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BuildingFactory2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BuildingFactory2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BuildingFactory2Icon, "glaze-building-factory-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GardenCartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GardenCartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GardenCartIcon, "glaze-garden-cart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShirtSportIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShirtSportIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShirtSportIcon, "glaze-shirt-sport-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class JacketIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<JacketIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<JacketIcon, "glaze-jacket-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ForkliftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ForkliftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ForkliftIcon, "glaze-forklift-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CraneIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CraneIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CraneIcon, "glaze-crane-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PerfumeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PerfumeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PerfumeIcon, "glaze-perfume-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TaxIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TaxIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TaxIcon, "glaze-tax-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PremiumRightsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PremiumRightsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PremiumRightsIcon, "glaze-premium-rights-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CopyrightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CopyrightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CopyrightIcon, "glaze-copyright-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RegisteredIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RegisteredIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RegisteredIcon, "glaze-registered-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TrademarkIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TrademarkIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TrademarkIcon, "glaze-trademark-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CreativeCommonsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CreativeCommonsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CreativeCommonsIcon, "glaze-creative-commons-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class VersionsOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<VersionsOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<VersionsOffIcon, "glaze-versions-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BarcodeOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BarcodeOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BarcodeOffIcon, "glaze-barcode-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyIcon, "glaze-currency-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyCentIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyCentIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyCentIcon, "glaze-currency-cent-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyWonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyWonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyWonIcon, "glaze-currency-won-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyLiraIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyLiraIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyLiraIcon, "glaze-currency-lira-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyRealIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyRealIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyRealIcon, "glaze-currency-real-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyRubelIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyRubelIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyRubelIcon, "glaze-currency-rubel-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyDirhamIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyDirhamIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyDirhamIcon, "glaze-currency-dirham-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyRiyalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyRiyalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyRiyalIcon, "glaze-currency-riyal-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyNairaIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyNairaIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyNairaIcon, "glaze-currency-naira-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyDongIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyDongIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyDongIcon, "glaze-currency-dong-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyKroneSwedishIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyKroneSwedishIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyKroneSwedishIcon, "glaze-currency-krone-swedish-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyBahtIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyBahtIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyBahtIcon, "glaze-currency-baht-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyShekelIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyShekelIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyShekelIcon, "glaze-currency-shekel-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyPesoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyPesoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyPesoIcon, "glaze-currency-peso-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyLitecoinIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyLitecoinIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyLitecoinIcon, "glaze-currency-litecoin-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyDogecoinIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyDogecoinIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyDogecoinIcon, "glaze-currency-dogecoin-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencySolanaIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencySolanaIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencySolanaIcon, "glaze-currency-solana-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurrencyFrankIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurrencyFrankIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurrencyFrankIcon, "glaze-currency-frank-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CoinOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CoinOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CoinOffIcon, "glaze-coin-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CreditCardOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CreditCardOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CreditCardOffIcon, "glaze-credit-card-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ReceiptDollarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ReceiptDollarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ReceiptDollarIcon, "glaze-receipt-dollar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ReceiptEuroIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ReceiptEuroIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ReceiptEuroIcon, "glaze-receipt-euro-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ReceiptPoundIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ReceiptPoundIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ReceiptPoundIcon, "glaze-receipt-pound-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ReceiptYenIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ReceiptYenIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ReceiptYenIcon, "glaze-receipt-yen-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ReceiptRupeeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ReceiptRupeeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ReceiptRupeeIcon, "glaze-receipt-rupee-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ExchangeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ExchangeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ExchangeIcon, "glaze-exchange-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WorldDollarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WorldDollarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WorldDollarIcon, "glaze-world-dollar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GraphIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GraphIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GraphIcon, "glaze-graph-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Percentage25Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Percentage25Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Percentage25Icon, "glaze-percentage-25-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Percentage50Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Percentage50Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Percentage50Icon, "glaze-percentage-50-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Percentage75Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Percentage75Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Percentage75Icon, "glaze-percentage-75-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Percentage100Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Percentage100Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Percentage100Icon, "glaze-percentage-100-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CashEditIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CashEditIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CashEditIcon, "glaze-cash-edit-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhotoXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhotoXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhotoXIcon, "glaze-photo-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhotoCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhotoCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhotoCheckIcon, "glaze-photo-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhotoDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhotoDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhotoDownIcon, "glaze-photo-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhotoUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhotoUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhotoUpIcon, "glaze-photo-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhotoMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhotoMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhotoMinusIcon, "glaze-photo-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhotoStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhotoStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhotoStarIcon, "glaze-photo-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhotoVideoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhotoVideoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhotoVideoIcon, "glaze-photo-video-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhotoAiIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhotoAiIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhotoAiIcon, "glaze-photo-ai-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhotoScanIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhotoScanIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhotoScanIcon, "glaze-photo-scan-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhotoShareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhotoShareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhotoShareIcon, "glaze-photo-share-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CameraOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CameraOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CameraOffIcon, "glaze-camera-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CameraCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CameraCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CameraCheckIcon, "glaze-camera-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CameraXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CameraXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CameraXIcon, "glaze-camera-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CameraStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CameraStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CameraStarIcon, "glaze-camera-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CameraHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CameraHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CameraHeartIcon, "glaze-camera-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CameraSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CameraSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CameraSearchIcon, "glaze-camera-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CameraSelfieIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CameraSelfieIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CameraSelfieIcon, "glaze-camera-selfie-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceCctvIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceCctvIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceCctvIcon, "glaze-device-cctv-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MasksTheaterIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MasksTheaterIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MasksTheaterIcon, "glaze-masks-theater-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PianoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PianoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PianoIcon, "glaze-piano-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GuitarPickIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GuitarPickIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GuitarPickIcon, "glaze-guitar-pick-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MetronomeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MetronomeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MetronomeIcon, "glaze-metronome-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MusicPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MusicPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MusicPlusIcon, "glaze-music-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MusicHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MusicHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MusicHeartIcon, "glaze-music-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MusicSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MusicSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MusicSearchIcon, "glaze-music-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MusicOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MusicOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MusicOffIcon, "glaze-music-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RadioOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RadioOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RadioOffIcon, "glaze-radio-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HeadphonesOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HeadphonesOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HeadphonesOffIcon, "glaze-headphones-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BadgeHdIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BadgeHdIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BadgeHdIcon, "glaze-badge-hd-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Badge4kIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Badge4kIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Badge4kIcon, "glaze-badge-4k-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BadgeAdIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BadgeAdIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BadgeAdIcon, "glaze-badge-ad-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BadgeVrIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BadgeVrIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BadgeVrIcon, "glaze-badge-vr-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RepeatOnceIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RepeatOnceIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RepeatOnceIcon, "glaze-repeat-once-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RepeatOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RepeatOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RepeatOffIcon, "glaze-repeat-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PlaylistXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PlaylistXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PlaylistXIcon, "glaze-playlist-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MovieOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MovieOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MovieOffIcon, "glaze-movie-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PolaroidIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PolaroidIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PolaroidIcon, "glaze-polaroid-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LivePhotoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LivePhotoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LivePhotoIcon, "glaze-live-photo-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ScreenShareOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ScreenShareOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ScreenShareOffIcon, "glaze-screen-share-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RewindBackward5Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RewindBackward5Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RewindBackward5Icon, "glaze-rewind-backward-5-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RewindForward5Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RewindForward5Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RewindForward5Icon, "glaze-rewind-forward-5-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RewindBackward30Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RewindBackward30Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RewindBackward30Icon, "glaze-rewind-backward-30-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RewindForward30Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RewindForward30Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RewindForward30Icon, "glaze-rewind-forward-30-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class VideoMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<VideoMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<VideoMinusIcon, "glaze-video-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceDesktopAnalyticsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceDesktopAnalyticsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceDesktopAnalyticsIcon, "glaze-device-desktop-analytics-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceDesktopCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceDesktopCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceDesktopCheckIcon, "glaze-device-desktop-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceDesktopOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceDesktopOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceDesktopOffIcon, "glaze-device-desktop-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceDesktopPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceDesktopPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceDesktopPlusIcon, "glaze-device-desktop-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceDesktopSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceDesktopSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceDesktopSearchIcon, "glaze-device-desktop-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceDesktopShareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceDesktopShareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceDesktopShareIcon, "glaze-device-desktop-share-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceDesktopUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceDesktopUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceDesktopUpIcon, "glaze-device-desktop-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceDesktopDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceDesktopDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceDesktopDownIcon, "glaze-device-desktop-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceMobileCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceMobileCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceMobileCheckIcon, "glaze-device-mobile-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceMobilePlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceMobilePlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceMobilePlusIcon, "glaze-device-mobile-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceMobileMessageIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceMobileMessageIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceMobileMessageIcon, "glaze-device-mobile-message-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceMobileOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceMobileOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceMobileOffIcon, "glaze-device-mobile-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceMobileSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceMobileSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceMobileSearchIcon, "glaze-device-mobile-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceMobileChargingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceMobileChargingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceMobileChargingIcon, "glaze-device-mobile-charging-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceTvOldIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceTvOldIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceTvOldIcon, "glaze-device-tv-old-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceVisionProIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceVisionProIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceVisionProIcon, "glaze-device-vision-pro-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceRemoteIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceRemoteIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceRemoteIcon, "glaze-device-remote-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceSimIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceSimIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceSimIcon, "glaze-device-sim-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceUsbIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceUsbIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceUsbIcon, "glaze-device-usb-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceLandlinePhoneIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceLandlinePhoneIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceLandlinePhoneIcon, "glaze-device-landline-phone-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceProjectorIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceProjectorIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceProjectorIcon, "glaze-device-projector-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceComputerCameraIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceComputerCameraIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceComputerCameraIcon, "glaze-device-computer-camera-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeviceHeartMonitorIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeviceHeartMonitorIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeviceHeartMonitorIcon, "glaze-device-heart-monitor-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DevicesPcIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DevicesPcIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DevicesPcIcon, "glaze-devices-pc-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Battery2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Battery2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Battery2Icon, "glaze-battery-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Battery3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Battery3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Battery3Icon, "glaze-battery-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BatteryEcoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BatteryEcoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BatteryEcoIcon, "glaze-battery-eco-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BatteryOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BatteryOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BatteryOffIcon, "glaze-battery-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BatteryExclamationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BatteryExclamationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BatteryExclamationIcon, "glaze-battery-exclamation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PlugXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PlugXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PlugXIcon, "glaze-plug-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PlugConnectedXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PlugConnectedXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PlugConnectedXIcon, "glaze-plug-connected-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Wifi1Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Wifi1Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Wifi1Icon, "glaze-wifi-1-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Wifi2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Wifi2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Wifi2Icon, "glaze-wifi-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AntennaBars1Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AntennaBars1Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AntennaBars1Icon, "glaze-antenna-bars-1-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AntennaBars3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AntennaBars3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AntennaBars3Icon, "glaze-antenna-bars-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AntennaBars5Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AntennaBars5Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AntennaBars5Icon, "glaze-antenna-bars-5-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CellSignal5Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CellSignal5Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CellSignal5Icon, "glaze-cell-signal-5-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BluetoothConnectedIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BluetoothConnectedIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BluetoothConnectedIcon, "glaze-bluetooth-connected-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Mouse2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Mouse2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Mouse2Icon, "glaze-mouse-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class KeyboardHideIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<KeyboardHideIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<KeyboardHideIcon, "glaze-keyboard-hide-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RouterOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RouterOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RouterOffIcon, "glaze-router-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MicrowaveIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MicrowaveIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MicrowaveIcon, "glaze-microwave-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BlenderIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BlenderIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BlenderIcon, "glaze-blender-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class OutletIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<OutletIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<OutletIcon, "glaze-outlet-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Lamp2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Lamp2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Lamp2Icon, "glaze-lamp-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SolarPanelIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SolarPanelIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SolarPanelIcon, "glaze-solar-panel-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SolarElectricityIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SolarElectricityIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SolarElectricityIcon, "glaze-solar-electricity-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RechargingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RechargingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RechargingIcon, "glaze-recharging-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PropellerIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PropellerIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PropellerIcon, "glaze-propeller-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DroneIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DroneIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DroneIcon, "glaze-drone-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CarFanIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CarFanIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CarFanIcon, "glaze-car-fan-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ServerSparkIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ServerSparkIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ServerSparkIcon, "glaze-server-spark-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DatabaseHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DatabaseHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DatabaseHeartIcon, "glaze-database-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CodeCircleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CodeCircleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CodeCircleIcon, "glaze-code-circle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PromptIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PromptIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PromptIcon, "glaze-prompt-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BracketsAngleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BracketsAngleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BracketsAngleIcon, "glaze-brackets-angle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ParenthesesIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ParenthesesIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ParenthesesIcon, "glaze-parentheses-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class JsonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<JsonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<JsonIcon, "glaze-json-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HtmlIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HtmlIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HtmlIcon, "glaze-html-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SqlIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SqlIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SqlIcon, "glaze-sql-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MarkdownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MarkdownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MarkdownIcon, "glaze-markdown-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GitPullRequestClosedIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GitPullRequestClosedIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GitPullRequestClosedIcon, "glaze-git-pull-request-closed-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GitPullRequestDraftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GitPullRequestDraftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GitPullRequestDraftIcon, "glaze-git-pull-request-draft-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TestPipe2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TestPipe2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TestPipe2Icon, "glaze-test-pipe-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PackageOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PackageOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PackageOffIcon, "glaze-package-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CubePlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CubePlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CubePlusIcon, "glaze-cube-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Cube3dSphereIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Cube3dSphereIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Cube3dSphereIcon, "glaze-cube-3d-sphere-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CubeUnfoldedIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CubeUnfoldedIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CubeUnfoldedIcon, "glaze-cube-unfolded-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BoxModelIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BoxModelIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BoxModelIcon, "glaze-box-model-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ComponentsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ComponentsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ComponentsIcon, "glaze-components-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AssemblyIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AssemblyIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AssemblyIcon, "glaze-assembly-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AutomationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AutomationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AutomationIcon, "glaze-automation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class NetworkIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<NetworkIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<NetworkIcon, "glaze-network-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LoadBalancerIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LoadBalancerIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LoadBalancerIcon, "glaze-load-balancer-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LambdaIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LambdaIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LambdaIcon, "glaze-lambda-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HttpDeleteIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HttpDeleteIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HttpDeleteIcon, "glaze-http-delete-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HttpPutIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HttpPutIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HttpPutIcon, "glaze-http-put-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HttpPatchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HttpPatchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HttpPatchIcon, "glaze-http-patch-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CodeMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CodeMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CodeMinusIcon, "glaze-code-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CodeOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CodeOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CodeOffIcon, "glaze-code-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DatabasePlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DatabasePlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DatabasePlusIcon, "glaze-database-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DatabaseMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DatabaseMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DatabaseMinusIcon, "glaze-database-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DatabaseXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DatabaseXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DatabaseXIcon, "glaze-database-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DatabaseEditIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DatabaseEditIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DatabaseEditIcon, "glaze-database-edit-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DatabaseShareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DatabaseShareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DatabaseShareIcon, "glaze-database-share-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RelationOneToManyIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RelationOneToManyIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RelationOneToManyIcon, "glaze-relation-one-to-many-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RelationManyToManyIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RelationManyToManyIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RelationManyToManyIcon, "glaze-relation-many-to-many-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HexagonsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HexagonsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HexagonsIcon, "glaze-hexagons-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudNetworkIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudNetworkIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudNetworkIcon, "glaze-cloud-network-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CsvIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CsvIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CsvIcon, "glaze-csv-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AugmentedRealityIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AugmentedRealityIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AugmentedRealityIcon, "glaze-augmented-reality-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class View360Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<View360Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<View360Icon, "glaze-view-360-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MatrixIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MatrixIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MatrixIcon, "glaze-matrix-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TomlIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TomlIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TomlIcon, "glaze-toml-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudCheckIcon, "glaze-cloud-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudXIcon, "glaze-cloud-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudPlusIcon, "glaze-cloud-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudMinusIcon, "glaze-cloud-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudSearchIcon, "glaze-cloud-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudShareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudShareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudShareIcon, "glaze-cloud-share-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudExclamationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudExclamationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudExclamationIcon, "glaze-cloud-exclamation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudStarIcon, "glaze-cloud-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudHeartIcon, "glaze-cloud-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudQuestionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudQuestionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudQuestionIcon, "glaze-cloud-question-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudPinIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudPinIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudPinIcon, "glaze-cloud-pin-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudDownIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudDownIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudDownIcon, "glaze-cloud-down-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudUpIcon, "glaze-cloud-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudDollarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudDollarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudDollarIcon, "glaze-cloud-dollar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CloudPauseIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CloudPauseIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CloudPauseIcon, "glaze-cloud-pause-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class StackPushIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<StackPushIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<StackPushIcon, "glaze-stack-push-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class StackPopIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<StackPopIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<StackPopIcon, "glaze-stack-pop-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class StackFrontIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<StackFrontIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<StackFrontIcon, "glaze-stack-front-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class StackBackIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<StackBackIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<StackBackIcon, "glaze-stack-back-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class StackMiddleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<StackMiddleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<StackMiddleIcon, "glaze-stack-middle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AiIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AiIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AiIcon, "glaze-ai-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RobotFaceIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RobotFaceIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RobotFaceIcon, "glaze-robot-face-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartDots3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartDots3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartDots3Icon, "glaze-chart-dots-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TextScan2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TextScan2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TextScan2Icon, "glaze-text-scan-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class InputAiIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<InputAiIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<InputAiIcon, "glaze-input-ai-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FileAiIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FileAiIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FileAiIcon, "glaze-file-ai-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CircuitBulbIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CircuitBulbIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CircuitBulbIcon, "glaze-circuit-bulb-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CrystalBallIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CrystalBallIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CrystalBallIcon, "glaze-crystal-ball-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WandOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WandOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WandOffIcon, "glaze-wand-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UserHexagonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UserHexagonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UserHexagonIcon, "glaze-user-hexagon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MagnetIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MagnetIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MagnetIcon, "glaze-magnet-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Hexagon3dIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Hexagon3dIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Hexagon3dIcon, "glaze-hexagon-3d-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldIcon, "glaze-shield-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldPlusIcon, "glaze-shield-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldMinusIcon, "glaze-shield-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldOffIcon, "glaze-shield-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldSearchIcon, "glaze-shield-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldStarIcon, "glaze-shield-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldHeartIcon, "glaze-shield-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldExclamationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldExclamationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldExclamationIcon, "glaze-shield-exclamation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldQuestionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldQuestionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldQuestionIcon, "glaze-shield-question-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldBoltIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldBoltIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldBoltIcon, "glaze-shield-bolt-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldCodeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldCodeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldCodeIcon, "glaze-shield-code-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldDollarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldDollarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldDollarIcon, "glaze-shield-dollar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldPinIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldPinIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldPinIcon, "glaze-shield-pin-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShieldCheckeredIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShieldCheckeredIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShieldCheckeredIcon, "glaze-shield-checkered-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LockCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LockCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LockCheckIcon, "glaze-lock-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LockXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LockXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LockXIcon, "glaze-lock-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LockHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LockHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LockHeartIcon, "glaze-lock-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LockStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LockStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LockStarIcon, "glaze-lock-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LockOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LockOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LockOffIcon, "glaze-lock-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LockPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LockPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LockPlusIcon, "glaze-lock-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LockExclamationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LockExclamationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LockExclamationIcon, "glaze-lock-exclamation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BiohazardIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BiohazardIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BiohazardIcon, "glaze-biohazard-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RadioactiveIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RadioactiveIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RadioactiveIcon, "glaze-radioactive-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SkullIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SkullIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SkullIcon, "glaze-skull-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BombIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BombIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BombIcon, "glaze-bomb-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FireExtinguisherIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FireExtinguisherIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FireExtinguisherIcon, "glaze-fire-extinguisher-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FireHydrantIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FireHydrantIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FireHydrantIcon, "glaze-fire-hydrant-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FiretruckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FiretruckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FiretruckIcon, "glaze-firetruck-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BarrierBlockIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BarrierBlockIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BarrierBlockIcon, "glaze-barrier-block-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TrafficConeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TrafficConeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TrafficConeIcon, "glaze-traffic-cone-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EyeCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EyeCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EyeCheckIcon, "glaze-eye-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EyeXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EyeXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EyeXIcon, "glaze-eye-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EyeSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EyeSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EyeSearchIcon, "glaze-eye-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EyeEditIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EyeEditIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EyeEditIcon, "glaze-eye-edit-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EyeHeartIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EyeHeartIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EyeHeartIcon, "glaze-eye-heart-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EyeExclamationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EyeExclamationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EyeExclamationIcon, "glaze-eye-exclamation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EyeClosedIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EyeClosedIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EyeClosedIcon, "glaze-eye-closed-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HelmetIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HelmetIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HelmetIcon, "glaze-helmet-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BuildingArchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BuildingArchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BuildingArchIcon, "glaze-building-arch-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BuildingChurchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BuildingChurchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BuildingChurchIcon, "glaze-building-church-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BuildingMosqueIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BuildingMosqueIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BuildingMosqueIcon, "glaze-building-mosque-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BuildingPavilionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BuildingPavilionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BuildingPavilionIcon, "glaze-building-pavilion-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BuildingTunnelIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BuildingTunnelIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BuildingTunnelIcon, "glaze-building-tunnel-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BuildingAirportIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BuildingAirportIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BuildingAirportIcon, "glaze-building-airport-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BuildingWindTurbineIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BuildingWindTurbineIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BuildingWindTurbineIcon, "glaze-building-wind-turbine-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BuildingEstateIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BuildingEstateIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BuildingEstateIcon, "glaze-building-estate-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BuildingPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BuildingPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BuildingPlusIcon, "glaze-building-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FerryIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FerryIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FerryIcon, "glaze-ferry-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SpeedboatIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SpeedboatIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SpeedboatIcon, "glaze-speedboat-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TractorIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TractorIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TractorIcon, "glaze-tractor-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CarCrashIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CarCrashIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CarCrashIcon, "glaze-car-crash-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CarTurbineIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CarTurbineIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CarTurbineIcon, "glaze-car-turbine-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RollercoasterIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RollercoasterIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RollercoasterIcon, "glaze-rollercoaster-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ElevatorIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ElevatorIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ElevatorIcon, "glaze-elevator-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EscalatorIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EscalatorIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EscalatorIcon, "glaze-escalator-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EscalatorUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EscalatorUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EscalatorUpIcon, "glaze-escalator-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class StairsUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<StairsUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<StairsUpIcon, "glaze-stairs-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HelicopterLandingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HelicopterLandingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HelicopterLandingIcon, "glaze-helicopter-landing-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PlaneInflightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PlaneInflightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PlaneInflightIcon, "glaze-plane-inflight-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ParachuteIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ParachuteIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ParachuteIcon, "glaze-parachute-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RocketOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RocketOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RocketOffIcon, "glaze-rocket-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class UfoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<UfoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<UfoIcon, "glaze-ufo-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RvTruckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RvTruckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RvTruckIcon, "glaze-rv-truck-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HorseIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HorseIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HorseIcon, "glaze-horse-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FenceIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FenceIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FenceIcon, "glaze-fence-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FountainIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FountainIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FountainIcon, "glaze-fountain-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EngineIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EngineIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EngineIcon, "glaze-engine-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ParkingCircleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ParkingCircleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ParkingCircleIcon, "glaze-parking-circle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AirBalloonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AirBalloonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AirBalloonIcon, "glaze-air-balloon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BusOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BusOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BusOffIcon, "glaze-bus-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SleighIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SleighIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SleighIcon, "glaze-sleigh-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AerialLiftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AerialLiftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AerialLiftIcon, "glaze-aerial-lift-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Plant2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Plant2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Plant2Icon, "glaze-plant-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Clover2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Clover2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Clover2Icon, "glaze-clover-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Leaf2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Leaf2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Leaf2Icon, "glaze-leaf-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GrowthIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GrowthIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GrowthIcon, "glaze-growth-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PumpkinScaryIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PumpkinScaryIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PumpkinScaryIcon, "glaze-pumpkin-scary-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BatIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BatIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BatIcon, "glaze-bat-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeerIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeerIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeerIcon, "glaze-deer-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PigIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PigIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PigIcon, "glaze-pig-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DogBowlIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DogBowlIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DogBowlIcon, "glaze-dog-bowl-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MeteorIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MeteorIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MeteorIcon, "glaze-meteor-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MistIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MistIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MistIcon, "glaze-mist-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Sunset2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Sunset2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Sunset2Icon, "glaze-sunset-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DropletsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DropletsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DropletsIcon, "glaze-droplets-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DropletOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DropletOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DropletOffIcon, "glaze-droplet-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SnowflakeOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SnowflakeOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SnowflakeOffIcon, "glaze-snowflake-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SeedlingOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SeedlingOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SeedlingOffIcon, "glaze-seedling-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FlowerOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FlowerOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FlowerOffIcon, "glaze-flower-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WindmillIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WindmillIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WindmillIcon, "glaze-windmill-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HorseshoeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HorseshoeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HorseshoeIcon, "glaze-horseshoe-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZodiacAriesIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZodiacAriesIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZodiacAriesIcon, "glaze-zodiac-aries-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZodiacTaurusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZodiacTaurusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZodiacTaurusIcon, "glaze-zodiac-taurus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZodiacGeminiIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZodiacGeminiIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZodiacGeminiIcon, "glaze-zodiac-gemini-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZodiacCancerIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZodiacCancerIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZodiacCancerIcon, "glaze-zodiac-cancer-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZodiacLeoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZodiacLeoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZodiacLeoIcon, "glaze-zodiac-leo-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZodiacVirgoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZodiacVirgoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZodiacVirgoIcon, "glaze-zodiac-virgo-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZodiacLibraIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZodiacLibraIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZodiacLibraIcon, "glaze-zodiac-libra-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZodiacScorpioIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZodiacScorpioIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZodiacScorpioIcon, "glaze-zodiac-scorpio-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZodiacSagittariusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZodiacSagittariusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZodiacSagittariusIcon, "glaze-zodiac-sagittarius-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZodiacCapricornIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZodiacCapricornIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZodiacCapricornIcon, "glaze-zodiac-capricorn-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZodiacAquariusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZodiacAquariusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZodiacAquariusIcon, "glaze-zodiac-aquarius-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ZodiacPiscesIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ZodiacPiscesIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ZodiacPiscesIcon, "glaze-zodiac-pisces-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SunOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SunOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SunOffIcon, "glaze-sun-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SunElectricityIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SunElectricityIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SunElectricityIcon, "glaze-sun-electricity-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MoonOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MoonOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MoonOffIcon, "glaze-moon-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TemperaturePlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TemperaturePlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TemperaturePlusIcon, "glaze-temperature-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TemperatureMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TemperatureMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TemperatureMinusIcon, "glaze-temperature-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SnowboardingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SnowboardingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SnowboardingIcon, "glaze-snowboarding-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WindOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WindOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WindOffIcon, "glaze-wind-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BowlSpoonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BowlSpoonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BowlSpoonIcon, "glaze-bowl-spoon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BowlChopsticksIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BowlChopsticksIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BowlChopsticksIcon, "glaze-bowl-chopsticks-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MelonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MelonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MelonIcon, "glaze-melon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MilkshakeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MilkshakeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MilkshakeIcon, "glaze-milkshake-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BubbleTeaIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BubbleTeaIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BubbleTeaIcon, "glaze-bubble-tea-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TeapotIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TeapotIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TeapotIcon, "glaze-teapot-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MugIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MugIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MugIcon, "glaze-mug-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GlassChampagneIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GlassChampagneIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GlassChampagneIcon, "glaze-glass-champagne-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GlassGinIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GlassGinIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GlassGinIcon, "glaze-glass-gin-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EggFriedIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EggFriedIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EggFriedIcon, "glaze-egg-fried-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GrillForkIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GrillForkIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GrillForkIcon, "glaze-grill-fork-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GrillSpatulaIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GrillSpatulaIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GrillSpatulaIcon, "glaze-grill-spatula-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Lemon2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Lemon2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Lemon2Icon, "glaze-lemon-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LadleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LadleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LadleIcon, "glaze-ladle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BladeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BladeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BladeIcon, "glaze-blade-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ToolsKitchen3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ToolsKitchen3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ToolsKitchen3Icon, "glaze-tools-kitchen-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SaltIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SaltIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SaltIcon, "glaze-salt-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CandleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CandleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CandleIcon, "glaze-candle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CoffeeOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CoffeeOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CoffeeOffIcon, "glaze-coffee-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DumplingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DumplingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DumplingIcon, "glaze-dumpling-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class EggsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<EggsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<EggsIcon, "glaze-eggs-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class StarfruitIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<StarfruitIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<StarfruitIcon, "glaze-starfruit-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class VaccineBottleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<VaccineBottleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<VaccineBottleIcon, "glaze-vaccine-bottle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class VirusSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<VirusSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<VirusSearchIcon, "glaze-virus-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class VirusOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<VirusOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<VirusOffIcon, "glaze-virus-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HospitalCircleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HospitalCircleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HospitalCircleIcon, "glaze-hospital-circle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RibbonHealthIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RibbonHealthIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RibbonHealthIcon, "glaze-ribbon-health-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FaceMaskIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FaceMaskIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FaceMaskIcon, "glaze-face-mask-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HealthRecognitionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HealthRecognitionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HealthRecognitionIcon, "glaze-health-recognition-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BodyScanIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BodyScanIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BodyScanIcon, "glaze-body-scan-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MedicineSyrupIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MedicineSyrupIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MedicineSyrupIcon, "glaze-medicine-syrup-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DisabledIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DisabledIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DisabledIcon, "glaze-disabled-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CrutchesIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CrutchesIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CrutchesIcon, "glaze-crutches-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ToiletPaperIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ToiletPaperIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ToiletPaperIcon, "glaze-toilet-paper-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BleachIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BleachIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BleachIcon, "glaze-bleach-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SmokingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SmokingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SmokingIcon, "glaze-smoking-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SmokingNoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SmokingNoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SmokingNoIcon, "glaze-smoking-no-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CannabisIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CannabisIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CannabisIcon, "glaze-cannabis-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HeartBrokenIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HeartBrokenIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HeartBrokenIcon, "glaze-heart-broken-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HeartCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HeartCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HeartCheckIcon, "glaze-heart-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HeartXIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HeartXIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HeartXIcon, "glaze-heart-x-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HeartMinusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HeartMinusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HeartMinusIcon, "glaze-heart-minus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HeartSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HeartSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HeartSearchIcon, "glaze-heart-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HeartShareIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HeartShareIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HeartShareIcon, "glaze-heart-share-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HeartBoltIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HeartBoltIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HeartBoltIcon, "glaze-heart-bolt-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RazorElectricIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RazorElectricIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RazorElectricIcon, "glaze-razor-electric-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RazorIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RazorIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RazorIcon, "glaze-razor-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WashIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WashIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WashIcon, "glaze-wash-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WashHandIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WashHandIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WashHandIcon, "glaze-wash-hand-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DentalBrokenIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DentalBrokenIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DentalBrokenIcon, "glaze-dental-broken-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Dna2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Dna2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Dna2Icon, "glaze-dna-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HandSanitizerIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HandSanitizerIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HandSanitizerIcon, "glaze-hand-sanitizer-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PhysotherapistIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PhysotherapistIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PhysotherapistIcon, "glaze-physotherapist-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PlayBasketballIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PlayBasketballIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PlayBasketballIcon, "glaze-play-basketball-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PlayVolleyballIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PlayVolleyballIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PlayVolleyballIcon, "glaze-play-volleyball-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class JumpRopeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<JumpRopeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<JumpRopeIcon, "glaze-jump-rope-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GymnasticsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GymnasticsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GymnasticsIcon, "glaze-gymnastics-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CricketIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CricketIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CricketIcon, "glaze-cricket-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CurlingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CurlingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CurlingIcon, "glaze-curling-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RollerSkatingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RollerSkatingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RollerSkatingIcon, "glaze-roller-skating-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BowIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BowIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BowIcon, "glaze-bow-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChessIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChessIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChessIcon, "glaze-chess-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChessKingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChessKingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChessKingIcon, "glaze-chess-king-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChessQueenIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChessQueenIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChessQueenIcon, "glaze-chess-queen-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChessKnightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChessKnightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChessKnightIcon, "glaze-chess-knight-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChessBishopIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChessBishopIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChessBishopIcon, "glaze-chess-bishop-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChessRookIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChessRookIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChessRookIcon, "glaze-chess-rook-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DiceIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DiceIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DiceIcon, "glaze-dice-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Dice1Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Dice1Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Dice1Icon, "glaze-dice-1-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Dice2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Dice2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Dice2Icon, "glaze-dice-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Dice3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Dice3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Dice3Icon, "glaze-dice-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Dice4Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Dice4Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Dice4Icon, "glaze-dice-4-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Dice5Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Dice5Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Dice5Icon, "glaze-dice-5-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Dice6Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Dice6Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Dice6Icon, "glaze-dice-6-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PlayCardStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PlayCardStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PlayCardStarIcon, "glaze-play-card-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Puzzle2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Puzzle2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Puzzle2Icon, "glaze-puzzle-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LegoIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LegoIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LegoIcon, "glaze-lego-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class JokerIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<JokerIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<JokerIcon, "glaze-joker-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BalloonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BalloonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BalloonIcon, "glaze-balloon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ScubaDivingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ScubaDivingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ScubaDivingIcon, "glaze-scuba-diving-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ScubaMaskIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ScubaMaskIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ScubaMaskIcon, "glaze-scuba-mask-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MonkeybarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MonkeybarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MonkeybarIcon, "glaze-monkeybar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GoGameIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GoGameIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GoGameIcon, "glaze-go-game-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PoolOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PoolOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PoolOffIcon, "glaze-pool-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BilliardsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BilliardsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BilliardsIcon, "glaze-billiards-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AwardOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AwardOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AwardOffIcon, "glaze-award-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LaurelWreathIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LaurelWreathIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LaurelWreathIcon, "glaze-laurel-wreath-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LaurelWreath1Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LaurelWreath1Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LaurelWreath1Icon, "glaze-laurel-wreath-1-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FidgetSpinnerIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FidgetSpinnerIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FidgetSpinnerIcon, "glaze-fidget-spinner-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TrophyOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TrophyOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TrophyOffIcon, "glaze-trophy-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClubsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClubsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClubsIcon, "glaze-clubs-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SpadeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SpadeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SpadeIcon, "glaze-spade-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DiamondsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DiamondsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DiamondsIcon, "glaze-diamonds-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LadderIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LadderIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LadderIcon, "glaze-ladder-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AxeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AxeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AxeIcon, "glaze-axe-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShovelIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShovelIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShovelIcon, "glaze-shovel-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PickIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PickIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PickIcon, "glaze-pick-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class NutIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<NutIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<NutIcon, "glaze-nut-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BackhoeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BackhoeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BackhoeIcon, "glaze-backhoe-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BulldozerIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BulldozerIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BulldozerIcon, "glaze-bulldozer-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BarrelIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BarrelIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BarrelIcon, "glaze-barrel-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SockIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SockIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SockIcon, "glaze-sock-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChristmasTreeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChristmasTreeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChristmasTreeIcon, "glaze-christmas-tree-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChristmasBallIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChristmasBallIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChristmasBallIcon, "glaze-christmas-ball-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MenorahIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MenorahIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MenorahIcon, "glaze-menorah-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CrossIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CrossIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CrossIcon, "glaze-cross-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class JewishStarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<JewishStarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<JewishStarIcon, "glaze-jewish-star-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class OmIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<OmIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<OmIcon, "glaze-om-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BibleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BibleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BibleIcon, "glaze-bible-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class YinYangIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<YinYangIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<YinYangIcon, "glaze-yin-yang-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PeaceIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PeaceIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PeaceIcon, "glaze-peace-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Flag2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Flag2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Flag2Icon, "glaze-flag-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Flag3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Flag3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Flag3Icon, "glaze-flag-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FlagOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FlagOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FlagOffIcon, "glaze-flag-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FlagCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FlagCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FlagCheckIcon, "glaze-flag-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class FlagPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<FlagPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<FlagPlusIcon, "glaze-flag-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LighterIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LighterIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LighterIcon, "glaze-lighter-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MatchstickIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MatchstickIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MatchstickIcon, "glaze-matchstick-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DeskIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DeskIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DeskIcon, "glaze-desk-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChairDirectorIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChairDirectorIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChairDirectorIcon, "glaze-chair-director-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Armchair2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Armchair2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Armchair2Icon, "glaze-armchair-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ClothesRackIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ClothesRackIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ClothesRackIcon, "glaze-clothes-rack-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class IroningIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<IroningIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<IroningIcon, "glaze-ironing-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class DiaperIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<DiaperIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<DiaperIcon, "glaze-diaper-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HorseToyIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HorseToyIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HorseToyIcon, "glaze-horse-toy-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PooIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PooIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PooIcon, "glaze-poo-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GraveIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GraveIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GraveIcon, "glaze-grave-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CoffinIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CoffinIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CoffinIcon, "glaze-coffin-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AlienIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AlienIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AlienIcon, "glaze-alien-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LifebuoyOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LifebuoyOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LifebuoyOffIcon, "glaze-lifebuoy-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PicnicTableIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PicnicTableIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PicnicTableIcon, "glaze-picnic-table-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class WallIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<WallIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<WallIcon, "glaze-wall-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CarCraneIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CarCraneIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CarCraneIcon, "glaze-car-crane-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ConeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ConeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ConeIcon, "glaze-cone-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Hanger2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Hanger2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Hanger2Icon, "glaze-hanger-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Certificate2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Certificate2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Certificate2Icon, "glaze-certificate-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChalkboardTeacherIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChalkboardTeacherIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChalkboardTeacherIcon, "glaze-chalkboard-teacher-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Ruler2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Ruler2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Ruler2Icon, "glaze-ruler-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Ruler3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Ruler3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Ruler3Icon, "glaze-ruler-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GeometryIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GeometryIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GeometryIcon, "glaze-geometry-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AbacusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AbacusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AbacusIcon, "glaze-abacus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Flask2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Flask2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Flask2Icon, "glaze-flask-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MathPiIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MathPiIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MathPiIcon, "glaze-math-pi-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MathIntegralIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MathIntegralIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MathIntegralIcon, "glaze-math-integral-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class OmegaIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<OmegaIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<OmegaIcon, "glaze-omega-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AlphaIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AlphaIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AlphaIcon, "glaze-alpha-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BetaIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BetaIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BetaIcon, "glaze-beta-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class VocabularyIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<VocabularyIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<VocabularyIcon, "glaze-vocabulary-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LanguageKatakanaIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LanguageKatakanaIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LanguageKatakanaIcon, "glaze-language-katakana-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AlphabetGreekIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AlphabetGreekIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AlphabetGreekIcon, "glaze-alphabet-greek-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AlphabetArabicIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AlphabetArabicIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AlphabetArabicIcon, "glaze-alphabet-arabic-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AlphabetCyrillicIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AlphabetCyrillicIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AlphabetCyrillicIcon, "glaze-alphabet-cyrillic-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BookDownloadIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BookDownloadIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BookDownloadIcon, "glaze-book-download-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BookOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BookOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BookOffIcon, "glaze-book-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MicroscopeOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MicroscopeOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MicroscopeOffIcon, "glaze-microscope-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class MathAvgIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<MathAvgIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<MathAvgIcon, "glaze-math-avg-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RulerOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RulerOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RulerOffIcon, "glaze-ruler-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Percentage66Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Percentage66Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Percentage66Icon, "glaze-percentage-66-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TallymarksIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TallymarksIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TallymarksIcon, "glaze-tallymarks-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayersIntersectIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayersIntersectIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayersIntersectIcon, "glaze-layers-intersect-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayersUnionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayersUnionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayersUnionIcon, "glaze-layers-union-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayersSubtractIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayersSubtractIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayersSubtractIcon, "glaze-layers-subtract-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayersDifferenceIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayersDifferenceIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayersDifferenceIcon, "glaze-layers-difference-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayersLinkedIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayersLinkedIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayersLinkedIcon, "glaze-layers-linked-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SprayIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SprayIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SprayIcon, "glaze-spray-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ColorFilterIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ColorFilterIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ColorFilterIcon, "glaze-color-filter-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BlendModeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BlendModeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BlendModeIcon, "glaze-blend-mode-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class GradienterIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<GradienterIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GradienterIcon, "glaze-gradienter-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TransformIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TransformIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TransformIcon, "glaze-transform-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutAlignLeftIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutAlignLeftIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutAlignLeftIcon, "glaze-layout-align-left-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutAlignCenterIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutAlignCenterIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutAlignCenterIcon, "glaze-layout-align-center-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutAlignRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutAlignRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutAlignRightIcon, "glaze-layout-align-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutAlignTopIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutAlignTopIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutAlignTopIcon, "glaze-layout-align-top-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutAlignMiddleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutAlignMiddleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutAlignMiddleIcon, "glaze-layout-align-middle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutAlignBottomIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutAlignBottomIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutAlignBottomIcon, "glaze-layout-align-bottom-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutDistributeHorizontalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutDistributeHorizontalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutDistributeHorizontalIcon, "glaze-layout-distribute-horizontal-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LayoutDistributeVerticalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LayoutDistributeVerticalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LayoutDistributeVerticalIcon, "glaze-layout-distribute-vertical-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BorderRadiusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BorderRadiusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BorderRadiusIcon, "glaze-border-radius-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BorderAllIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BorderAllIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BorderAllIcon, "glaze-border-all-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BorderStyleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BorderStyleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BorderStyleIcon, "glaze-border-style-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BoxPaddingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BoxPaddingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BoxPaddingIcon, "glaze-box-padding-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BoxMarginIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BoxMarginIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BoxMarginIcon, "glaze-box-margin-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TextWrapIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TextWrapIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TextWrapIcon, "glaze-text-wrap-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TextResizeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TextResizeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TextResizeIcon, "glaze-text-resize-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TextColorIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TextColorIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TextColorIcon, "glaze-text-color-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TextPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TextPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TextPlusIcon, "glaze-text-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SubscriptIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SubscriptIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SubscriptIcon, "glaze-subscript-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SuperscriptIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SuperscriptIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SuperscriptIcon, "glaze-superscript-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class H1Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<H1Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<H1Icon, "glaze-h-1-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class H2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<H2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<H2Icon, "glaze-h-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class H3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<H3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<H3Icon, "glaze-h-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LetterSpacingIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LetterSpacingIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LetterSpacingIcon, "glaze-letter-spacing-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LineHeightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LineHeightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LineHeightIcon, "glaze-line-height-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PilcrowIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PilcrowIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PilcrowIcon, "glaze-pilcrow-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BlockquoteIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BlockquoteIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BlockquoteIcon, "glaze-blockquote-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ListLettersIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ListLettersIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ListLettersIcon, "glaze-list-letters-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BaselineIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BaselineIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BaselineIcon, "glaze-baseline-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class KerningIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<KerningIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<KerningIcon, "glaze-kerning-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PageBreakIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PageBreakIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PageBreakIcon, "glaze-page-break-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TableExportIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TableExportIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TableExportIcon, "glaze-table-export-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TableImportIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TableImportIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TableImportIcon, "glaze-table-import-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TableOptionsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TableOptionsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TableOptionsIcon, "glaze-table-options-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TableColumnIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TableColumnIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TableColumnIcon, "glaze-table-column-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TableRowIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TableRowIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TableRowIcon, "glaze-table-row-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RowInsertBottomIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RowInsertBottomIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RowInsertBottomIcon, "glaze-row-insert-bottom-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ColumnInsertRightIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ColumnInsertRightIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ColumnInsertRightIcon, "glaze-column-insert-right-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ColumnRemoveIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ColumnRemoveIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ColumnRemoveIcon, "glaze-column-remove-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RowRemoveIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RowRemoveIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RowRemoveIcon, "glaze-row-remove-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class IconsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<IconsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<IconsIcon, "glaze-icons-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PerspectiveIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PerspectiveIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PerspectiveIcon, "glaze-perspective-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ShadowIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ShadowIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ShadowIcon, "glaze-shadow-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Sticker2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Sticker2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Sticker2Icon, "glaze-sticker-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SphereIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SphereIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SphereIcon, "glaze-sphere-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CylinderIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CylinderIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CylinderIcon, "glaze-cylinder-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PyramidIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PyramidIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PyramidIcon, "glaze-pyramid-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HexagonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HexagonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HexagonIcon, "glaze-hexagon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PentagonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PentagonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PentagonIcon, "glaze-pentagon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class OctagonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<OctagonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<OctagonIcon, "glaze-octagon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TriangleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TriangleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TriangleIcon, "glaze-triangle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class OvalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<OvalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<OvalIcon, "glaze-oval-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class PolygonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<PolygonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<PolygonIcon, "glaze-polygon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RectangleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RectangleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RectangleIcon, "glaze-rectangle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class VectorTriangleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<VectorTriangleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<VectorTriangleIcon, "glaze-vector-triangle-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class LineIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<LineIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<LineIcon, "glaze-line-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SliceIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SliceIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SliceIcon, "glaze-slice-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ScribbleIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ScribbleIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ScribbleIcon, "glaze-scribble-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BackgroundIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BackgroundIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BackgroundIcon, "glaze-background-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TextureIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TextureIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TextureIcon, "glaze-texture-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RulerMeasure2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RulerMeasure2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RulerMeasure2Icon, "glaze-ruler-measure-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class BrushOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<BrushOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<BrushOffIcon, "glaze-brush-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ColorSwatchOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ColorSwatchOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ColorSwatchOffIcon, "glaze-color-swatch-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CropLandscapeIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CropLandscapeIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CropLandscapeIcon, "glaze-crop-landscape-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class CropPortraitIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<CropPortraitIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<CropPortraitIcon, "glaze-crop-portrait-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SpacingHorizontalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SpacingHorizontalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SpacingHorizontalIcon, "glaze-spacing-horizontal-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SpacingVerticalIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SpacingVerticalIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SpacingVerticalIcon, "glaze-spacing-vertical-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TextCaptionIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TextCaptionIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TextCaptionIcon, "glaze-text-caption-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TextSpellcheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TextSpellcheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TextSpellcheckIcon, "glaze-text-spellcheck-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TextDirectionRtlIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TextDirectionRtlIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TextDirectionRtlIcon, "glaze-text-direction-rtl-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartArcsIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartArcsIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartArcsIcon, "glaze-chart-arcs-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartAreaLineIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartAreaLineIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartAreaLineIcon, "glaze-chart-area-line-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartColumnIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartColumnIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartColumnIcon, "glaze-chart-column-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartScatterIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartScatterIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartScatterIcon, "glaze-chart-scatter-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartTreemapIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartTreemapIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartTreemapIcon, "glaze-chart-treemap-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartSankeyIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartSankeyIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartSankeyIcon, "glaze-chart-sankey-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartDonut3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartDonut3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartDonut3Icon, "glaze-chart-donut-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartPie3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartPie3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartPie3Icon, "glaze-chart-pie-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartPie4Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartPie4Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartPie4Icon, "glaze-chart-pie-4-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartInfographicIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartInfographicIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartInfographicIcon, "glaze-chart-infographic-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartCohortIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartCohortIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartCohortIcon, "glaze-chart-cohort-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartBarPopularIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartBarPopularIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartBarPopularIcon, "glaze-chart-bar-popular-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ChartCirclesIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ChartCirclesIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ChartCirclesIcon, "glaze-chart-circles-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TimelineEventIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TimelineEventIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TimelineEventIcon, "glaze-timeline-event-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ReportSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ReportSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ReportSearchIcon, "glaze-report-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SortAscendingLettersIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SortAscendingLettersIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SortAscendingLettersIcon, "glaze-sort-ascending-letters-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SortDescendingLettersIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SortDescendingLettersIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SortDescendingLettersIcon, "glaze-sort-descending-letters-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SortAscendingNumbersIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SortAscendingNumbersIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SortAscendingNumbersIcon, "glaze-sort-ascending-numbers-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SortDescendingNumbersIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SortDescendingNumbersIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SortDescendingNumbersIcon, "glaze-sort-descending-numbers-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SortAZIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SortAZIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SortAZIcon, "glaze-sort-a-z-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Sort09Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Sort09Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Sort09Icon, "glaze-sort-0-9-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TrendingUp2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TrendingUp2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TrendingUp2Icon, "glaze-trending-up-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class TrendingUp3Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<TrendingUp3Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<TrendingUp3Icon, "glaze-trending-up-3-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ArrowWaveRightUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ArrowWaveRightUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ArrowWaveRightUpIcon, "glaze-arrow-wave-right-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RadarIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RadarIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RadarIcon, "glaze-radar-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AbacusOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AbacusOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AbacusOffIcon, "glaze-abacus-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class Settings2Icon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<Settings2Icon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<Settings2Icon, "glaze-settings-2-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SettingsAutomationIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SettingsAutomationIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SettingsAutomationIcon, "glaze-settings-automation-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SettingsBoltIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SettingsBoltIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SettingsBoltIcon, "glaze-settings-bolt-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SettingsCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SettingsCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SettingsCheckIcon, "glaze-settings-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SettingsUpIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SettingsUpIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SettingsUpIcon, "glaze-settings-up-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SettingsOffIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SettingsOffIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SettingsOffIcon, "glaze-settings-off-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AdjustmentsPlusIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AdjustmentsPlusIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AdjustmentsPlusIcon, "glaze-adjustments-plus-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AdjustmentsSearchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AdjustmentsSearchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AdjustmentsSearchIcon, "glaze-adjustments-search-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class AdjustmentsCheckIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<AdjustmentsCheckIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<AdjustmentsCheckIcon, "glaze-adjustments-check-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class SwitchIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<SwitchIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<SwitchIcon, "glaze-switch-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class HelpHexagonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<HelpHexagonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<HelpHexagonIcon, "glaze-help-hexagon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class InfoHexagonIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<InfoHexagonIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<InfoHexagonIcon, "glaze-info-hexagon-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class KeyframesIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<KeyframesIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<KeyframesIcon, "glaze-keyframes-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class ManualGearboxIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<ManualGearboxIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<ManualGearboxIcon, "glaze-manual-gearbox-icon", never, {}, {}, never, never, true, never>;
+}
+export declare class RotateDotIcon extends GlazeTile {
+  static ɵfac: i0.ɵɵFactoryDeclaration<RotateDotIcon, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<RotateDotIcon, "glaze-rotate-dot-icon", never, {}, {}, never, never, true, never>;
+}

@@ -1,0 +1,1 @@
+export default {"name":"divide","hue":"indigo","style":"stroke","body":"<circle cx=\"12\" cy=\"6\" r=\"1\" fill=\"#fff\" /> <circle cx=\"12\" cy=\"18\" r=\"1\" fill=\"#fff\" /> <path d=\"M5 12l14 0\" />","category":"Interface","tags":["separate","element","multiple","apart","separator","parts"],"label":"Divide"};

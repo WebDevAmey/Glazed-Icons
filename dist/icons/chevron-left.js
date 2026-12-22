@@ -1,0 +1,1 @@
+export default {"name":"chevron-left","hue":"blue","style":"stroke","body":"<path d=\"M15 6l-6 6l6 6\" />","category":"Navigation","tags":["move","previous","back","direction"],"label":"Chevron left"};

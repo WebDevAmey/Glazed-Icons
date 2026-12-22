@@ -1,0 +1,1 @@
+export default {"name":"chart-cohort","hue":"indigo","style":"stroke","body":"<path d=\"M3 9h18v-6h-18v18h6v-18\" /> <path d=\"M3 15h12v-12\" />","category":"Analytics","tags":["analytics","group","data","visualization","statistics","cluster","demographic","analysis"],"label":"Chart cohort"};

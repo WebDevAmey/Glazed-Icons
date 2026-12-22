@@ -1,0 +1,1 @@
+export default {"name":"exclamation-mark","hue":"red","style":"stroke","body":"<path d=\"M12 19v.01\" /> <path d=\"M12 15v-10\" />","category":"Interface","tags":["warning","caution","alert","danger"],"label":"Exclamation mark","thin":true};

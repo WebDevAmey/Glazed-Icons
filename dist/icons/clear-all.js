@@ -1,0 +1,1 @@
+export default {"name":"clear-all","hue":"violet","style":"stroke","body":"<path d=\"M8 6h12\" /> <path d=\"M6 12h12\" /> <path d=\"M4 18h12\" />","category":"Interface","tags":["app","emails","phone","ui"],"label":"Clear all"};

@@ -1,0 +1,1 @@
+export default {"name":"test-pipe-2","hue":"lime","style":"fill","body":"<path d=\"M16 2a1 1 0 0 1 0 2v14a4 4 0 1 1 -8 0v-14a1 1 0 1 1 0 -2zm-2 2h-4v7h4z\" />","category":"Development","tags":["tube","experiment","sample","color","flask","liquid","container","glass"],"label":"Test pipe 2"};

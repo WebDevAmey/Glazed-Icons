@@ -1,0 +1,1 @@
+export default {"name":"percentage-66","hue":"indigo","style":"stroke","body":"<path d=\"M12 3a9 9 0 1 1 -7.795 13.498l7.795 -4.498z\" fill=\"#fff\" stroke=\"none\" /> <path d=\"M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0\" />","category":"Education","tags":["percent","discount","rate","twothirds","sixtysix","fraction","portion","chunk"],"label":"Percentage 66"};

@@ -1,0 +1,1 @@
+export default {"name":"arrows-join","hue":"blue","style":"stroke","body":"<path d=\"M3 7h5l3.5 5h9.5\" /> <path d=\"M3 17h5l3.495 -5\" /> <path d=\"M18 15l3 -3l-3 -3\" />","category":"Navigation","tags":["direction","east","move","go"],"label":"Arrows join"};

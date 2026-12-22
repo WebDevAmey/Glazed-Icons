@@ -1,0 +1,1 @@
+export default {"name":"currency-solana","hue":"emerald","style":"stroke","body":"<path d=\"M4 18h12l4 -4h-12z\" /> <path d=\"M8 14l-4 -4h12l4 4\" /> <path d=\"M16 10l4 -4h-12l-4 4\" />","category":"Finance","tags":["crypto","bitcoin","mining","digital","cryptocurrency"],"label":"Currency solana"};

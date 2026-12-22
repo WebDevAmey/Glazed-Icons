@@ -1,0 +1,1 @@
+export default {"name":"input-ai","hue":"fuchsia","style":"stroke","body":"<path d=\"M20 11v-2a2 2 0 0 0 -2 -2h-12a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h4\" /> <path d=\"M14 21v-4a2 2 0 1 1 4 0v4\" /> <path d=\"M14 19h4\" /> <path d=\"M21 15v6\" />","category":"AI & Magic","tags":["artificial","intelligence","generate","data","feed","imbibe","consume","machine"],"label":"Input ai"};

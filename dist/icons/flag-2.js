@@ -1,0 +1,1 @@
+export default {"name":"flag-2","hue":"lime","style":"fill","body":"<path d=\"M19 4a1 1 0 0 1 .993 .883l.007 .117v9a1 1 0 0 1 -.883 .993l-.117 .007h-13v6a1 1 0 0 1 -.883 .993l-.117 .007a1 1 0 0 1 -.993 -.883l-.007 -.117v-16a1 1 0 0 1 .883 -.993l.117 -.007h14z\" />","category":"Everyday","tags":["report","milestone","goal","banner","pin","map","warning","alert"],"label":"Flag 2"};

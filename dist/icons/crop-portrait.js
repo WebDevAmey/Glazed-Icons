@@ -1,0 +1,1 @@
+export default {"name":"crop-portrait","hue":"blue","style":"fill","body":"<path d=\"M16 3a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-8a3 3 0 0 1 -3 -3v-12a3 3 0 0 1 3 -3z\" />","category":"Design","tags":["cut","resize","image","portraitcrop","aspectratioportrait","verticalcrop","portraitmode","tallcrop"],"label":"Crop portrait"};

@@ -1,0 +1,1 @@
+export default {"name":"north-star","hue":"amber","style":"stroke","body":"<path d=\"M3 12h18\" /> <path d=\"M12 21v-18\" /> <path d=\"M7.5 7.5l9 9\" /> <path d=\"M7.5 16.5l9 -9\" />","category":"Navigation","tags":["favorite","featured","compas","location","point","christmas","direction"],"label":"North star"};

@@ -1,0 +1,1 @@
+export default {"name":"chevrons-left","hue":"blue","style":"stroke","body":"<path d=\"M11 7l-5 5l5 5\" /> <path d=\"M17 7l-5 5l5 5\" />","category":"Navigation","tags":["move","back","roll","direction"],"label":"Chevrons left"};

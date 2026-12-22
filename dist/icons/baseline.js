@@ -1,0 +1,1 @@
+export default {"name":"baseline","hue":"ink","style":"stroke","body":"<path d=\"M4 20h16\" /> <path d=\"M8 16v-8a4 4 0 1 1 8 0v8\" /> <path d=\"M8 10h8\" />","category":"Design","tags":["align","arrow","bottom","format","vertical"],"label":"Baseline"};

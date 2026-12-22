@@ -58,6 +58,7 @@ export function parseSvg(svg, { name, keepColors = false, ink = '#fff' } = {}) {
     category: 'Custom',
     tags: [],
     scale: s,
+    thin: true, // the shape is unknown, so never size the shadow from it
     ...(Number.isFinite(strokeWidth) && { strokeWidth }),
     body: `<g transform="translate(${+tx.toFixed(3)} ${+ty.toFixed(3)}) scale(${+s.toFixed(5)})">${body}</g>`,
   };

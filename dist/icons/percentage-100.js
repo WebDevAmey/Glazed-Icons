@@ -1,0 +1,1 @@
+export default {"name":"percentage-100","hue":"indigo","style":"stroke","body":"<path d=\"M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0\" fill=\"#fff\" />","category":"Finance","tags":["percent","discount","rate","full","whole","complete","total","entire"],"label":"Percentage 100"};

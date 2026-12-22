@@ -1,0 +1,1 @@
+export default {"name":"zodiac-aquarius","hue":"violet","style":"stroke","body":"<path d=\"M3 10l3 -3l3 3l3 -3l3 3l3 -3l3 3\" /> <path d=\"M3 17l3 -3l3 3l3 -3l3 3l3 -3l3 3\" />","category":"Nature","tags":["horoscope","constellation","stars","nature"],"label":"Zodiac aquarius"};

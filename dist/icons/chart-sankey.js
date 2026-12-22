@@ -1,0 +1,1 @@
+export default {"name":"chart-sankey","hue":"indigo","style":"stroke","body":"<path d=\"M3 3v18h18\" /> <path d=\"M3 6h18\" /> <path d=\"M3 8c10 0 8 9 18 9\" />","category":"Analytics","tags":["graph","diagram","curves","analytics"],"label":"Chart sankey"};

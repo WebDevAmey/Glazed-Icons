@@ -1,0 +1,1 @@
+export default {"name":"stack-back","hue":"purple","style":"stroke","body":"<path d=\"M4 8l8 4l8 -4l-8 -4z\" /> <path d=\"M12 16l-4 -2l-4 2l8 4l8 -4l-4 -2l-4 2z\" fill=\"#fff\" /> <path d=\"M8 10l-4 2l4 2m8 0l4 -2l-4 -2\" />","category":"Cloud & Data","tags":["layers","pile","depth","background","arrangement","structure","order","position"],"label":"Stack back"};

@@ -1,0 +1,1 @@
+export default {"name":"slice","hue":"green","style":"stroke","body":"<path d=\"M3 19l15 -15l3 3l-6 6l2 2a14 14 0 0 1 -14 4\" />","category":"Design","tags":["knife","cut","chop","portion","kitchen","tool"],"label":"Slice"};

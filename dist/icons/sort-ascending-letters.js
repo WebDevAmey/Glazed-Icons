@@ -1,0 +1,1 @@
+export default {"name":"sort-ascending-letters","hue":"indigo","style":"stroke","body":"<path d=\"M15 10v-5c0 -1.38 .62 -2 2 -2s2 .62 2 2v5m0 -3h-4\" /> <path d=\"M19 21h-4l4 -7h-4\" /> <path d=\"M4 15l3 3l3 -3\" /> <path d=\"M7 6v12\" />","category":"Analytics","tags":["order","filter","classify","arrange"],"label":"Sort ascending letters"};

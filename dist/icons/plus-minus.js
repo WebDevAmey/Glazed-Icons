@@ -1,0 +1,1 @@
+export default {"name":"plus-minus","hue":"indigo","style":"stroke","body":"<path d=\"M4 7h6\" /> <path d=\"M7 4v6\" /> <path d=\"M20 18h-6\" /> <path d=\"M5 19l14 -14\" />","category":"Interface","tags":["remove","subtract","add","new","create","math","adding","subtraction"],"label":"Plus minus"};

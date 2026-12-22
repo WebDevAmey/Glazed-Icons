@@ -1,0 +1,1 @@
+export default {"name":"zodiac-gemini","hue":"violet","style":"stroke","body":"<path d=\"M3 3a21 21 0 0 0 18 0\" /> <path d=\"M3 21a21 21 0 0 1 18 0\" /> <path d=\"M7 4.5l0 15\" /> <path d=\"M17 4.5l0 15\" />","category":"Nature","tags":["horoscope","constellation","stars","nature"],"label":"Zodiac gemini"};

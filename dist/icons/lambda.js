@@ -1,0 +1,1 @@
+export default {"name":"lambda","hue":"orange","style":"stroke","body":"<path d=\"M6 20l6.5 -9\" /> <path d=\"M19 20c-6 0 -6 -16 -12 -16\" />","category":"Development","tags":["letter","alphabet","greek","math"],"label":"Lambda"};

@@ -1,0 +1,1 @@
+export default {"name":"math-avg","hue":"indigo","style":"stroke","body":"<path d=\"M3 21l18 -18\" /> <path d=\"M12 12m-8 0a8 8 0 1 0 16 0a8 8 0 1 0 -16 0\" />","category":"Education","tags":["formula","equation","learn","study"],"label":"Math avg"};

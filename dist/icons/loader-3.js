@@ -1,0 +1,1 @@
+export default {"name":"loader-3","hue":"sky","style":"stroke","body":"<path d=\"M3 12a9 9 0 0 0 9 9a9 9 0 0 0 9 -9a9 9 0 0 0 -9 -9\" /> <path d=\"M17 12a5 5 0 1 0 -5 5\" />","category":"Interface","tags":["loading","spinner","busy","process","download","upload"],"label":"Loader 3"};

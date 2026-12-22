@@ -1,0 +1,1 @@
+export default {"name":"device-usb","hue":"blue","style":"fill","body":"<path d=\"M15 2a1 1 0 0 1 1 1v4h1a1 1 0 0 1 1 1v8a6 6 0 1 1 -12 0v-8a1 1 0 0 1 1 -1h1v-4a1 1 0 0 1 1 -1zm-1 2h-4v3h4z\" />","category":"Devices","tags":["connect","port","external","storage","data","transfer","plug","interface"],"label":"Usb"};

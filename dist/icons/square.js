@@ -1,0 +1,1 @@
+export default {"name":"square","hue":"blue","style":"fill","body":"<path d=\"M19 2h-14a3 3 0 0 0 -3 3v14a3 3 0 0 0 3 3h14a3 3 0 0 0 3 -3v-14a3 3 0 0 0 -3 -3z\" />","category":"Interface","tags":["checkbox","box","shape","ui"],"label":"Square"};

@@ -1,0 +1,1 @@
+export default {"name":"antenna-bars-1","hue":"ink","style":"stroke","body":"<path d=\"M6 18l0 .01\" /> <path d=\"M10 18l0 .01\" /> <path d=\"M14 18l0 .01\" /> <path d=\"M18 18l0 .01\" />","category":"Devices","tags":["signal","broadcast","reception","wireless","wifi","quality"],"label":"Antenna bars 1","thin":true};

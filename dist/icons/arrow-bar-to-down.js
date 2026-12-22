@@ -1,0 +1,1 @@
+export default {"name":"arrow-bar-to-down","hue":"blue","style":"stroke","body":"<path d=\"M4 20l16 0\" /> <path d=\"M12 14l0 -10\" /> <path d=\"M12 14l4 -4\" /> <path d=\"M12 14l-4 -4\" />","category":"Navigation","tags":["download","decrease","drag","move"],"label":"Arrow bar to down"};

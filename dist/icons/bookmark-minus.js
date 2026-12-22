@@ -1,0 +1,1 @@
+export default {"name":"bookmark-minus","hue":"red","style":"stroke","body":"<path d=\"M12 17l-6 4v-14a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v8\" /> <path d=\"M16 19h6\" />","category":"Files","tags":["remove","subtract","save","favorite","delete","reduce","decrease","takeaway"],"label":"Bookmark minus"};

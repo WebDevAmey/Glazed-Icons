@@ -1,0 +1,1 @@
+export default {"name":"folder-check","hue":"green","style":"stroke","body":"<path d=\"M11 19h-6a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v4\" /> <path d=\"M15 19l2 2l4 -4\" />","category":"Files","tags":["done","confirmed","approved","directory","files","verify","review","approve"],"label":"Folder check"};

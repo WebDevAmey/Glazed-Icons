@@ -1,0 +1,1 @@
+export default {"name":"exposure-plus-1","hue":"sky","style":"stroke","body":"<path d=\"M3 12h6\" /> <path d=\"M6 9v6\" /> <path d=\"M18 19v-14l-4 4\" />","category":"Interface","tags":["digit","math","number","evaluation"],"label":"Exposure plus 1"};

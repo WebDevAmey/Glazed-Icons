@@ -1,0 +1,1 @@
+export default {"name":"arrow-bar-to-up","hue":"blue","style":"stroke","body":"<path d=\"M12 10l0 10\" /> <path d=\"M12 10l4 4\" /> <path d=\"M12 10l-4 4\" /> <path d=\"M4 4l16 0\" />","category":"Navigation","tags":["upload","increase","drag","move"],"label":"Arrow bar to up"};

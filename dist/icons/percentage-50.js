@@ -1,0 +1,1 @@
+export default {"name":"percentage-50","hue":"indigo","style":"stroke","body":"<path d=\"M12 21a9 9 0 0 0 0 -18m0 0v18\" fill=\"#fff\" stroke=\"none\" /> <path d=\"M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0\" />","category":"Finance","tags":["percent","discount","rate","half","fifty","moiety","fraction","portion"],"label":"Percentage 50"};

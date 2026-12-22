@@ -1,0 +1,1 @@
+export default {"name":"menu-deep","hue":"ink","style":"stroke","body":"<path d=\"M4 6h16\" /> <path d=\"M7 12h13\" /> <path d=\"M10 18h10\" />","category":"Navigation","tags":["hamburger","lines","nav","explore","layers","details","sublevels","drilldown"],"label":"Menu deep"};

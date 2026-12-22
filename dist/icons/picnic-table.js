@@ -1,0 +1,1 @@
+export default {"name":"picnic-table","hue":"indigo","style":"stroke","body":"<path d=\"M16 7l2 9m-10 -9l-2 9m-1 -9h14m2 5h-18\" />","category":"Everyday","tags":["outdoor","furniture","camping","seat","park","garden","nature","wood"],"label":"Picnic table"};

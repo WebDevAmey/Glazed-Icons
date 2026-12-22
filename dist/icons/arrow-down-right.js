@@ -1,0 +1,1 @@
+export default {"name":"arrow-down-right","hue":"blue","style":"stroke","body":"<path d=\"M7 7l10 10\" /> <path d=\"M17 8l0 9l-9 0\" />","category":"Navigation","tags":["bottom","lower","corner","point"],"label":"Arrow down right"};

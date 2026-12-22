@@ -1,0 +1,1 @@
+export default {"name":"share-3","hue":"purple","style":"stroke","body":"<path d=\"M13 4v4c-6.575 1.028 -9.02 6.788 -10 12c-.037 .206 5.384 -5.962 10 -6v4l8 -7l-8 -7z\" />","category":"Communication","tags":["social","network","link","connection"],"label":"Share 3"};

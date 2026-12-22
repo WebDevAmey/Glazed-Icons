@@ -1,0 +1,1 @@
+export default {"name":"equal","hue":"indigo","style":"stroke","body":"<path d=\"M5 10h14\" /> <path d=\"M5 14h14\" />","category":"Interface","tags":["maths","mathematics","equation","same","value"],"label":"Equal"};

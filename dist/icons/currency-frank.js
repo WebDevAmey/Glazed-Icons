@@ -1,0 +1,1 @@
+export default {"name":"currency-frank","hue":"emerald","style":"stroke","body":"<path d=\"M17 5h-6a2 2 0 0 0 -2 2v12\" /> <path d=\"M7 15h4\" /> <path d=\"M9 11h7\" />","category":"Finance","tags":["chf","business","swiss","franc","money","banknote","pay"],"label":"Currency frank"};

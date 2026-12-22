@@ -1,0 +1,1 @@
+export default {"name":"zodiac-sagittarius","hue":"violet","style":"stroke","body":"<path d=\"M4 20l16 -16\" /> <path d=\"M13 4h7v7\" /> <path d=\"M6.5 12.5l5 5\" />","category":"Nature","tags":["horoscope","constellation","stars","nature"],"label":"Zodiac sagittarius"};

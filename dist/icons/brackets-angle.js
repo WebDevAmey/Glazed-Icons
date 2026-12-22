@@ -1,0 +1,1 @@
+export default {"name":"brackets-angle","hue":"sky","style":"stroke","body":"<path d=\"M8 4l-5 8l5 8\" /> <path d=\"M16 4l5 8l-5 8\" />","category":"Development","tags":["square","array","code","syntax","markup","programming","language","punctuation"],"label":"Brackets angle"};

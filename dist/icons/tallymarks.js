@@ -1,0 +1,1 @@
+export default {"name":"tallymarks","hue":"emerald","style":"stroke","body":"<path d=\"M6 5l0 14\" /> <path d=\"M10 5l0 14\" /> <path d=\"M14 5l0 14\" /> <path d=\"M18 5l0 14\" /> <path d=\"M3 17l18 -10\" />","category":"Education","tags":["numerical","consistent","system","counting"],"label":"Tallymarks"};

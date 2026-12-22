@@ -1,0 +1,1 @@
+export default {"name":"desk","hue":"orange","style":"stroke","body":"<path d=\"M3 6h18\" /> <path d=\"M4 6v13\" /> <path d=\"M20 19v-13\" /> <path d=\"M4 10h16\" /> <path d=\"M15 6v8a2 2 0 0 0 2 2h3\" />","category":"Everyday","tags":["workspace","workstation","table","officedesk","workplace","furniture","desksetup","desktop"],"label":"Desk"};

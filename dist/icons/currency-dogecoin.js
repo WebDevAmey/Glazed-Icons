@@ -1,0 +1,1 @@
+export default {"name":"currency-dogecoin","hue":"emerald","style":"stroke","body":"<path d=\"M6 12h6\" /> <path d=\"M9 6v12\" /> <path d=\"M6 18h6a6 6 0 1 0 0 -12h-6\" />","category":"Finance","tags":["crypto","bitcoin","lightning","network","mining","digital","blockchain","p2p"],"label":"Currency dogecoin"};

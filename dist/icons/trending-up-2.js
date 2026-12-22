@@ -1,0 +1,1 @@
+export default {"name":"trending-up-2","hue":"green","style":"stroke","body":"<path d=\"M18 5l3 3l-3 3\" /> <path d=\"M3 18h5l7 -10h6\" />","category":"Analytics","tags":["growth","increase","arrow","grow","progress"],"label":"Trending up 2"};

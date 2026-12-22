@@ -1,0 +1,1 @@
+export default {"name":"gender-female","hue":"pink","style":"stroke","body":"<path d=\"M12 9m-5 0a5 5 0 1 0 10 0a5 5 0 1 0 -10 0\" /> <path d=\"M12 14v7\" /> <path d=\"M9 18h6\" />","category":"People","tags":["identity","woman","girl","person"],"label":"Gender female"};

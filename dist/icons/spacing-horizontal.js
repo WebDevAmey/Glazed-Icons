@@ -1,0 +1,1 @@
+export default {"name":"spacing-horizontal","hue":"blue","style":"stroke","body":"<path d=\"M20 20h-2a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h2\" /> <path d=\"M4 20h2a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2\" /> <path d=\"M12 8v8\" />","category":"Design","tags":["align","between","text","gap"],"label":"Spacing horizontal"};

@@ -1,0 +1,1 @@
+export default {"name":"corner-down-right","hue":"blue","style":"stroke","body":"<path d=\"M6 6v6a3 3 0 0 0 3 3h10l-4 -4m0 8l4 -4\" />","category":"Navigation","tags":["move","arrow","direction","go"],"label":"Corner down right"};

@@ -1,0 +1,1 @@
+export default {"name":"arrows-up-down","hue":"blue","style":"stroke","body":"<path d=\"M7 3l0 18\" /> <path d=\"M10 6l-3 -3l-3 3\" /> <path d=\"M20 18l-3 3l-3 -3\" /> <path d=\"M17 21l0 -18\" />","category":"Navigation","tags":["download","decrease","direction","north","south"],"label":"Arrows up down"};

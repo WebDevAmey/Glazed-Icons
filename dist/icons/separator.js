@@ -1,0 +1,1 @@
+export default {"name":"separator","hue":"ink","style":"stroke","body":"<path d=\"M3 12l0 .01\" /> <path d=\"M7 12l10 0\" /> <path d=\"M21 12l0 .01\" />","category":"Interface","tags":["divider","space","separate","set","apart"],"label":"Separator","thin":true};

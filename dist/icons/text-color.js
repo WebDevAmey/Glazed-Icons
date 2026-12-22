@@ -1,0 +1,1 @@
+export default {"name":"text-color","hue":"blue","style":"stroke","body":"<path d=\"M9 15v-7a3 3 0 0 1 6 0v7\" /> <path d=\"M9 11h6\" /> <path d=\"M5 19h14\" />","category":"Design","tags":["format","document","file","edit"],"label":"Text color"};

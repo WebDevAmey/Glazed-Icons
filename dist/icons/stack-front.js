@@ -1,0 +1,1 @@
+export default {"name":"stack-front","hue":"purple","style":"stroke","body":"<path d=\"M12 4l-8 4l8 4l8 -4l-8 -4\" fill=\"#fff\" /> <path d=\"M8 14l-4 2l8 4l8 -4l-4 -2\" /> <path d=\"M8 10l-4 2l8 4l8 -4l-4 -2\" />","category":"Cloud & Data","tags":["layers","pile","depth","foreground","arrangement","position","sequence","structure"],"label":"Stack front"};

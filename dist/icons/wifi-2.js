@@ -1,0 +1,1 @@
+export default {"name":"wifi-2","hue":"blue","style":"stroke","body":"<path d=\"M12 18l.01 0\" /> <path d=\"M9.172 15.172a4 4 0 0 1 5.656 0\" /> <path d=\"M6.343 12.343a8 8 0 0 1 11.314 0\" />","category":"Devices","tags":["wireless","network","internet","online","connection","signal"],"label":"Wifi 2"};

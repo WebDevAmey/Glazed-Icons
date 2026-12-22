@@ -1,0 +1,1 @@
+export default {"name":"chevrons-up","hue":"blue","style":"stroke","body":"<path d=\"M7 11l5 -5l5 5\" /> <path d=\"M7 17l5 -5l5 5\" />","category":"Navigation","tags":["upload","increase","move","top"],"label":"Chevrons up"};

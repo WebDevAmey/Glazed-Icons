@@ -1,0 +1,1 @@
+export default {"name":"dots-vertical","hue":"ink","style":"stroke","body":"<path d=\"M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M12 19m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M12 5m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" />","category":"Navigation","tags":["more","ellipsis","options","hellip"],"label":"Dots vertical"};
