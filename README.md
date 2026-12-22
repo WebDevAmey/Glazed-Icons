@@ -20,11 +20,13 @@ into buttons, feature lists, docs and landing pages.
 
 ## Install
 
+<!-- install:begin -->
 ```bash
 npm i github:WebDevAmey/Glazed-Icons
 ```
 
 This installs from GitHub until the first npm release. Import it as `glaze-icons`.
+<!-- install:end -->
 
 Nothing to install? Link to a hosted file, or copy a tile into a shadcn project:
 
@@ -68,6 +70,7 @@ Every option works as a React prop and as a `glaze()` option:
 | `title` | accessible name; without it the icon is decorative | none |
 | `finish` | the material: `glass`, `flat` (solid tile), `outline` (1.5 px border, glyph in the hue), `duotone` (hue at 14%, glyph in the dark shade) or `bare` (glyph only) | glass |
 | `scheme` | `light` or `dark`; dark lifts `outline`, `duotone` and `bare` to lighter shades. React also takes `auto`, which follows `prefers-color-scheme` | light |
+| `cssVars` | read colours from CSS custom properties, see [Make it yours](#make-it-yours) | `false` |
 
 Hues: red, orange, amber, yellow, lime, green, emerald, teal, cyan, sky, blue, indigo, violet, purple, fuchsia, pink, rose, cream and ink. All but cream come from the Tailwind CSS v4 palette.
 
@@ -107,6 +110,58 @@ import { DynamicIcon } from 'glaze-icons/react';
 
 React gives every tile its own SVG ids. When you build strings yourself and show the same icon
 twice, pass a different `idPrefix` to each.
+
+## Make it yours
+
+**One look for the whole app.** Call `configure()` once, before the first render. It works in every
+framework, and an option on a single tile still wins.
+
+```js
+import { configure, theme } from 'glaze-icons';
+
+configure({ radius: 'round', rimStyle: 'gold', hues: { brand: '#0ea5e9' } });
+configure(theme('#0ea5e9').options); // or: the whole set in one brand colour
+```
+
+`hues` adds names of your own, so `hue="brand"` works everywhere. For TypeScript, declare them:
+
+```ts
+declare module 'glaze-icons' { interface GlazeCustomHues { brand: true } }
+```
+
+In Next.js, call it from a module that both the root layout and your client components import. The
+look is shared by every request on a server, so use it for your brand, not for a user's choice.
+
+**Restyle from CSS.** With `cssVars`, tiles read custom properties, so a hover, a dark theme or a
+Tailwind class can repaint them with no JavaScript:
+
+```jsx
+<RocketIcon cssVars className="tile" />
+```
+
+```css
+.tile:hover { --glaze-from: #f472b6; --glaze-to: #db2777; }
+.dark .tile { --glaze-gloss: 0.4; }
+```
+
+| Property | Paints |
+| --- | --- |
+| `--glaze-from`, `--glaze-to` | the top and bottom of the gradient |
+| `--glaze-base` | the flat, outline, duotone and bare finishes |
+| `--glaze-ink` | the glyph |
+| `--glaze-gloss`, `--glaze-rim` | how much of the gloss and rim shows, 0 to 1 |
+
+**Your own glyphs as components.** `defineIcon()` turns any SVG into an icon that takes every option:
+
+```jsx
+import { defineIcon } from 'glaze-icons/tile';
+import { createIcon } from 'glaze-icons/react'; // also /vue and /solid
+
+export const AcmeIcon = createIcon(defineIcon('acme', logoSvg, { hue: 'teal' }), 'AcmeIcon');
+<AcmeIcon size={40} finish="flat" />
+```
+
+Svelte has `<GlazeTile {icon} />` and Angular has `<glaze-custom-icon-ng [icon]="acme" />`.
 
 ## Search by meaning
 
@@ -246,8 +301,10 @@ icons. One zip, made in your browser.
 
 ## Copy single icons into your project
 
+<!-- cli:begin -->
 Once the package is installed, `npx glaze-icons` runs its CLI. To use the CLI on its own, write
 `npx github:WebDevAmey/Glazed-Icons` instead.
+<!-- cli:end -->
 
 ```bash
 npx glaze-icons add rocket sparkles --react --out src/icons
@@ -409,6 +466,7 @@ python3 scripts/blossom.py    # draws the Blossom flowers into src/glyphs/blosso
 npm run icons:extract   # catalog -> src/data.json
 npm run build           # data -> svg/, dist/, icons.json
 npm test                # build, then run the tests
+npm run test:pack       # install the packed package in an empty project and use it
 npm run coverage        # how much of each product surface the set covers
 ```
 
@@ -417,7 +475,8 @@ icons each surface needs are listed in [`research/surfaces.md`](research/surface
 
 The roadmap and the plans for each workstream are in [`docs/plans`](docs/plans/00-roadmap.md).
 
-Add a line, run both steps, open a pull request. `src/core.mjs` holds the tile recipe.
+Add a line, run both steps, open a pull request. `src/core.mjs` holds the tile recipe. See
+[`CONTRIBUTING.md`](https://github.com/WebDevAmey/Glazed-Icons/blob/main/CONTRIBUTING.md).
 
 ## Website
 

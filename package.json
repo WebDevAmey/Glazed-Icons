@@ -1,8 +1,38 @@
 {
   "name": "glaze-icons",
-  "version": "0.2.0",
-  "description": "2,083 glossy app-tile icons that you can search by meaning, theme from one colour, and apply to any SVG. SVG, React, web component and a CLI.",
+  "version": "0.3.0",
+  "description": "2,083 glossy app-tile icons for React, Vue, Svelte, Solid, Angular and plain JS. Search by meaning, set one look for your app, and glaze your own SVGs.",
+  "keywords": [
+    "icons",
+    "icon-set",
+    "svg",
+    "svg-icons",
+    "react",
+    "react-icons",
+    "vue",
+    "svelte",
+    "solid",
+    "angular",
+    "web-components",
+    "tailwind",
+    "shadcn",
+    "app-icons",
+    "gradient",
+    "glossy",
+    "theme",
+    "typescript",
+    "cli"
+  ],
+  "homepage": "https://glazed-icons.vercel.app",
+  "bugs": {
+    "url": "https://github.com/WebDevAmey/Glazed-Icons/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WebDevAmey/Glazed-Icons.git"
+  },
   "license": "MIT",
+  "author": "Amey Tarmale (https://github.com/WebDevAmey)",
   "type": "module",
   "sideEffects": [
     "./dist/element.js",
@@ -74,7 +104,11 @@
       "default": "./dist/angular.js"
     },
     "./svg/*": "./svg/*",
-    "./icons.json": "./icons.json"
+    "./icons.json": "./icons.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "glaze-icons": "bin/glaze.mjs"
   },
   "files": [
     "LICENSE",
@@ -82,8 +116,15 @@
     "bin",
     "dist",
     "icons.json",
-    "svg"
+    "svg",
+    "CHANGELOG.md"
   ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "peerDependencies": {
     "@angular/core": ">=17.1",
     "@angular/platform-browser": ">=17.1",
@@ -116,26 +157,17 @@
       "optional": true
     }
   },
-  "keywords": [
-    "icons",
-    "svg",
-    "react",
-    "glossy",
-    "app-icons",
-    "gradient",
-    "tailwind",
-    "web-components",
-    "cli",
-    "semantic-search",
-    "theme"
-  ],
   "scripts": {
     "icons:extract": "python3 scripts/extract.py",
     "build": "node scripts/build.mjs",
     "test": "npm run build && node --test test/*.test.mjs test/ssr/*.test.mjs",
     "search:audit": "node scripts/search-audit.mjs",
     "drop": "node scripts/drop.mjs",
-    "coverage": "node scripts/coverage.mjs"
+    "coverage": "node scripts/coverage.mjs",
+    "lint:package": "publint --strict && attw --pack . --profile esm-only --exclude-entrypoints motion.css vite-client",
+    "test:pack": "node scripts/pack-check.mjs",
+    "prepublishOnly": "node scripts/install-from.mjs npm && npm test && npm run lint:package && npm run test:pack",
+    "version": "npm run build && git add dist svg icons.json"
   },
   "devDependencies": {
     "@angular/common": "^22.3.3",
@@ -144,10 +176,12 @@
     "@angular/core": "^22.3.3",
     "@angular/platform-browser": "^22.3.3",
     "@angular/platform-server": "^22.3.3",
+    "@arethetypeswrong/cli": "^0.18.6",
     "@babel/core": "^8.1.5",
     "@solidjs/web": "^2.0.5",
     "@tabler/icons": "3.34.1",
     "esbuild": "^0.28.2",
+    "publint": "^0.3.25",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "rxjs": "^7.8.2",
@@ -155,15 +189,5 @@
     "svelte": "^5.60.2",
     "typescript": "^6.0.3",
     "vue": "^3.5.47"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/WebDevAmey/Glazed-Icons.git"
-  },
-  "bin": {
-    "glaze-icons": "bin/glaze.mjs"
-  },
-  "engines": {
-    "node": ">=20"
   }
 }

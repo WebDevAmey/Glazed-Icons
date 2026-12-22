@@ -17,10 +17,16 @@ Every notable change to `glaze-icons`. The format follows
   it says so under "Changed" and bumps at least the minor version.
 - Patch versions are for fixes only.
 
-## Unreleased
+## 0.3.0
 
 ### Added
 
+- `configure()`: one look for every tile in an app, with your own hue names.
+- `cssVars`: restyle tiles from CSS with `--glaze-from`, `--glaze-to`, `--glaze-base`, `--glaze-ink`,
+  `--glaze-gloss` and `--glaze-rim`.
+- `defineIcon()` and `createIcon()`: your own SVG as a component, in React, Vue and Solid. Svelte has
+  `GlazeTile`, Angular has `GlazeCustomIconComponent`.
+- `glaze-icons/package.json` is exported.
 - 1,741 icons since 0.2.0, for 2,083 in 29 categories. Every name is in
   [`icons.json`](icons.json).
 - `glaze-icons/icons/<name>` and `glaze-icons/tile`: one icon and the function that draws it, so
@@ -47,6 +53,9 @@ Every notable change to `glaze-icons`. The format follows
 
 ### Fixed
 
+- 15 icons, such as `divide` and `percentage-25`, kept white details when the glyph colour changed.
+- An invalid `color`, `hue` or `ink` falls back to the icon's own instead of black or broken markup.
+- SVGs from Inkscape and Illustrator glaze correctly: linked shapes, layers and CSS colours.
 - `minus`, `separator` and other straight-line glyphs came out as empty tiles.
 
 ## 0.2.0 - 2026-12-10

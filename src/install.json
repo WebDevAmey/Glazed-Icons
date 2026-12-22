@@ -1,0 +1,5 @@
+{
+  "from": "github",
+  "install": "npm i github:WebDevAmey/Glazed-Icons",
+  "npx": "npx github:WebDevAmey/Glazed-Icons"
+}
