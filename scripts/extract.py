@@ -12,6 +12,7 @@ TABLER = os.path.join(ROOT, 'node_modules', '@tabler', 'icons', 'icons')
 ABSTRACT = os.path.join(ROOT, 'src', 'glyphs', 'abstract')
 BLOSSOM = os.path.join(ROOT, 'src', 'glyphs', 'blossom')
 INK = '#141414'  # Abstract glyphs are drawn dark, like ink on coloured card
+THIN = {'separator', 'exclamation-mark', 'antenna-bars-1'}  # straight-line glyphs, see `thin` in src/core.mjs
 icons, seen = [], set()
 for line in CATALOG.strip().splitlines():
     name, src, category, hue, tags = line.split('|')
@@ -33,6 +34,8 @@ for line in CATALOG.strip().splitlines():
     body = re.sub(r'\s+', ' ', body).strip().replace('currentColor', '#fff')
     entry = dict(name=name, category=category, hue=hue, tags=tags.split(),
                  style='stroke' if kind == 'o' else 'fill', source=glyph, body=body)
+    if name in THIN:
+        entry['thin'] = True
     if kind == 'a':
         entry['ink'] = INK
         entry['glyph'] = 20  # bold shapes read best a little larger

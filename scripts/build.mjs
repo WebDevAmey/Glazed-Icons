@@ -54,7 +54,7 @@ for (const m of ['core', 'meaning', 'glaze-any', 'theme']) {
   fs.writeFileSync(path.join(out, 'dist', `${m}.js`), src);
 }
 fs.writeFileSync(path.join(out, 'dist', 'element.js'), fs.readFileSync(path.join(here, 'element.mjs'), 'utf8'));
-const data = icons.map(({ name, hue, style, body, category, tags, label, ink, glyph, multi, shadow, palette, small }) => ({ name, hue, style, body, category, tags, label, ...(ink && { ink }), ...(glyph && { glyph }), ...(multi && { multi }), ...(shadow !== undefined && { shadow }), ...(palette && { palette }), ...(small && { small }) }));
+const data = icons.map(({ name, hue, style, body, category, tags, label, ink, glyph, multi, shadow, palette, small, thin }) => ({ name, hue, style, body, category, tags, label, ...(ink && { ink }), ...(glyph && { glyph }), ...(multi && { multi }), ...(shadow !== undefined && { shadow }), ...(palette && { palette }), ...(small && { small }), ...(thin && { thin }) }));
 
 // Each icon is its own constant in data.js, and wrappers import that constant instead of looking a
 // name up in a table. That is what lets a bundler drop every icon an app does not use.
@@ -257,7 +257,7 @@ export declare const RIM_STYLES: GlazeRimStyle[];
 export declare const FINISHES: NonNullable<GlazeOptions['finish']>[];
 export declare function shadesFrom(hex: string): [string, string, string];
 export declare const hues: Record<GlazeHue, [string, string, string]>;
-export interface GlazeIconData { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; label: string; ink?: string; multi?: boolean; palette?: string[]; small?: string }
+export interface GlazeIconData { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; label: string; ink?: string; multi?: boolean; palette?: string[]; small?: string; thin?: boolean }
 export declare const icons: GlazeIconData[];
 /** One imported icon to a tile, without bundling the rest: tile(rocket, { size: 48 }). */
 export declare function tile(icon: GlazeIconData, opts?: GlazeOptions): string;
