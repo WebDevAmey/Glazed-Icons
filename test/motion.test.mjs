@@ -24,10 +24,13 @@ export const useEffect = () => {};
 export const useLayoutEffect = () => {};
 export const useState = (v) => [v, () => {}];
 `);
-  const src = fs.readFileSync(path.join(dist, 'react.js'), 'utf8')
-    .replaceAll("from 'react'", "from './react-stub.js'")
-    .replace(/from '\.\/(\w+)\.js'/g, (_, m) => `from '${pathToFileURL(path.join(dist, m + '.js')).href}'`);
-  fs.writeFileSync(path.join(dir, 'react.js'), src);
+  const parts = ['react', 'react-base', 'react-tile', 'react-auto', 'react-morph', 'react-dynamic'];
+  for (const f of parts) {
+    const src = fs.readFileSync(path.join(dist, `${f}.js`), 'utf8')
+      .replaceAll("from 'react'", "from './react-stub.js'")
+      .replace(/from '\.\/([\w-]+)\.js'/g, (m, dep) => (parts.includes(dep) || dep === 'react-stub' ? m : `from '${pathToFileURL(path.join(dist, dep + '.js')).href}'`));
+    fs.writeFileSync(path.join(dir, `${f}.js`), src);
+  }
   return import(pathToFileURL(path.join(dir, 'react.js')).href);
 }
 

@@ -12,4 +12,7 @@ test('vue: RocketIcon server-renders the glaze() tile', { skip: !mods && 'vue no
   const plain = await renderToString(createSSRApp({ render: () => h(TrashIcon) }));
   assert.match(plain, /aria-hidden="true"/);
   assert.match(plain, /width:32px/);
+  const flat = await renderToString(createSSRApp({ render: () => h(TrashIcon, { finish: 'outline', scheme: 'dark' }) }));
+  assert.match(flat, /data-finish="outline"/, 'finish reaches the tile');
+  assert.doesNotMatch(flat.slice(0, flat.indexOf('<svg')), /finish|scheme/, 'and is not left on the span');
 });

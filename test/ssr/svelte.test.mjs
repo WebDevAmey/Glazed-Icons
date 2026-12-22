@@ -18,7 +18,7 @@ async function compileAll(compile, names) {
     assert.deepEqual(warnings.map((w) => w.code), [], `${n}.svelte compiles without warnings`);
     const code = js.code
       .replace(/from ['"](svelte[^'"]*)['"]/g, (_, s) => `from '${import.meta.resolve(s)}'`)
-      .replace(/from ['"]\.\.\/index\.js['"]/g, `from '${pathToFileURL(path.join(src, '..', 'index.js'))}'`)
+      .replace(/from ['"]\.\.\/([\w/-]+\.js)['"]/g, (_, f) => `from '${pathToFileURL(path.join(src, '..', f))}'`)
       .replace(/from ['"]\.\/(\w+)\.svelte['"]/g, "from './$1.js'");
     fs.writeFileSync(path.join(dir, `${n}.js`), code);
   }
@@ -27,7 +27,7 @@ async function compileAll(compile, names) {
 
 test('svelte: RocketIcon server-renders the glaze() tile', { skip: !mods && 'svelte not installed' }, async () => {
   const [{ compile }, { render }] = mods;
-  const dir = await compileAll(compile, ['GlazeIcon', 'RocketIcon', 'TrashIcon']);
+  const dir = await compileAll(compile, ['Tile', 'GlazeIcon', 'RocketIcon', 'TrashIcon']);
   const { default: RocketIcon } = await import(pathToFileURL(path.join(dir, 'RocketIcon.js')));
   const { default: TrashIcon } = await import(pathToFileURL(path.join(dir, 'TrashIcon.js')));
   const strip = (html) => html.replace(/<!--[^>]*-->/g, '');
@@ -37,6 +37,9 @@ test('svelte: RocketIcon server-renders the glaze() tile', { skip: !mods && 'sve
   const plain = strip(render(TrashIcon, { props: {} }).body);
   assert.match(plain, /aria-hidden="true"/);
   assert.match(plain, /width:32px/);
+  const { default: GlazeIcon } = await import(pathToFileURL(path.join(dir, 'GlazeIcon.js')));
+  checkMarkup(strip(render(GlazeIcon, { props: { ...PROPS, name: 'rocket' } }).body));
+  assert.equal(strip(render(GlazeIcon, { props: { name: 'nope' } }).body).trim(), '');
   const index = fs.readFileSync(path.join(src, 'index.js'), 'utf8');
   assert.match(index, /export \{ default as RocketIcon \} from '\.\/RocketIcon\.svelte';/);
 });

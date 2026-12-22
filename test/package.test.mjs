@@ -94,3 +94,13 @@ test('element: attributes become options and render', () => {
   assert.equal(renderGlazeIcon(get), glaze('rocket', { size: 40, rimStyle: 'gold', radius: 12 }));
   assert.equal(renderGlazeIcon((a) => (a === 'name' ? 'nope' : null)), '');
 });
+
+test('idPrefix: two copies of one tile share no ids, and the default output is unchanged', () => {
+  const ids = (svg) => [...svg.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]);
+  const a = glaze('rocket', { idPrefix: 'a' }), b = glaze('rocket', { idPrefix: ':b"<' });
+  assert.ok(ids(a).length > 2);
+  assert.equal(ids(a).filter((i) => ids(b).includes(i)).length, 0);
+  assert.ok(ids(b).every((i) => /^[\w-]+$/.test(i)), 'unsafe characters are dropped');
+  for (const [, ref] of a.matchAll(/url\(#([^)]+)\)/g)) assert.ok(ids(a).includes(ref), ref);
+  assert.equal(a.replaceAll('a-glz-', 'glz-'), glaze('rocket'));
+});

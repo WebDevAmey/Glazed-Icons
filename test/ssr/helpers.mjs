@@ -23,7 +23,12 @@ export async function load(...specs) {
  */
 const expand = (html) => html.replace(/<([a-zA-Z]+)([^<>]*?)\s*\/>/g, '<$1$2></$1>').toLowerCase();
 
-export function checkMarkup(html, { decorative = false } = {}) {
+/** Wrappers prefix the SVG's ids per instance; take that off before comparing with glaze(). */
+const unprefix = (html) => html.replace(/(id="|url\(#)[\w-]+?-(?=glz-)/g, '$1');
+
+export function checkMarkup(raw, { decorative = false } = {}) {
+  const html = unprefix(raw);
+  assert.match(raw, /id="[\w-]+-glz-/, 'ids are unique to this tile');
   assert.ok(expand(html).includes(expand(expected())), 'renders the same SVG as glaze()');
   assert.match(html, /^<[a-z-]+[^>]*display:\s*inline-flex/, 'inline-flex wrapper');
   assert.match(html, /width:\s*40px/);

@@ -74,8 +74,8 @@ test('finish reaches glazeSvg, <glaze-icon finish> and the React components', ()
   assert.deepEqual(optionsFrom(get), { finish: 'duotone' });
   assert.equal(renderGlazeIcon(get), glaze('rocket', { finish: 'duotone' }));
   // react is an optional peer and not installed here, so check the generated source passes it on
-  const react = fs.readFileSync(path.join(root, 'dist', 'react.js'), 'utf8');
-  assert.match(react, /glaze\(name, \{[^}]*\bfinish\b/);
+  const react = fs.readFileSync(path.join(root, 'dist', 'react-tile.js'), 'utf8');
+  assert.match(react, /tile\(icon, \{[^}]*\bfinish\b/);
   const types = fs.readFileSync(path.join(root, 'dist', 'index.d.ts'), 'utf8');
   assert.ok(types.includes("finish?: 'glass' | 'flat' | 'outline' | 'duotone' | 'bare';"));
 });
@@ -96,9 +96,9 @@ test("scheme 'dark': outline and duotone switch to lighter shades, the rest stay
 });
 
 test("React components take scheme, and 'auto' follows prefers-color-scheme", () => {
-  const react = fs.readFileSync(path.join(root, 'dist', 'react.js'), 'utf8');
-  assert.match(react, /glaze\(name, \{[^}]*\bscheme\b/);
-  assert.ok(react.includes('(prefers-color-scheme: dark)'));
+  const react = fs.readFileSync(path.join(root, 'dist', 'react-tile.js'), 'utf8');
+  assert.match(react, /tile\(icon, \{[^}]*\bscheme\b/);
+  assert.ok(fs.readFileSync(path.join(root, 'dist', 'react-auto.js'), 'utf8').includes('(prefers-color-scheme: dark)'));
   const types = fs.readFileSync(path.join(root, 'dist', 'index.d.ts'), 'utf8');
   assert.ok(types.includes("scheme?: 'light' | 'dark';"));
   assert.ok(fs.readFileSync(path.join(root, 'dist', 'react.d.ts'), 'utf8').includes("scheme?: 'light' | 'dark' | 'auto'"));

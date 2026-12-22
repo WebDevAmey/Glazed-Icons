@@ -36,7 +36,7 @@ test('angular: linked RocketIcon server-renders the glaze() tile', { skip: !mods
     assert.doesNotMatch(out, /ɵɵngDeclare/, `${path.basename(file)} fully linked`);
     return out
       .replace(/from ['"](@angular\/[^'"]+)['"]/g, (_, s) => `from '${import.meta.resolve(s)}'`)
-      .replace(/from ['"]\.\/index\.js['"]/g, `from '${pathToFileURL(path.join(dist, 'index.js'))}'`);
+      .replace(/from ['"]\.\/(tile|data)\.js['"]/g, (_, f) => `from '${pathToFileURL(path.join(dist, `${f}.js`))}'`);
   };
   fs.writeFileSync(path.join(dir, 'angular.js'), link(fs.readFileSync(path.join(dist, 'angular.js'), 'utf8'), path.join(dist, 'angular.js')));
   fs.writeFileSync(path.join(dir, 'app.js'), link(APP, path.join(dir, 'app.js')));
