@@ -30868,6 +30868,1611 @@
       "style": "stroke",
       "label": "Rotate dot",
       "component": "RotateDotIcon"
+    },
+    {
+      "name": "minus",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "subtract",
+        "less",
+        "ui",
+        "control"
+      ],
+      "style": "stroke",
+      "thin": true,
+      "label": "Minus",
+      "component": "MinusIcon"
+    },
+    {
+      "name": "swipe",
+      "category": "Interface",
+      "hue": "teal",
+      "tags": [
+        "right",
+        "left",
+        "gesture",
+        "scroll"
+      ],
+      "style": "stroke",
+      "label": "Swipe",
+      "component": "SwipeIcon"
+    },
+    {
+      "name": "window-maximize",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "frame",
+        "concave",
+        "square",
+        "fullscreen",
+        "browser",
+        "size",
+        "full",
+        "resize"
+      ],
+      "style": "stroke",
+      "label": "Window maximize",
+      "component": "WindowMaximizeIcon"
+    },
+    {
+      "name": "window-minimize",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "frame",
+        "concave",
+        "square",
+        "screen",
+        "browser",
+        "size",
+        "resize",
+        "minimum"
+      ],
+      "style": "stroke",
+      "label": "Window minimize",
+      "component": "WindowMinimizeIcon"
+    },
+    {
+      "name": "circle-half",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "shape",
+        "split",
+        "slash",
+        "ui"
+      ],
+      "style": "stroke",
+      "label": "Half",
+      "component": "CircleHalfIcon"
+    },
+    {
+      "name": "circle-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "disabled",
+        "none",
+        "hidden",
+        "zero"
+      ],
+      "style": "stroke",
+      "label": "Off",
+      "component": "CircleOffIcon"
+    },
+    {
+      "name": "square-key",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "shape",
+        "lock",
+        "door",
+        "acsses"
+      ],
+      "style": "stroke",
+      "label": "Square key",
+      "component": "SquareKeyIcon"
+    },
+    {
+      "name": "pencil-check",
+      "category": "Interface",
+      "hue": "green",
+      "tags": [
+        "done",
+        "confirmed",
+        "approved",
+        "edit",
+        "write",
+        "verify",
+        "confirm",
+        "approve"
+      ],
+      "style": "stroke",
+      "label": "Pencil check",
+      "component": "PencilCheckIcon"
+    },
+    {
+      "name": "pencil-x",
+      "category": "Interface",
+      "hue": "red",
+      "tags": [
+        "remove",
+        "cancel",
+        "delete",
+        "close",
+        "edit",
+        "write",
+        "reject",
+        "erase"
+      ],
+      "style": "stroke",
+      "label": "Pencil x",
+      "component": "PencilXIcon"
+    },
+    {
+      "name": "pencil-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "disabled",
+        "none",
+        "hidden",
+        "edit",
+        "write",
+        "draft",
+        "note"
+      ],
+      "style": "stroke",
+      "label": "Pencil off",
+      "component": "PencilOffIcon"
+    },
+    {
+      "name": "pencil-search",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "find",
+        "look",
+        "up",
+        "edit",
+        "write",
+        "locate",
+        "explore",
+        "discover"
+      ],
+      "style": "stroke",
+      "label": "Pencil search",
+      "component": "PencilSearchIcon"
+    },
+    {
+      "name": "pencil-star",
+      "category": "Interface",
+      "hue": "amber",
+      "tags": [
+        "favorite",
+        "featured",
+        "edit",
+        "write",
+        "highlight",
+        "important",
+        "rank",
+        "prominent"
+      ],
+      "style": "stroke",
+      "label": "Pencil star",
+      "component": "PencilStarIcon"
+    },
+    {
+      "name": "refresh-off",
+      "category": "Interface",
+      "hue": "ink",
+      "tags": [
+        "disabled",
+        "none",
+        "hidden",
+        "sync",
+        "reload",
+        "repeat",
+        "synchronization",
+        "restart"
+      ],
+      "style": "stroke",
+      "label": "Refresh off",
+      "component": "RefreshOffIcon"
+    },
+    {
+      "name": "rotate-360",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "turn",
+        "transform",
+        "degree",
+        "circle",
+        "camera",
+        "spin",
+        "rotation"
+      ],
+      "style": "stroke",
+      "label": "Rotate 360",
+      "component": "Rotate360Icon"
+    },
+    {
+      "name": "circle-letter-a",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter a",
+      "component": "CircleLetterAIcon"
+    },
+    {
+      "name": "circle-letter-b",
+      "category": "Interface",
+      "hue": "rose",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter b",
+      "component": "CircleLetterBIcon"
+    },
+    {
+      "name": "circle-letter-c",
+      "category": "Interface",
+      "hue": "green",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter c",
+      "component": "CircleLetterCIcon"
+    },
+    {
+      "name": "circle-letter-d",
+      "category": "Interface",
+      "hue": "amber",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter d",
+      "component": "CircleLetterDIcon"
+    },
+    {
+      "name": "circle-letter-e",
+      "category": "Interface",
+      "hue": "violet",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter e",
+      "component": "CircleLetterEIcon"
+    },
+    {
+      "name": "circle-letter-f",
+      "category": "Interface",
+      "hue": "teal",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter f",
+      "component": "CircleLetterFIcon"
+    },
+    {
+      "name": "circle-letter-g",
+      "category": "Interface",
+      "hue": "orange",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter g",
+      "component": "CircleLetterGIcon"
+    },
+    {
+      "name": "circle-letter-h",
+      "category": "Interface",
+      "hue": "pink",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter h",
+      "component": "CircleLetterHIcon"
+    },
+    {
+      "name": "circle-letter-i",
+      "category": "Interface",
+      "hue": "indigo",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter i",
+      "component": "CircleLetterIIcon"
+    },
+    {
+      "name": "circle-letter-j",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter j",
+      "component": "CircleLetterJIcon"
+    },
+    {
+      "name": "circle-letter-k",
+      "category": "Interface",
+      "hue": "rose",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter k",
+      "component": "CircleLetterKIcon"
+    },
+    {
+      "name": "circle-letter-l",
+      "category": "Interface",
+      "hue": "green",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter l",
+      "component": "CircleLetterLIcon"
+    },
+    {
+      "name": "circle-letter-m",
+      "category": "Interface",
+      "hue": "amber",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter m",
+      "component": "CircleLetterMIcon"
+    },
+    {
+      "name": "circle-letter-n",
+      "category": "Interface",
+      "hue": "violet",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter n",
+      "component": "CircleLetterNIcon"
+    },
+    {
+      "name": "circle-letter-o",
+      "category": "Interface",
+      "hue": "teal",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter o",
+      "component": "CircleLetterOIcon"
+    },
+    {
+      "name": "circle-letter-p",
+      "category": "Interface",
+      "hue": "orange",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter p",
+      "component": "CircleLetterPIcon"
+    },
+    {
+      "name": "circle-letter-q",
+      "category": "Interface",
+      "hue": "pink",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter q",
+      "component": "CircleLetterQIcon"
+    },
+    {
+      "name": "circle-letter-r",
+      "category": "Interface",
+      "hue": "indigo",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter r",
+      "component": "CircleLetterRIcon"
+    },
+    {
+      "name": "circle-letter-s",
+      "category": "Interface",
+      "hue": "blue",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter s",
+      "component": "CircleLetterSIcon"
+    },
+    {
+      "name": "circle-letter-t",
+      "category": "Interface",
+      "hue": "rose",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter t",
+      "component": "CircleLetterTIcon"
+    },
+    {
+      "name": "circle-letter-u",
+      "category": "Interface",
+      "hue": "green",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter u",
+      "component": "CircleLetterUIcon"
+    },
+    {
+      "name": "circle-letter-v",
+      "category": "Interface",
+      "hue": "amber",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter v",
+      "component": "CircleLetterVIcon"
+    },
+    {
+      "name": "circle-letter-w",
+      "category": "Interface",
+      "hue": "violet",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter w",
+      "component": "CircleLetterWIcon"
+    },
+    {
+      "name": "circle-letter-x",
+      "category": "Interface",
+      "hue": "teal",
+      "tags": [
+        "remove",
+        "cancel",
+        "delete",
+        "close",
+        "no"
+      ],
+      "style": "fill",
+      "label": "Letter x",
+      "component": "CircleLetterXIcon"
+    },
+    {
+      "name": "circle-letter-y",
+      "category": "Interface",
+      "hue": "orange",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter y",
+      "component": "CircleLetterYIcon"
+    },
+    {
+      "name": "circle-letter-z",
+      "category": "Interface",
+      "hue": "pink",
+      "tags": [
+        "shape",
+        "alphabet",
+        "latin",
+        "ui"
+      ],
+      "style": "fill",
+      "label": "Letter z",
+      "component": "CircleLetterZIcon"
+    },
+    {
+      "name": "arrow-big-up",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "upload",
+        "increase",
+        "direction",
+        "north"
+      ],
+      "style": "fill",
+      "label": "Arrow big up",
+      "component": "ArrowBigUpIcon"
+    },
+    {
+      "name": "arrow-big-down",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "download",
+        "decrease",
+        "direction",
+        "south"
+      ],
+      "style": "fill",
+      "label": "Arrow big down",
+      "component": "ArrowBigDownIcon"
+    },
+    {
+      "name": "arrow-big-left",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "direction",
+        "west",
+        "move",
+        "go"
+      ],
+      "style": "fill",
+      "label": "Arrow big left",
+      "component": "ArrowBigLeftIcon"
+    },
+    {
+      "name": "corner-left-down",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "download",
+        "decrease",
+        "move",
+        "arrow"
+      ],
+      "style": "stroke",
+      "label": "Corner left down",
+      "component": "CornerLeftDownIcon"
+    },
+    {
+      "name": "corner-left-up",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "upload",
+        "increase",
+        "move",
+        "arrow"
+      ],
+      "style": "stroke",
+      "label": "Corner left up",
+      "component": "CornerLeftUpIcon"
+    },
+    {
+      "name": "corner-right-down",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "download",
+        "decrease",
+        "move",
+        "arrow"
+      ],
+      "style": "stroke",
+      "label": "Corner right down",
+      "component": "CornerRightDownIcon"
+    },
+    {
+      "name": "corner-right-up",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "upload",
+        "increase",
+        "move",
+        "arrow"
+      ],
+      "style": "stroke",
+      "label": "Corner right up",
+      "component": "CornerRightUpIcon"
+    },
+    {
+      "name": "home-share",
+      "category": "Navigation",
+      "hue": "sky",
+      "tags": [
+        "send",
+        "house",
+        "main",
+        "start",
+        "dashboard",
+        "living",
+        "building",
+        "network"
+      ],
+      "style": "stroke",
+      "label": "Home share",
+      "component": "HomeShareIcon"
+    },
+    {
+      "name": "home-star",
+      "category": "Navigation",
+      "hue": "amber",
+      "tags": [
+        "favorite",
+        "featured",
+        "house",
+        "main",
+        "start",
+        "best",
+        "favourite",
+        "like"
+      ],
+      "style": "stroke",
+      "label": "Home star",
+      "component": "HomeStarIcon"
+    },
+    {
+      "name": "home-question",
+      "category": "Navigation",
+      "hue": "violet",
+      "tags": [
+        "help",
+        "unknown",
+        "house",
+        "main",
+        "start",
+        "support",
+        "information",
+        "ask"
+      ],
+      "style": "stroke",
+      "label": "Home question",
+      "component": "HomeQuestionIcon"
+    },
+    {
+      "name": "home-stats",
+      "category": "Navigation",
+      "hue": "indigo",
+      "tags": [
+        "analytics",
+        "house",
+        "main",
+        "start",
+        "business",
+        "finance"
+      ],
+      "style": "stroke",
+      "label": "Home stats",
+      "component": "HomeStatsIcon"
+    },
+    {
+      "name": "home-off",
+      "category": "Navigation",
+      "hue": "ink",
+      "tags": [
+        "disabled",
+        "none",
+        "hidden",
+        "house",
+        "main",
+        "start",
+        "dashboard",
+        "living"
+      ],
+      "style": "stroke",
+      "label": "Home off",
+      "component": "HomeOffIcon"
+    },
+    {
+      "name": "home-minus",
+      "category": "Navigation",
+      "hue": "red",
+      "tags": [
+        "remove",
+        "subtract",
+        "house",
+        "main",
+        "start",
+        "delete",
+        "cancel",
+        "close"
+      ],
+      "style": "stroke",
+      "label": "Home minus",
+      "component": "HomeMinusIcon"
+    },
+    {
+      "name": "hand-finger-left",
+      "category": "Navigation",
+      "hue": "teal",
+      "tags": [
+        "indicate",
+        "gesture",
+        "point",
+        "motion",
+        "signal",
+        "guide",
+        "direction",
+        "leftward"
+      ],
+      "style": "stroke",
+      "label": "Hand finger left",
+      "component": "HandFingerLeftIcon"
+    },
+    {
+      "name": "hand-finger-right",
+      "category": "Navigation",
+      "hue": "teal",
+      "tags": [
+        "point",
+        "gesture",
+        "direction",
+        "indicate",
+        "motion",
+        "signal",
+        "show",
+        "guide"
+      ],
+      "style": "stroke",
+      "label": "Hand finger right",
+      "component": "HandFingerRightIcon"
+    },
+    {
+      "name": "sign-left",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "direction",
+        "west",
+        "navigation",
+        "arrow",
+        "navigate"
+      ],
+      "style": "fill",
+      "label": "Sign left",
+      "component": "SignLeftIcon"
+    },
+    {
+      "name": "sign-right",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "direction",
+        "east",
+        "navigation",
+        "arrow",
+        "navigate"
+      ],
+      "style": "fill",
+      "label": "Sign right",
+      "component": "SignRightIcon"
+    },
+    {
+      "name": "vacuum-cleaner",
+      "category": "Everyday",
+      "hue": "sky",
+      "tags": [
+        "robot",
+        "clean",
+        "hoover",
+        "home",
+        "electronics"
+      ],
+      "style": "stroke",
+      "label": "Vacuum cleaner",
+      "component": "VacuumCleanerIcon"
+    },
+    {
+      "name": "tie",
+      "category": "Everyday",
+      "hue": "ink",
+      "tags": [
+        "suit",
+        "buisness",
+        "fashion",
+        "clothes",
+        "accessory",
+        "clothing"
+      ],
+      "style": "stroke",
+      "label": "Tie",
+      "component": "TieIcon"
+    },
+    {
+      "name": "sword",
+      "category": "Everyday",
+      "hue": "ink",
+      "tags": [
+        "weapon",
+        "knight",
+        "blade",
+        "war",
+        "minecraft",
+        "warrior"
+      ],
+      "style": "stroke",
+      "label": "Sword",
+      "component": "SwordIcon"
+    },
+    {
+      "name": "swords",
+      "category": "Everyday",
+      "hue": "ink",
+      "tags": [
+        "weapon",
+        "knight",
+        "blade",
+        "war",
+        "minecraft",
+        "warrior"
+      ],
+      "style": "stroke",
+      "label": "Swords",
+      "component": "SwordsIcon"
+    },
+    {
+      "name": "trolley",
+      "category": "Everyday",
+      "hue": "orange",
+      "tags": [
+        "shopping",
+        "market",
+        "shop",
+        "delivery"
+      ],
+      "style": "fill",
+      "label": "Trolley",
+      "component": "TrolleyIcon"
+    },
+    {
+      "name": "wheat",
+      "category": "Nature",
+      "hue": "amber",
+      "tags": [
+        "food",
+        "nature",
+        "greenary",
+        "grow",
+        "soil",
+        "harvest",
+        "plant",
+        "leaf"
+      ],
+      "style": "stroke",
+      "label": "Wheat",
+      "component": "WheatIcon"
+    },
+    {
+      "name": "file-percent",
+      "category": "Files",
+      "hue": "blue",
+      "tags": [
+        "document",
+        "page",
+        "data",
+        "extension",
+        "paper"
+      ],
+      "style": "fill",
+      "label": "File percent",
+      "component": "FilePercentIcon"
+    },
+    {
+      "name": "file-3d",
+      "category": "Files",
+      "hue": "teal",
+      "tags": [
+        "document",
+        "page",
+        "model",
+        "paper"
+      ],
+      "style": "stroke",
+      "label": "File 3d",
+      "component": "File3dIcon"
+    },
+    {
+      "name": "file-vector",
+      "category": "Files",
+      "hue": "indigo",
+      "tags": [
+        "document",
+        "page",
+        "graphic",
+        "eps",
+        "format",
+        "svg"
+      ],
+      "style": "stroke",
+      "label": "File vector",
+      "component": "FileVectorIcon"
+    },
+    {
+      "name": "note-off",
+      "category": "Files",
+      "hue": "ink",
+      "tags": [
+        "disabled",
+        "none",
+        "hidden",
+        "checkbox",
+        "brief",
+        "record",
+        "write",
+        "message"
+      ],
+      "style": "stroke",
+      "label": "Note off",
+      "component": "NoteOffIcon"
+    },
+    {
+      "name": "wallpaper",
+      "category": "Design",
+      "hue": "pink",
+      "tags": [
+        "picture",
+        "image",
+        "photo",
+        "decoration",
+        "house",
+        "room",
+        "decor"
+      ],
+      "style": "stroke",
+      "label": "Wallpaper",
+      "component": "WallpaperIcon"
+    },
+    {
+      "name": "lock-code",
+      "category": "Security",
+      "hue": "violet",
+      "tags": [
+        "developer",
+        "password",
+        "secure",
+        "locked",
+        "encrypt",
+        "decrypt",
+        "cipher",
+        "protect"
+      ],
+      "style": "stroke",
+      "label": "Lock code",
+      "component": "LockCodeIcon"
+    },
+    {
+      "name": "lock-dollar",
+      "category": "Security",
+      "hue": "emerald",
+      "tags": [
+        "money",
+        "price",
+        "cost",
+        "password",
+        "secure",
+        "locked",
+        "finance",
+        "currency"
+      ],
+      "style": "stroke",
+      "label": "Lock dollar",
+      "component": "LockDollarIcon"
+    },
+    {
+      "name": "lock-share",
+      "category": "Security",
+      "hue": "sky",
+      "tags": [
+        "send",
+        "password",
+        "secure",
+        "locked",
+        "distribute",
+        "publish",
+        "post",
+        "connect"
+      ],
+      "style": "stroke",
+      "label": "Lock share",
+      "component": "LockShareIcon"
+    },
+    {
+      "name": "eye-plus",
+      "category": "Security",
+      "hue": "green",
+      "tags": [
+        "add",
+        "new",
+        "create",
+        "view",
+        "visible",
+        "show",
+        "increase",
+        "enhance"
+      ],
+      "style": "stroke",
+      "label": "Eye plus",
+      "component": "EyePlusIcon"
+    },
+    {
+      "name": "eye-minus",
+      "category": "Security",
+      "hue": "red",
+      "tags": [
+        "remove",
+        "subtract",
+        "view",
+        "visible",
+        "show",
+        "reduce",
+        "decrease",
+        "vision"
+      ],
+      "style": "stroke",
+      "label": "Eye minus",
+      "component": "EyeMinusIcon"
+    },
+    {
+      "name": "eye-star",
+      "category": "Security",
+      "hue": "amber",
+      "tags": [
+        "favorite",
+        "featured",
+        "view",
+        "visible",
+        "show",
+        "highlight",
+        "vision",
+        "sight"
+      ],
+      "style": "stroke",
+      "label": "Eye star",
+      "component": "EyeStarIcon"
+    },
+    {
+      "name": "eye-question",
+      "category": "Security",
+      "hue": "violet",
+      "tags": [
+        "help",
+        "unknown",
+        "view",
+        "visible",
+        "show",
+        "query",
+        "inquire",
+        "ask"
+      ],
+      "style": "stroke",
+      "label": "Eye question",
+      "component": "EyeQuestionIcon"
+    },
+    {
+      "name": "eye-dollar",
+      "category": "Security",
+      "hue": "emerald",
+      "tags": [
+        "money",
+        "price",
+        "cost",
+        "view",
+        "visible",
+        "show",
+        "currency",
+        "finance"
+      ],
+      "style": "stroke",
+      "label": "Eye dollar",
+      "component": "EyeDollarIcon"
+    },
+    {
+      "name": "eye-bolt",
+      "category": "Security",
+      "hue": "amber",
+      "tags": [
+        "fast",
+        "quick",
+        "power",
+        "view",
+        "visible",
+        "show",
+        "observe",
+        "monitor"
+      ],
+      "style": "stroke",
+      "label": "Eye bolt",
+      "component": "EyeBoltIcon"
+    },
+    {
+      "name": "settings-plus",
+      "category": "Settings",
+      "hue": "green",
+      "tags": [
+        "add",
+        "new",
+        "create",
+        "gear",
+        "preferences",
+        "cog",
+        "configuration",
+        "addition"
+      ],
+      "style": "stroke",
+      "label": "Settings plus",
+      "component": "SettingsPlusIcon"
+    },
+    {
+      "name": "settings-minus",
+      "category": "Settings",
+      "hue": "red",
+      "tags": [
+        "remove",
+        "subtract",
+        "gear",
+        "preferences",
+        "cog",
+        "configuration",
+        "adjust",
+        "setup"
+      ],
+      "style": "stroke",
+      "label": "Settings minus",
+      "component": "SettingsMinusIcon"
+    },
+    {
+      "name": "settings-x",
+      "category": "Settings",
+      "hue": "red",
+      "tags": [
+        "remove",
+        "cancel",
+        "delete",
+        "close",
+        "gear",
+        "preferences",
+        "cog",
+        "configuration"
+      ],
+      "style": "stroke",
+      "label": "Settings x",
+      "component": "SettingsXIcon"
+    },
+    {
+      "name": "settings-star",
+      "category": "Settings",
+      "hue": "amber",
+      "tags": [
+        "favorite",
+        "featured",
+        "gear",
+        "preferences",
+        "cog",
+        "configuration",
+        "highlight",
+        "excellent"
+      ],
+      "style": "stroke",
+      "label": "Settings star",
+      "component": "SettingsStarIcon"
+    },
+    {
+      "name": "settings-search",
+      "category": "Settings",
+      "hue": "blue",
+      "tags": [
+        "find",
+        "look",
+        "up",
+        "gear",
+        "preferences",
+        "cog",
+        "configuration",
+        "lookup"
+      ],
+      "style": "stroke",
+      "label": "Settings search",
+      "component": "SettingsSearchIcon"
+    },
+    {
+      "name": "settings-heart",
+      "category": "Settings",
+      "hue": "rose",
+      "tags": [
+        "favorite",
+        "love",
+        "like",
+        "gear",
+        "preferences",
+        "cog",
+        "configuration",
+        "adjust"
+      ],
+      "style": "stroke",
+      "label": "Settings heart",
+      "component": "SettingsHeartIcon"
+    },
+    {
+      "name": "settings-code",
+      "category": "Settings",
+      "hue": "violet",
+      "tags": [
+        "developer",
+        "gear",
+        "preferences",
+        "cog",
+        "configuration",
+        "adjust",
+        "setup",
+        "control"
+      ],
+      "style": "stroke",
+      "label": "Settings code",
+      "component": "SettingsCodeIcon"
+    },
+    {
+      "name": "settings-exclamation",
+      "category": "Settings",
+      "hue": "orange",
+      "tags": [
+        "warning",
+        "alert",
+        "attention",
+        "gear",
+        "preferences",
+        "cog",
+        "configuration",
+        "adjust"
+      ],
+      "style": "stroke",
+      "label": "Settings exclamation",
+      "component": "SettingsExclamationIcon"
+    },
+    {
+      "name": "settings-question",
+      "category": "Settings",
+      "hue": "violet",
+      "tags": [
+        "help",
+        "unknown",
+        "gear",
+        "preferences",
+        "cog",
+        "configuration",
+        "inquiry",
+        "query"
+      ],
+      "style": "stroke",
+      "label": "Settings question",
+      "component": "SettingsQuestionIcon"
+    },
+    {
+      "name": "settings-dollar",
+      "category": "Settings",
+      "hue": "emerald",
+      "tags": [
+        "money",
+        "price",
+        "cost",
+        "gear",
+        "preferences",
+        "cog",
+        "configuration",
+        "adjust"
+      ],
+      "style": "stroke",
+      "label": "Settings dollar",
+      "component": "SettingsDollarIcon"
+    },
+    {
+      "name": "signal-5g",
+      "category": "Devices",
+      "hue": "ink",
+      "tags": [
+        "mobile",
+        "network",
+        "connetion",
+        "wifi",
+        "wireless",
+        "smartphone",
+        "technology"
+      ],
+      "style": "stroke",
+      "label": "Signal 5g",
+      "component": "Signal5gIcon"
+    },
+    {
+      "name": "signal-4g",
+      "category": "Devices",
+      "hue": "ink",
+      "tags": [
+        "mobile",
+        "network",
+        "connetion",
+        "wifi",
+        "wireless",
+        "smartphone",
+        "technology"
+      ],
+      "style": "stroke",
+      "label": "Signal 4g",
+      "component": "Signal4gIcon"
+    },
+    {
+      "name": "signal-3g",
+      "category": "Devices",
+      "hue": "ink",
+      "tags": [
+        "mobile",
+        "network",
+        "connetion",
+        "wifi",
+        "wireless",
+        "smartphone",
+        "technology"
+      ],
+      "style": "stroke",
+      "label": "Signal 3g",
+      "component": "Signal3gIcon"
+    },
+    {
+      "name": "signal-lte",
+      "category": "Devices",
+      "hue": "ink",
+      "tags": [
+        "4g",
+        "mobile",
+        "network",
+        "speed",
+        "connectivity",
+        "data",
+        "wireless",
+        "cellular"
+      ],
+      "style": "stroke",
+      "label": "Signal lte",
+      "component": "SignalLteIcon"
+    },
+    {
+      "name": "keyboard-off",
+      "category": "Devices",
+      "hue": "ink",
+      "tags": [
+        "disabled",
+        "none",
+        "hidden",
+        "type",
+        "keys",
+        "computer",
+        "laptop",
+        "device"
+      ],
+      "style": "stroke",
+      "label": "Keyboard off",
+      "component": "KeyboardOffIcon"
+    },
+    {
+      "name": "bell-bolt",
+      "category": "Time & Alerts",
+      "hue": "amber",
+      "tags": [
+        "fast",
+        "quick",
+        "power",
+        "notification",
+        "alert",
+        "lightning",
+        "electric",
+        "shock"
+      ],
+      "style": "stroke",
+      "label": "Bell bolt",
+      "component": "BellBoltIcon"
+    },
+    {
+      "name": "bell-share",
+      "category": "Time & Alerts",
+      "hue": "sky",
+      "tags": [
+        "send",
+        "notification",
+        "alert",
+        "distribute",
+        "spread",
+        "circulate",
+        "divulge",
+        "broadcast"
+      ],
+      "style": "stroke",
+      "label": "Bell share",
+      "component": "BellShareIcon"
+    },
+    {
+      "name": "moneybag-plus",
+      "category": "Finance",
+      "hue": "green",
+      "tags": [
+        "add",
+        "new",
+        "create",
+        "bag",
+        "funds",
+        "capital"
+      ],
+      "style": "stroke",
+      "label": "Moneybag plus",
+      "component": "MoneybagPlusIcon"
+    },
+    {
+      "name": "moneybag-minus",
+      "category": "Finance",
+      "hue": "red",
+      "tags": [
+        "remove",
+        "subtract",
+        "bag",
+        "funds",
+        "capital"
+      ],
+      "style": "stroke",
+      "label": "Moneybag minus",
+      "component": "MoneybagMinusIcon"
+    },
+    {
+      "name": "receipt-bitcoin",
+      "category": "Finance",
+      "hue": "amber",
+      "tags": [
+        "invoice",
+        "bill",
+        "cryptocurrency",
+        "digital",
+        "transaction",
+        "record",
+        "payment",
+        "currency"
+      ],
+      "style": "stroke",
+      "label": "Receipt bitcoin",
+      "component": "ReceiptBitcoinIcon"
+    },
+    {
+      "name": "percentage-0",
+      "category": "Finance",
+      "hue": "indigo",
+      "tags": [
+        "percent",
+        "discount",
+        "rate",
+        "none",
+        "zero",
+        "void",
+        "empty",
+        "naught"
+      ],
+      "style": "stroke",
+      "label": "Percentage 0",
+      "component": "Percentage0Icon"
+    },
+    {
+      "name": "tag-starred",
+      "category": "Commerce",
+      "hue": "amber",
+      "tags": [
+        "label",
+        "price",
+        "star",
+        "favorite",
+        "tagging",
+        "taggedstar",
+        "marked",
+        "tagstar"
+      ],
+      "style": "stroke",
+      "label": "Tag starred",
+      "component": "TagStarredIcon"
+    },
+    {
+      "name": "arrow-big-right",
+      "category": "Navigation",
+      "hue": "blue",
+      "tags": [
+        "direction",
+        "east",
+        "west",
+        "move"
+      ],
+      "style": "fill",
+      "label": "Arrow big right",
+      "component": "ArrowBigRightIcon"
     }
   ]
 }

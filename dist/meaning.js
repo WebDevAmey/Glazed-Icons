@@ -76,7 +76,7 @@ export function makeSearch(icons, table = {}) {
     if (ic.name === w || d.parts.length === 1 && d.parts[0] === w) return [SCORE.name, 'name'];
     const intentRank = q.intent.get(ic.name) ?? -1;
     // the first icon listed for an intent is the one people most often mean
-    if (intentRank === 0) return [SCORE.intent + 15, 'intent'];
+    if (intentRank === 0) return [SCORE.intent + 16, 'intent'];
     if (d.parts.includes(w)) return [SCORE.prefix + 5, 'name'];
     if (w.length >= 2 && ic.name.startsWith(w)) return [SCORE.prefix, 'name'];
     if (intentRank > 0) return [SCORE.intent - intentRank, 'intent'];
@@ -111,7 +111,7 @@ export function makeSearch(icons, table = {}) {
   }
 
   /**
-   * search('delete') -> [{ name: 'trash', score: 85, why: 'intent', via: 'delete' }, ...]
+   * search('delete') -> [{ name: 'trash', score: 86, why: 'intent', via: 'delete' }, ...]
    * Scores add up, best first; ties keep catalog order. Every word must match; when nothing matches
    * them all, icons matching any word are returned instead of an empty list.
    * "log in" is also tried as "login", so spaced and joined spellings both work.
@@ -128,7 +128,9 @@ export function makeSearch(icons, table = {}) {
     run(ws, opts, found);
     if (ws.length > 1) run([stem(raw.join(''))], opts, found);
     if (!found.size && ws.length > 1) run(ws, opts, found, 1);
-    const twin = Object.hasOwn(aliases, key) ? order.get(aliases[key]) : undefined;
+    // A plain word we already know the meaning of ("remove", "money") keeps that meaning.
+    const plain = raw.length === 1 && intents.has(all[0]);
+    const twin = !plain && Object.hasOwn(aliases, key) ? order.get(aliases[key]) : undefined;
     if (twin !== undefined && !(opts.category && icons[twin].category !== opts.category)) {
       const top = Math.max(0, ...[...found.values()].map((h) => h.score));
       found.set(aliases[key], { name: aliases[key], score: Math.max(top + 1, SCORE.name), why: 'alias', via: key, order: twin });
