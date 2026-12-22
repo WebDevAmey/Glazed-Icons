@@ -10,7 +10,7 @@ const lib = path.join(site, 'lib', 'generated');
 fs.mkdirSync(lib, { recursive: true });
 
 const data = JSON.parse(fs.readFileSync(path.join(src, 'data.json'), 'utf8'));
-data.icons = data.icons.map(({ name, category, hue, tags, style, body, ink, glyph, multi, shadow, palette }) => ({ name, category, hue, tags, style, body, ...(ink && { ink }), ...(glyph && { glyph }), ...(multi && { multi }), ...(shadow !== undefined && { shadow }), ...(palette && { palette }) }));
+data.icons = data.icons.map(({ name, category, hue, tags, style, body, ink, glyph, multi, shadow, palette, thin }) => ({ name, category, hue, tags, style, body, ...(ink && { ink }), ...(glyph && { glyph }), ...(multi && { multi }), ...(shadow !== undefined && { shadow }), ...(palette && { palette }), ...(thin && { thin }) }));
 // plan 05: simplified 16-grid glyphs for tiles under 20px, same as scripts/build.mjs
 const smallDir = path.join(src, 'glyphs', 'small');
 for (const f of fs.existsSync(smallDir) ? fs.readdirSync(smallDir).filter((x) => x.endsWith('.svg')) : []) {
@@ -18,7 +18,7 @@ for (const f of fs.existsSync(smallDir) ? fs.readdirSync(smallDir).filter((x) =>
   if (ic) ic.small = fs.readFileSync(path.join(smallDir, f), 'utf8').replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>[\s\S]*$/, '').trim();
 }
 fs.writeFileSync(path.join(lib, 'data.json'), JSON.stringify(data));
-for (const f of ['core.mjs', 'meaning.mjs', 'synonyms.json']) fs.copyFileSync(path.join(src, f), path.join(lib, f));
+for (const f of ['core.mjs', 'meaning.mjs', 'synonyms.json', 'aliases.json']) fs.copyFileSync(path.join(src, f), path.join(lib, f));
 // plan 05: recommended labels for the size strip and label preview
 fs.copyFileSync(path.join(src, 'labels.json'), path.join(lib, 'labels.json'));
 fs.copyFileSync(path.join(site, '..', 'research', 'recognition', 'results.json'), path.join(lib, 'recognition.json'));

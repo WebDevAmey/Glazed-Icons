@@ -2,6 +2,7 @@ import data from './generated/data.json';
 // Plain ESM copied from the library by scripts/sync.mjs
 import { makeSearch } from './generated/meaning.mjs';
 import synonyms from './generated/synonyms.json';
+import aliases from './generated/aliases.json';
 import { toSvg as coreToSvg, shadesFrom, isDarkInk, repaint as coreRepaint, DEFAULTS as CORE_DEFAULTS, RIM_STYLES as CORE_RIM_STYLES } from './generated/core.mjs';
 
 export type Hue = keyof typeof data.hues;
@@ -135,7 +136,7 @@ export type SnippetKind = keyof ReturnType<typeof snippets>;
 export const SNIPPET_LABELS: Record<SnippetKind, string> = { react: 'React', js: 'JS', svg: 'SVG', tailwind: 'Tailwind' };
 
 /** Search: name beats tag beats colour or category. Every word must match something. */
-const meaning = makeSearch(ICONS, synonyms);
+const meaning = makeSearch(ICONS, { ...synonyms, aliases });
 
 /** Meaning search, shared with the package: "delete" finds Trash, "money" finds Wallet. */
 export function search(list: Icon[], q: string): Icon[] {

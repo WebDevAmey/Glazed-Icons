@@ -13,7 +13,7 @@ test('meaning search: intent words find the right tile first', () => {
   assert.equal(top('delete')[0], 'trash');
   assert.equal(top('remove')[0], 'trash');
   assert.equal(top('settings')[0], 'settings');
-  assert.equal(top('log in')[0], 'key');
+  assert.equal(top('log in')[0], 'sign-in');
   assert.ok(top('money', 3).some((n) => ['wallet', 'cash', 'coin'].includes(n)));
   assert.ok(top('celebrate', 3).includes('confetti'));
 });
@@ -107,7 +107,7 @@ test('idPrefix: two copies of one tile share no ids, and the default output is u
 
 test('straight-line glyphs keep a full-tile shadow area, so the filter cannot hide them', () => {
   const area = /<filter[^>]*filterUnits="userSpaceOnUse"/;
-  for (const n of ['exclamation-mark', 'separator', 'antenna-bars-1']) assert.match(glaze(n), area, n);
+  for (const n of ['minus', 'exclamation-mark', 'separator', 'antenna-bars-1']) assert.match(glaze(n), area, n);
   assert.match(glazeSvg('<svg viewBox="0 0 24 24" fill="none" stroke="#000"><path d="M12 4v16"/></svg>'), area);
   assert.doesNotMatch(glaze('rocket'), area);
 });

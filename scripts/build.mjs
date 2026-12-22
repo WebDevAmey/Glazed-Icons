@@ -20,11 +20,17 @@ export const fileOf = (n) => n.replace('fingerprint', 'finger-print');
 const pascal = (n) => n.split('-').map((p) => p[0].toUpperCase() + p.slice(1)).join('');
 const VERSION = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8')).version;
 const synonyms = JSON.parse(fs.readFileSync(path.join(here, 'synonyms.json'), 'utf8'));
+// What Material Symbols, Heroicons and Lucide call an icon -> what it is called here.
+const aliases = JSON.parse(fs.readFileSync(path.join(here, 'aliases.json'), 'utf8'));
 const labels = JSON.parse(fs.readFileSync(path.join(here, 'labels.json'), 'utf8'));
 
 // Every intent must point at icons that exist, or search quietly finds nothing.
 const known = new Set(icons.map((i) => i.name));
 for (const [word, list] of Object.entries(synonyms.intents)) for (const n of list) if (!known.has(n)) throw new Error(`synonyms.json: "${word}" names unknown icon "${n}"`);
+for (const [a, n] of Object.entries(aliases)) {
+  if (!known.has(n)) throw new Error(`aliases.json: "${a}" names unknown icon "${n}"`);
+  if (known.has(a)) throw new Error(`aliases.json: "${a}" is already an icon`);
+}
 for (const n of Object.keys(labels)) if (!known.has(n)) throw new Error(`labels.json: unknown icon "${n}"`);
 
 // A visible label for every icon: the reviewed one, else the name in sentence case.
@@ -80,6 +86,8 @@ export { toOklch, fromOklch } from './theme.js';
 export const version = ${JSON.stringify(VERSION)};
 export const icons = [${data.map((i) => `data.${ident(i.name)}`).join(', ')}];
 export const synonyms = ${JSON.stringify(synonyms)};
+/** Names from Material Symbols, Heroicons and Lucide -> the name here: aliases['magnifying-glass'] === 'search'. */
+export const aliases = ${JSON.stringify(aliases)};
 const byName = /*#__PURE__*/ Object.fromEntries(/*#__PURE__*/ icons.map((i) => [i.name, i]));
 /** glaze('rocket', { size: 48, hue: 'violet', radius: 'round' }) -> SVG string */
 export function glaze(name, opts) {
@@ -88,7 +96,12 @@ export function glaze(name, opts) {
   return tile(icon, opts);
 }
 /** search('delete') -> [{ name: 'trash', score, why: 'intent', via: 'delete' }, ...] best first */
-export const search = /*#__PURE__*/ makeSearch(icons, synonyms);
+export const search = /*#__PURE__*/ makeSearch(icons, { ...synonyms, aliases });
+/** resolveName('ArrowBackIcon') -> 'arrow-left': an icon name from any supported library, or null. */
+export function resolveName(name) {
+  const key = String(name).replace(/([a-z\\d])([A-Z])/g, '$1-$2').toLowerCase().replace(/[\\s_]+/g, '-').replace(/-icon$/, '');
+  return Object.hasOwn(byName, key) ? key : Object.hasOwn(aliases, key) ? aliases[key] : null;
+}
 /** The recommended visible label: labelFor('trash') -> 'Delete'. */
 export function labelFor(name) {
   return byName[name]?.label ?? name;
@@ -269,9 +282,13 @@ export declare const version: string;
 export declare const SMALL_BELOW: number;
 export declare const OPTICAL: [number, number, number, number, GlazeRimStyle | null, number, number | null][];
 export declare function optical(size: number): { glyph: number; gloss: number; rim: number; rimStyle: GlazeRimStyle | null; shadow: number; stroke: number | null } | null;
-export interface SearchHit { name: GlazeIconName; score: number; why: 'name' | 'intent' | 'tag' | 'label' | 'category' | 'mood' | 'fuzzy'; via?: string }
+export interface SearchHit { name: GlazeIconName; score: number; why: 'name' | 'intent' | 'tag' | 'label' | 'category' | 'mood' | 'fuzzy' | 'alias'; via?: string }
 /** Finds icons by meaning: search('delete')[0].name === 'trash'. */
 export declare function search(query: string, opts?: { limit?: number; category?: string }): SearchHit[];
+/** Names from Material Symbols, Heroicons and Lucide -> the name here. */
+export declare const aliases: Record<string, GlazeIconName>;
+/** An icon name from here, Material Symbols, Heroicons or Lucide, in any casing -> the name here, or null. */
+export declare function resolveName(name: string): GlazeIconName | null;
 export declare const synonyms: { intents: Record<string, GlazeIconName[]>; moods: Record<string, GlazeHue[]> };
 /** The recommended visible label for an icon: labelFor('trash') === 'Delete'. */
 export declare function labelFor(name: GlazeIconName): string;
