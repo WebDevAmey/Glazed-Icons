@@ -91,6 +91,9 @@ export function makeSearch(icons, table = {}) {
     return [0, null];
   }
 
+  /** Ties between name matches: "arrow" means arrow-left before chart-arrows or arrow-up-right. */
+  const looseness = (d, w) => (d.ic.name === w || d.ic.name.startsWith(`${w}-`) ? 0 : 10) + d.parts.length;
+
   /** Scores every icon against the words. `need` is how many words must match. */
   function run(ws, opts, into, need = ws.length) {
     const qs = ws.map(lookup);
@@ -106,13 +109,13 @@ export function makeSearch(icons, table = {}) {
       }
       if (matched < need) return;
       const prev = into.get(d.ic.name);
-      if (!prev || total > prev.score) into.set(d.ic.name, { name: d.ic.name, score: total, why, via, order });
+      if (!prev || total > prev.score) into.set(d.ic.name, { name: d.ic.name, score: total, why, via, order, loose: why === 'name' ? looseness(d, via) : 0 });
     });
   }
 
   /**
    * search('delete') -> [{ name: 'trash', score: 86, why: 'intent', via: 'delete' }, ...]
-   * Scores add up, best first; ties keep catalog order. Every word must match; when nothing matches
+   * Scores add up, best first; ties go to the plainest name, then catalog order. Every word must match; when nothing matches
    * them all, icons matching any word are returned instead of an empty list.
    * "log in" is also tried as "login", so spaced and joined spellings both work.
    * Names from Material Symbols, Heroicons and Lucide resolve too: search('magnifying-glass').
@@ -133,9 +136,9 @@ export function makeSearch(icons, table = {}) {
     const twin = !plain && Object.hasOwn(aliases, key) ? order.get(aliases[key]) : undefined;
     if (twin !== undefined && !(opts.category && icons[twin].category !== opts.category)) {
       const top = Math.max(0, ...[...found.values()].map((h) => h.score));
-      found.set(aliases[key], { name: aliases[key], score: Math.max(top + 1, SCORE.name), why: 'alias', via: key, order: twin });
+      found.set(aliases[key], { name: aliases[key], score: Math.max(top + 1, SCORE.name), why: 'alias', via: key, order: twin, loose: 0 });
     }
-    const hits = [...found.values()].sort((a, b) => b.score - a.score || a.order - b.order);
-    return hits.slice(0, opts.limit ?? 50).map(({ order, ...h }) => h);
+    const hits = [...found.values()].sort((a, b) => b.score - a.score || a.loose - b.loose || a.order - b.order);
+    return hits.slice(0, opts.limit ?? 50).map(({ order, loose, ...h }) => h);
   };
 }

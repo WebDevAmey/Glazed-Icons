@@ -1,5 +1,6 @@
 {
   "intents": {
+    "cart": ["shopping-cart", "basket", "shopping-bag"],
     "add": ["plus", "circle-plus", "user-plus"],
     "create": ["plus", "circle-plus", "pencil", "wand"],
     "new": ["plus", "circle-plus", "sparkles"],

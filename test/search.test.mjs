@@ -39,3 +39,8 @@ test('speed: a query stays far below one frame, whatever the set size', () => {
   const each = (performance.now() - t) / 20;
   assert.ok(each < 16, `${each.toFixed(1)}ms per query`);
 });
+
+test('a plain name comes before longer names that share the word', () => {
+  const top = search('arrow').slice(0, 8).map((h) => h.name);
+  for (const n of ['arrow-left', 'arrow-right', 'arrow-up', 'arrow-down']) assert.ok(top.includes(n), `${n} missing from ${top}`);
+});
