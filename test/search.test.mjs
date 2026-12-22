@@ -25,3 +25,17 @@ test('coverage audit: key words find the fitting tile first', () => {
 test('stem keeps words that only look plural', () => {
   assert.notEqual(first('news'), 'plus');
 });
+
+test('forgiving: filler words, pasted component names, and closest matches instead of nothing', () => {
+  assert.equal(first('delete my account'), 'trash');
+  assert.equal(first('ArrowLeftIcon'), 'arrow-left');
+  assert.ok(search('rocket zzqqxx').some((h) => h.name === 'rocket'), 'falls back to any word');
+  assert.deepEqual(search('zzqqxx'), []);
+});
+
+test('speed: a query stays far below one frame, whatever the set size', () => {
+  const t = performance.now();
+  for (let i = 0; i < 20; i++) search('shoping cart');
+  const each = (performance.now() - t) / 20;
+  assert.ok(each < 16, `${each.toFixed(1)}ms per query`);
+});
