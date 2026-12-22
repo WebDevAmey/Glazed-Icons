@@ -17,6 +17,54 @@ export function sanitize(body) {
     .replace(/javascript:/gi, '');
 }
 
+const PAINT = new Set(['fill', 'fill-opacity', 'fill-rule', 'stroke', 'stroke-width', 'stroke-opacity', 'stroke-linecap', 'stroke-linejoin', 'stroke-miterlimit', 'stroke-dasharray', 'clip-rule', 'clip-path', 'mask', 'opacity', 'stop-color', 'stop-opacity', 'display']);
+
+/** 'fill:#f00;font:x' -> [['fill', '#f00']]: the properties that also work as SVG attributes. */
+function paintOf(css) {
+  return css.split(';').map((d) => {
+    const at = d.indexOf(':');
+    return [d.slice(0, at).trim().toLowerCase(), d.slice(at + 1).replace(/!important/i, '').replace(/url\(\s*['"]?(#[^'")]+)['"]?\s*\)/gi, 'url($1)').trim()];
+  }).filter(([k, v]) => PAINT.has(k) && v && !/["<>\\]/.test(v));
+}
+
+/**
+ * Rewrites what drawing apps export into plain SVG. The root element is dropped later, and with it
+ * every namespace it declared, so xlink:href becomes href and other prefixed names go. Colours set
+ * with a <style> block or a style attribute become attributes, because sanitize() removes the block.
+ */
+function plain(svg) {
+  const rules = [];
+  for (const [, css] of svg.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style\s*>/gi)) {
+    const flat = css.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/\/\*[\s\S]*?\*\//g, '').replace(/@[^{};]*(?:;|\{(?:[^{}]|\{[^{}]*\})*\})/g, '');
+    for (const [, sel, decls] of flat.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+      for (const one of sel.split(',')) {
+        const m = /^([.#]?)([\w-]+)$/.exec(one.trim());
+        if (m) rules.push({ kind: m[1], name: m[2], rank: m[1] === '#' ? 2 : m[1] === '.' ? 1 : 0, paint: paintOf(decls) });
+      }
+    }
+  }
+  rules.sort((a, b) => a.rank - b.rank);
+  return svg
+    .replace(/<metadata\b[\s\S]*?<\/metadata\s*>/gi, '')
+    .replace(/<([\w-]+:[\w-]+)\b(?:"[^"]*"|'[^']*'|[^"'>])*?(?:\/>|>[\s\S]*?<\/\1\s*>)/g, '')
+    .replace(/<([a-zA-Z][\w-]*)((?:"[^"]*"|'[^']*'|[^"'>])*)>/g, (all, tag, rest) => {
+      const has = readAttrs(rest);
+      let attrs = rest.replace(/\s+([\w-]+:[\w-]+)\s*=\s*("[^"]*"|'[^']*')/g, (pair, name, value) =>
+        (/^xml:/i.test(name) ? pair : /^xlink:href$/i.test(name) && has.href === undefined ? ` href=${value}` : ''));
+      const classes = (has.class || '').split(/\s+/);
+      const paint = new Map(rules.filter((r) => (r.kind === '.' ? classes.includes(r.name) : r.kind === '#' ? has.id === r.name : r.name === tag)).flatMap((r) => r.paint));
+      if (has.style) {
+        for (const [k, v] of paintOf(has.style)) paint.set(k, v);
+        const left = has.style.split(';').filter((d) => d.trim() && !PAINT.has(d.split(':')[0].trim().toLowerCase())).join(';');
+        attrs = attrs.replace(/\s+style\s*=\s*("[^"]*"|'[^']*')/i, left && !left.includes('"') ? ` style="${left}"` : '');
+      }
+      if (!paint.size) return `<${tag}${attrs}>`;
+      for (const k of paint.keys()) attrs = attrs.replace(new RegExp(`\\s+${k}\\s*=\\s*("[^"]*"|'[^']*')`, 'i'), '');
+      const end = /\/\s*$/.test(attrs) ? '/' : '';
+      return `<${tag}${attrs.replace(/\s*\/?\s*$/, '')} ${[...paint].map(([k, v]) => `${k}="${v}"`).join(' ')}${end}>`;
+    });
+}
+
 function readAttrs(tag) {
   const out = {};
   for (const m of tag.matchAll(/([a-zA-Z:-]+)\s*=\s*("([^"]*)"|'([^']*)')/g)) out[m[1].toLowerCase()] = m[3] ?? m[4];
@@ -28,7 +76,7 @@ function readAttrs(tag) {
  * @returns {{ name: string, style: 'fill'|'stroke', body: string, hue: string, category: string, tags: string[], strokeWidth?: number, scale: number }}
  */
 export function parseSvg(svg, { name, keepColors = false, ink = '#fff' } = {}) {
-  const m = /<svg\b([^>]*)>([\s\S]*)<\/svg\s*>/i.exec(String(svg));
+  const m = /<svg\b([^>]*)>([\s\S]*)<\/svg\s*>/i.exec(plain(String(svg)));
   if (!m) throw new Error('glaze-icons: glazeSvg needs an <svg> element');
   const a = readAttrs(m[1]);
   let [x, y, w, h] = (a.viewbox || '').trim().split(/[\s,]+/).map(Number);
