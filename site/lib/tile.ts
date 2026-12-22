@@ -133,7 +133,7 @@ export function snippets(ic: Icon, opts: TileOptions = {}, size = 40) {
     js: `import { glaze } from '${SITE.pkg}';\n\nel.innerHTML = glaze('${ic.name}', { ${jsOpts.join(', ')} });`,
     svg: toSvg(ic, { ...opts, size }),
     html: `<!-- Hosted file, original look. Nothing to install. -->\n<img src="${SITE.cdn}/${ic.name}.svg" width="${size}" height="${size}" alt="">`,
-    shadcn: `npx shadcn@latest add ${SITE.url}/r/${ic.name}.json\n\n// then\nimport { ${component(ic.name)} } from '@/components/icons/${ic.name}-icon';\n\n<${component(ic.name)} size={${size}} />`,
+    shadcn: `${diff.length ? '# Adds the original look. For your changes, use the React or SVG tab.\n' : ''}npx shadcn@latest add ${SITE.url}/r/${ic.name}.json\n\n// then\nimport { ${component(ic.name)} } from '@/components/icons/${ic.name}-icon';\n\n<${component(ic.name)} size={${size}} />`,
     tailwind: `<div class="relative flex size-8 items-center justify-center overflow-hidden ${rc} bg-linear-to-b ${grad} shadow-[inset_0_0_0_1px_rgb(0_0_0/.1),inset_0_0_0_2px_rgb(255_255_255/.22)] before:absolute before:inset-x-0 before:top-0 before:h-1/2 before:bg-linear-to-b before:from-white/25 before:to-transparent">\n  <svg class="relative size-[${glyphOf(ic)}px] ${textInk}${textInk === 'text-white' ? ' drop-shadow-[0_1px_1px_rgb(0_0_0/.3)]' : ''}" viewBox="0 0 24 24" ${paint}>${bodyOf(ic, opts).replace(/#fff"/g, 'currentColor"')}</svg>\n</div>`,
   };
 }

@@ -124,7 +124,8 @@ items.forEach((item, i) => {
 });
 fs.writeFileSync(path.join(rDir, 'registry.json'), JSON.stringify({ $schema: 'https://ui.shadcn.com/schema/registry.json', name: 'glazed-icons', homepage: URL_, items }));
 
-const byCat = Map.groupBy(data.icons, (i) => i.category);
+const byCat = new Map();
+for (const i of data.icons) byCat.set(i.category, [...(byCat.get(i.category) ?? []), i]);
 fs.writeFileSync(path.join(pub, 'icons.txt'), `# Glazed Icons: every icon name, by category, with search tags\n\n${[...byCat].map(([c, list]) => `## ${c}\n${list.map((i) => `${i.name}: ${i.tags.join(' ')}`).join('\n')}`).join('\n\n')}\n`);
 fs.copyFileSync(path.join(site, '..', 'README.md'), path.join(pub, 'docs.md'));
 fs.writeFileSync(path.join(pub, 'llms.txt'), `# Glazed Icons

@@ -22,7 +22,14 @@ export function SearchPalette() {
   const [lib, setLib] = useState<Lib | null>(null);
   const [failed, setFailed] = useState(false);
 
-  const results = useMemo(() => (lib && !brandIn(q) ? lib.search(lib.ICONS, q).slice(0, 8) : []), [lib, q]);
+  const brand = useMemo(() => brandIn(q), [q]);
+  const results = useMemo(() => {
+    if (!lib) return [];
+    const found = lib.search(lib.ICONS, q);
+    // For a brand, only icons that carry the word itself: near spellings would pass for the logo.
+    const word = brand?.name.toLowerCase();
+    return (word ? found.filter((i) => i.tags.includes(word) || i.name.split('-').includes(word)) : found).slice(0, 8);
+  }, [lib, q, brand]);
 
   const open = () => {
     setQ(''); setSel(0); setFailed(false);
@@ -99,14 +106,15 @@ export function SearchPalette() {
           </ul>
         ) : !lib ? (
           <p className="none" role="status">{failed ? 'Search could not load. Check your connection, then close and open it again.' : 'Loading icons…'}</p>
-        ) : brandIn(q) ? (
-          <p className="none">
-            Brand logos aren’t in this set. Get it from <a href={`https://simpleicons.org/?q=${encodeURIComponent(brandIn(q)!.name)}`} target="_blank" rel="noreferrer">Simple Icons</a>, then <a href="/glaze/">glaze it</a>.
-          </p>
-        ) : (
+        ) : brand ? null : (
           <p className="none">
             No tile for “{q}” yet.{' '}
             <a href={`https://github.com/WebDevAmey/Glazed-Icons/issues/new?template=icon-request.yml&title=${encodeURIComponent('Icon request: ' + q)}&name=${encodeURIComponent(q)}`} target="_blank" rel="noreferrer">Ask for it</a>
+          </p>
+        )}
+        {lib && brand && (
+          <p className="none">
+            Brand logos aren’t in this set. Get the {brand.name} logo from <a href={`https://simpleicons.org/?q=${encodeURIComponent(brand.name)}`} target="_blank" rel="noreferrer">Simple Icons</a>, then <a href="/glaze/">glaze it</a>.
           </p>
         )}
         <div className="palette-foot"><span>↑ ↓ to move, Enter to open</span><span>{SITE.count} icons</span></div>

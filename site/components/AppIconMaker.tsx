@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { DEFAULTS, label, type Hue, type Icon } from '@/lib/tile';
 import { featured, icon } from '@/lib/featured';
-import { CONTENTS, HEAD, NEXT, bleedSvg, buildPack, dataUrl, webSvg, type AppIcon } from '@/lib/appicon';
+import { CONTENTS, HEAD, NEXT, bleedSvg, buildPack, dataUrl, drawable, webSvg, type AppIcon } from '@/lib/appicon';
 import { copyText, downloadBlob, toast } from '@/lib/client';
 import { HuePicker, RadiusPicker } from './Controls';
 import { Seg } from './Seg';
@@ -51,7 +51,7 @@ export function AppIconMaker() {
     if (!/svg/i.test(f.type) && !/\.svg$/i.test(f.name)) return setError('That is not an SVG. Export your logo as SVG and try again.');
     if (f.size > MAX_SVG) return setError('That file is over 200 KB. Simplify the drawing and try again.');
     const source = { name: f.name.replace(/\.svg$/i, '').toLowerCase().replace(/[^a-z0-9]+/g, '-') || 'logo', svg: await f.text() };
-    try { webSvg({ ...a, source }, 64); } catch { return setError('That SVG has no shapes to draw. Outline any text and try again.'); }
+    if (!drawable(source.svg)) return setError('That SVG has no vector shapes. If it holds a photo or PNG, trace it first.');
     setError(null); setOwn(true); set({ source });
   };
 

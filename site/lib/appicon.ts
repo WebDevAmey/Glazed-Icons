@@ -4,7 +4,7 @@
 // platform cuts to its own shape (Apple, Android, maskable) are drawn edge to edge instead, with
 // no rim or corners to clash with the mask, and the glyph inside the safe circle.
 import { optical } from './generated/core.mjs';
-import { glazeSource } from './generated/glaze-any.mjs';
+import { glazeSource, parseSvg } from './generated/glaze-any.mjs';
 import { DEFAULTS, HUES, RADII, SITE, glyphOf, toSvg, type Hue, type Icon, type Radius } from './tile';
 
 export interface AppIcon {
@@ -47,6 +47,11 @@ function glyphOnly(a: AppIcon, size: number, ink?: string): string {
 }
 /** The Android background: the tile with its glyph removed. */
 const tileOnly = (a: AppIcon, size: number) => bleedSvg(a, size).replace(/<g[ >][\s\S]*<\/g>(?=<\/svg>)/, '');
+
+/** False for a file with no vector shapes, such as a photo wrapped in an SVG. */
+export function drawable(svg: string): boolean {
+  try { return /<(path|rect|circle|ellipse|line|polyline|polygon|use|text)\b/i.test(parseSvg(svg).body); } catch { return false; }
+}
 
 export const dataUrl = (svg: string) => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
 
@@ -194,6 +199,8 @@ export async function buildPack(a: AppIcon): Promise<Blob> {
     { name: 'ios/AppIcon-1024.png', data: store },
     { name: 'android/play-store-512.png', data: play },
     { name: 'android/res/mipmap-anydpi-v26/ic_launcher.xml', text: ADAPTIVE },
+    // Many launchers with round icons read this name instead.
+    { name: 'android/res/mipmap-anydpi-v26/ic_launcher_round.xml', text: ADAPTIVE },
     { name: 'android/res/mipmap-xxxhdpi/ic_launcher_background.png', data: bg },
     { name: 'android/res/mipmap-xxxhdpi/ic_launcher_foreground.png', data: fg },
     { name: 'android/res/mipmap-xxxhdpi/ic_launcher_monochrome.png', data: mono },

@@ -169,7 +169,7 @@ export function Browser() {
         <div className="grid-meta">
           <span aria-live="polite">{cat === ALL ? '' : `${cat}: `}{list.length} {list.length === 1 ? 'icon' : 'icons'}</span>
           <div className="grid-actions">
-            <button type="button" className="text-btn" aria-pressed={picking} onClick={() => { setPicking((p) => !p); setPicked([]); }}>{picking ? 'Done' : 'Select several'}</button>
+            <button type="button" className="text-btn" aria-pressed={picking} onClick={() => setPicking((p) => !p)}>{picking ? 'Done' : picked.length ? `Show ${picked.length} selected` : 'Select several'}</button>
             {list.length > 0 && !picking && <button type="button" className="text-btn" onClick={() => zip(list)}>Download {list.length === ICONS.length ? 'all' : 'these'} as ZIP</button>}
           </div>
         </div>
@@ -188,8 +188,8 @@ export function Browser() {
                 </ul>
                 <div className="tray-actions">
                   <button type="button" className="btn btn-primary btn-sm" onClick={() => zip(picked.map(icon))}>Download {picked.length} {picked.length === 1 ? 'SVG' : 'SVGs'}</button>
-                  <button type="button" className="btn btn-quiet btn-sm" onClick={() => copyText(`import { ${picked.map(component).join(', ')} } from '${SITE.pkg}/react';`, 'React import copied')}>Copy React import</button>
-                  <button type="button" className="btn btn-quiet btn-sm" onClick={() => copyText(`${SITE.npx} add ${picked.join(' ')}`, 'Command copied')}>Copy CLI command</button>
+                  <button type="button" className="btn btn-quiet btn-sm" onClick={() => copyText(`import { ${picked.map(component).join(', ')} } from '${SITE.pkg}/react';`, `React import copied${hue || radius !== 'soft' || finish !== 'glass' ? '. Set this look with props' : ''}`)}>Copy React import</button>
+                  <button type="button" className="btn btn-quiet btn-sm" onClick={() => copyText(`${SITE.npx} add ${picked.join(' ')}${hue ? ` --hue ${hue}` : ''}${radius !== 'soft' ? ` --radius ${radius}` : ''}`, finish === 'glass' ? 'Command copied' : 'Command copied. It adds the Glass finish')}>Copy CLI command</button>
                   <button type="button" className="text-btn" onClick={() => setPicked([])}>Clear</button>
                 </div>
               </>
