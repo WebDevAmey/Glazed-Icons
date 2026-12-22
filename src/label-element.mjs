@@ -2,7 +2,7 @@
 // An icon with its visible text label. The tile is decorative (aria-hidden); the text is the
 // accessible name, so screen readers say "Delete", not "trash". NN/g: keep text labels.
 import { glaze, labelFor } from './index.js';
-import { optionsFrom } from './element.js';
+import { nextId, optionsFrom } from './element.js';
 
 export const LABEL_ATTRIBUTES = ['icon', 'label', 'layout', 'hide-label', 'gap', 'size', 'hue', 'color', 'ink', 'radius', 'glyph', 'gloss', 'rim', 'rim-style', 'shadow', 'stroke', 'optical'];
 
@@ -19,10 +19,10 @@ export function labelText(get) {
 }
 
 /** Inner markup: a decorative tile, then the caption. '' when the icon is unknown. */
-export function renderGlazeLabel(get) {
+export function renderGlazeLabel(get, idPrefix) {
   const { title: _title, ...opts } = optionsFrom(get);
   let svg;
-  try { svg = glaze(get('icon'), opts); } catch { return ''; }
+  try { svg = glaze(get('icon'), { ...opts, ...(idPrefix && { idPrefix }) }); } catch { return ''; }
   const hidden = get('hide-label');
   const textStyle = hidden != null && hidden !== 'false' ? ` style="${VISUALLY_HIDDEN}"` : '';
   return `<span aria-hidden="true" style="display:inline-flex;line-height:0;flex:none">${svg}</span>`
@@ -43,7 +43,7 @@ export class GlazeLabelElement extends Base {
     s.position ||= 'relative';
     s.flexDirection = this.getAttribute('layout') === 'column' ? 'column' : 'row';
     s.gap = `${Number.isFinite(gap) && this.hasAttribute('gap') ? gap : 8}px`;
-    this.innerHTML = renderGlazeLabel((a) => this.getAttribute(a));
+    this.innerHTML = renderGlazeLabel((a) => this.getAttribute(a), this._id ??= nextId());
   }
 }
 

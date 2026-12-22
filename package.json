@@ -16,6 +16,18 @@
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
     },
+    "./tile": {
+      "types": "./dist/tile.d.ts",
+      "default": "./dist/tile.js"
+    },
+    "./icons/*": {
+      "types": "./dist/icon.d.ts",
+      "default": "./dist/icons/*.js"
+    },
+    "./dynamic": {
+      "types": "./dist/dynamic.d.ts",
+      "default": "./dist/dynamic.js"
+    },
     "./react": {
       "types": "./dist/react.d.ts",
       "default": "./dist/react.js"
@@ -73,13 +85,13 @@
     "svg"
   ],
   "peerDependencies": {
-    "react": ">=17",
-    "vue": ">=3.3",
-    "solid-js": ">=2",
-    "@solidjs/web": ">=2",
-    "svelte": ">=5",
     "@angular/core": ">=17.1",
-    "@angular/platform-browser": ">=17.1"
+    "@angular/platform-browser": ">=17.1",
+    "@solidjs/web": ">=2",
+    "react": ">=17",
+    "solid-js": ">=2",
+    "svelte": ">=5",
+    "vue": ">=3.3"
   },
   "peerDependenciesMeta": {
     "react": {
@@ -135,6 +147,7 @@
     "@babel/core": "^8.1.5",
     "@solidjs/web": "^2.0.5",
     "@tabler/icons": "3.34.1",
+    "esbuild": "^0.28.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "rxjs": "^7.8.2",

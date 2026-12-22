@@ -14,6 +14,14 @@ export const DEFAULTS = { size: 32, radius: 'soft', glyph: 17, gloss: 0.6, rim: 
 /** Every rim type, in the order the site shows them. `rim` sets how strong it is. */
 export const RIM_STYLES = ['glass', 'hairline', 'double', 'bevel', 'pressed', 'chrome', 'gold', 'tint', 'none'];
 
+/** A glaze() radius as a CSS percentage of the tile, for --glaze-radius: 'soft' -> '25%'. */
+export function radiusPercent(radius) {
+  const r = typeof radius === 'number' && Number.isFinite(radius)
+    ? Math.min(16, Math.max(0, radius))
+    : RADII[radius ?? 'soft'] ?? RADII.soft;
+  return `${+((r / 32) * 100).toFixed(3)}%`;
+}
+
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 const num = (v, d) => (typeof v === 'number' && Number.isFinite(v) ? v : d);
 
@@ -199,7 +207,10 @@ export function toSvg(icon, hues, opts = {}) {
   const o = resolve(icon, hues, opts);
   const [c4, , c6] = o.colors;
   const { ink: _ink, ...plain } = o;
-  const id = `glz-${icon.name}-${hash(JSON.stringify(o.ink === '#fff' ? plain : o))}`;
+  // Browsers resolve url(#id) to the first match on the page, so two tiles that share ids break when
+  // the first one is hidden. Wrappers pass a unique idPrefix; plain strings stay stable without one.
+  const pre = opts.idPrefix ? String(opts.idPrefix).replace(/[^\w-]/g, '') + '-' : '';
+  const id = `${pre}glz-${icon.name}-${hash(JSON.stringify(o.ink === '#fff' ? plain : o))}`;
   // Optical sizes, part two: below 20px an icon with a simplified 16-grid glyph uses it.
   const small = typeof icon.small === 'string' && o.size < SMALL_BELOW && opts.optical !== false;
   const body = small ? icon.small : repaint(icon, opts.colors);

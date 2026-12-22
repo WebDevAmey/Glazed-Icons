@@ -31,8 +31,8 @@ for (const f of ['theme.mjs', 'glaze-any.mjs']) fs.copyFileSync(path.join(src, f
 // Motion (plan 07): motion.mjs imports glaze() from './index.js', so give it a small one.
 for (const f of ['motion.mjs', 'motion.css']) fs.copyFileSync(path.join(src, f), path.join(lib, f));
 fs.writeFileSync(path.join(lib, 'index.js'), `import data from './data.json';
-import { toSvg, RADII } from './core.mjs';
-export { RADII };
+import { toSvg, RADII, radiusPercent } from './core.mjs';
+export { RADII, radiusPercent };
 const byName = new Map(data.icons.map((i) => [i.name, i]));
 export function glaze(name, opts) {
   const icon = byName.get(name);
