@@ -29,9 +29,12 @@ test('add writes self-contained files; unknown names suggest matches', () => {
   assert.ok(read(dir, 'rocket.svg').startsWith('<svg'));
   for (const f of ['--vue', '--svelte', '--html']) execFileSync(process.execPath, [bin, 'add', 'rocket', f, '--out', dir], { cwd: dir });
   assert.ok(fs.existsSync(path.join(dir, 'RocketIcon.vue')) && fs.existsSync(path.join(dir, 'RocketIcon.svelte')));
-  const miss = run(dir, 'add', 'delete', '--out', dir);
+  const alias = run(dir, 'add', 'magnifying-glass', '--svg', '--out', dir);
+  assert.match(alias.out, /magnifying-glass is called search here/);
+  assert.ok(fs.existsSync(path.join(dir, 'search.svg')));
+  const miss = run(dir, 'add', 'throw-away', '--out', dir);
   assert.equal(miss.code, 1);
-  assert.match(miss.err, /No icon called "delete"\. Try: trash/);
+  assert.match(miss.err, /No icon called "throw-away"\. Try: /);
   assert.match(run(dir, 'list', 'money').out, /^wallet/);
 });
 

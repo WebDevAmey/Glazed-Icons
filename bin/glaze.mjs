@@ -6,11 +6,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { glaze, glazeSvg, icons, search, labelFor, theme } from '../dist/index.js';
+import { glaze, glazeSvg, icons, search, labelFor, resolveName, theme } from '../dist/index.js';
 
 const HELP = `glaze-icons
 
   add <names...>   write icons into your project as files you own
+                   names from Material, Heroicons and Lucide work too
       --kit <id>       add every icon of a kit, e.g. --kit settings
       --svg | --react | --vue | --svelte | --html   file type (default svg)
       --out <dir>      where to write (default ./glaze-icons)
@@ -247,6 +248,12 @@ async function add(args, cwd) {
     for (const n of list) if (!args._.includes(n)) args._.push(n);
   }
   if (!args._.length) { console.error('Name at least one icon, e.g. glaze-icons add rocket'); return 1; }
+  // Names from Material, Heroicons and Lucide work too: "add magnifying-glass" adds search.
+  args._ = [...new Set(args._.map((n) => {
+    const ours = names.has(n) ? n : resolveName(n);
+    if (ours && ours !== n) console.log(`${n} is called ${ours} here`);
+    return ours ?? n;
+  }))];
   const unknown = args._.filter((n) => !names.has(n));
   if (unknown.length) {
     for (const n of unknown) {
