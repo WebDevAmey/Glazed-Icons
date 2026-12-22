@@ -3,6 +3,7 @@ import { make } from './react-base.js';
 import { useId } from './react-tile.js';
 import { glaze, labelFor } from './index.js';
 import * as data from './data.js';
+export { make as createIcon } from './react-base.js';
 export { MorphIcon } from './react-morph.js';
 export { DynamicIcon } from './react-dynamic.js';
 export const CodeIcon = /*#__PURE__*/ make(data.$code, 'CodeIcon');
@@ -2091,7 +2092,7 @@ export const ArrowBigRightIcon = /*#__PURE__*/ make(data.$arrow_big_right, 'Arro
 
 const HIDDEN = { position: 'absolute', width: 1, height: 1, margin: -1, padding: 0, overflow: 'hidden', clip: 'rect(0 0 0 0)', whiteSpace: 'nowrap', border: 0 };
 /** <GlazeLabel icon="trash" /> -> tile + "Delete". The tile is decorative; the text is the accessible name. */
-export const GlazeLabel = /*#__PURE__*/ forwardRef(function GlazeLabel({ icon, label, layout = 'row', hideLabel = false, gap = 8, size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish, scheme, className, style, ...rest }, ref) {
+export const GlazeLabel = /*#__PURE__*/ forwardRef(function GlazeLabel({ icon, label, layout = 'row', hideLabel = false, gap = 8, size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish, scheme, cssVars, className, style, ...rest }, ref) {
   const text = label ?? labelFor(icon);
   const idPrefix = useId();
   return createElement('span', {
@@ -2101,7 +2102,7 @@ export const GlazeLabel = /*#__PURE__*/ forwardRef(function GlazeLabel({ icon, l
     createElement('span', {
       'aria-hidden': true,
       style: { display: 'inline-flex', flex: 'none', width: size, height: size, lineHeight: 0 },
-      dangerouslySetInnerHTML: { __html: glaze(icon, { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish, scheme, idPrefix }) },
+      dangerouslySetInnerHTML: { __html: glaze(icon, { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, finish, scheme, cssVars, idPrefix }) },
     }),
     createElement('span', { style: hideLabel ? HIDDEN : undefined }, text));
 });

@@ -8,17 +8,20 @@ export const STATES = ['live', 'loading', 'success'];
 const NUMERIC = new Set(['size', 'glyph', 'gloss', 'rim', 'shadow', 'stroke']);
 export const ATTRIBUTES = ['name', 'src', 'size', 'hue', 'color', 'ink', 'radius', 'glyph', 'gloss', 'rim', 'rim-style', 'shadow', 'stroke', 'title', 'optical',
   // plan 10: finishes, and scheme="dark" | "auto" for the lighter dark-mode shades
-  'finish', 'scheme'];
+  'finish', 'scheme',
+  // css-vars: read colours from --glaze-from, --glaze-to, --glaze-ink ...
+  'css-vars'];
 
 /** Turns element attributes into glaze() options. Exported for tests and SSR. */
 export function optionsFrom(get) {
   const opts = {};
   for (const attr of ATTRIBUTES) {
     const v = get(attr);
-    if (v == null || v === '' || attr === 'name' || attr === 'src') continue;
+    if (v == null || (v === '' && attr !== 'css-vars') || attr === 'name' || attr === 'src') continue;
     const key = attr.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
     if (NUMERIC.has(attr)) { const n = Number(v); if (Number.isFinite(n)) opts[key] = n; }
     else if (attr === 'radius') opts.radius = /^\d+(\.\d+)?$/.test(v) ? Number(v) : v;
+    else if (attr === 'css-vars') opts.cssVars = v !== 'false';
     else if (attr === 'optical') opts.optical = v !== 'false';
     else if (attr === 'scheme') opts.scheme = v === 'auto' ? (globalThis.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : v;
     else opts[key] = v;

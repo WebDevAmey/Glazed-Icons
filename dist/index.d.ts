@@ -1,14 +1,17 @@
 export type GlazeHue = 'red' | 'orange' | 'amber' | 'yellow' | 'lime' | 'green' | 'emerald' | 'teal' | 'cyan' | 'sky' | 'blue' | 'indigo' | 'violet' | 'purple' | 'fuchsia' | 'pink' | 'rose' | 'cream' | 'ink';
 export type GlazeRadius = 'sharp' | 'soft' | 'round' | 'circle' | number;
 export type GlazeRimStyle = 'glass' | 'hairline' | 'double' | 'bevel' | 'pressed' | 'chrome' | 'gold' | 'tint' | 'none';
+/** Add your own hue names here, so that they type-check:
+ * declare module 'glaze-icons' { interface GlazeCustomHues { brand: true } } */
+export interface GlazeCustomHues {}
 export interface GlazeOptions {
   /** Pixel size of the tile. Default 32. */
   size?: number;
-  /** One of the 18 built-in hues. Default: the icon's own. */
-  hue?: GlazeHue;
+  /** A built-in hue, or one you added with configure({ hues }). Default: the icon's own. */
+  hue?: GlazeHue | keyof GlazeCustomHues;
   /** Any hex colour; the light and dark shades are derived from it. Overrides hue. */
   color?: string;
-  /** Glyph colour as a hex. Default white; Abstract icons default to near-black ink. */
+  /** Glyph colour, any CSS colour. Default white; Abstract icons default to near-black ink. */
   ink?: string;
   /** Multi-colour icons only: new colours for the glyph's palette slots, as an array in slot order or a map from original hex to new hex. */
   colors?: (string | null)[] | Record<string, string>;
@@ -32,6 +35,8 @@ export interface GlazeOptions {
   finish?: 'glass' | 'flat' | 'outline' | 'duotone' | 'bare';
   /** The ground the icon sits on. 'dark' lifts outline, duotone and bare to lighter shades. Default light. */
   scheme?: 'light' | 'dark';
+  /** Read colours from --glaze-from, --glaze-base, --glaze-to and --glaze-ink, and strength from --glaze-gloss and --glaze-rim (0 to 1), so CSS can restyle the tile. The other options stay as the fallbacks. */
+  cssVars?: boolean;
   /** Accessible name. Without it the icon is decorative. */
   title?: string;
   /** Makes the SVG's internal ids unique on the page. The components set it for you; pass one when you inline the same tile more than once from glaze(). */
@@ -44,8 +49,17 @@ export declare const RIM_STYLES: GlazeRimStyle[];
 export declare const FINISHES: NonNullable<GlazeOptions['finish']>[];
 export declare function shadesFrom(hex: string): [string, string, string];
 export declare const hues: Record<GlazeHue, [string, string, string]>;
-export interface GlazeIconData { name: GlazeIconName; hue: GlazeHue; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; label: string; ink?: string; multi?: boolean; palette?: string[]; small?: string; thin?: boolean }
+export interface GlazeIconData { name: GlazeIconName | (string & {}); hue: GlazeHue | keyof GlazeCustomHues; style: 'fill' | 'stroke'; body: string; category: string; tags: string[]; label: string; ink?: string; multi?: boolean; palette?: string[]; small?: string; thin?: boolean; scale?: number; custom?: boolean }
 export declare const icons: GlazeIconData[];
+/** The options configure() takes: everything that is a look, not one tile's size or name. */
+export type GlazeLook = Omit<GlazeOptions, 'size' | 'title' | 'idPrefix' | 'colors'> & {
+  /** Recolour built-in hues or add new ones: one hex, or [light, base, dark]. */
+  hues?: Record<string, string | [string, string, string]>;
+};
+/** One look for every tile. Call it once, before the first render. Options on a tile still win. Each call replaces the last; configure() resets. */
+export declare function configure(look?: GlazeLook): void;
+/** Your own SVG as an icon, for tile() and createIcon(). It takes every option a built-in icon takes. */
+export declare function defineIcon(name: string, svg: string, opts?: { hue?: GlazeOptions['hue']; category?: string; tags?: string[]; label?: string; keepColors?: boolean }): GlazeIconData;
 /** One imported icon to a tile, without bundling the rest: tile(rocket, { size: 48 }). */
 export declare function tile(icon: GlazeIconData, opts?: GlazeOptions): string;
 export declare function repaint(icon: { body: string; palette?: string[] }, colors?: GlazeOptions['colors']): string;

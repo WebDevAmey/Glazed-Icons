@@ -2,19 +2,21 @@
 import * as Vue from 'vue';
 import { tile } from './tile.js';
 import * as data from './data.js';
-const KEYS = ["hue","color","ink","colors","radius","glyph","gloss","rim","rimStyle","shadow","stroke","optical","finish","scheme"];
+const KEYS = ["hue","color","ink","colors","radius","glyph","gloss","rim","rimStyle","shadow","stroke","optical","finish","scheme","cssVars"];
 const props = {
   size: { type: Number, default: 32 },
   hue: String, color: String, ink: String, colors: [Array, Object], radius: [String, Number],
   glyph: Number, gloss: Number, rim: Number, rimStyle: String, shadow: Number, stroke: Number,
   finish: String, scheme: String,
+  cssVars: { type: Boolean, default: undefined },
   optical: { type: Boolean, default: undefined },
   title: String,
 };
 const { defineComponent, h } = Vue;
 // useId arrived in Vue 3.5; older versions keep shared ids.
 const useId = Vue['useId'] ?? (() => undefined);
-function make(icon, displayName) {
+export { make as createIcon };
+function make(icon, displayName = 'GlazeIcon') {
   return defineComponent({
     name: displayName,
     props,

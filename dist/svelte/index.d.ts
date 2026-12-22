@@ -1,6 +1,8 @@
 import type { Component } from 'svelte';
 import type { HTMLAttributes } from 'svelte/elements';
 export type GlazeIconProps = Omit<import('../index.js').GlazeOptions, 'title' | 'size'> & { size?: number; title?: string } & Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'color'>;
+/** Draws an icon from defineIcon() or glaze-icons/icons/<name>: <GlazeTile {icon} size={40} /> */
+export declare const GlazeTile: Component<GlazeIconProps & { icon: import('../index.js').GlazeIconData }>;
 export declare const GlazeIcon: Component<GlazeIconProps & { name: import('../index.js').GlazeIconName }>;
 type C = Component<GlazeIconProps>;
 export declare const CodeIcon: C;

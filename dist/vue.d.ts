@@ -1,6 +1,8 @@
 import type { DefineComponent } from 'vue';
 export type GlazeIconProps = Omit<import('./index.js').GlazeOptions, 'title' | 'size'> & { size?: number; title?: string };
 type C = DefineComponent<GlazeIconProps>;
+/** A component from defineIcon() or glaze-icons/icons/<name>. */
+export declare function createIcon(icon: import('./index.js').GlazeIconData, displayName?: string): C;
 export declare const CodeIcon: C;
 export declare const TerminalIcon: C;
 export declare const GitBranchIcon: C;

@@ -50,6 +50,7 @@ test('drop: cli writes drops/YYYY-WW.md from a file, offline', () => {
   const file = path.join(out, '2026-50.md');
   assert.ok(fs.existsSync(file), log);
   const md = fs.readFileSync(file, 'utf8');
-  assert.match(md, /target 0\.3\.0/);
+  const { version } = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
+  assert.ok(md.includes(`target ${nextMinor(version)}`), 'the next minor after the current version');
   assert.equal((md.match(/^- \[ \]/gm) || []).length, 4 + 3, 'four requests plus the release steps');
 });

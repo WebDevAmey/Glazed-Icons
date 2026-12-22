@@ -4,10 +4,10 @@ import { createElement, forwardRef, useEffect, useRef, useLayoutEffect } from 'r
 import { morph, renderTile, radiusPercent } from './motion.js';
 import { useId } from './react-tile.js';
 const useIsoLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect;
-export const MorphIcon = /*#__PURE__*/ forwardRef(function MorphIcon({ from, to, active = false, duration, size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, title, className, style, live, ...rest }, ref) {
+export const MorphIcon = /*#__PURE__*/ forwardRef(function MorphIcon({ from, to, active = false, duration, size = 32, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, cssVars, title, className, style, live, ...rest }, ref) {
   const node = useRef(null);
   const last = useRef(null);
-  const opts = { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, idPrefix: useId() };
+  const opts = { size, hue, color, ink, colors, radius, glyph, gloss, rim, rimStyle, shadow, stroke, optical, cssVars, idPrefix: useId() };
   const html = renderTile(from, opts);
   useIsoLayoutEffect(() => {
     if (!node.current) return;

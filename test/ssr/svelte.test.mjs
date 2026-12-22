@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { defineIcon } from '../../dist/tile.js';
 import { load, checkMarkup, PROPS } from './helpers.mjs';
 
 const mods = await load('svelte/compiler', 'svelte/server');
@@ -40,6 +41,8 @@ test('svelte: RocketIcon server-renders the glaze() tile', { skip: !mods && 'sve
   const { default: GlazeIcon } = await import(pathToFileURL(path.join(dir, 'GlazeIcon.js')));
   checkMarkup(strip(render(GlazeIcon, { props: { ...PROPS, name: 'rocket' } }).body));
   assert.equal(strip(render(GlazeIcon, { props: { name: 'nope' } }).body).trim(), '');
+  const { default: GlazeTile } = await import(pathToFileURL(path.join(dir, 'Tile.js')));
+  assert.match(render(GlazeTile, { props: { icon: defineIcon('acme', '<svg viewBox="0 0 24 24"><path d="M2 2h20v20z"/></svg>', { hue: 'teal' }), cssVars: true } }).body, /glz-acme-[\s\S]*--glaze-from[\s\S]*M2 2h20v20z/);
   const index = fs.readFileSync(path.join(src, 'index.js'), 'utf8');
   assert.match(index, /export \{ default as RocketIcon \} from '\.\/RocketIcon\.svelte';/);
 });

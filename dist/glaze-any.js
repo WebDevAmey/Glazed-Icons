@@ -125,3 +125,13 @@ export function glazeSource(svg, hues, opts = {}) {
   }
   return toSvg(icon, hues, { hue: 'blue', ...rest });
 }
+
+/**
+ * Your own glyph as an icon record, for tile() and every framework's createIcon():
+ * defineIcon('acme', '<svg …>', { hue: 'teal' }). It takes every option a built-in icon takes.
+ */
+export function defineIcon(name, svg, { hue = 'blue', category = 'Custom', tags = [], label = name, keepColors = false } = {}) {
+  const id = String(name).trim().replace(/[^\w-]+/g, '-');
+  if (!id) throw new Error('glaze-icons: defineIcon needs a name');
+  return { ...parseSvg(svg, { name: id, keepColors, ink: 'currentColor' }), hue, category, tags, label, custom: true };
+}

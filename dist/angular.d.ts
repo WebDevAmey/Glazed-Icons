@@ -1,7 +1,7 @@
 import * as i0 from '@angular/core';
 import type { InputSignal, Signal } from '@angular/core';
 import type { SafeHtml } from '@angular/platform-browser';
-import type { GlazeOptions, GlazeIconName } from './index.js';
+import type { GlazeOptions, GlazeIconData, GlazeIconName } from './index.js';
 type O<K extends keyof GlazeOptions> = InputSignal<GlazeOptions[K] | undefined>;
 export declare class GlazeTile {
   size: InputSignal<number>;
@@ -19,10 +19,16 @@ export declare class GlazeTile {
   optical: O<'optical'>;
   finish: O<'finish'>;
   scheme: O<'scheme'>;
+  cssVars: O<'cssVars'>;
   title: InputSignal<string | undefined>;
   protected html: Signal<SafeHtml>;
   static ɵfac: i0.ɵɵFactoryDeclaration<GlazeTile, never>;
-  static ɵcmp: i0.ɵɵComponentDeclaration<GlazeTile, "glaze-tile-ng", never, { "size": { "alias": "size"; "required": false; "isSignal": true; }; "hue": { "alias": "hue"; "required": false; "isSignal": true; }; "color": { "alias": "color"; "required": false; "isSignal": true; }; "ink": { "alias": "ink"; "required": false; "isSignal": true; }; "colors": { "alias": "colors"; "required": false; "isSignal": true; }; "radius": { "alias": "radius"; "required": false; "isSignal": true; }; "glyph": { "alias": "glyph"; "required": false; "isSignal": true; }; "gloss": { "alias": "gloss"; "required": false; "isSignal": true; }; "rim": { "alias": "rim"; "required": false; "isSignal": true; }; "rimStyle": { "alias": "rimStyle"; "required": false; "isSignal": true; }; "shadow": { "alias": "shadow"; "required": false; "isSignal": true; }; "stroke": { "alias": "stroke"; "required": false; "isSignal": true; }; "optical": { "alias": "optical"; "required": false; "isSignal": true; }; "finish": { "alias": "finish"; "required": false; "isSignal": true; }; "scheme": { "alias": "scheme"; "required": false; "isSignal": true; }; "title": { "alias": "title"; "required": false; "isSignal": true; }; }, {}, never, never, true, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GlazeTile, "glaze-tile-ng", never, { "size": { "alias": "size"; "required": false; "isSignal": true; }; "hue": { "alias": "hue"; "required": false; "isSignal": true; }; "color": { "alias": "color"; "required": false; "isSignal": true; }; "ink": { "alias": "ink"; "required": false; "isSignal": true; }; "colors": { "alias": "colors"; "required": false; "isSignal": true; }; "radius": { "alias": "radius"; "required": false; "isSignal": true; }; "glyph": { "alias": "glyph"; "required": false; "isSignal": true; }; "gloss": { "alias": "gloss"; "required": false; "isSignal": true; }; "rim": { "alias": "rim"; "required": false; "isSignal": true; }; "rimStyle": { "alias": "rimStyle"; "required": false; "isSignal": true; }; "shadow": { "alias": "shadow"; "required": false; "isSignal": true; }; "stroke": { "alias": "stroke"; "required": false; "isSignal": true; }; "optical": { "alias": "optical"; "required": false; "isSignal": true; }; "finish": { "alias": "finish"; "required": false; "isSignal": true; }; "scheme": { "alias": "scheme"; "required": false; "isSignal": true; }; "cssVars": { "alias": "cssVars"; "required": false; "isSignal": true; }; "title": { "alias": "title"; "required": false; "isSignal": true; }; }, {}, never, never, true, never>;
+}
+export declare class GlazeCustomIconComponent extends GlazeTile {
+  icon: InputSignal<GlazeIconData>;
+  static ɵfac: i0.ɵɵFactoryDeclaration<GlazeCustomIconComponent, never>;
+  static ɵcmp: i0.ɵɵComponentDeclaration<GlazeCustomIconComponent, "glaze-custom-icon-ng", never, { "icon": { "alias": "icon"; "required": true; "isSignal": true; }; }, {}, never, never, true, never>;
 }
 export declare class GlazeIconComponent extends GlazeTile {
   name: InputSignal<GlazeIconName>;

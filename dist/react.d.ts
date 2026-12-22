@@ -1,5 +1,5 @@
 import type { ForwardRefExoticComponent, HTMLAttributes, RefAttributes } from 'react';
-import type { GlazeOptions } from './index.js';
+import type { GlazeIconData, GlazeOptions } from './index.js';
 export interface GlazeIconProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'color'>, Omit<GlazeOptions, 'title' | 'scheme'> {
   title?: string;
   /** 'auto' follows prefers-color-scheme. */
@@ -8,6 +8,8 @@ export interface GlazeIconProps extends Omit<HTMLAttributes<HTMLSpanElement>, 't
   live?: boolean;
 }
 type C = ForwardRefExoticComponent<GlazeIconProps & RefAttributes<HTMLSpanElement>>;
+/** A component from defineIcon() or glaze-icons/icons/<name>. */
+export declare function createIcon(icon: GlazeIconData, displayName?: string): C;
 export declare const CodeIcon: C;
 export declare const TerminalIcon: C;
 export declare const GitBranchIcon: C;

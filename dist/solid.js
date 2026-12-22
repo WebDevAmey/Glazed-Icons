@@ -3,7 +3,8 @@ import { createComponent, createUniqueId, merge, omit } from 'solid-js';
 import { Dynamic } from '@solidjs/web';
 import { tile } from './tile.js';
 import * as data from './data.js';
-const KEYS = ["hue","color","ink","colors","radius","glyph","gloss","rim","rimStyle","shadow","stroke","optical","finish","scheme"];
+const KEYS = ["hue","color","ink","colors","radius","glyph","gloss","rim","rimStyle","shadow","stroke","optical","finish","scheme","cssVars"];
+export { make as createIcon };
 function make(icon) {
   return function GlazeIcon(props) {
     const size = () => props.size ?? 32;
