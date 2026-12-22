@@ -1986,6 +1986,106 @@ info-hexagon|f:info-hexagon|Settings|blue|help support shape information questio
 keyframes|f:keyframes|Settings|orange|animation shape design align
 manual-gearbox|f:manual-gearbox|Settings|teal|car vehicle torque transmission mechanics motor engine
 rotate-dot|o:rotate-dot|Settings|teal|turn transform direction degree circle camera spin rotation
+minus|o:minus|Interface|ink|subtract less ui control
+swipe|o:swipe|Interface|teal|right left gesture scroll
+window-maximize|o:window-maximize|Interface|ink|frame concave square fullscreen browser size full resize
+window-minimize|o:window-minimize|Interface|ink|frame concave square screen browser size resize minimum
+circle-half|o:circle-half|Interface|blue|shape split slash ui
+circle-off|o:circle-off|Interface|ink|disabled none hidden zero
+square-key|o:square-key|Interface|blue|shape lock door acsses
+pencil-check|o:pencil-check|Interface|green|done confirmed approved edit write verify confirm approve
+pencil-x|o:pencil-x|Interface|red|remove cancel delete close edit write reject erase
+pencil-off|o:pencil-off|Interface|ink|disabled none hidden edit write draft note
+pencil-search|o:pencil-search|Interface|blue|find look up edit write locate explore discover
+pencil-star|o:pencil-star|Interface|amber|favorite featured edit write highlight important rank prominent
+refresh-off|o:refresh-off|Interface|ink|disabled none hidden sync reload repeat synchronization restart
+rotate-360|o:rotate-360|Interface|blue|turn transform degree circle camera spin rotation
+circle-letter-a|f:circle-letter-a|Interface|blue|shape alphabet latin ui
+circle-letter-b|f:circle-letter-b|Interface|rose|shape alphabet latin ui
+circle-letter-c|f:circle-letter-c|Interface|green|shape alphabet latin ui
+circle-letter-d|f:circle-letter-d|Interface|amber|shape alphabet latin ui
+circle-letter-e|f:circle-letter-e|Interface|violet|shape alphabet latin ui
+circle-letter-f|f:circle-letter-f|Interface|teal|shape alphabet latin ui
+circle-letter-g|f:circle-letter-g|Interface|orange|shape alphabet latin ui
+circle-letter-h|f:circle-letter-h|Interface|pink|shape alphabet latin ui
+circle-letter-i|f:circle-letter-i|Interface|indigo|shape alphabet latin ui
+circle-letter-j|f:circle-letter-j|Interface|blue|shape alphabet latin ui
+circle-letter-k|f:circle-letter-k|Interface|rose|shape alphabet latin ui
+circle-letter-l|f:circle-letter-l|Interface|green|shape alphabet latin ui
+circle-letter-m|f:circle-letter-m|Interface|amber|shape alphabet latin ui
+circle-letter-n|f:circle-letter-n|Interface|violet|shape alphabet latin ui
+circle-letter-o|f:circle-letter-o|Interface|teal|shape alphabet latin ui
+circle-letter-p|f:circle-letter-p|Interface|orange|shape alphabet latin ui
+circle-letter-q|f:circle-letter-q|Interface|pink|shape alphabet latin ui
+circle-letter-r|f:circle-letter-r|Interface|indigo|shape alphabet latin ui
+circle-letter-s|f:circle-letter-s|Interface|blue|shape alphabet latin ui
+circle-letter-t|f:circle-letter-t|Interface|rose|shape alphabet latin ui
+circle-letter-u|f:circle-letter-u|Interface|green|shape alphabet latin ui
+circle-letter-v|f:circle-letter-v|Interface|amber|shape alphabet latin ui
+circle-letter-w|f:circle-letter-w|Interface|violet|shape alphabet latin ui
+circle-letter-x|f:circle-letter-x|Interface|teal|remove cancel delete close no
+circle-letter-y|f:circle-letter-y|Interface|orange|shape alphabet latin ui
+circle-letter-z|f:circle-letter-z|Interface|pink|shape alphabet latin ui
+arrow-big-up|f:arrow-big-up|Navigation|blue|upload increase direction north
+arrow-big-down|f:arrow-big-down|Navigation|blue|download decrease direction south
+arrow-big-left|f:arrow-big-left|Navigation|blue|direction west move go
+corner-left-down|o:corner-left-down|Navigation|blue|download decrease move arrow
+corner-left-up|o:corner-left-up|Navigation|blue|upload increase move arrow
+corner-right-down|o:corner-right-down|Navigation|blue|download decrease move arrow
+corner-right-up|o:corner-right-up|Navigation|blue|upload increase move arrow
+home-share|o:home-share|Navigation|sky|send house main start dashboard living building network
+home-star|o:home-star|Navigation|amber|favorite featured house main start best favourite like
+home-question|o:home-question|Navigation|violet|help unknown house main start support information ask
+home-stats|o:home-stats|Navigation|indigo|analytics house main start business finance
+home-off|o:home-off|Navigation|ink|disabled none hidden house main start dashboard living
+home-minus|o:home-minus|Navigation|red|remove subtract house main start delete cancel close
+hand-finger-left|o:hand-finger-left|Navigation|teal|indicate gesture point motion signal guide direction leftward
+hand-finger-right|o:hand-finger-right|Navigation|teal|point gesture direction indicate motion signal show guide
+sign-left|f:sign-left|Navigation|blue|direction west navigation arrow navigate
+sign-right|f:sign-right|Navigation|blue|direction east navigation arrow navigate
+vacuum-cleaner|o:vacuum-cleaner|Everyday|sky|robot clean hoover home electronics
+tie|o:tie|Everyday|ink|suit buisness fashion clothes accessory clothing
+sword|o:sword|Everyday|ink|weapon knight blade war minecraft warrior
+swords|o:swords|Everyday|ink|weapon knight blade war minecraft warrior
+trolley|f:trolley|Everyday|orange|shopping market shop delivery
+wheat|o:wheat|Nature|amber|food nature greenary grow soil harvest plant leaf
+file-percent|f:file-percent|Files|blue|document page data extension paper
+file-3d|o:file-3d|Files|teal|document page model paper
+file-vector|o:file-vector|Files|indigo|document page graphic eps format svg
+note-off|o:note-off|Files|ink|disabled none hidden checkbox brief record write message
+wallpaper|o:wallpaper|Design|pink|picture image photo decoration house room decor
+lock-code|o:lock-code|Security|violet|developer password secure locked encrypt decrypt cipher protect
+lock-dollar|o:lock-dollar|Security|emerald|money price cost password secure locked finance currency
+lock-share|o:lock-share|Security|sky|send password secure locked distribute publish post connect
+eye-plus|o:eye-plus|Security|green|add new create view visible show increase enhance
+eye-minus|o:eye-minus|Security|red|remove subtract view visible show reduce decrease vision
+eye-star|o:eye-star|Security|amber|favorite featured view visible show highlight vision sight
+eye-question|o:eye-question|Security|violet|help unknown view visible show query inquire ask
+eye-dollar|o:eye-dollar|Security|emerald|money price cost view visible show currency finance
+eye-bolt|o:eye-bolt|Security|amber|fast quick power view visible show observe monitor
+settings-plus|o:settings-plus|Settings|green|add new create gear preferences cog configuration addition
+settings-minus|o:settings-minus|Settings|red|remove subtract gear preferences cog configuration adjust setup
+settings-x|o:settings-x|Settings|red|remove cancel delete close gear preferences cog configuration
+settings-star|o:settings-star|Settings|amber|favorite featured gear preferences cog configuration highlight excellent
+settings-search|o:settings-search|Settings|blue|find look up gear preferences cog configuration lookup
+settings-heart|o:settings-heart|Settings|rose|favorite love like gear preferences cog configuration adjust
+settings-code|o:settings-code|Settings|violet|developer gear preferences cog configuration adjust setup control
+settings-exclamation|o:settings-exclamation|Settings|orange|warning alert attention gear preferences cog configuration adjust
+settings-question|o:settings-question|Settings|violet|help unknown gear preferences cog configuration inquiry query
+settings-dollar|o:settings-dollar|Settings|emerald|money price cost gear preferences cog configuration adjust
+signal-5g|o:signal-5g|Devices|ink|mobile network connetion wifi wireless smartphone technology
+signal-4g|o:signal-4g|Devices|ink|mobile network connetion wifi wireless smartphone technology
+signal-3g|o:signal-3g|Devices|ink|mobile network connetion wifi wireless smartphone technology
+signal-lte|o:signal-lte|Devices|ink|4g mobile network speed connectivity data wireless cellular
+keyboard-off|o:keyboard-off|Devices|ink|disabled none hidden type keys computer laptop device
+bell-bolt|o:bell-bolt|Time & Alerts|amber|fast quick power notification alert lightning electric shock
+bell-share|o:bell-share|Time & Alerts|sky|send notification alert distribute spread circulate divulge broadcast
+moneybag-plus|o:moneybag-plus|Finance|green|add new create bag funds capital
+moneybag-minus|o:moneybag-minus|Finance|red|remove subtract bag funds capital
+receipt-bitcoin|o:receipt-bitcoin|Finance|amber|invoice bill cryptocurrency digital transaction record payment currency
+percentage-0|o:percentage-0|Finance|indigo|percent discount rate none zero void empty naught
+tag-starred|o:tag-starred|Commerce|amber|label price star favorite tagging taggedstar marked tagstar
+arrow-big-right|f:arrow-big-right|Navigation|blue|direction east west move
 """
 
 # Tailwind CSS v4 shades: 400 (light), 500 (base), 600 (dark)

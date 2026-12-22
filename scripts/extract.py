@@ -12,7 +12,7 @@ TABLER = os.path.join(ROOT, 'node_modules', '@tabler', 'icons', 'icons')
 ABSTRACT = os.path.join(ROOT, 'src', 'glyphs', 'abstract')
 BLOSSOM = os.path.join(ROOT, 'src', 'glyphs', 'blossom')
 INK = '#141414'  # Abstract glyphs are drawn dark, like ink on coloured card
-THIN = {'separator', 'exclamation-mark', 'antenna-bars-1'}  # straight-line glyphs, see `thin` in src/core.mjs
+THIN = {'minus', 'separator', 'exclamation-mark', 'antenna-bars-1'}  # straight-line glyphs, see `thin` in src/core.mjs
 icons, seen = [], set()
 for line in CATALOG.strip().splitlines():
     name, src, category, hue, tags = line.split('|')
