@@ -1,0 +1,1 @@
+export default {"name":"arrows-exchange","hue":"indigo","style":"stroke","body":"<path d=\"M7 10h14l-4 -4\" /> <path d=\"M17 14h-14l4 4\" />","category":"Finance","tags":["exchange","swap","convert","trade"],"label":"Arrows exchange"};

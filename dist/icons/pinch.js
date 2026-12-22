@@ -1,0 +1,1 @@
+export default {"name":"pinch","hue":"pink","style":"fill","body":"<path d=\"M4 3H20Q11.5 12 20 21H4Q12.5 12 4 3Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["hourglass","waist","time","curve"],"label":"Pinch","ink":"#141414","glyph":20};

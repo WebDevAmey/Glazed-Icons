@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/player-track-prev.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="player-track-prev" />
+<Tile {...props} {icon} />

@@ -1,0 +1,1 @@
+export default {"name":"terminal-2","hue":"ink","style":"stroke","body":"<path d=\"M5 7l5 5l-5 5\" /> <path d=\"M12 19l7 0\" />","category":"Development","tags":["prompt","shell","cli","command"],"label":"Terminal 2"};

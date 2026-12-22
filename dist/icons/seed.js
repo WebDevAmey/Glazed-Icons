@@ -1,0 +1,1 @@
+export default {"name":"seed","hue":"green","style":"fill","body":"<path d=\"M12 2.6Q22 12 12 21.4Q2 12 12 2.6ZM12 6.4V17.6\" fill-rule=\"evenodd\"/><path d=\"M10.4 12a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["almond","leaf","grain"],"label":"Seed","ink":"#141414","glyph":20};

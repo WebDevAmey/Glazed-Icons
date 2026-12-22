@@ -1,0 +1,1 @@
+export default {"name":"moon-2","hue":"indigo","style":"stroke","body":"<path d=\"M16.418 4.157a8 8 0 0 0 0 15.686\" /> <path d=\"M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0\" />","category":"Weather","tags":["crescent","moon","night","lunar"],"label":"Moon 2"};

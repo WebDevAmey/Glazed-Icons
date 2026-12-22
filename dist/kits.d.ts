@@ -1,4 +1,4 @@
-import type { GlazeIconName } from './index';
+import type { GlazeIconName } from './index.js';
 export type GlazeKitId = 'commerce' | 'empty-states' | 'feature-grid' | 'launcher' | 'onboarding' | 'settings';
 export interface GlazeKit { id: GlazeKitId; name: string; description: string; icons: GlazeIconName[] }
 export declare const kits: GlazeKit[];

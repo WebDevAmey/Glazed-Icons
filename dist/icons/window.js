@@ -1,0 +1,1 @@
+export default {"name":"window","hue":"blue","style":"fill","body":"<path d=\"M3 3Q12 9 21 3Q15 12 21 21Q12 15 3 21Q9 12 3 3Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["frame","concave","square"],"label":"Window","ink":"#141414","glyph":20};

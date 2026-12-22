@@ -1,5 +1,5 @@
 import type { DefineComponent } from 'vue';
-export type GlazeIconProps = Omit<import('./index').GlazeOptions, 'title' | 'size'> & { size?: number; title?: string };
+export type GlazeIconProps = Omit<import('./index.js').GlazeOptions, 'title' | 'size'> & { size?: number; title?: string };
 type C = DefineComponent<GlazeIconProps>;
 export declare const CodeIcon: C;
 export declare const TerminalIcon: C;

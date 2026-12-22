@@ -1,0 +1,1 @@
+export default {"name":"loader-2","hue":"indigo","style":"stroke","body":"<path d=\"M12 3a9 9 0 1 0 9 9\" />","category":"Time & Alerts","tags":["loading","spinner","progress","circle"],"label":"Loader 2"};

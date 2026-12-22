@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/map-pin-off.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="map-pin-off" />
+<Tile {...props} {icon} />

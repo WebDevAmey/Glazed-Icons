@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/arrow-up-right.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="arrow-up-right" />
+<Tile {...props} {icon} />

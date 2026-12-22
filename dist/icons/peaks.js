@@ -1,0 +1,1 @@
+export default {"name":"peaks","hue":"cream","style":"fill","body":"<path d=\"M2.5 20L9 9L15.5 20Z\" fill-rule=\"evenodd\"/><path d=\"M11 20L16 12L21.5 20Z\" fill-rule=\"evenodd\"/><path d=\"M15.2 6a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["mountains","landscape","sun"],"label":"Peaks","ink":"#141414","glyph":20};

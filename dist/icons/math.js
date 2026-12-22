@@ -1,0 +1,1 @@
+export default {"name":"math","hue":"blue","style":"stroke","body":"<path d=\"M19 5h-7l-4 14l-3 -6h-2\" /> <path d=\"M14 13l6 6\" /> <path d=\"M14 19l6 -6\" />","category":"Education","tags":["math","formula","equation","numbers"],"label":"Math"};

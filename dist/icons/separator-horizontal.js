@@ -1,0 +1,1 @@
+export default {"name":"separator-horizontal","hue":"ink","style":"stroke","body":"<path d=\"M4 12l16 0\" /> <path d=\"M8 8l4 -4l4 4\" /> <path d=\"M16 16l-4 4l-4 -4\" />","category":"Design","tags":["divider","rule","line","separator"],"label":"Separator horizontal"};

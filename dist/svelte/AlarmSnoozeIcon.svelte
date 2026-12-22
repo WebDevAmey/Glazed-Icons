@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/alarm-snooze.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="alarm-snooze" />
+<Tile {...props} {icon} />

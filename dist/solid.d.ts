@@ -1,5 +1,5 @@
 import type { Component, JSX } from 'solid-js';
-export type GlazeIconProps = Omit<import('./index').GlazeOptions, 'title' | 'size'> & { size?: number; title?: string } & { class?: string; style?: JSX.CSSProperties } & Omit<JSX.HTMLAttributes<HTMLSpanElement>, 'title' | 'color' | 'style'>;
+export type GlazeIconProps = Omit<import('./index.js').GlazeOptions, 'title' | 'size'> & { size?: number; title?: string } & { class?: string; style?: JSX.CSSProperties } & Omit<JSX.HTMLAttributes<HTMLSpanElement>, 'title' | 'color' | 'style'>;
 type C = Component<GlazeIconProps>;
 export declare const CodeIcon: C;
 export declare const TerminalIcon: C;

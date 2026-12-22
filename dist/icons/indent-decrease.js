@@ -1,0 +1,1 @@
+export default {"name":"indent-decrease","hue":"sky","style":"stroke","body":"<path d=\"M20 6l-7 0\" /> <path d=\"M20 12l-9 0\" /> <path d=\"M20 18l-7 0\" /> <path d=\"M8 8l-4 4l4 4\" />","category":"Design","tags":["outdent","unindent","decrease","tab"],"label":"Indent decrease"};

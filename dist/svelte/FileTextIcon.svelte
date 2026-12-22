@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/file-text.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="file-text" />
+<Tile {...props} {icon} />

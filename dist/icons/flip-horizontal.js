@@ -1,0 +1,1 @@
+export default {"name":"flip-horizontal","hue":"teal","style":"stroke","body":"<path d=\"M3 12l18 0\" /> <path d=\"M7 16l10 0l-10 5l0 -5\" /> <path d=\"M7 8l10 0l-10 -5l0 5\" />","category":"Design","tags":["flip","mirror","horizontal","transform"],"label":"Flip horizontal"};

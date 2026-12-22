@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/step-forward.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="step-forward" />
+<Tile {...props} {icon} />

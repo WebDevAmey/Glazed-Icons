@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/wifi-off.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="wifi-off" />
+<Tile {...props} {icon} />

@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/regex.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="regex" />
+<Tile {...props} {icon} />

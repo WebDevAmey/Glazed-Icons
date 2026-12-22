@@ -27,8 +27,8 @@ export function optionsFrom(get) {
 }
 
 /** Renders the element's markup from an attribute getter; '' when the name is unknown. */
-export function renderGlazeIcon(get) {
-  const opts = optionsFrom(get);
+export function renderGlazeIcon(get, idPrefix) {
+  const opts = { ...optionsFrom(get), ...(idPrefix && { idPrefix }) };
   try {
     if (get('src')) return glazeSvg(get('src'), opts);
     return glaze(get('name'), opts);
@@ -37,6 +37,9 @@ export function renderGlazeIcon(get) {
   }
 }
 
+let count = 0;
+/** A page-unique prefix for one element's SVG ids. */
+export const nextId = () => 'el' + (++count).toString(36);
 const Base = typeof HTMLElement === 'undefined' ? class {} : HTMLElement;
 
 export class GlazeIconElement extends Base {
@@ -68,7 +71,7 @@ export class GlazeIconElement extends Base {
     this.style.lineHeight = '0';
     if (title) { this.setAttribute('role', 'img'); this.setAttribute('aria-label', title); this.removeAttribute('aria-hidden'); }
     else { this.removeAttribute('role'); this.removeAttribute('aria-label'); this.setAttribute('aria-hidden', 'true'); }
-    this.innerHTML = renderGlazeIcon((a) => this.getAttribute(a));
+    this.innerHTML = renderGlazeIcon((a) => this.getAttribute(a), this._id ??= nextId());
     this.applyStates(true);
   }
 }

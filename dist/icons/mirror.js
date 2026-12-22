@@ -1,0 +1,1 @@
+export default {"name":"mirror","hue":"pink","style":"fill","body":"<path d=\"M3 3H8.4A12 12 0 0 0 8.4 21H3Z\" fill-rule=\"evenodd\"/><path d=\"M21 3H15.6A12 12 0 0 1 15.6 21H21Z\" fill-rule=\"evenodd\"/><path d=\"M10 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["reflect","bows","symmetry"],"label":"Mirror","ink":"#141414","glyph":20};

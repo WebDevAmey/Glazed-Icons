@@ -1,0 +1,1 @@
+export default {"name":"circle-minus","hue":"rose","style":"stroke","body":"<path d=\"M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0\" /> <path d=\"M9 12l6 0\" />","category":"Time & Alerts","tags":["remove","minus","subtract","less"],"label":"Minus"};

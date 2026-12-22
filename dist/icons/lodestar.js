@@ -1,0 +1,1 @@
+export default {"name":"lodestar","hue":"green","style":"fill","body":"<path d=\"M2.5 12a9.5 9.5 0 1 0 19 0a9.5 9.5 0 1 0 -19 0ZM12 2.5Q12.57 11.43 21.5 12Q12.57 12.57 12 21.5Q11.43 12.57 2.5 12Q11.43 11.43 12 2.5Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["compass","star","north","guide"],"label":"Lodestar","ink":"#141414","glyph":20};

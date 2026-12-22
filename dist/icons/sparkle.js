@@ -1,0 +1,1 @@
+export default {"name":"sparkle","hue":"orange","style":"fill","body":"<path d=\"M12 2.5Q12.24 11.76 21.5 12Q12.24 12.24 12 21.5Q11.76 12.24 2.5 12Q11.76 11.76 12 2.5Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["star","shine","twinkle","magic"],"label":"Sparkle","ink":"#141414","glyph":20};

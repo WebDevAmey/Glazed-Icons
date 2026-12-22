@@ -1,0 +1,1 @@
+export default {"name":"align-right","hue":"ink","style":"stroke","body":"<path d=\"M4 6l16 0\" /> <path d=\"M10 12l10 0\" /> <path d=\"M6 18l14 0\" />","category":"Design","tags":["align","right","text","paragraph"],"label":"Align right"};

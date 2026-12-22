@@ -1,7 +1,7 @@
 import type { Component } from 'svelte';
 import type { HTMLAttributes } from 'svelte/elements';
-export type GlazeIconProps = Omit<import('../index').GlazeOptions, 'title' | 'size'> & { size?: number; title?: string } & Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'color'>;
-export declare const GlazeIcon: Component<GlazeIconProps & { name: import('../index').GlazeIconName }>;
+export type GlazeIconProps = Omit<import('../index.js').GlazeOptions, 'title' | 'size'> & { size?: number; title?: string } & Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'color'>;
+export declare const GlazeIcon: Component<GlazeIconProps & { name: import('../index.js').GlazeIconName }>;
 type C = Component<GlazeIconProps>;
 export declare const CodeIcon: C;
 export declare const TerminalIcon: C;

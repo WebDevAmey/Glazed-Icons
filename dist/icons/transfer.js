@@ -1,0 +1,1 @@
+export default {"name":"transfer","hue":"blue","style":"stroke","body":"<path d=\"M20 10h-16l5.5 -6\" /> <path d=\"M4 14h16l-5.5 6\" />","category":"Finance","tags":["send","move","money","swap"],"label":"Transfer"};

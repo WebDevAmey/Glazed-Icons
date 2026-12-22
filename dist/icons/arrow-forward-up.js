@@ -1,0 +1,1 @@
+export default {"name":"arrow-forward-up","hue":"blue","style":"stroke","body":"<path d=\"M15 14l4 -4l-4 -4\" /> <path d=\"M19 10h-11a4 4 0 1 0 0 8h1\" />","category":"Design","tags":["redo","forward","repeat","step"],"label":"Arrow forward up"};

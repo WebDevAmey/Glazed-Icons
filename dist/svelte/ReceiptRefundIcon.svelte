@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/receipt-refund.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="receipt-refund" />
+<Tile {...props} {icon} />

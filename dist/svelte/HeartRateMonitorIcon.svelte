@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/heart-rate-monitor.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="heart-rate-monitor" />
+<Tile {...props} {icon} />

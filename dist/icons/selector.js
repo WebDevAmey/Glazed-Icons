@@ -1,0 +1,1 @@
+export default {"name":"selector","hue":"ink","style":"stroke","body":"<path d=\"M8 9l4 -4l4 4\" /> <path d=\"M16 15l-4 4l-4 -4\" />","category":"Interface","tags":["select","dropdown","chooser","up","down"],"label":"Selector"};

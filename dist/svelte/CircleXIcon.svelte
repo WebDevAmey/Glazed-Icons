@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/circle-x.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="circle-x" />
+<Tile {...props} {icon} />

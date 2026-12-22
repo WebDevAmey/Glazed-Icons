@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/git-cherry-pick.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="git-cherry-pick" />
+<Tile {...props} {icon} />

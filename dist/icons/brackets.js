@@ -1,0 +1,1 @@
+export default {"name":"brackets","hue":"sky","style":"stroke","body":"<path d=\"M8 4h-3v16h3\" /> <path d=\"M16 4h3v16h-3\" />","category":"Development","tags":["square","brackets","array","code"],"label":"Brackets"};

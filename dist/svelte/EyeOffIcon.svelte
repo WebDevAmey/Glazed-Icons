@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/eye-off.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="eye-off" />
+<Tile {...props} {icon} />

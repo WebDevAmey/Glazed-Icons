@@ -1,0 +1,1 @@
+export default {"name":"layout-cards","hue":"indigo","style":"fill","body":"<path d=\"M8 3a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-2a3 3 0 0 1 -3 -3v-12a3 3 0 0 1 3 -3z\" /> <path d=\"M18 3a3 3 0 0 1 3 3v6a3 3 0 0 1 -3 3h-2a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3z\" />","category":"Interface","tags":["cards","layout","tiles","grid"],"label":"Layout cards"};

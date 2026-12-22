@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/lasso.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="lasso" />
+<Tile {...props} {icon} />

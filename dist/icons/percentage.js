@@ -1,0 +1,1 @@
+export default {"name":"percentage","hue":"rose","style":"stroke","body":"<path d=\"M17 17m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M7 7m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0\" /> <path d=\"M6 18l12 -12\" />","category":"Commerce","tags":["percent","discount","rate","sale"],"label":"Percentage"};

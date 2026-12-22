@@ -1,0 +1,1 @@
+export default {"name":"venn","hue":"orange","style":"fill","body":"<path d=\"M2 12a6.8 6.8 0 1 0 13.6 0a6.8 6.8 0 1 0 -13.6 0Z\" fill-rule=\"evenodd\"/><path d=\"M8.4 12a6.8 6.8 0 1 0 13.6 0a6.8 6.8 0 1 0 -13.6 0Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["overlap","circles","union"],"label":"Venn","ink":"#141414","glyph":20};

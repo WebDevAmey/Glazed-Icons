@@ -1,0 +1,1 @@
+export default {"name":"history","hue":"amber","style":"stroke","body":"<path d=\"M12 8l0 4l2 2\" /> <path d=\"M3.05 11a9 9 0 1 1 .5 4m-.5 5v-5h5\" />","category":"Settings","tags":["recent","activity","past","timeline"],"label":"History"};

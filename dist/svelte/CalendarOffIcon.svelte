@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/calendar-off.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="calendar-off" />
+<Tile {...props} {icon} />

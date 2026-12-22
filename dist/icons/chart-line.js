@@ -1,0 +1,1 @@
+export default {"name":"chart-line","hue":"indigo","style":"stroke","body":"<path d=\"M4 19l16 0\" /> <path d=\"M4 15l4 -6l4 2l4 -5l4 4\" />","category":"Analytics","tags":["trend","graph","stats"],"label":"Chart line"};

@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/recycle.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="recycle" />
+<Tile {...props} {icon} />

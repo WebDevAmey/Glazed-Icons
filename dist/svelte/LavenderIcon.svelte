@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/lavender.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="lavender" />
+<Tile {...props} {icon} />

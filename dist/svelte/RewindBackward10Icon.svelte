@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/rewind-backward-10.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="rewind-backward-10" />
+<Tile {...props} {icon} />

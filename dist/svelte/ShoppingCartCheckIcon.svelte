@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/shopping-cart-check.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="shopping-cart-check" />
+<Tile {...props} {icon} />

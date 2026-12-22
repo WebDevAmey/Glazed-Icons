@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/message-reply.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="message-reply" />
+<Tile {...props} {icon} />

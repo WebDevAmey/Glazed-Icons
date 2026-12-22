@@ -1,0 +1,1 @@
+export default {"name":"map-route","hue":"teal","style":"stroke","body":"<path d=\"M3 7l6 -3l6 3l6 -3v13l-6 3l-6 -3l-6 3v-13\" /> <path d=\"M9 12v.01\" /> <path d=\"M6 13v.01\" /> <path d=\"M17 15l-4 -4\" /> <path d=\"M13 15l4 -4\" />","category":"Travel","tags":["itinerary","route","plan","trip"],"label":"Map route"};

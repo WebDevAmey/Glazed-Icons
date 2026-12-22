@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/door-exit.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="door-exit" />
+<Tile {...props} {icon} />

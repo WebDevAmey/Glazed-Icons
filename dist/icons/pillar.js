@@ -1,0 +1,1 @@
+export default {"name":"pillar","hue":"blue","style":"fill","body":"<path d=\"M5 3H19Q14.6 12 19 21H5Q9.4 12 5 3Z\" fill-rule=\"evenodd\"/><path d=\"M3 3H4.4Q8.2 12 4.4 21H3ZM21 3H19.6Q15.8 12 19.6 21H21Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["column","temple","classic"],"label":"Pillar","ink":"#141414","glyph":20};

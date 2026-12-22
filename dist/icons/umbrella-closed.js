@@ -1,0 +1,1 @@
+export default {"name":"umbrella-closed","hue":"ink","style":"stroke","body":"<path d=\"M9 16l3 -13l3 13z\" /> <path d=\"M12 16v3c0 2.667 4 2.667 4 0\" />","category":"Weather","tags":["closed","umbrella","dry","carry"],"label":"Umbrella closed"};

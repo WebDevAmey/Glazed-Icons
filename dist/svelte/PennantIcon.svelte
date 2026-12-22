@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/pennant.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="pennant" />
+<Tile {...props} {icon} />

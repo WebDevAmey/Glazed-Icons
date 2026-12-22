@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/verified-badge.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="verified-badge" />
+<Tile {...props} {icon} />

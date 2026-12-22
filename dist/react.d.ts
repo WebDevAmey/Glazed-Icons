@@ -1,5 +1,5 @@
 import type { ForwardRefExoticComponent, HTMLAttributes, RefAttributes } from 'react';
-import type { GlazeOptions } from './index';
+import type { GlazeOptions } from './index.js';
 export interface GlazeIconProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'color'>, Omit<GlazeOptions, 'title' | 'scheme'> {
   title?: string;
   /** 'auto' follows prefers-color-scheme. */
@@ -1017,7 +1017,7 @@ export declare const ButtercupIcon: C;
 export declare const BorageIcon: C;
 export declare const ThistleIcon: C;
 
-import type { GlazeIconName } from './index';
+import type { GlazeIconName } from './index.js';
 export interface GlazeLabelProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'title' | 'color'>, Omit<GlazeOptions, 'title'> {
   /** The icon to show. */
   icon: GlazeIconName;
@@ -1032,7 +1032,7 @@ export interface GlazeLabelProps extends Omit<HTMLAttributes<HTMLSpanElement>, '
 }
 export declare const GlazeLabel: ForwardRefExoticComponent<GlazeLabelProps & RefAttributes<HTMLSpanElement>>;
 
-import type { MorphName } from './motion';
+import type { MorphName } from './motion.js';
 export interface MorphIconProps extends GlazeIconProps {
   /** The glyph at rest. The tile's colour comes from this icon. */
   from: MorphName;
@@ -1043,3 +1043,11 @@ export interface MorphIconProps extends GlazeIconProps {
   duration?: number;
 }
 export declare const MorphIcon: ForwardRefExoticComponent<MorphIconProps & RefAttributes<HTMLSpanElement>>;
+export interface DynamicIconProps extends GlazeIconProps {
+  /** Any icon name, known only at run time. */
+  name: GlazeIconName | (string & {});
+  /** Shown in the reserved space until the icon arrives, and for unknown names. */
+  fallback?: import('react').ReactNode;
+}
+/** An icon picked by name at run time. Each icon is its own chunk, so only the ones shown are fetched. */
+export declare const DynamicIcon: ForwardRefExoticComponent<DynamicIconProps & RefAttributes<HTMLSpanElement>>;

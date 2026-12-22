@@ -1,0 +1,1 @@
+export default {"name":"sleep","hue":"indigo","style":"stroke","body":"<path d=\"M4 12h6l-6 8h6\" /> <path d=\"M14 4h6l-6 8h6\" />","category":"Health","tags":["sleep","rest","snore","night"],"label":"Sleep"};

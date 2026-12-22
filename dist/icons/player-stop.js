@@ -1,0 +1,1 @@
+export default {"name":"player-stop","hue":"red","style":"fill","body":"<path d=\"M17 4h-10a3 3 0 0 0 -3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3 -3v-10a3 3 0 0 0 -3 -3z\" />","category":"Media","tags":["stop","halt","end","playback"],"label":"Stop"};

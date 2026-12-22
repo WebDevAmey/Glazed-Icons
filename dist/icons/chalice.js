@@ -1,0 +1,1 @@
+export default {"name":"chalice","hue":"pink","style":"fill","body":"<path d=\"M9.6 4.6a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z\" fill-rule=\"evenodd\"/><path d=\"M4 9H20A8 8 0 0 1 4 9Z\" fill-rule=\"evenodd\"/><path d=\"M7 21A5 5 0 0 1 17 21Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["cup","trophy","goblet","ball"],"label":"Chalice","ink":"#141414","glyph":20};

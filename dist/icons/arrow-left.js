@@ -1,0 +1,1 @@
+export default {"name":"arrow-left","hue":"blue","style":"stroke","body":"<path d=\"M5 12l14 0\" /> <path d=\"M5 12l6 6\" /> <path d=\"M5 12l6 -6\" />","category":"Navigation","tags":["back","previous","left","arrow"],"label":"Arrow left"};

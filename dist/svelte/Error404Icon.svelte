@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/error-404.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="error-404" />
+<Tile {...props} {icon} />

@@ -1,0 +1,1 @@
+export default {"name":"align-left","hue":"ink","style":"stroke","body":"<path d=\"M4 6l16 0\" /> <path d=\"M4 12l10 0\" /> <path d=\"M4 18l14 0\" />","category":"Design","tags":["align","left","text","paragraph"],"label":"Align left"};

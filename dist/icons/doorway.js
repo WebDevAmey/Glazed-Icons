@@ -1,0 +1,1 @@
+export default {"name":"doorway","hue":"green","style":"fill","body":"<path d=\"M8 21V9.5A6.5 6.5 0 0 1 21 9.5V21H17.6V9.5A3.1 3.1 0 0 0 11.4 9.5V21Z\" fill-rule=\"evenodd\"/><path d=\"M3 21L3 17.6L5.4 17.6L5.4 15.2L8 15.2L8 21Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["arch","steps","enter","portal"],"label":"Doorway","ink":"#141414","glyph":20};

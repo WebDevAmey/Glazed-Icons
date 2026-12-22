@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/needle-thread.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="needle-thread" />
+<Tile {...props} {icon} />

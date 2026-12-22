@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/layout-grid-add.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="layout-grid-add" />
+<Tile {...props} {icon} />

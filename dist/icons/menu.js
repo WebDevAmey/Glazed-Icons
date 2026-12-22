@@ -1,0 +1,1 @@
+export default {"name":"menu","hue":"ink","style":"stroke","body":"<path d=\"M4 6l16 0\" /> <path d=\"M4 12l16 0\" /> <path d=\"M4 18l16 0\" />","category":"Interface","tags":["hamburger","lines","nav"],"label":"Menu"};

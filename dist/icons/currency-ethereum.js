@@ -1,0 +1,1 @@
+export default {"name":"currency-ethereum","hue":"violet","style":"stroke","body":"<path d=\"M6 12l6 -9l6 9l-6 9z\" /> <path d=\"M6 12l6 -3l6 3l-6 2z\" />","category":"Finance","tags":["eth","ethereum","crypto","token"],"label":"Currency ethereum"};

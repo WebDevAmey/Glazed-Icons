@@ -1,0 +1,1 @@
+export default {"name":"road","hue":"ink","style":"stroke","body":"<path d=\"M4 19l4 -14\" /> <path d=\"M16 5l4 14\" /> <path d=\"M12 8v-2\" /> <path d=\"M12 13v-2\" /> <path d=\"M12 18v-2\" />","category":"Navigation","tags":["road","street","highway","lane"],"label":"Road"};

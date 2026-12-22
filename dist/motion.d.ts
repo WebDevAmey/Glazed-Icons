@@ -1,4 +1,4 @@
-import type { GlazeRadius, GlazeOptions, GlazeIconName } from './index';
+import type { GlazeRadius, GlazeOptions, GlazeIconName } from './index.js';
 export declare const EASE_OUT: string;
 /** A glaze() radius as a CSS percentage for --glaze-radius: radiusPercent('soft') === '25%'. */
 export declare function radiusPercent(radius?: GlazeRadius): string;

@@ -1,0 +1,1 @@
+export default {"name":"prism","hue":"green","style":"fill","body":"<path d=\"M12 3L21.6 20.4L2.4 20.4ZM12 7.55L17.87 18.2L6.13 18.2Z\" fill-rule=\"evenodd\"/><path d=\"M12 10.25L15.67 16.9L8.33 16.9Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["triangle","frame","nested","core"],"label":"Prism","ink":"#141414","glyph":20};

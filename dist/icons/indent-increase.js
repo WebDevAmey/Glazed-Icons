@@ -1,0 +1,1 @@
+export default {"name":"indent-increase","hue":"sky","style":"stroke","body":"<path d=\"M20 6l-11 0\" /> <path d=\"M20 12l-7 0\" /> <path d=\"M20 18l-11 0\" /> <path d=\"M4 8l4 4l-4 4\" />","category":"Design","tags":["indent","tab","nest","increase"],"label":"Indent increase"};

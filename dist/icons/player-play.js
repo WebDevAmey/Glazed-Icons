@@ -1,0 +1,1 @@
+export default {"name":"player-play","hue":"violet","style":"fill","body":"<path d=\"M6 4v16a1 1 0 0 0 1.524 .852l13 -8a1 1 0 0 0 0 -1.704l-13 -8a1 1 0 0 0 -1.524 .852z\" />","category":"Media","tags":["play","start","video"],"label":"Play"};

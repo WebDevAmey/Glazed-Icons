@@ -1,6 +1,7 @@
 <script>
-  import GlazeIcon from './GlazeIcon.svelte';
+  import Tile from './Tile.svelte';
+  import icon from '../icons/cube-send.js';
   let props = $props();
 </script>
 
-<GlazeIcon {...props} name="cube-send" />
+<Tile {...props} {icon} />

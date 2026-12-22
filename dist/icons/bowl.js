@@ -1,0 +1,1 @@
+export default {"name":"bowl","hue":"blue","style":"fill","body":"<path d=\"M9.4 5a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z\" fill-rule=\"evenodd\"/><path d=\"M3 10.5H21A9 9 0 0 1 3 10.5Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["cup","ball","rest","vessel"],"label":"Bowl","ink":"#141414","glyph":20};

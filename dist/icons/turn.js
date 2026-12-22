@@ -1,0 +1,1 @@
+export default {"name":"turn","hue":"orange","style":"fill","body":"<path d=\"M8 3.5H20.5V7.5H8.6A2.1 2.1 0 0 0 8.6 11.7H15.4A6 6 0 0 1 15.4 20.5V20.5H3.5V16.5H15.4A2.1 2.1 0 0 0 15.4 12.3H8.6A6 6 0 0 1 8 3.5Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["s","curve","switch","path"],"label":"Turn","ink":"#141414","glyph":20};

@@ -1,0 +1,1 @@
+export default {"name":"activity","hue":"green","style":"stroke","body":"<path d=\"M3 12h4l3 8l4 -16l3 8h4\" />","category":"Analytics","tags":["pulse","activity","monitor","heartbeat"],"label":"Activity"};

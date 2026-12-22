@@ -1,0 +1,1 @@
+export default {"name":"temperature-fahrenheit","hue":"orange","style":"stroke","body":"<path d=\"M6 8m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" /> <path d=\"M13 12l5 0\" /> <path d=\"M20 6h-6a1 1 0 0 0 -1 1v11\" />","category":"Weather","tags":["fahrenheit","degrees","temperature","reading"],"label":"Temperature fahrenheit"};

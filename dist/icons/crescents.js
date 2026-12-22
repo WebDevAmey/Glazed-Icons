@@ -1,0 +1,1 @@
+export default {"name":"crescents","hue":"blue","style":"fill","body":"<path d=\"M12.4 3A9 9 0 0 0 12.4 21A3.4 9 0 0 1 12.4 3Z\" fill-rule=\"evenodd\"/><path d=\"M20.6 6.6A5.4 5.4 0 0 0 20.6 17.4A2 5.4 0 0 1 20.6 6.6Z\" fill-rule=\"evenodd\"/>","category":"Abstract","tags":["moon","phases","night"],"label":"Crescents","ink":"#141414","glyph":20};
